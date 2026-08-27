@@ -1,0 +1,618 @@
+{
+  "schema_version": "1.0",
+  "sampling": {
+    "seed": 42,
+    "per_document": 6,
+    "target_total": 48,
+    "actual_total": 48,
+    "num_documents": 8,
+    "eligible_chunks": 2396,
+    "include_annotated": false
+  },
+  "statement_type_counts": {
+    "BALANCE_SHEET": 9,
+    "INCOME_STATEMENT": 10,
+    "CASH_FLOW": 8,
+    "NOTES": 21
+  },
+  "chunk_type_counts": {
+    "table_row": 24,
+    "text": 24
+  },
+  "text_source_counts": {
+    "native": 0,
+    "ocr": 48
+  },
+  "period_profile_counts": {
+    "NO_PERIOD": 15,
+    "POINT": 0,
+    "RANGE": 1,
+    "MIXED": 3,
+    "MULTIPLE_POINT": 22,
+    "MULTIPLE_RANGE": 7
+  },
+  "hard_case_counts": {
+    "possible_period_false_negative": 8,
+    "legal_and_evidence_date": 9,
+    "multiple_periods": 32,
+    "comparative_periods": 30,
+    "non_reporting_evidence_period": 32,
+    "text_chunk": 24,
+    "ocr": 48,
+    "table_like_text": 20,
+    "ocr_noisy_period": 9
+  },
+  "per_document": {
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat": {
+      "available": 328,
+      "selected": 6,
+      "statement_type_counts": {
+        "BALANCE_SHEET": 1,
+        "INCOME_STATEMENT": 1,
+        "CASH_FLOW": 1,
+        "NOTES": 3
+      },
+      "period_profile_counts": {
+        "NO_PERIOD": 1,
+        "POINT": 0,
+        "RANGE": 1,
+        "MIXED": 1,
+        "MULTIPLE_POINT": 3,
+        "MULTIPLE_RANGE": 0
+      },
+      "hard_cases": {
+        "possible_period_false_negative": 0,
+        "legal_and_evidence_date": 0,
+        "multiple_periods": 4,
+        "comparative_periods": 4,
+        "non_reporting_evidence_period": 4,
+        "text_chunk": 3,
+        "ocr": 6,
+        "table_like_text": 2,
+        "ocr_noisy_period": 1
+      }
+    },
+    "FPT_Baocaotaichinh_Q2_2025_Hopnhat": {
+      "available": 323,
+      "selected": 6,
+      "statement_type_counts": {
+        "BALANCE_SHEET": 2,
+        "INCOME_STATEMENT": 1,
+        "CASH_FLOW": 1,
+        "NOTES": 2
+      },
+      "period_profile_counts": {
+        "NO_PERIOD": 2,
+        "POINT": 0,
+        "RANGE": 0,
+        "MIXED": 0,
+        "MULTIPLE_POINT": 3,
+        "MULTIPLE_RANGE": 1
+      },
+      "hard_cases": {
+        "possible_period_false_negative": 0,
+        "legal_and_evidence_date": 0,
+        "multiple_periods": 4,
+        "comparative_periods": 3,
+        "non_reporting_evidence_period": 4,
+        "text_chunk": 4,
+        "ocr": 6,
+        "table_like_text": 3,
+        "ocr_noisy_period": 1
+      }
+    },
+    "FPT_Baocaotaichinh_Q2_2026_Congtyme": {
+      "available": 202,
+      "selected": 6,
+      "statement_type_counts": {
+        "BALANCE_SHEET": 1,
+        "INCOME_STATEMENT": 1,
+        "CASH_FLOW": 1,
+        "NOTES": 3
+      },
+      "period_profile_counts": {
+        "NO_PERIOD": 2,
+        "POINT": 0,
+        "RANGE": 0,
+        "MIXED": 0,
+        "MULTIPLE_POINT": 3,
+        "MULTIPLE_RANGE": 1
+      },
+      "hard_cases": {
+        "possible_period_false_negative": 1,
+        "legal_and_evidence_date": 0,
+        "multiple_periods": 4,
+        "comparative_periods": 3,
+        "non_reporting_evidence_period": 4,
+        "text_chunk": 4,
+        "ocr": 6,
+        "table_like_text": 4,
+        "ocr_noisy_period": 1
+      }
+    },
+    "HPG_Baocaotaichinh_Q2_2025_Congtyme": {
+      "available": 124,
+      "selected": 6,
+      "statement_type_counts": {
+        "BALANCE_SHEET": 1,
+        "INCOME_STATEMENT": 1,
+        "CASH_FLOW": 1,
+        "NOTES": 3
+      },
+      "period_profile_counts": {
+        "NO_PERIOD": 2,
+        "POINT": 0,
+        "RANGE": 0,
+        "MIXED": 0,
+        "MULTIPLE_POINT": 1,
+        "MULTIPLE_RANGE": 3
+      },
+      "hard_cases": {
+        "possible_period_false_negative": 2,
+        "legal_and_evidence_date": 3,
+        "multiple_periods": 4,
+        "comparative_periods": 4,
+        "non_reporting_evidence_period": 4,
+        "text_chunk": 3,
+        "ocr": 6,
+        "table_like_text": 3,
+        "ocr_noisy_period": 4
+      }
+    },
+    "HPG_Baocaotaichinh_Q2_2026_Hopnhat": {
+      "available": 191,
+      "selected": 6,
+      "statement_type_counts": {
+        "BALANCE_SHEET": 1,
+        "INCOME_STATEMENT": 1,
+        "CASH_FLOW": 1,
+        "NOTES": 3
+      },
+      "period_profile_counts": {
+        "NO_PERIOD": 2,
+        "POINT": 0,
+        "RANGE": 0,
+        "MIXED": 1,
+        "MULTIPLE_POINT": 1,
+        "MULTIPLE_RANGE": 2
+      },
+      "hard_cases": {
+        "possible_period_false_negative": 1,
+        "legal_and_evidence_date": 1,
+        "multiple_periods": 4,
+        "comparative_periods": 4,
+        "non_reporting_evidence_period": 4,
+        "text_chunk": 3,
+        "ocr": 6,
+        "table_like_text": 2,
+        "ocr_noisy_period": 2
+      }
+    },
+    "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat": {
+      "available": 445,
+      "selected": 6,
+      "statement_type_counts": {
+        "BALANCE_SHEET": 1,
+        "INCOME_STATEMENT": 2,
+        "CASH_FLOW": 1,
+        "NOTES": 2
+      },
+      "period_profile_counts": {
+        "NO_PERIOD": 2,
+        "POINT": 0,
+        "RANGE": 0,
+        "MIXED": 0,
+        "MULTIPLE_POINT": 4,
+        "MULTIPLE_RANGE": 0
+      },
+      "hard_cases": {
+        "possible_period_false_negative": 2,
+        "legal_and_evidence_date": 2,
+        "multiple_periods": 4,
+        "comparative_periods": 4,
+        "non_reporting_evidence_period": 4,
+        "text_chunk": 2,
+        "ocr": 6,
+        "table_like_text": 2,
+        "ocr_noisy_period": 0
+      }
+    },
+    "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat": {
+      "available": 427,
+      "selected": 6,
+      "statement_type_counts": {
+        "BALANCE_SHEET": 1,
+        "INCOME_STATEMENT": 1,
+        "CASH_FLOW": 1,
+        "NOTES": 3
+      },
+      "period_profile_counts": {
+        "NO_PERIOD": 2,
+        "POINT": 0,
+        "RANGE": 0,
+        "MIXED": 0,
+        "MULTIPLE_POINT": 4,
+        "MULTIPLE_RANGE": 0
+      },
+      "hard_cases": {
+        "possible_period_false_negative": 1,
+        "legal_and_evidence_date": 2,
+        "multiple_periods": 4,
+        "comparative_periods": 4,
+        "non_reporting_evidence_period": 4,
+        "text_chunk": 3,
+        "ocr": 6,
+        "table_like_text": 2,
+        "ocr_noisy_period": 0
+      }
+    },
+    "VNM_Baocaotaichinh_Q4_2025_Congtyme": {
+      "available": 356,
+      "selected": 6,
+      "statement_type_counts": {
+        "BALANCE_SHEET": 1,
+        "INCOME_STATEMENT": 2,
+        "CASH_FLOW": 1,
+        "NOTES": 2
+      },
+      "period_profile_counts": {
+        "NO_PERIOD": 2,
+        "POINT": 0,
+        "RANGE": 0,
+        "MIXED": 1,
+        "MULTIPLE_POINT": 3,
+        "MULTIPLE_RANGE": 0
+      },
+      "hard_cases": {
+        "possible_period_false_negative": 1,
+        "legal_and_evidence_date": 1,
+        "multiple_periods": 4,
+        "comparative_periods": 4,
+        "non_reporting_evidence_period": 4,
+        "text_chunk": 2,
+        "ocr": 6,
+        "table_like_text": 2,
+        "ocr_noisy_period": 0
+      }
+    }
+  },
+  "selected_chunks": [
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_004",
+      "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+      "slot": "BALANCE_SHEET_POINT",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0004_table_006",
+      "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+      "slot": "BALANCE_SHEET_POINT",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0005_table_018",
+      "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+      "slot": "BALANCE_SHEET_POINT",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0003_table_016",
+      "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+      "slot": "BALANCE_SHEET_POINT",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_002",
+      "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+      "slot": "BALANCE_SHEET_POINT",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0008_table_003",
+      "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+      "slot": "BALANCE_SHEET_POINT",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0010_text_004",
+      "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+      "slot": "BALANCE_SHEET_POINT",
+      "fallback_used": false,
+      "hard_case_score": 3
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0006_table_008",
+      "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+      "slot": "BALANCE_SHEET_POINT",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0008_text_004",
+      "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+      "slot": "INCOME_STATEMENT_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 4
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0009_text_001",
+      "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+      "slot": "INCOME_STATEMENT_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 8
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002",
+      "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+      "slot": "INCOME_STATEMENT_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 8
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_004",
+      "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+      "slot": "INCOME_STATEMENT_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 7
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0015_text_002",
+      "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+      "slot": "INCOME_STATEMENT_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 3
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_009",
+      "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+      "slot": "INCOME_STATEMENT_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0011_table_004",
+      "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+      "slot": "INCOME_STATEMENT_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0008_table_004",
+      "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+      "slot": "INCOME_STATEMENT_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_002",
+      "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+      "slot": "CASH_FLOW_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0011_text_002",
+      "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+      "slot": "CASH_FLOW_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 3
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0008_text_001",
+      "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+      "slot": "CASH_FLOW_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 3
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0007_text_001",
+      "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+      "slot": "CASH_FLOW_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 11
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_015",
+      "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+      "slot": "CASH_FLOW_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_016",
+      "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+      "slot": "CASH_FLOW_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0013_table_003",
+      "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+      "slot": "CASH_FLOW_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0010_table_001",
+      "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+      "slot": "CASH_FLOW_RANGE",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_table_007",
+      "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+      "slot": "NOTES_WITH_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_table_002",
+      "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+      "slot": "NOTES_WITH_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_table_019",
+      "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+      "slot": "NOTES_WITH_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0024_table_004",
+      "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+      "slot": "NOTES_WITH_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 7
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_table_008",
+      "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+      "slot": "NOTES_WITH_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 7
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0056_table_004",
+      "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+      "slot": "NOTES_WITH_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0064_table_006",
+      "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+      "slot": "NOTES_WITH_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0038_table_004",
+      "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+      "slot": "NOTES_WITH_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 6
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0039_text_001",
+      "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+      "slot": "NOTES_NO_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 3
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0013_text_007",
+      "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+      "slot": "NOTES_NO_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 3
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_003",
+      "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+      "slot": "NOTES_NO_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 7
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0017_text_001",
+      "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+      "slot": "NOTES_NO_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 10
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0019_text_003",
+      "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+      "slot": "NOTES_NO_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 7
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0049_text_001",
+      "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+      "slot": "NOTES_NO_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 10
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0054_text_001",
+      "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+      "slot": "NOTES_NO_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 10
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0031_text_001",
+      "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+      "slot": "NOTES_NO_PERIOD",
+      "fallback_used": false,
+      "hard_case_score": 3
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0027_text_003",
+      "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+      "slot": "HARD_CASE",
+      "fallback_used": false,
+      "hard_case_score": 8
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0005_text_001",
+      "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+      "slot": "HARD_CASE",
+      "fallback_used": false,
+      "hard_case_score": 8
+    },
+    {
+      "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0017_text_002",
+      "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+      "slot": "HARD_CASE",
+      "fallback_used": false,
+      "hard_case_score": 8
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0022_text_001",
+      "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+      "slot": "HARD_CASE",
+      "fallback_used": false,
+      "hard_case_score": 12
+    },
+    {
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0037_text_001",
+      "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+      "slot": "HARD_CASE",
+      "fallback_used": false,
+      "hard_case_score": 12
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_text_001",
+      "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+      "slot": "HARD_CASE",
+      "fallback_used": false,
+      "hard_case_score": 10
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0070_text_001",
+      "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+      "slot": "HARD_CASE",
+      "fallback_used": false,
+      "hard_case_score": 11
+    },
+    {
+      "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0008_text_001",
+      "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+      "slot": "HARD_CASE",
+      "fallback_used": false,
+      "hard_case_score": 10
+    }
+  ],
+  "warnings": []
+}

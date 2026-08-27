@@ -1,0 +1,5675 @@
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_004",
+  "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 6,
+    "bbox": {
+      "left": 363,
+      "top": 822,
+      "right": 1875,
+      "bottom": 852
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Chênh lệch tỷ giá hối đoái | 31/03/2026: (108.259.470.829) | 31/12/2025: (70.185.856.586)",
+  "context": {
+    "statement_type": "BALANCE_SHEET",
+    "table_title": "BAO CÁO TÌNH HÌNH TÀI CHÍNH HỢP NHẤT (tiếp theo)",
+    "row_label": "Chênh lệch tỷ giá hối đoái",
+    "code": "417",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-03-31",
+        "date": "2026-03-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "31/03/2026",
+      "31/12/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2026-03-31",
+          "date": "2026-03-31"
+        },
+        "raw_value": "(108.259.470.829)"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-12-31",
+          "date": "2025-12-31"
+        },
+        "raw_value": "(70.185.856.586)"
+      }
+    ],
+    "unit": {
+      "raw": "Đơn vị: VND",
+      "normalized": "VND",
+      "source": "PAGE_TEXT",
+      "scope": "PAGE"
+    }
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-03-31",
+        "date": "2026-03-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 6,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 6,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 6,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 6,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 6,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": ""
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0008_text_004",
+  "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 8
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Trong Quý 1 năm 2026, FPT tiếp tục đạt kết quả kinh doanh tăng trưởng tốt trong bối cảnh thị trường thế giới nhiều thách thức với doanh thu hợp nhất đạt 12.480 tỷ đồng và lợi nhuận\n\nsau thuế đạt 2.477 tỷ đồng, tăng 8,7% và 13,8% so với cùng kỳ nằm 2025. Sự tăng trưởng này phản ánh nỗ lực liên ¡ ers ap W an trong việc tối ưu hóa hoạt động và mở rộng thị\n\ntrường, đáng kể nhất là doanh thư tại thị trường Châu Âu (tăng trưởng 44,4%) và thị trường Nhật Bản (tăng trưởng 13⁄8⁄);Cũng nit a động kinh doanh trong nước có nhiều đơn vị có\n\nkết quả tốt như các công ty liên kết của Tập đoàn (lợi nhuận tăng 176 tỷ, tương ứng với mức tăng 36% so với cùng ki ngoái)... ® \\",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q1",
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    ]
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q1",
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-Q1",
+        "start": "2025-01-01",
+        "end": "2025-03-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 8,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 8,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 8,
+        "source_type": "PARAGRAPH_TEXT"
+      },
+      {
+        "page": 8,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 8,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Section heading is GIẢI TRÌNH, so the chunk is mapped to NOTES according to the annotation guideline. Gold evidence periods include both 2026-Q1 and comparative 2025-Q1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_002",
+  "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 9,
+    "bbox": {
+      "left": 330,
+      "top": 805,
+      "right": 1855,
+      "bottom": 835
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Khấu hao tài sản cố định và bất động sản đầu tư | Năm 2026: 409.926.454.508 | Năm 2025: 644.023.121.646",
+  "context": {
+    "statement_type": "CASH_FLOW",
+    "table_title": "BÁO CÁO LƯU CHUYỂN TIỀN TỆ HỢP NHẤT",
+    "row_label": "Khấu hao tài sản cố định và bất động sản đầu tư",
+    "code": "02",
+    "evidence_periods": [
+      {
+        "type": "YEAR",
+        "label": "2026",
+        "start": "2026-01-01",
+        "end": "2026-12-31"
+      },
+      {
+        "type": "YEAR",
+        "label": "2025",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "Năm 2026",
+      "Năm 2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "YEAR",
+          "label": "2026",
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        },
+        "raw_value": "409.926.454.508"
+      },
+      {
+        "period": {
+          "type": "YEAR",
+          "label": "2025",
+          "start": "2025-01-01",
+          "end": "2025-12-31"
+        },
+        "raw_value": "644.023.121.646"
+      }
+    ],
+    "unit": {
+      "raw": "Đơn vị: VND",
+      "normalized": "VND",
+      "source": "PAGE_TEXT",
+      "scope": "PAGE"
+    }
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q1",
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-Q1",
+        "start": "2025-01-01",
+        "end": "2025-03-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "CASH_FLOW"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 9,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 9,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 9,
+        "source_type": "TABLE_COLUMN_HEADER"
+      },
+      {
+        "page": 9,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "scope": [
+      {
+        "page": 9,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 9,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic parser mapped 'Năm 2026' and 'Năm 2025' to full-year periods, but the cash-flow heading states cumulative figures from 01/01 to 31/03. Gold periods are therefore 2026-Q1 and 2025-Q1 ranges",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0027_text_003",
+  "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 27
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Thanh lý, nhượng bán - (1.176.478.448) - = (1.176.478.448)\n\nBiến động do thay đổi phương pháp hợp nhất tại FTEL - (172.095.414.196) (515.476.842.775) = (687.572.256.971)\n\nTăng/(Giảm) khác - 158.508.938 - (28.682.698) 129.826.240\n\nTại ngày 31/03/2026 19.244.842.951 546.142.945.488 571.028.201.266 199.841.555.412 1.336.257.545.117\n\nGIÁ TRỊ CỒN LẠI\n\nTại ngày 01/01/2026 355.800.649.031 241.954.530.708 576.686.490.283 753.654.482.174 1.928.096.152.196\n\nTại ngày 31/03/2026 153.615.026.543 198.112.263.845 290.752.959.264 762.942.246.688 1.405.422.496.340\n\n26\n\na. = lc “—_ so. so. “NI 2» ”————- 19 k~",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-03-31",
+        "date": "2026-03-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      }
+    ]
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-03-31",
+        "date": "2026-03-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 27,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 27,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 27,
+        "source_type": "ROW_TEXT"
+      }
+    ],
+    "scope": [
+      {
+        "page": 27,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 27,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Evidence periods are verified from the rows 'Tại ngày 01/01/2026' and 'Tại ngày 31/03/2026'.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_table_007",
+  "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 32,
+    "bbox": {
+      "left": 423,
+      "top": 1716,
+      "right": 1845,
+      "bottom": 1742
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Phải trả khác | 31/03/2026: 290.135.716.109 | 31/12/2025: 333.117.600.174",
+  "context": {
+    "statement_type": "NOTES",
+    "table_title": "THUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT (tiếp theo) MẪU SỐ B 09-DN/HN",
+    "row_label": "Phải trả khác",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-03-31",
+        "date": "2026-03-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "31/03/2026",
+      "31/12/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2026-03-31",
+          "date": "2026-03-31"
+        },
+        "raw_value": "290.135.716.109"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-12-31",
+          "date": "2025-12-31"
+        },
+        "raw_value": "333.117.600.174"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-03-31",
+        "date": "2026-03-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 32,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 32,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 32,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 32,
+        "source_type": "REPORT_HEADER"
+      },
+      {
+        "page": 32,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 32,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0039_text_001",
+  "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 39
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Thành phố Hà Nội, Việt Nam đến ngày 31 tháng 03 nắm 2026\n\nTHUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT (tiếp theo) MAU SỐ B 09-DN/HN\n\nCúc thuyết minh này là một bộ phận hợp thành và cần được đọc đồng thời với báo cáo tài chính hợp nhất kèm theo\n\n29. LAI CƠ BẢN TREN CỔ PHIẾU (tiếp theo)\n\nĐiều chỉnh lại số cổ phiếu phổ thông bình quân gia quyền\n\nNgày 21/7/2025, Công ty Cổ phần FPT đã thực hiện trả cổ tức bằng cổ phiếu dẫn đến việc điều chỉnh hồi tổ\n\nsố lượng cổ phiếu phổ thông bình quân gia quyền đang lưu hành của kỳ hoạt động từ ngày 01 tháng 01 nằm\n\n2025 đến ngày 31 tháng 03 năm 2025 như sau:\n\nSố cổ phiếu Lãi cơ bản",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q1",
+        "start": "2025-01-01",
+        "end": "2025-03-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 39,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 39,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 39,
+        "source_type": "PARAGRAPH_TEXT"
+      }
+    ],
+    "scope": [
+      {
+        "page": 39,
+        "source_type": "REPORT_HEADER"
+      },
+      {
+        "page": 39,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 39,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction missed the comparative evidence period. The paragraph explicitly refers to the operating period from 01/01/2025 to 31/03/2025, therefore gold evidence period is 2025-Q1. The date 21/07/2025 is a corporate-action date and is not annotated as an evidence period.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0004_table_006",
+  "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+  "source_location": {
+    "page": 4,
+    "bbox": {
+      "left": 308,
+      "top": 975,
+      "right": 1890,
+      "bottom": 1008
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "ill. Cac khoản phải thu ngắn hạn | 30/6/2025: 12.525.313.635.530 | 31/12/2024: 11.381.523.992.803",
+  "context": {
+    "statement_type": "BALANCE_SHEET",
+    "table_title": "BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT",
+    "row_label": "ill. Cac khoản phải thu ngắn hạn",
+    "code": "130",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-12-31",
+        "date": "2024-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "30/6/2025",
+      "31/12/2024"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-06-30",
+          "date": "2025-06-30"
+        },
+        "raw_value": "12.525.313.635.530"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2024-12-31",
+          "date": "2024-12-31"
+        },
+        "raw_value": "11.381.523.992.803"
+      }
+    ],
+    "unit": {
+      "raw": "đồng",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-12-31",
+        "date": "2024-12-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 4,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 4,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 4,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 4,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 4,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0005_text_001",
+  "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+  "source_location": {
+    "page": 5
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Số 10 phố Phạm Văn Bạch Báo cáo tài chính hợp nhất\n\nPhường Cầu Giấy Cho kỳ hoạt động từ ngày 01 tháng 01 năm 2025\n\nThành phố Hà Nội, Việt Nam đến ngày 30 tháng 6 năm 2025\n\nBANG CÂN ĐỐI KẾ TOÁN HỢP NHẤT (tiếp theo)\n\nTại ngày 30 tháng 6 năm 2025\n\nMẪU SỐ B 01-DN/HN\n\nĐơn vị: VND\n\n¬- . Thuyết\n\nTÀI SẢN Mã số ` 30/6/2025 31/12/2024\n\nB. TAISAN DAI HAN 200 28.890.417.015.635 26.464.052.832.167\n\n|. Các khoản phải thu dài hạn 210 555.386.499.326 331.646.166.008\n\n1. Phải thu về cho vay dài hạn 215 5.262.117.035 2.509.722.351\n\n2. Phải thu dài hạn khác 216 8 602.496.864.928 381.508.926.294\n\n3. Dự phòng phải thu dài hạn khó đòi 219 (52.372.482.637) (52.372.482.637) :",
+  "context": {
+    "statement_type": "BALANCE_SHEET",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-12-31",
+        "date": "2024-12-31"
+      }
+    ]
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-12-31",
+        "date": "2024-12-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 5,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 5,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 5,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 5,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 5,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "OCR text contains noticeable noise and diacritic errors, but provenance fields are clearly resolvable from the source PDF.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0009_text_001",
+  "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+  "source_location": {
+    "page": 9
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Số 10 phố Phạm Văn Bạch\n\nPhường Cầu Giấy\n\nThành phố Hà Nội, Việt Nam\n\nBáo cáo tài chính hợp nhất\n\nCho kỳ hoạt động từ ngày 01 tháng 01 năm 2025\n\nđến ngày 30 tháng 6 năm 2025\n\nGIẢI TRÌNH:\n\nCông ty Cổ phần FPT giải trình biến động kết quả kinh doanh Quý 2 năm 2025 so với cùng kỳ năm trước như sau:\n\nDVT: Triệu đồng\n\ncites L Mnim | Nmmm [tine [Wins [wim | — Tinggi]\n\n_ QUU | QUU | ám | Ti | Hykế | ykế | ám | TH |]\n\nTrong Quý 2 năm 2025, FPT tiếp tục đạt kết quả kính doanh tăng trưởng tốt trong bối cảnh thị trường thế giới nhiều thách thức với doanh thụ hợp nhất đạt 16.625 tỷ đồng và lợi nhuận\n\nsau thuế đạt 2.740 tỷ đồng, tăng 9,0% và 19,8% so với cùng kỳ năm 2024. Lũy kế 6 tháng đầu năm 2025, doanh thu hợp nhất và lợi nhuận sau thuế của Tập đoàn đạt 32.683 tỷ đồng và",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ]
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-H1",
+        "start": "2024-01-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 9,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 9,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 9,
+        "source_type": "PARAGRAPH_TEXT"
+      },
+      {
+        "page": 9,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 9,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 9,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Section heading is GIẢI TRÌNH, so statement_type is mapped to NOTES. Automatic extraction captured 2025-Q2 and 2025-H1 but missed the comparative periods 2024-Q2 and 2024-H1",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0011_text_002",
+  "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+  "source_location": {
+    "page": 11
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "3. Tiền trả nợ gốc vay 34 (15.803.775.917.818) (15.155.182.193.737)\n\n4. Tiền trả nợ gốc thuê tài chính 35 (493.397.680) (681.960.672)\n\n5. Cổ tức, lợi nhuận đã trả cho chủ sở hữu 36 (2.865.479.919.188) (1.804.225.367.769) `\n\nLưu chuyển tiền thuần từ hoạt động tài chính 40 6.254.833.006,729 755.717.199.761 :\n\nLuu chuyén tién thuan trong ky (50=20+30+40) 50 700.706.095.400 (1.404.154.348.080) :\n\nTiền và tương đương tiền đầu kỳ 60 9.315.440.438.884 8.279.156.683.221 :\n\nẢnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ 61 3.484.460.852 (38.739.785.946)\n\nTiền và tương đương tiền cuối kỳ\n\n70 10.019, 6,836.262.549,195",
+  "context": {
+    "statement_type": "CASH_FLOW",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-H1",
+        "start": "2024-01-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "CASH_FLOW"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 11,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 11,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 11,
+        "source_type": "TABLE_COLUMN_HEADER"
+      },
+      {
+        "page": 11,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "scope": [
+      {
+        "page": 11,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 11,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction missed the evidence periods. The cash-flow statement is for the cumulative period from 01/01/2025 to 30/06/2025, with comparative cumulative figures for the corresponding period in 2024; therefore the gold evidence periods are 2025-H1 and 2024-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0013_text_007",
+  "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+  "source_location": {
+    "page": 13
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "được ghi nhận vào kết quả hoạt động kinh doanh hợp nhất của kỳ kế toán phát sinh hoạt động mua công ty |\n\ncon. 1\n\nLợi ích của cổ đông không kiểm soát tại ngày hợp nhất kinh doanh ban đầu được xác định trên cơ sở tỷ lệ |\n\ncủa cổ đông không kiểm soát trong tổng giá trị hợp lý của tài sẵn, công nợ và công nợ tiềm tàng được ghi\n\nnhận. ị\n\n11 t\n\ni\n\ni\n\n|\n\n|\n\nl",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 13,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 13,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [],
+    "scope": [
+      {
+        "page": 13,
+        "source_type": "REPORT_HEADER"
+      },
+      {
+        "page": 13,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 13,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Accounting-policy narrative in the NOTES section; no evidence-specific temporal period is expressed in the chunk.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_table_002",
+  "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+  "source_file": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+  "source_location": {
+    "page": 32,
+    "bbox": {
+      "left": 372,
+      "top": 1282,
+      "right": 1851,
+      "bottom": 1325
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Thuế thu nhập doanh nghiệp | 30/6/2025: 93.421.035.187 | 31/12/2024: 65.404.121.089",
+  "context": {
+    "statement_type": "NOTES",
+    "table_title": "Thuyết minh báo cáo tài chính",
+    "row_label": "Thuế thu nhập doanh nghiệp",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-12-31",
+        "date": "2024-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "30/6/2025",
+      "31/12/2024"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-06-30",
+          "date": "2025-06-30"
+        },
+        "raw_value": "93.421.035.187"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2024-12-31",
+          "date": "2024-12-31"
+        },
+        "raw_value": "65.404.121.089"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-12-31",
+        "date": "2024-12-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 32,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 32,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 32,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 32,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 32,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction is consistent with the source PDF. The chunk is in the NOTES section, with evidence periods 30/06/2025 and 31/12/2024 represented as POINT_IN_TIME.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0005_table_018",
+  "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+  "source_file": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+  "source_location": {
+    "page": 5,
+    "bbox": {
+      "left": 421,
+      "top": 1742,
+      "right": 1869,
+      "bottom": 1777
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Quỹ khác thuộc vốn chủ sở hữu | 30/06/2026: 87.203.093.024 | 31/12/2025: 87.203.093.024",
+  "context": {
+    "statement_type": "BALANCE_SHEET",
+    "table_title": "BẢNG CẦN ĐỐI KẾ TOÁN (Tiếp theo}",
+    "row_label": "Quỹ khác thuộc vốn chủ sở hữu",
+    "code": "419",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "30/06/2026",
+      "31/12/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2026-06-30",
+          "date": "2026-06-30"
+        },
+        "raw_value": "87.203.093.024"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-12-31",
+          "date": "2025-12-31"
+        },
+        "raw_value": "87.203.093.024"
+      }
+    ],
+    "unit": {
+      "raw": "Đơn vị: VND",
+      "normalized": "VND",
+      "source": "PAGE_TEXT",
+      "scope": "PAGE"
+    }
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 5,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 5,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 5,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 5,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 5,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction is consistent with the source PDF. The report is a separate financial statement, and the balance-sheet evidence periods are 30/06/2026 and 31/12/2025, both treated as POINT_IN_TIME.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002",
+  "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+  "source_file": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+  "source_location": {
+    "page": 7
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "thuần của công ty đạt 354 tỷ đồng, giảm 12% so với cùng kỳ năm 2025. Biến động giảm doanh thu thuần do doanh thư từ phần chỉ phí quản lý đã chi hộ và phần bổ lại cho các đơn vi\n\nthành viên năm 2026 giảm so với năm 2025 (giảm 13% trong quý 2 và giảm lũy kế 12% trong 6 tháng đầu năm).\n\nLợi nhuận sau thuế thu nhập doanh nghiệp quý 2 năm 2026 đạt 1.271 tỷ đồng, tăng 95 tỷ đồng (tương ứng tăng 8%) so với cùng kỳ năm ngoái. Lũy kế 6 tháng đầu năm 2026, lợi nhuận\n\nsau thuế thu nhập doanh nghiệp của công ty đạt 3.099 tỷ đồng, tăng 1.123 tỷ đồng (tương ứng tang 57%) so với cùng kỳ năm 2025.\n\nSự biến động này chủ yếu xuất phát từ thay đổi trong doanh thu tài chính của công ty mẹ. Cụ thể, trong quý II/2026, doanh thu tài chính đạt 1.440 tỷ đồng, tăng 10% so với cùng kỳ năm",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      }
+    ]
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 7,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 7,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 7,
+        "source_type": "PARAGRAPH_TEXT"
+      },
+      {
+        "page": 7,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 7,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 7,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Section heading is GIẢI TRÌNH, so statement_type is mapped to NOTES. Automatic extraction captured 2026-Q2 and 2026-H1 but missed the comparative periods 2025-Q2 and 2025-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0008_text_001",
+  "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+  "source_file": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+  "source_location": {
+    "page": 8
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Phường Dịch Vọng, quận Cầu Giấy Cho kỳ hoạt động từ ngày 01 tháng 01 nam 2026\n\nHà Nội, CHXHCN Việt Nam —__ 7 ___ đến ngày 30 tháng 06 năm 2026\n\nBÁO CÁO LƯU CHUYỂN TIỀN TỆ\n\nCho kỳ hoạt động từ ngày 01 tháng 01 nắm 2026 đến ngày 30 tháng 06 năm 2026\n\nMẪU SỐ B 03-DN\n\nĐơn vị: VND\n\naon . Lũy kế từ đầu năm đến cuối quý nà\n\nCHÍ TIÊU Mã số if “ ' quy ney\n\nNăm 2026 Năm2025 _\n\n|. LƯU CHUYỂN TIEN TỪ HOẠT ĐỘNG KINH DOANH\n\n1. Lợi nhuận trước thuế 01 3.109.250.748.016 1.974.354.060.955\n\n2. Điều chỉnh cho các khoản:\n\nKhấu hao tài sản cố định và bất động sản đầu tư 02 77.065.322.416 62.412.944.140\n\nCác khoản dự phòng 03 (36.534.832.127) (1.886.066.257)",
+  "context": {
+    "statement_type": "CASH_FLOW",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "CASH_FLOW"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 8,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 8,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      },
+      {
+        "page": 8,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 8,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction missed the evidence periods. The cash-flow statement covers 01/01/2026 to 30/06/2026, and the columns labeled Năm 2026 and Năm 2025 represent cumulative H1 periods, so the gold evidence periods are 2026-H1 and 2025-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_003",
+  "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+  "source_file": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+  "source_location": {
+    "page": 15
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Các khoản cho vay 32.000.000.000 40.500.000.000\n\nLãi tiền gửi, cho vay 170.105.093.011 — 107.263.902.933. |\n\n6.577.105.093.011 _ 8.248.873.292.933 |\n\nb. Dai han\n\nCac khoan cho vay 300.000.000.000 50.000.000.000\n\n_____ 300.000.000.000 50.000.000.000\n\n3. PHẢI THU NGẮN HAN KHAC\n\n30/06/2026 31/12/2025\n\nVND VND\n\nKý cược, ký quỹ 4.626.680.952 4.593.680.952\n\nCổ tức phải thu công ty con 1.100.000.000.000 3.600.000.000.000 ,\n\nPhai thu khac 51.081.156.090 __—_46.765.156.841 |\n\n___1.155.707.837.042 3.651.358.837.793. |\n\n|\n\nỊ\n\n|\n\n14 |\n\n1\n\n|\n\n|\n\n|",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 15,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 15,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 15,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 15,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 15,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction missed the evidence periods. The NOTES table explicitly presents balances at 30/06/2026 and 31/12/2025, so both gold evidence periods are POINT_IN_TIME.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0017_text_002",
+  "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+  "source_file": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+  "source_location": {
+    "page": 17
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Mua sắm mới ˆ - - 649.145.771 - 649.145.771\n\nThanh lý, nhượng bán - — (2.819.343.708) 2 (34.536.364) : (2.853.880.072)\n\nNEE 2U) CC 022363040) (2-853.880.072)\n\nTại ngày 30/06/2026 2.135.010.201.165 272.860.987.832 31.291.869.058 86.297.698.960 2.574.612.620 2.528.035.369.635\n\narn rece 2953) EFA COU IST CRE 31.221.663.053 66.29/698.960 2.574.612.620 2.528.035.369.635\n\nGIA TRI HAO MON LOY KE\n\nTai ngay 01/01/2026 413.468.337.909 140.693.883.569 17.528.422.995 77685.701.915 2.574.612.620 651.950.959.008\n\nTrích khấu hao trong kỳ 43.229.304.578 11.524.046.176 1.418.458.262 2.243.858.316 - 58.415.667.332",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      }
+    ]
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 17,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 17,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 17,
+        "source_type": "ROW_TEXT"
+      }
+    ],
+    "scope": [
+      {
+        "page": 17,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 17,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "The chunk is in the NOTES section for tangible fixed assets. The evidence explicitly contains balances at 01/01/2026 and 30/06/2026, so both are annotated as POINT_IN_TIME.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_table_019",
+  "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+  "source_file": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+  "source_location": {
+    "page": 26,
+    "bbox": {
+      "left": 446,
+      "top": 1896,
+      "right": 1798,
+      "bottom": 1930
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Công ty TNHH FPT Smart Cloud | 30/06/2026: 2.157.945.205 | 31/12/2025: 11.506.849",
+  "context": {
+    "statement_type": "NOTES",
+    "table_title": "THUYẾT MINH BAO CÁO TÀI CHÍNH RIÊNG (Tiếp theo) MẪU SỐ B 09-DN",
+    "row_label": "Công ty TNHH FPT Smart Cloud",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "30/06/2026",
+      "31/12/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2026-06-30",
+          "date": "2026-06-30"
+        },
+        "raw_value": "2.157.945.205"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-12-31",
+          "date": "2025-12-31"
+        },
+        "raw_value": "11.506.849"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 26,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 26,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 26,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 26,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 26,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction is consistent with the source PDF. The chunk is in the NOTES section of the separate financial statements, and the table presents balances at 30/06/2026 and 31/12/2025, both treated as POINT_IN_TIME.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0003_table_016",
+  "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+  "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 3,
+    "bbox": {
+      "left": 262,
+      "top": 1900,
+      "right": 1985,
+      "bottom": 1941
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Tai san dai han khac | 30/06/2025: 26.751.722.928 | 01/01/2025: 3.444.798.369",
+  "context": {
+    "statement_type": "BALANCE_SHEET",
+    "table_title": "BẢNG CÂN ĐÓI KÉ TOÁN CÔNG TY MẸ (TIẾP THEO)",
+    "row_label": "Tai san dai han khac",
+    "code": "260",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      }
+    ],
+    "raw_column_headers": [
+      "30/06/2025",
+      "01/01/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-06-30",
+          "date": "2025-06-30"
+        },
+        "raw_value": "26.751.722.928"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-01-01",
+          "date": "2025-01-01"
+        },
+        "raw_value": "3.444.798.369"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 3,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 3,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 3,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 3,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 3,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction is consistent with the source PDF. The chunk is from the parent-company balance sheet, and the balances at 30/06/2025 and 01/01/2025 are both POINT_IN_TIME.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_004",
+  "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+  "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 5,
+    "bbox": {
+      "left": 392,
+      "top": 815,
+      "right": 2558,
+      "bottom": 855
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Doanh thu hoạt động tài chính | Quy II nim 2025: 2,378.847.572.259 | Quy II nam 2024: 4.160.623.792.143 | 6 tháng đầu năm 2025: 5.499.712.962.181 | 6 tháng đầu năm = 2024: 5.107.061.479.938",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "table_title": "BAO CÁO KET QUÁ HOẠT ĐỘNG KINH DOANH",
+    "row_label": "Doanh thu hoạt động tài chính",
+    "code": "21",
+    "note_reference": "VI.3",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-H1",
+        "start": "2024-01-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "raw_column_headers": [
+      "Quy II nim 2025",
+      "Quy II nam 2024",
+      "6 tháng đầu năm 2025",
+      "6 tháng đầu năm = 2024"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2025-Q2",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "raw_value": "2,378.847.572.259"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2024-Q2",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "raw_value": "4.160.623.792.143"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2025-H1",
+          "start": "2025-01-01",
+          "end": "2025-06-30"
+        },
+        "raw_value": "5.499.712.962.181"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2024-H1",
+          "start": "2024-01-01",
+          "end": "2024-06-30"
+        },
+        "raw_value": "5.107.061.479.938"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-H1",
+        "start": "2024-01-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 5,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 5,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 5,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 5,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 5,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction is consistent with the source PDF. The income statement presents four RANGE periods: 2025-Q2, 2024-Q2, 2025-H1, and 2024-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0007_text_001",
+  "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+  "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 7
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "` L/\n\nHOA PH AT Mẫu B 03a— DN\n\nHOA HOP CUNG PHAT TRIEN (Ban hanh theo Théng tư số 200/2014/TT-BTC\n\nngày 22/12/2014 của Bộ Tài chính)\n\nBAO CÁO LƯU CHUYEN TIEN TE (TIẾP THEO)\n\n(Theo phwong phap gian tiép)\n\nGiai đoạn từ ngày 01/01/2025 đến ngày 30/06/2025\n\nMã Thuyết Quy Inăm2025 Quy II năm 2024\n\nsố minh VND VND\n\nLƯU CHUYEN TIEN TỪ HOẠT ĐỘNG TÀI CHÍNH\n\nTiền thu từ đi vay 33 5.224.500.000.000 -\n\nTiền tra nợ gốc vay 34 (302.000.000.000) -\n\nCổ tức, lợi nhuận đã trả cho chủ sở hữu 36 z (38.996.000)\n\n1..... s5 s\n\nrs sh À ` ^ xe\n\n— tiên thuần từ các hoạt dong tai 4g 4.922.500.000.000 (38.996.000)\n\n` Ý= —=— . = ee",
+  "context": {
+    "statement_type": "CASH_FLOW",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "CASH_FLOW"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 7,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 7,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 7,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 7,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 7,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "The cash-flow statement heading covers 01/01/2025–30/06/2025, but the value columns are explicitly labeled Quý II năm 2025 and Quý II năm 2024. Gold evidence periods therefore follow the column semantics: 2025-Q2 and 2024-Q2.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0017_text_001",
+  "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+  "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 17
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "a\n\nAA\n\nHOA PHAT\n\nHOA HOP CUNG PHAT TRIEN Mẫu B 09a — DN\n\n(Ban hành theo Thông tư số 200/2014/TT-BTC\n\nngày 22/12/2014 của Bộ Tài chính)\n\nBẢN THUYÉT MINH BÁO CÁO TÀI CHÍNH (TIẾP THEO)\n\n6. Bat động sản đầu tư\n\nNhà cửa\n\nVND\n\nNguyên giá\n\nSố dư ngày 01/01/2025 259.227.056.200\n\nSố dư ngày 30/06/2025 259.227.056.200\n\nGiá trị hao mòn lũy kế\n\nSố dư ngày 01/01/2025 166.784.009.802\n\n- Khẩu hao trong kỳ 6.480.676.404\n\nSố dư ngày 30/06/2025 173.264.686.206\n\nGiá trị còn lại\n\nTại ngày 01/01/2025 92.443.046.398\n\nTại ngày 30/06/2025 85.962.369.994\n\nTe Chi phí tra trước dai hạn\n\nŠ Chi phí sửa chữa Khác Tổng\n\nCũng cụ dụng văn phòng và nhà",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 17,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 17,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 17,
+        "source_type": "ROW_TEXT"
+      }
+    ],
+    "scope": [
+      {
+        "page": 17,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 17,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction missed the evidence periods. The NOTES section explicitly reports balances at 01/01/2025 and 30/06/2025, so both are annotated as POINT_IN_TIME.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0022_text_001",
+  "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+  "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 22
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "a\n\nAA\n\nÑ 7 _ Mẫu B 09a - DN\n\n(Ban hành theo Thông tư số 200/2014/TT-BTC\n\nHOA PH AT oe pot 22/12/2014 của Bộ Tài chính)\n\nBẢN THUYÉT MINH BÁO CÁO TÀI CHÍNH (TIẾP THEO)\n\nVI. THONG TIN BO SUNG CHO CAC KHOAN MUC TRINH BAY TRONG BAO CAO KET QUA\n\nHOAT DONG KINH DOANH\n\n1, Tổng doanh thu bán hàng và cung cấp dịch vụ\n\nQuý II năm 2025 Quý II nam 2024\n\nVND VND\n\nDoanh thu cung cấp dịch vụ 139.115.412.599 42.496.002.278\n\nCộng 139.115.412.599 42.496.002.278\n\n2. — Giá vốn hàng bán\n\nQuý II năm 2025 Quý II năm 2024\n\nVND VND\n\nGiá vốn dich vụ đã cung cấp 103.317.815.582 34.440.973.979\n\nCộng 103.317.815.582 34.440.973.979",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      }
+    ]
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 22,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 22,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 22,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 22,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 22,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction is consistent with the source PDF. The chunk is in the NOTES section and reports comparative values for 2025-Q2 and 2024-Q2, both represented as RANGE periods.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0024_table_004",
+  "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+  "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 24,
+    "bbox": {
+      "left": 211,
+      "top": 945,
+      "right": 1913,
+      "bottom": 981
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Cộng | Quý II năm 2025: 27.771.268.365 | Quý II năm 2024: 5.046.965.235",
+  "context": {
+    "statement_type": "NOTES",
+    "table_title": "BẢN THUYÉT MINH BÁO CÁO TÀI CHÍNH (TIẾP THEO)",
+    "row_label": "Cộng",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "raw_column_headers": [
+      "Quý II năm 2025",
+      "Quý II năm 2024"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2025-Q2",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "raw_value": "27.771.268.365"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2024-Q2",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "raw_value": "5.046.965.235"
+      }
+    ],
+    "unit": {
+      "raw": "tỷ đồng",
+      "normalized": "VND_BILLION",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 24,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 5,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 24,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 3,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 24,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction is consistent with the source PDF. The chunk is in the NOTES section under Chi phí quản lý doanh nghiệp, with comparative 2025-Q2 and 2024-Q2 values represented as RANGE periods.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_002",
+  "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+  "source_file": "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 4,
+    "bbox": {
+      "left": 335,
+      "top": 858,
+      "right": 1960,
+      "bottom": 938
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "pe bị, vật tu, phụ tùng thay the dat ¢, | 30/06/2026: 308.165.854.922 | 01/01/2026: 335.208.284.895",
+  "context": {
+    "statement_type": "BALANCE_SHEET",
+    "table_title": "BAO CÁO TINH HÌNH TÀI CHÍNH HỢP NHÁT (TIẾP THEO)",
+    "row_label": "pe bị, vật tu, phụ tùng thay the dat ¢,",
+    "code": "4",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      }
+    ],
+    "raw_column_headers": [
+      "30/06/2026",
+      "01/01/2026"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2026-06-30",
+          "date": "2026-06-30"
+        },
+        "raw_value": "308.165.854.922"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2026-01-01",
+          "date": "2026-01-01"
+        },
+        "raw_value": "335.208.284.895"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 4,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 4,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 4,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 4,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 4,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction is consistent with the source PDF. The chunk is from the consolidated statement of financial position, and the balances at 30/06/2026 and 01/01/2026 are both POINT_IN_TIME.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_015",
+  "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+  "source_file": "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 7,
+    "bbox": {
+      "left": 365,
+      "top": 2211,
+      "right": 2003,
+      "bottom": 2261
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "'Tiên thu hồi dầu tư góp vốn vào don vị khác | 2026: 9.800.775.369.256 | 2025: 241.687.184.000",
+  "context": {
+    "statement_type": "CASH_FLOW",
+    "table_title": "BAO CÁO LƯU CHUYEN TIEN TE HỢP NHAT",
+    "row_label": "'Tiên thu hồi dầu tư góp vốn vào don vị khác",
+    "code": "26",
+    "evidence_periods": [
+      {
+        "type": "YEAR",
+        "label": "2026",
+        "start": "2026-01-01",
+        "end": "2026-12-31"
+      },
+      {
+        "type": "YEAR",
+        "label": "2025",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "2026",
+      "2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "YEAR",
+          "label": "2026",
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        },
+        "raw_value": "9.800.775.369.256"
+      },
+      {
+        "period": {
+          "type": "YEAR",
+          "label": "2025",
+          "start": "2025-01-01",
+          "end": "2025-12-31"
+        },
+        "raw_value": "241.687.184.000"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "CASH_FLOW"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 7,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 7,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 7,
+        "source_type": "TABLE_COLUMN_HEADER"
+      },
+      {
+        "page": 7,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "scope": [
+      {
+        "page": 7,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 7,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction incorrectly mapped the columns to full-year periods. The cash-flow statement covers 01/01/2026–30/06/2026 and the columns are labeled 6 tháng đầu năm 2026 and 6 tháng đầu năm 2025, so the gold evidence periods are 2026-H1 and 2025-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0015_text_002",
+  "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+  "source_file": "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 15
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "theo thời diém nào muộn hơn.\n\nThu nhập từ tien lãi: Thủ nhập từ tiền lãi được ghỉ nhận trên cơ sở dồn tích, được xác định theo tỷ lệ tương ứng\n\nvới thời gian dựa trên sô dư gốc và lãi suât áp dụng.\n\nCÔNG TY CO PHAN TAP DOAN HÒA PHÁT\n\nTrụ sở: Khu Công nghiệp Phố Nối A, xã Nguyễn Văn Linh, tỉnh Hưng Yên, Việt Nam `\n\nVPGD: 66 Nguyễn Du, phường Cửa Nam, Hà Nội, Việt Nam ous\n\nĐT: (+84 24) 6284 8666 ma ata\n\nW: www.hoaphat.com.vn a\n\n° ^^ 4\n\n5 o& SES\n\n°oo®@&\n\n66 &&\n\nao &&",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 15,
+        "source_type": "PARAGRAPH_TEXT"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 7,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [],
+    "scope": [
+      {
+        "page": 15,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 15,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic statement classification is incorrect. The chunk belongs to the consolidated NOTES section and contains accounting-policy narrative on revenue and interest-income recognition, with no evidence-specific temporal period.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0019_text_003",
+  "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+  "source_file": "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 19
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Thanh lý, nhượng bán (180.109.729.968) (11.780.118.444) (191.889.848.412)\n\nXóa sô —x_ (.059707905) _ (5.059.707.905)\n\nSố dư 30/06/2026 _—_ 101.223.964153 123.992.565.082 225.216.529.235\n\nGIA TRI HAO MON LOY KE\n\nSo dư 01/01/2026 123.818.215.619 - 123.818.215.619\n\nKhau hao trong ky 40.012.660.823 69.622.078.515 109.634.739.338\n\nThanh lý, nhượng bán (103.940.393.501) (11.438.735.246) (115.379.128.747)\n\nXóa sô =——=— —-_— —= (2.481.669.740) 2.481.669.740\n\nSố dư 30/06/2026 — 59890.482.941 _ 55.701.673.529. 115.592.156.470\n\nGIA TRI CON LAI :\n\nTại ngày 01/01/2026 104.126.912.788 73.606.734.657 177.733.647.445",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 19,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 19,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 19,
+        "source_type": "ROW_TEXT"
+      }
+    ],
+    "scope": [
+      {
+        "page": 19,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 19,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction missed the evidence periods. The NOTES section explicitly reports balances at 01/01/2026 and 30/06/2026, so both are annotated as POINT_IN_TIME.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_table_008",
+  "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+  "source_file": "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 31,
+    "bbox": {
+      "left": 337,
+      "top": 2114,
+      "right": 1945,
+      "bottom": 2176
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Cộng —— | Quý I năm 2026: 55.158.902.298.901 | Quý II năm 2025: 35.910.519.111.209",
+  "context": {
+    "statement_type": "NOTES",
+    "table_title": "BẢN THUYÉT MINH BAO CÁO TÀI CHÍNH HỢP NHAT (TIẾP THEO)",
+    "row_label": "Cộng ——",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q1",
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "raw_column_headers": [
+      "Quý I năm 2026",
+      "Quý II năm 2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2026-Q1",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "raw_value": "55.158.902.298.901"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2025-Q2",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "raw_value": "35.910.519.111.209"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 31,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 31,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 31,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 31,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 31,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic extraction misread the first column header as Quý I năm 2026. The source PDF clearly shows Quý II năm 2026 and Quý II năm 2025, so the gold evidence periods are 2026-Q2 and 2025-Q2. The chunk belongs to the consolidated NOTES section.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0037_text_001",
+  "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+  "source_file": "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+  "source_location": {
+    "page": 37
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "aA\n\n` L/\n\nHOA PHAT\n\nHOA HOP CUNG PHAT TRIEN\n\nMẫu B 09a - DN/HN\n\n(Ban hành theo Thông tr số 43/2026/TT-BTC\n\nngày 20/04/2026 của Bộ Tài chính)\n\nBẢN THUYET MINH BAO CÁO TÀI CHÍNH HỢP NHAT (TIẾP THEO)\n\n2. — Giải trình biến động kết quả kinh doanh\n\nLợi nhuận sau thuế toàn Tập doan Quý II năm 2026 là 6.424 tỷ đồng, tăng 51% so với cùng kỳ năm 2025\n\ntương ứng 2.160 tỷ đồng (Quy II năm 2025 là 4.265 tỷ đồng). Lợi nhuận Quý II năm 2026 tăng mạnh do sản\n\nlượng thép thô tiêu thụ tăng, giá vốn tốt, giá bán tốt.\n\nTung Yên, ngày2Ồtháng Tham 2026\n\nNgười lập biểu Kế toán trưởng Z⁄4a991684ø ám đốc\n\nwe\n\n9 CONG 1y)\\",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      }
+    ]
+  },
+  "document_metadata": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 37,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 37,
+        "source_type": "PARAGRAPH_TEXT"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 37,
+        "source_type": "PARAGRAPH_TEXT"
+      }
+    ],
+    "scope": [
+      {
+        "page": 37,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 37,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "Automatic provenance extraction is consistent with the source PDF. The explanatory NOTES paragraph explicitly compares 2026-Q2 with 2025-Q2. The regulation date 20/04/2026 and the signing date at the bottom of the page are not evidence periods.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0011_table_004",
+  "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 11,
+    "bbox": {
+      "left": 258,
+      "top": 1068,
+      "right": 2729,
+      "bottom": 1147
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "ata . nt hàng và cũng cập | 30/6/2026: 8.204.085.955.756 | 30/6/2025: 7.004.828.131489 | 30/6/2026: 15.100.011.999.833 | 30/6/2025: 12.199.159.901.436",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "table_title": "Báo cáo kết quả hoạt động kinh doanh hợp nhất cho Quý II và giai đoạn sáu tháng kết thúc ngày 30 tháng 6 năm 2026",
+    "row_label": "ata . nt hàng và cũng cập",
+    "code": "20",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "raw_column_headers": [
+      "30/6/2026",
+      "30/6/2025",
+      "30/6/2026",
+      "30/6/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2026-Q2",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "raw_value": "8.204.085.955.756"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2025-Q2",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "raw_value": "7.004.828.131489"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2026-H1",
+          "start": "2026-01-01",
+          "end": "2026-06-30"
+        },
+        "raw_value": "15.100.011.999.833"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2025-H1",
+          "start": "2025-01-01",
+          "end": "2025-06-30"
+        },
+        "raw_value": "12.199.159.901.436"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 11,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 11,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 11,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 11,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 11,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms four evidence periods: 2026-Q2, 2025-Q2, 2026-H1, and 2025-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0013_table_003",
+  "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 13,
+    "bbox": {
+      "left": 344,
+      "top": 1034,
+      "right": 1866,
+      "bottom": 1124
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "(Lai)/16 chênh lệch ty giá do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ | 30/6/2026: (10.133.963.404) | 30/6/2025: 5.164.492.838",
+  "context": {
+    "statement_type": "CASH_FLOW",
+    "table_title": "Báo cáo lưu chuyến tiền tệ hợp nhất cho giai đoạn sáu tháng kết thúc",
+    "row_label": "(Lai)/16 chênh lệch ty giá do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ",
+    "code": "04",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "raw_column_headers": [
+      "30/6/2026",
+      "30/6/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2026-H1",
+          "start": "2026-01-01",
+          "end": "2026-06-30"
+        },
+        "raw_value": "(10.133.963.404)"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2025-H1",
+          "start": "2025-01-01",
+          "end": "2025-06-30"
+        },
+        "raw_value": "5.164.492.838"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "CASH_FLOW"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 13,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 13,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 13,
+        "source_type": "TABLE_COLUMN_HEADER"
+      },
+      {
+        "page": 13,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "scope": [
+      {
+        "page": 13,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 13,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms two six-month evidence periods: 2026-H1 and 2025-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0064_table_006",
+  "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 64,
+    "bbox": {
+      "left": 305,
+      "top": 1021,
+      "right": 1867,
+      "bottom": 1066
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Chi phí vật liệu quản lý | 30/6/2026: 34.618.590.342 | 30/6/2025: 24.064.511.038",
+  "context": {
+    "statement_type": "NOTES",
+    "table_title": "Thuyết minh báo cáo tài chính hợp nhất giữa niên độ cho giai đoạn sáu tháng kết thúc",
+    "row_label": "Chi phí vật liệu quản lý",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "raw_column_headers": [
+      "30/6/2026",
+      "30/6/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2026-H1",
+          "start": "2026-01-01",
+          "end": "2026-06-30"
+        },
+        "raw_value": "34.618.590.342"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2025-H1",
+          "start": "2025-01-01",
+          "end": "2025-06-30"
+        },
+        "raw_value": "24.064.511.038"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 64,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 64,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 64,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 64,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 64,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms two six-month evidence periods: 2026-H1 and 2025-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0008_table_003",
+  "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 8,
+    "bbox": {
+      "left": 320,
+      "top": 840,
+      "right": 1888,
+      "bottom": 878
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Phải thu dài hạn khác 2l6 V.3(b) | 30/6/2025: 20.202.578.311 | 1/1/2025: 17.193.985.694",
+  "context": {
+    "statement_type": "BALANCE_SHEET",
+    "table_title": "Báo cáo tình hình tài chính hợp nhất tại ngày 30 tháng 6 năm 2025 (tiếp theo)",
+    "row_label": "Phải thu dài hạn khác 2l6 V.3(b)",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      }
+    ],
+    "raw_column_headers": [
+      "30/6/2025",
+      "1/1/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-06-30",
+          "date": "2025-06-30"
+        },
+        "raw_value": "20.202.578.311"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-01-01",
+          "date": "2025-01-01"
+        },
+        "raw_value": "17.193.985.694"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 8,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 8,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms two point-in-time evidence periods at 30/06/2025 and 01/01/2025.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_009",
+  "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 10,
+    "bbox": {
+      "left": 290,
+      "top": 1332,
+      "right": 2752,
+      "bottom": 1368
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Chi phí quản lý doanh nghiệp | 30/6/2025: 462.277.916.899 | 30/6/2024: 455702658579 | 30/6/2025: 893207358362 | 30/6/2024: 351.616.814.132",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "table_title": "Báo cáo kết quả hoạt động kinh doanh hợp nhất cho quý I và giai đoạn sáu tháng kết thúc ngày 30 tháng 6 năm 2025",
+    "row_label": "Chi phí quản lý doanh nghiệp",
+    "code": "26",
+    "note_reference": "VI.6",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-06-30",
+        "date": "2024-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-06-30",
+        "date": "2024-06-30"
+      }
+    ],
+    "raw_column_headers": [
+      "30/6/2025",
+      "30/6/2024",
+      "30/6/2025",
+      "30/6/2024"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-06-30",
+          "date": "2025-06-30"
+        },
+        "raw_value": "462.277.916.899"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2024-06-30",
+          "date": "2024-06-30"
+        },
+        "raw_value": "455702658579"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-06-30",
+          "date": "2025-06-30"
+        },
+        "raw_value": "893207358362"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2024-06-30",
+          "date": "2024-06-30"
+        },
+        "raw_value": "351.616.814.132"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-H1",
+        "start": "2024-01-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 10,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 10,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms four evidence periods: 2025-Q2, 2024-Q2, 2025-H1, and 2024-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_text_001",
+  "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 10
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "| Công ty Cô phần Sữa Việt Nam và các công ty con\n\nBáo cáo kết quả hoạt động kinh doanh hợp nhất cho quý I và giai đoạn sáu tháng kết thúc ngày 30 tháng 6 năm 2025\n\nMẫu B 02a - DN/HN\n\n| (Ban hành theo Thông tư số 202/2014/TT-BTC\n\nngày 22 tháng 12 năm 2014 của Bộ Tai chính)\n\nQuý II kết thúc ngày Giai đoạn sáu tháng kết thúc ngày\n\n| Mã Thuyết 30/6/2025 30/6/2024 30/6/2025 30/6/2024\n\nsố minh VND VND VND VND\n\nDoanh thu bán hàng và cung cấp dịch vụ 01 VI 16.744.609.675.338 16.665.240.843.085 29.710.014.531.774 30.790.131.102.851\n\n| Các khoán giảm trừ doanh thu 02 VLI 20.012.195.784 9.453.070.612 50.911.719.364 21.932.013.320",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q2",
+        "start": "2024-04-01",
+        "end": "2024-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-H1",
+        "start": "2024-01-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 10,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 10,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms four evidence periods: 2025-Q2, 2024-Q2, 2025-H1, and 2024-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_table_003",
+  "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 14,
+    "bbox": {
+      "left": 270,
+      "top": 1055,
+      "right": 1838,
+      "bottom": 1101
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Chênh lệch quy đổi tiền tệ | 30/6/2025: 6.876.992.032 | 30/6/2024: 14.489.448.882",
+  "context": {
+    "statement_type": "CASH_FLOW",
+    "table_title": "Báo cáo lưu chuyên tiền tệ hợp nhất cho giai đoạn sáu tháng kết thúc",
+    "row_label": "Chênh lệch quy đổi tiền tệ",
+    "code": "62",
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-H1",
+        "start": "2024-01-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "raw_column_headers": [
+      "30/6/2025",
+      "30/6/2024"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2025-H1",
+          "start": "2025-01-01",
+          "end": "2025-06-30"
+        },
+        "raw_value": "6.876.992.032"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "label": "2024-H1",
+          "start": "2024-01-01",
+          "end": "2024-06-30"
+        },
+        "raw_value": "14.489.448.882"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-H1",
+        "start": "2024-01-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "CASH_FLOW"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 14,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 14,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 14,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 14,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 14,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms the cash flow evidence covers the six-month periods ended 30/06/2025 and 30/06/2024.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0049_text_001",
+  "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 49
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Công ty Cé phần Sữa Việt Nam và các công ty con -\n\n| Thuyết minh báo cáo tài chính hợp nhất giữa niên độ cho giai đoạn sáu tháng kết thúc ngày 30 tháng 6 năm 2025 (tiếp theo)\n\n| Mẫu B 09a - DN/HN\n\n(Ban hành theo Thông te số 202/2014/TT-BTC\n\nngày 22 tháng 12 năm 2014 của Bộ Tài chính\n\n| 16. Thuế phải nộp Ngân sách Nhà nước\n\n(Cấn trừ với)/\n\nChuyén sang Chénh lệch quy\n\n1/1/2025 Phái nộp Đã nộp thuế phải thu doi tiên tệ 30/6/2025\n\nVND VND VND VND VND VND\n\n| Thuế giá trị gia tăng 99.684.858.073 1.018.536.522.112 (541.014.230.877) (6.125.851.535) 82.113.210 571.163.410.983\n\nThuê thu nhập doanh nghiệp 885.058.849.747 904.372.842.827 (938.802.900.601) 6.450.211.592 1.678.286.763 858.757.290.328",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      },
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 49,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 49,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 49,
+        "source_type": "TABLE_COLUMN_HEADER"
+      },
+      {
+        "page": 49,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 49,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 49,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF shows an opening balance at 01/01/2025, movements during the six-month period ending 30/06/2025, and a closing balance at 30/06/2025.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0056_table_004",
+  "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 56,
+    "bbox": {
+      "left": 305,
+      "top": 1365,
+      "right": 1846,
+      "bottom": 1408
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "\" Doanh thu khác | 30/6/2025: 159.729.961.670 | 30/6/2024: 163.225.349.165",
+  "context": {
+    "statement_type": "NOTES",
+    "table_title": "Thuyet minh báo cáo tài chính hợp nhất giữa niên độ cho giai đoạn sáu tháng kêt thúc",
+    "row_label": "\" Doanh thu khác",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-06-30",
+        "date": "2024-06-30"
+      }
+    ],
+    "raw_column_headers": [
+      "30/6/2025",
+      "30/6/2024"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-06-30",
+          "date": "2025-06-30"
+        },
+        "raw_value": "159.729.961.670"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2024-06-30",
+          "date": "2024-06-30"
+        },
+        "raw_value": "163.225.349.165"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-H1",
+        "start": "2024-01-01",
+        "end": "2024-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 56,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 56,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 56,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 56,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 56,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms two six-month evidence periods: 2025-H1 and 2024-H1.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0010_text_004",
+  "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 10
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "- LNST chưa phân phối kỳ này 420b 3.058.485.334221 — 3.192.171.539085\n\nLợi ích cô đông không kiểm soát 429 3.798.867.504673 3.797.632.379.221 4\n\n=—=———=—=....-... cy\n\nTONG NGUON VON (440 = 300 +400) 440 57.451.803,693-875~—| 53.312.370.717.301 yA\n\n' ` 299 - Cc\n\nNgày 30 tháng 7 năm 2026 /oo/ CONG Ty)\n\nÍ={ co PHAN] |} >\n\nNgười lập: Người soát xét: (, SUA ic ur ệt: x\n\n\\Ä VIỆT NAM 4ˆ /\n\nL2 = es =\n\naan ee AC >>\n\nHuỳnh Thị Phương Lan Lê Thành Liêm Mai Kiều Liên\n\nKẾ toán trưởng Giám đốc Điễu hành Tổng Giám đốc\n\nTài chính\n\nCác thuyết mình định kèm là bộ phận hợp thành của bdo cáo tài chính hợp nhất giữa niên độ này\n\n9",
+  "context": {
+    "statement_type": "BALANCE_SHEET",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 10,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 10,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms two point-in-time evidence periods at 30/06/2026 and 01/01/2026.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0054_text_001",
+  "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 54
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Công ty Cô phần Sữa Việt Nam và các công ty con\n\nThuyết minh báo cáo tài chính hợp nhất giữa niên độ cho giai đoạn sáu tháng kết thúc ngày 30 tháng 6 năm 2026 (tiếp theo)\n\nMẫu B 09a - DN/HN\n\n(Ban hành theo Thông tư số 43/2026/TT-BTC\n\nngày 20 tháng 4 năm 2026 của Bộ Tài chính)\n\n16. Thuế phải nộp Nhà nước\n\nCần trừ với Chênh lệch quy\n\n1/1/2026 Phải nộp Đã nộp thuế phải thu đổi tiên tệ 30/6/2026\n\nVND VND VND VND VND VND\n\nThuế giá trị gia tăng 164.248.396.411 1.145.410.864.785 (1.114.036.006.312) (14.483.877) 195.608.771.007\n\nThuế thu nhập doanh nghiệp I.596.676.413.146 1.249.398.256.990 (2.005.526.330.643) (1.381.694) 576.7163.723 841.123.721.522",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      },
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-06-30",
+        "date": "2026-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 54,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 54,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 54,
+        "source_type": "TABLE_COLUMN_HEADER"
+      },
+      {
+        "page": 54,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 54,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 54,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF shows an opening balance at 01/01/2026, movements during the six-month period ending 30/06/2026, and a closing balance at 30/06/2026.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0070_text_001",
+  "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+  "source_file": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf",
+  "source_location": {
+    "page": 70
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Công ty Cổ phan Sữa Việt Nam và các công ty con\n\nThuyết minh báo cáo tài chính hợp nhất giữa niên độ cho giai đoạn sáu tháng kết thúc\n\nngày 30 tháng 6 năm 2026 (tiếp theo)\n\nMẫu B 09a - DN/HN\n\n(Ban hành theo Thông tư số 43/2026/TT-BTC\n\nngày 20 tháng 4 năm 2026 của Bộ Tài chính)\n\n4. Thông tin so sánh\n\nTrừ các trường hợp được thuyết minh khác, thông tin so sánh tại ngày 1 tháng I năm 2026 được mang\n\nsang từ số liệu trình bày trong báo cáo tài chính hợp nhất của Tập đoàn tại ngày và cho năm kết thúc ngày\n\n31 tháng 12 năm 2025.\n\nNhu đã trình bay trong Thuyết minh số III.3, kế từ ngày 1 tháng 1 năm 2026, Tập đoàn áp dung phi hồi",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      }
+    ]
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-01-01",
+        "date": "2026-01-01"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 70,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 70,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 70,
+        "source_type": "PARAGRAPH_TEXT"
+      },
+      {
+        "page": 70,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 70,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 70,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF identifies comparative information at 01/01/2026 and states that it was carried forward from financial information at 31/12/2025.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0006_table_008",
+  "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+  "source_file": "VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 6,
+    "bbox": {
+      "left": 210,
+      "top": 1249,
+      "right": 1828,
+      "bottom": 1295
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Bat động sản đầu tư V.8 | 31/12/2025: 51.663.396.450 | 1/1/2025: 53.345.290.739",
+  "context": {
+    "statement_type": "BALANCE_SHEET",
+    "table_title": "Báo cáo tình hình tài chính riêng tại ngày 31 tháng 12 năm 2025 (tiếp theo)",
+    "row_label": "Bat động sản đầu tư V.8",
+    "code": "230",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      }
+    ],
+    "raw_column_headers": [
+      "31/12/2025",
+      "1/1/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-12-31",
+          "date": "2025-12-31"
+        },
+        "raw_value": "51.663.396.450"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-01-01",
+          "date": "2025-01-01"
+        },
+        "raw_value": "53.345.290.739"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 6,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 6,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 6,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 6,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 6,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms two point-in-time evidence periods at 31/12/2025 and 01/01/2025.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0008_table_004",
+  "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+  "source_file": "VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 8,
+    "bbox": {
+      "left": 250,
+      "top": 983,
+      "right": 2721,
+      "bottom": 1062
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "aoc * ie | 31/12/2025: 6.124.052.974.669 | 31/12/2024: 5581213210825 | 31/12/2025: 23.561.360.147917 | 31/12/2024: 23.017.365.857.504",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "table_title": "Báo cáo kết quả hoạt động kinh doanh riêng cho giai đoạn quý IV và năm kết ; thúc ngày 31 tháng 12 năm 2025",
+    "row_label": "aoc * ie",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-12-31",
+        "date": "2024-12-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2024-12-31",
+        "date": "2024-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "31/12/2025",
+      "31/12/2024",
+      "31/12/2025",
+      "31/12/2024"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-12-31",
+          "date": "2025-12-31"
+        },
+        "raw_value": "6.124.052.974.669"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2024-12-31",
+          "date": "2024-12-31"
+        },
+        "raw_value": "5581213210825"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-12-31",
+          "date": "2025-12-31"
+        },
+        "raw_value": "23.561.360.147917"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2024-12-31",
+          "date": "2024-12-31"
+        },
+        "raw_value": "23.017.365.857.504"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q4",
+        "start": "2025-10-01",
+        "end": "2025-12-31"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q4",
+        "start": "2024-10-01",
+        "end": "2024-12-31"
+      },
+      {
+        "type": "YEAR",
+        "label": "2025",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "type": "YEAR",
+        "label": "2024",
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 8,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 8,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms four evidence periods: 2025-Q4, 2024-Q4, full-year 2025, and full-year 2024.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0008_text_001",
+  "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+  "source_file": "VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 8
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "Công ty Cô phần Sữa Việt Nam ;\n\nBáo cáo kết quả hoạt động kinh doanh riêng cho giai đoạn quý IV và năm kết thúc ngày 31 tháng 12 năm 2025\n\n_ Mẫu B02-DN\n\n(Ban hành theo Thông tư số 200 2014 TT-BTC\n\nngày 22 tháng 12 năm 2014 cua Bộ Tài chính)\n\nl Quý IV kết thúc ngày Năm kết thúc ngày\n\nMã Thuyết 31/12/2025 31/12/2024 31/12/2025 31/12/2024\n\nsố minh VND VND VND VND\n\nDoanh thu bán hàng và cung cấp dịch vụ Ol VII 14,134,183.355.825 12.632.098.678.544 53.044.988.379207 50.699.270.292.593\n\nCác khoản giảm trừ doanh thu 02 VI.I 1.355.324.610 3.080.580.105 53.492.069.944 22.562.380.401\n\n| Poanh thu thuân về banhangvacungcap lọ VỊI 14132828031215 12629.018098439 52991496309263 50.676707912192",
+  "context": {
+    "statement_type": "INCOME_STATEMENT",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q4",
+        "start": "2025-10-01",
+        "end": "2025-12-31"
+      },
+      {
+        "type": "RANGE",
+        "label": "2024-Q4",
+        "start": "2024-10-01",
+        "end": "2024-12-31"
+      },
+      {
+        "type": "YEAR",
+        "label": "2025",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "type": "YEAR",
+        "label": "2024",
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 8,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 8,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 8,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms four evidence periods: 2025-Q4, 2024-Q4, full-year 2025, and full-year 2024.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0010_table_001",
+  "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+  "source_file": "VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 10,
+    "bbox": {
+      "left": 264,
+      "top": 775,
+      "right": 1822,
+      "bottom": 819
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Lợi nhuận kế toán trước thuế | 2025: 11.466.794.698.617 | 2024: 11.243.489.707.213",
+  "context": {
+    "statement_type": "CASH_FLOW",
+    "table_title": "Báo cáo lưu chuyên tiên tệ riêng cho năm kết thúc ngày 31 tháng 12 năm 2025",
+    "row_label": "Lợi nhuận kế toán trước thuế",
+    "code": "01",
+    "evidence_periods": [
+      {
+        "type": "YEAR",
+        "label": "2025",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "type": "YEAR",
+        "label": "2024",
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      }
+    ],
+    "raw_column_headers": [
+      "2025",
+      "2024"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "YEAR",
+          "label": "2025",
+          "start": "2025-01-01",
+          "end": "2025-12-31"
+        },
+        "raw_value": "11.466.794.698.617"
+      },
+      {
+        "period": {
+          "type": "YEAR",
+          "label": "2024",
+          "start": "2024-01-01",
+          "end": "2024-12-31"
+        },
+        "raw_value": "11.243.489.707.213"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "YEAR",
+        "label": "2025",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "type": "YEAR",
+        "label": "2024",
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "CASH_FLOW"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 10,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 1,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 10,
+        "source_type": "TABLE_COLUMN_HEADER"
+      },
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "scope": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 10,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms full-year evidence periods for 2025 and 2024.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0031_text_001",
+  "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+  "source_file": "VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 31
+  },
+  "chunk_type": "text",
+  "text_source": "ocr",
+  "text": "|\n\n| Công ty Cô phần Sữa Việt Nam - ;\n\nThuyet minh báo cáo tài chính riêng cho năm kết thúc ngày 31 tháng 12 năm 2025 (tiếp theo)\n\n_ Mẫu B09-DN\n\n(Ban hành theo Thông tư số 200 2014 7TT-BTC\n\nngày 22 tháng 12 năm 2014 của Bộ Tài chính)\n\n6. Tài sản có định hữu hình\n\nNhà cửa và vật Máy móc và Phương tiện Thiết bị -\n\nkiên trac thiệt bi vận chuyên văn phòng Tông\n\nVND VND VND VND VND\n\nNguyên giá\n\nSố dư đầu năm 2.609.015.398.247 14.939.020.462578 1.086.780.542.237 644.028.208.614 19.278,844.611.676\n\nTang trong năm 32.127.792.026 286.844.723.610 22.010.453.176 36.677.733.545 377.660.702.357\n\nChuyên từ xây dựng cơ bản dở dang 22.429.887.983 578.459.934.055 11.868.708.442 4.497.535.546 617.256.066.026",
+  "context": {
+    "statement_type": "NOTES",
+    "evidence_periods": []
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      },
+      {
+        "type": "YEAR",
+        "label": "2025",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 31,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 1,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 31,
+        "source_type": "SECTION_HEADING"
+      },
+      {
+        "page": 31,
+        "source_type": "ROW_TEXT"
+      }
+    ],
+    "scope": [
+      {
+        "page": 31,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 31,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF shows opening balances at the beginning of 2025, movements during 2025, and closing balances at the end of 2025.",
+  "annotator": "058"
+}
+{
+  "schema_version": "1.0",
+  "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0038_table_004",
+  "document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+  "source_file": "VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+  "source_location": {
+    "page": 38,
+    "bbox": {
+      "left": 267,
+      "top": 861,
+      "right": 1815,
+      "bottom": 899
+    }
+  },
+  "chunk_type": "table_row",
+  "text_source": "ocr",
+  "text": "Chi phi van chuyén | 31/12/2025: 133.766358.672 | 1/1/2025: 80.698.176.729",
+  "context": {
+    "statement_type": "NOTES",
+    "table_title": "Thuyết minh báo cáo tài chính riêng cho năm kết thúc ngày 31 thang 12 năm 2025",
+    "row_label": "Chi phi van chuyén",
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      }
+    ],
+    "raw_column_headers": [
+      "31/12/2025",
+      "1/1/2025"
+    ],
+    "values": [
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-12-31",
+          "date": "2025-12-31"
+        },
+        "raw_value": "133.766358.672"
+      },
+      {
+        "period": {
+          "type": "POINT_IN_TIME",
+          "label": "2025-01-01",
+          "date": "2025-01-01"
+        },
+        "raw_value": "80.698.176.729"
+      }
+    ],
+    "unit": {
+      "raw": "VND",
+      "normalized": "VND",
+      "source": "TABLE_REGION",
+      "scope": "TABLE"
+    }
+  },
+  "document_metadata": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT"
+  },
+  "gold_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q4",
+      "start": "2025-10-01",
+      "end": "2025-12-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-12-31",
+        "date": "2025-12-31"
+      },
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-01-01",
+        "date": "2025-01-01"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "provenance_source": {
+    "company": [
+      {
+        "page": 38,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "reporting_period": [
+      {
+        "page": 38,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "evidence_periods": [
+      {
+        "page": 38,
+        "source_type": "TABLE_COLUMN_HEADER"
+      }
+    ],
+    "scope": [
+      {
+        "page": 38,
+        "source_type": "REPORT_HEADER"
+      }
+    ],
+    "statement_type": [
+      {
+        "page": 38,
+        "source_type": "SECTION_HEADING"
+      }
+    ]
+  },
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "PDF confirms two point-in-time evidence periods at 31/12/2025 and 01/01/2025.",
+  "annotator": "058"
+}

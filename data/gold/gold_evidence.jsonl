@@ -1,0 +1,47 @@
+{
+  "query_id": "Q001",
+  "gold_evidence": [
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_012"
+  ]
+}
+{
+  "query_id": "Q002",
+  "gold_evidence": [
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005"
+  ]
+}
+{
+  "query_id": "Q003",
+  "gold_evidence": []
+//   gold exists in corpus: YES
+// gold retrieved in frozen Top-20: NO
+// candidate-generation result: RETRIEVAL_MISS
+}
+{
+  "query_id": "Q004",
+  "gold_evidence": []
+//   gold exists in corpus: YES
+// gold retrieved in frozen Top-20: NO
+// candidate-generation result: RETRIEVAL_MISS
+}
+{
+  "query_id": "Q005",
+  "gold_evidence": [
+    "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019",
+    "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0009_text_001"
+  ]
+}
+{
+  "query_id": "Q006",
+  "gold_evidence": []
+//   gold exists in corpus: YES
+// gold retrieved in frozen Top-20: NO
+// candidate-generation result: RETRIEVAL_MISS
+}
+{
+  "query_id": "Q007",
+  "gold_evidence": []
+  //   gold exists in corpus: YES
+// gold retrieved in frozen Top-20: NO
+// candidate-generation result: RETRIEVAL_MISS
+}

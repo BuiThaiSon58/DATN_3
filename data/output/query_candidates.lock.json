@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "state": "LOCKED",
+  "retrieval": "bm25-v1",
+  "top_n": 20,
+  "query_count": 24,
+  "chunk_count": 2396,
+  "query_fingerprint": "8c858e4bb51bc23deba7336a190d55c3bd42a0e58cbd4d820c8fb7a8cb15a8d4",
+  "corpus_sha256": "cb99b7f25538ad8c16adb89fce7fbe9d01b85cbc9f7ae34c098a45bd8b4b0668",
+  "output_sha256": "bd88fa683f97ffd5d8e58064ad9b736e34a84d2c0ab8a6232d533de35b1b779f"
+}
