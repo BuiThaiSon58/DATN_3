@@ -1264,7 +1264,7 @@
   "relevance": 1,
   "negative_type": null,
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Discusses the requested topic but does not provide the information needed to answer the query.",
+  "annotation_note": "Direct partial evidence for the requested service-revenue recognition conditions; the chunk states three of the four conditions, with the remaining condition truncated outside the chunk.",
   "annotator": "058"
 }
 {
@@ -1334,7 +1334,7 @@
   "query_id": "Q008",
   "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0019_text_003",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "ANNOTATED",
   "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
   "annotator": "058"
@@ -1370,7 +1370,7 @@
   "query_id": "Q008",
   "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0018_text_003",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "ANNOTATED",
   "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
   "annotator": "058"
@@ -2128,7 +2128,7 @@
   "relevance": 0,
   "negative_type": "WRONG_STATEMENT",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Candidate is from a different statement and does not answer the query.",
+  "annotation_note": "Candidate is from the notes section of the target report and does not provide the requested management-expense value from the income statement.",
   "annotator": "058"
 }
 {
@@ -2830,7 +2830,7 @@
   "relevance": 0,
   "negative_type": "RELATED_WRONG_STATEMENT",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Related content appears in a different statement and does not directly answer the query.",
+  "annotation_note": "Same target report, but the chunk discusses accounting policy for borrowing costs in the notes rather than the requested cash-flow item \"Tiền thu từ đi vay\"",
   "annotator": "058"
 }
 {
@@ -2953,19 +2953,19 @@
 {
   "query_id": "Q017",
   "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0035_text_001",
-  "relevance": null,
-  "negative_type": null,
+  "relevance": 0,
+  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
   "annotation_status": "NEEDS_REVIEW",
-  "annotation_note": "Candidate content is insufficient or ambiguous; manual PDF review required.",
+  "annotation_note": "Same target report and period, but the chunk concerns segment total net revenue and does not provide the requested total revenue from sales and services.",
   "annotator": "058"
 }
 {
   "query_id": "Q017",
   "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0036_text_001",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "WRONG_PERIOD",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Candidate is from the target report but refers to Q2/2025 rather than the requested Q2/2026 period.",
   "annotator": "058"
 }
 {
@@ -3026,9 +3026,9 @@
   "query_id": "Q017",
   "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0014_text_006",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Discusses revenue recognition for rental income in the target report but does not provide the requested total revenue amount.",
   "annotator": "058"
 }
 {
@@ -3070,28 +3070,28 @@
 {
   "query_id": "Q018",
   "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0035_text_001",
-  "relevance": null,
-  "negative_type": null,
+  "relevance": 0,
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "NEEDS_REVIEW",
-  "annotation_note": "Candidate content is insufficient or ambiguous; manual PDF review required.",
+  "annotation_note": "Discusses after-tax profit by segment in the target report but does not provide the requested total Group after-tax profit amount.",
   "annotator": "058"
 }
 {
   "query_id": "Q018",
   "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0036_text_001",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "WRONG_PERIOD",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Candidate is from the target report but refers to Q2/2025 rather than the requested Q2/2026 period.",
   "annotator": "058"
 }
 {
   "query_id": "Q018",
   "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0006_text_002",
-  "relevance": null,
-  "negative_type": null,
+  "relevance": 0,
+  "negative_type": "RELATED_WRONG_STATEMENT",
   "annotation_status": "NEEDS_REVIEW",
-  "annotation_note": "Candidate content is insufficient or ambiguous; manual PDF review required.",
+  "annotation_note": "Contains the requested after-tax-profit line in the income statement, but the query asks for evidence from the notes and this chunk does not provide the requested value.",
   "annotator": "058"
 }
 {
@@ -3136,7 +3136,7 @@
   "relevance": 1,
   "negative_type": null,
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Direct evidence for the requested metric and period.",
+  "annotation_note": "Direct evidence stating that the Group's Q2/2026 after-tax profit was VND 6.424 trillion.",
   "annotator": "058"
 }
 {
@@ -3278,9 +3278,9 @@
   "query_id": "Q019",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0024_text_004",
   "relevance": 0,
-  "negative_type": "RELATED_WRONG_STATEMENT",
+  "negative_type": "WRONG_STATEMENT",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Related content appears in a different statement and does not directly answer the query.",
+  "annotation_note": "Candidate is from the notes section of the target report and does not provide the requested cash-flow item for purchases of fixed assets and other long-term assets.",
   "annotator": "058"
 }
 {
@@ -3467,18 +3467,18 @@
   "query_id": "Q020",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_table_005",
   "relevance": 0,
-  "negative_type": "RELATED_COMPONENT",
+  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Related component or adjustment, not the requested total or net metric.",
+  "annotation_note": "Same target report and date, but the chunk reports total deferred tax liabilities rather than the requested total deferred tax assets.",
   "annotator": "058"
 }
 {
   "query_id": "Q020",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_table_010",
   "relevance": 0,
-  "negative_type": "RELATED_COMPONENT",
+  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Related component or adjustment, not the requested total or net metric.",
+  "annotation_note": "Same target report and date, but the chunk reports total deferred tax liabilities rather than the requested total deferred tax assets.",
   "annotator": "058"
 }
 {
@@ -3523,7 +3523,7 @@
   "relevance": 0,
   "negative_type": "RELATED_SUBITEM",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Related subtotal or sub-line, not the directly requested reported metric.",
+  "annotation_note": "Related net deferred-tax-asset line, not the requested total deferred tax asset.",
   "annotator": "058"
 }
 {
@@ -3539,9 +3539,9 @@
   "query_id": "Q020",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0060_table_008",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Related deferred-tax disclosure, but it reports a period change in unrecognized deferred tax assets rather than the requested point-in-time total deferred tax asset.",
   "annotator": "058"
 }
 {
@@ -3584,9 +3584,9 @@
   "query_id": "Q020",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_text_002",
   "relevance": 0,
-  "negative_type": "RELATED_COMPONENT",
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Related component or adjustment, not the requested total or net metric.",
+  "annotation_note": "Related deferred-tax disclosure from the target report, but it reports deferred tax liabilities, net deferred tax assets, and other components rather than the requested total deferred tax asset.",
   "annotator": "058"
 }
 {
@@ -3602,9 +3602,9 @@
   "query_id": "Q021",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0055_table_003",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "WRONG_PERIOD",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Candidate reports a point-in-time accrued transportation expense balance, not transportation expense incurred during H1/2026.",
   "annotator": "058"
 }
 {
@@ -3619,10 +3619,10 @@
 {
   "query_id": "Q021",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0064_table_007",
-  "relevance": 1,
-  "negative_type": null,
+  "relevance": 0,
+  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Direct evidence for the requested metric and period.",
+  "annotation_note": "Same report and H1/2026 period, but this transportation expense belongs to Note 6 'Chi phí quản lý doanh nghiệp', not the requested Note 5 'Chi phí bán hàng'.",
   "annotator": "058"
 }
 {
@@ -3674,9 +3674,9 @@
   "query_id": "Q021",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0055_text_001",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "WRONG_PERIOD",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Candidate reports a point-in-time accrued transportation expense balance, not transportation expense incurred during H1/2026.",
   "annotator": "058"
 }
 {
@@ -3845,9 +3845,9 @@
   "query_id": "Q022",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0035_text_001",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Discusses fund allocations based on profit after tax but does not provide the requested H1/2026 accounting profit before tax.",
   "annotator": "058"
 }
 {
@@ -3935,9 +3935,9 @@
   "query_id": "Q022",
   "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0060_text_001",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Discusses dividend policy based on profit after tax but does not provide the requested H1/2026 accounting profit before tax.",
   "annotator": "058"
 }
 {
@@ -3989,9 +3989,9 @@
   "query_id": "Q023",
   "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0024_text_001",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Discusses revenue deductions and trade discounts but does not provide the requested payment-discount amount for 2025.",
   "annotator": "058"
 }
 {
@@ -4061,9 +4061,9 @@
   "query_id": "Q023",
   "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0023_text_002",
   "relevance": 0,
-  "negative_type": "SAME_PROVENANCE_WRONG_METRIC",
+  "negative_type": "RELATED_TOPIC_NOT_ANSWER",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Same report provenance but the chunk reports a different financial metric.",
+  "annotation_note": "Discusses revenue recognition and discounts but does not provide the requested payment-discount amount for 2025.",
   "annotator": "058"
 }
 {
@@ -4196,9 +4196,9 @@
   "query_id": "Q024",
   "chunk_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme_p0024_text_002",
   "relevance": 0,
-  "negative_type": "RELATED_WRONG_STATEMENT",
+  "negative_type": "WRONG_STATEMENT",
   "annotation_status": "ANNOTATED",
-  "annotation_note": "Related content appears in a different statement and does not directly answer the query.",
+  "annotation_note": "Candidate is from the notes section of the target report and does not provide the requested Q4/2025 sales-and-service revenue from the income statement.",
   "annotator": "058"
 }
 {

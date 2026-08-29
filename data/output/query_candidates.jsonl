@@ -5989,14 +5989,7 @@
       "start": "2026-01-01",
       "end": "2026-03-31"
     },
-    "evidence_periods": [
-      {
-        "type": "RANGE",
-        "label": "2026-Q1",
-        "start": "2026-01-01",
-        "end": "2026-03-31"
-      }
-    ],
+    "evidence_periods": [],
     "scope": "CONSOLIDATED",
     "statement_type": "INCOME_STATEMENT"
   },
@@ -8657,8 +8650,8 @@
     "evidence_periods": [
       {
         "type": "RANGE",
-        "label": "2025-Q2",
-        "start": "2025-04-01",
+        "label": "2025-H1",
+        "start": "2025-01-01",
         "end": "2025-06-30"
       }
     ],
@@ -10718,7 +10711,7 @@
       }
     ],
     "scope": "CONSOLIDATED",
-    "statement_type": "BALANCE_SHEET"
+    "statement_type": "NOTES"
   },
   "candidates": [
     {
@@ -11927,16 +11920,9 @@
       "start": "2025-04-01",
       "end": "2025-06-30"
     },
-    "evidence_periods": [
-      {
-        "type": "RANGE",
-        "label": "2025-Q2",
-        "start": "2025-04-01",
-        "end": "2025-06-30"
-      }
-    ],
+    "evidence_periods": [],
     "scope": "CONSOLIDATED",
-    "statement_type": "INCOME_STATEMENT"
+    "statement_type": "NOTES"
   },
   "candidates": [
     {
@@ -14674,8 +14660,8 @@
     "evidence_periods": [
       {
         "type": "RANGE",
-        "label": "2026-Q2",
-        "start": "2026-04-01",
+        "label": "2026-H1",
+        "start": "2026-01-01",
         "end": "2026-06-30"
       }
     ],
@@ -17637,8 +17623,8 @@
     "evidence_periods": [
       {
         "type": "RANGE",
-        "label": "2026-Q2",
-        "start": "2026-04-01",
+        "label": "2026-H1",
+        "start": "2026-01-01",
         "end": "2026-06-30"
       }
     ],
@@ -21699,7 +21685,7 @@
       }
     ],
     "scope": "SEPARATE",
-    "statement_type": "INCOME_STATEMENT"
+    "statement_type": "NOTES"
   },
   "candidates": [
     {
@@ -25504,8 +25490,8 @@
     "evidence_periods": [
       {
         "type": "RANGE",
-        "label": "2026-Q2",
-        "start": "2026-04-01",
+        "label": "2026-H1",
+        "start": "2026-01-01",
         "end": "2026-06-30"
       }
     ],
@@ -27489,7 +27475,7 @@
       }
     ],
     "scope": "CONSOLIDATED",
-    "statement_type": "INCOME_STATEMENT"
+    "statement_type": "NOTES"
   },
   "candidates": [
     {
@@ -28751,7 +28737,7 @@
       }
     ],
     "scope": "CONSOLIDATED",
-    "statement_type": "INCOME_STATEMENT"
+    "statement_type": "NOTES"
   },
   "candidates": [
     {
@@ -30599,13 +30585,13 @@
     "evidence_periods": [
       {
         "type": "RANGE",
-        "label": "2025-Q2",
-        "start": "2025-04-01",
+        "label": "2025-H1",
+        "start": "2025-01-01",
         "end": "2025-06-30"
       }
     ],
     "scope": "CONSOLIDATED",
-    "statement_type": "BALANCE_SHEET"
+    "statement_type": "CASH_FLOW"
   },
   "candidates": [
     {
@@ -31981,7 +31967,7 @@
 }
 {
   "query_id": "Q020",
-  "query": "Theo thuyết minh BCTC hợp nhất Q2/2025 của VNM, tổng tài sản thuế thu nhập hoãn lại tại ngày 30/06/2025 là bao nhiêu?",
+  "query": "Theo mục 12(a) 'Tài sản thuế thu nhập hoãn lại - thuần' trong thuyết minh BCTC hợp nhất Q2/2025 của VNM, tổng tài sản thuế thu nhập hoãn lại tại ngày 30/06/2025 là bao nhiêu?",
   "query_provenance": {
     "company": "VNM",
     "reporting_period": {
@@ -31998,7 +31984,7 @@
       }
     ],
     "scope": "CONSOLIDATED",
-    "statement_type": "BALANCE_SHEET"
+    "statement_type": "NOTES"
   },
   "candidates": [
     {
@@ -34002,7 +33988,7 @@
 }
 {
   "query_id": "Q021",
-  "query": "Theo thuyết minh BCTC hợp nhất Q2/2026 của VNM, chi phí vận chuyển trong sáu tháng đầu năm 2026 là bao nhiêu?",
+  "query": "Theo mục 5 ‘Chi phí bán hàng’ trong thuyết minh BCTC hợp nhất Q2/2026 của VNM, chi phí vận chuyển trong sáu tháng đầu năm 2026 là bao nhiêu?",
   "query_provenance": {
     "company": "VNM",
     "reporting_period": {
@@ -34014,8 +34000,8 @@
     "evidence_periods": [
       {
         "type": "RANGE",
-        "label": "2026-Q2",
-        "start": "2026-04-01",
+        "label": "2026-H1",
+        "start": "2026-01-01",
         "end": "2026-06-30"
       }
     ],
@@ -36007,13 +35993,13 @@
     "evidence_periods": [
       {
         "type": "RANGE",
-        "label": "2026-Q2",
-        "start": "2026-04-01",
+        "label": "2026-H1",
+        "start": "2026-01-01",
         "end": "2026-06-30"
       }
     ],
     "scope": "CONSOLIDATED",
-    "statement_type": "INCOME_STATEMENT"
+    "statement_type": "NOTES"
   },
   "candidates": [
     {
@@ -38025,9 +38011,9 @@
     },
     "evidence_periods": [
       {
-        "type": "RANGE",
-        "label": "2025-Q4",
-        "start": "2025-10-01",
+        "type": "YEAR",
+        "label": "2025",
+        "start": "2025-01-01",
         "end": "2025-12-31"
       }
     ],
