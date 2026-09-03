@@ -1,4 +1,4 @@
-"""Orchestrate corpus loading/building, query parsing, and base retrieval."""
+"""Orchestrate the frozen retrieval pool and optional provenance stages."""
 
 from __future__ import annotations
 
@@ -12,11 +12,15 @@ from typing import Any
 
 import config
 from src.chunking.pipeline import run_pipeline
+from src.hard_filtering import run_hard_filtering
+from src.provenance import prepare_candidate_provenance
 from src.provenance.query_provenance import extract_query_provenance
 from src.retrieval.indexer import BM25Index
 from src.retrieval.retriever import retrieve
 from src.schemas.models import PipelineConfig
+from src.soft_reranking import run_soft_reranking
 from src.utils.io import read_jsonl, write_jsonl
+from src.utils.provenance_matching import GoldProvenanceUnavailableError
 
 
 RETRIEVAL_VERSION = "bm25-v1"
@@ -49,9 +53,9 @@ def _load_chunks() -> list[dict[str, Any]]:
     return chunks
 
 
-def _load_queries(path: Path) -> list[dict[str, str]]:
+def _load_queries(path: Path) -> list[dict[str, Any]]:
     rows = read_jsonl(path)
-    queries: list[dict[str, str]] = []
+    queries: list[dict[str, Any]] = []
     seen: set[str] = set()
     for index, row in enumerate(rows, 1):
         query_id = row.get("query_id")
@@ -63,7 +67,7 @@ def _load_queries(path: Path) -> list[dict[str, str]]:
         if not isinstance(query, str) or not query.strip():
             raise ValueError(f"Query {query_id} has no text")
         seen.add(query_id)
-        queries.append({"query_id": query_id, "query": query})
+        queries.append(dict(row))
     return queries
 
 
@@ -75,7 +79,7 @@ def _sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def _query_fingerprint(queries: list[dict[str, str]]) -> str:
+def _query_fingerprint(queries: list[dict[str, Any]]) -> str:
     """Hash only retrieval-owned query fields; human Gold fields are excluded."""
     payload = json.dumps(
         [{"query_id": row["query_id"], "query": row["query"]} for row in queries],
@@ -84,7 +88,7 @@ def _query_fingerprint(queries: list[dict[str, str]]) -> str:
     return hashlib.sha256(payload).hexdigest()
 
 
-def _expected_lock(chunks: list[dict[str, Any]], queries: list[dict[str, str]]) -> dict[str, Any]:
+def _expected_lock(chunks: list[dict[str, Any]], queries: list[dict[str, Any]]) -> dict[str, Any]:
     return {
         "schema_version": "1.0",
         "state": "LOCKED",
@@ -98,7 +102,7 @@ def _expected_lock(chunks: list[dict[str, Any]], queries: list[dict[str, str]]) 
 
 
 def _load_locked_pool(
-    chunks: list[dict[str, Any]], queries: list[dict[str, str]],
+    chunks: list[dict[str, Any]], queries: list[dict[str, Any]],
 ) -> list[dict[str, Any]] | None:
     output_exists = config.OUTPUT_FILE.exists()
     lock_exists = config.CANDIDATE_LOCK_FILE.exists()
@@ -120,10 +124,11 @@ def _load_locked_pool(
     actual_queries = [(row.get("query_id"), row.get("query")) for row in pool]
     if actual_queries != expected_queries:
         raise RuntimeError("Locked candidate pool does not match the current query list")
+    _validate_frozen_pool(pool)
     return pool
 
 
-def _write_lock(chunks: list[dict[str, Any]], queries: list[dict[str, str]]) -> None:
+def _write_lock(chunks: list[dict[str, Any]], queries: list[dict[str, Any]]) -> None:
     lock = _expected_lock(chunks, queries)
     lock["output_sha256"] = _sha256(config.OUTPUT_FILE)
     config.CANDIDATE_LOCK_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -132,8 +137,138 @@ def _write_lock(chunks: list[dict[str, Any]], queries: list[dict[str, str]]) -> 
     )
 
 
+def _validate_frozen_pool(pool: list[dict[str, Any]]) -> None:
+    """Verify candidate counts and immutable BM25 audit fields."""
+    seen_queries: set[str] = set()
+    for row in pool:
+        query_id = row.get("query_id")
+        if not isinstance(query_id, str) or query_id in seen_queries:
+            raise RuntimeError(f"Invalid or duplicate query_id in frozen pool: {query_id}")
+        seen_queries.add(query_id)
+        candidates = row.get("candidates")
+        if not isinstance(candidates, list) or len(candidates) != config.TOP_N:
+            raise RuntimeError(
+                f"Frozen query {query_id} must contain exactly {config.TOP_N} candidates"
+            )
+        expected_ranks = list(range(1, len(candidates) + 1))
+        actual_ranks = [candidate.get("rank") for candidate in candidates]
+        if actual_ranks != expected_ranks:
+            raise RuntimeError(f"Frozen BM25 ranks changed for query_id={query_id}")
+        chunk_ids = [candidate.get("chunk_id") for candidate in candidates]
+        if any(not isinstance(chunk_id, str) or not chunk_id for chunk_id in chunk_ids):
+            raise RuntimeError(f"Frozen query {query_id} has an invalid chunk_id")
+        if len(chunk_ids) != len(set(chunk_ids)):
+            raise RuntimeError(f"Frozen query {query_id} contains duplicate chunk_id values")
+        if any(not isinstance(candidate.get("base_score"), (int, float)) for candidate in candidates):
+            raise RuntimeError(f"Frozen query {query_id} has an invalid base_score")
+
+
+def _field_match_map(rows: list[dict[str, Any]]) -> dict[tuple[str, str], dict[str, float]]:
+    matches: dict[tuple[str, str], dict[str, float]] = {}
+    for query_row in rows:
+        query_id = str(query_row["query_id"])
+        candidates = list(query_row.get("ranking") or []) + list(
+            query_row.get("filtered_candidates") or []
+        )
+        for candidate in candidates:
+            key = query_id, str(candidate["chunk_id"])
+            matches[key] = candidate["field_matches"]
+    return matches
+
+
+def _display_path(path: Path) -> Path:
+    try:
+        return path.relative_to(config.PROJECT_ROOT)
+    except ValueError:
+        return path
+
+
+def _run_provenance_stages(
+    queries: list[dict[str, Any]], frozen_pool: list[dict[str, Any]],
+) -> None:
+    modes = tuple(config.RERANK_PROVENANCE_MODES)
+    if any(mode not in {"gold", "extracted"} for mode in modes):
+        raise ValueError(f"Invalid RERANK_PROVENANCE_MODES: {modes}")
+
+    hard_paths = {
+        "gold": config.HARD_GOLD_OUTPUT,
+        "extracted": config.HARD_EXTRACTED_OUTPUT,
+    }
+    soft_paths = {
+        "gold": config.SOFT_GOLD_OUTPUT,
+        "extracted": config.SOFT_EXTRACTED_OUTPUT,
+    }
+    hard_results: dict[str, list[dict[str, Any]]] = {}
+    soft_results: dict[str, list[dict[str, Any]]] = {}
+
+    if config.RUN_HARD_FILTERING:
+        for mode in modes:
+            print(f"[HardFiltering][{mode}]")
+            try:
+                rows = run_hard_filtering(
+                    queries,
+                    frozen_pool,
+                    provenance_mode=mode,
+                    candidate_provenance_path=config.CANDIDATE_PROVENANCE_PATH,
+                    output_path=hard_paths[mode],
+                )
+            except GoldProvenanceUnavailableError as exc:
+                print(exc)
+                print()
+                continue
+            hard_results[mode] = rows
+            print(f"queries={len(rows)}")
+            print(f"input_candidates={sum(row['input_candidate_count'] for row in rows)}")
+            print(f"kept_candidates={sum(row['kept_candidate_count'] for row in rows)}")
+            print(f"saved={_display_path(hard_paths[mode])}")
+            print()
+
+    if config.RUN_SOFT_RERANKING:
+        for mode in modes:
+            print(f"[SoftReranking][{mode}]")
+            try:
+                rows = run_soft_reranking(
+                    queries,
+                    frozen_pool,
+                    provenance_mode=mode,
+                    candidate_provenance_path=config.CANDIDATE_PROVENANCE_PATH,
+                    soft_lambda=config.SOFT_LAMBDA,
+                    field_weights=config.PROVENANCE_FIELD_WEIGHTS,
+                    output_path=soft_paths[mode],
+                )
+            except GoldProvenanceUnavailableError as exc:
+                print(exc)
+                print()
+                continue
+            soft_results[mode] = rows
+            print(f"lambda={config.SOFT_LAMBDA}")
+            print(f"queries={len(rows)}")
+            print(f"candidates={sum(row['candidate_count'] for row in rows)}")
+            print(f"saved={_display_path(soft_paths[mode])}")
+            print()
+
+    for mode in hard_results.keys() & soft_results.keys():
+        hard_matches = _field_match_map(hard_results[mode])
+        soft_matches = _field_match_map(soft_results[mode])
+        if hard_matches != soft_matches:
+            raise RuntimeError(
+                f"Same-information validation failed for provenance_mode={mode}"
+            )
+        print(f"Same-information check passed: provenance_mode={mode}")
+        print()
+
+
 def run() -> None:
     logging.basicConfig(level=logging.WARNING, format="%(levelname)s: %(message)s")
+    if config.PREPARE_CANDIDATE_PROVENANCE:
+        prepare_candidate_provenance(
+            config.OUTPUT_FILE,
+            config.UNIQUE_CANDIDATES_PATH,
+            config.CANDIDATE_PROVENANCE_PATH,
+            project_root=config.PROJECT_ROOT,
+        )
+        return
+
     chunks = _load_chunks()
     queries = _load_queries(config.QUERY_FILE)
     documents = {str(row.get("document_id")) for row in chunks if row.get("document_id")}
@@ -151,12 +286,22 @@ def run() -> None:
     if config.CANDIDATE_POOL_BUILD_ONCE:
         locked_pool = _load_locked_pool(chunks, queries)
         if locked_pool is not None:
-            print(f"Loaded locked candidate pool: {len(locked_pool)} queries")
+            candidate_count = sum(len(row["candidates"]) for row in locked_pool)
+            print(
+                f"Loaded locked candidate pool: {len(locked_pool)} queries / "
+                f"{candidate_count} candidates"
+            )
             print("No retrieval was executed")
             print()
+            _run_provenance_stages(queries, locked_pool)
             print("Candidate pool:")
             print(config.OUTPUT_FILE.relative_to(config.PROJECT_ROOT))
             return
+        if config.RUN_HARD_FILTERING or config.RUN_SOFT_RERANKING:
+            raise RuntimeError(
+                "Provenance stages require an existing valid candidate lock; "
+                "refusing to execute retrieval"
+            )
 
     index = BM25Index(chunks)
 

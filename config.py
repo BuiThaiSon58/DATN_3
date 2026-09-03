@@ -12,10 +12,30 @@ CHUNK_FILE = CHUNK_DIR / "chunks.jsonl"
 QUERY_FILE = PROJECT_ROOT / "data" / "queries" / "queries.jsonl"
 OUTPUT_FILE = PROJECT_ROOT / "data" / "output" / "query_candidates.jsonl"
 CANDIDATE_LOCK_FILE = PROJECT_ROOT / "data" / "output" / "query_candidates.lock.json"
+CANDIDATE_PROVENANCE_PATH = PROJECT_ROOT / "data" / "gold" / "candidate_provenance.jsonl"
+UNIQUE_CANDIDATES_PATH = PROJECT_ROOT / "data" / "output" / "unique_candidates_for_provenance.jsonl"
+
+HARD_GOLD_OUTPUT = PROJECT_ROOT / "data" / "output" / "hard_filtering_gold.jsonl"
+HARD_EXTRACTED_OUTPUT = PROJECT_ROOT / "data" / "output" / "hard_filtering_extracted.jsonl"
+SOFT_GOLD_OUTPUT = PROJECT_ROOT / "data" / "output" / "soft_reranking_gold.jsonl"
+SOFT_EXTRACTED_OUTPUT = PROJECT_ROOT / "data" / "output" / "soft_reranking_extracted.jsonl"
 
 TOP_N = 20
 REBUILD_CHUNKS = False
 CANDIDATE_POOL_BUILD_ONCE = True
+
+PREPARE_CANDIDATE_PROVENANCE = True
+RUN_HARD_FILTERING = True
+RUN_SOFT_RERANKING = True
+RERANK_PROVENANCE_MODES = ("gold", "extracted")
+SOFT_LAMBDA = 0.5
+PROVENANCE_FIELD_WEIGHTS = {
+    "company": 1.0,
+    "reporting_period": 1.0,
+    "evidence_periods": 1.0,
+    "scope": 1.0,
+    "statement_type": 1.0,
+}
 
 OCR_DPI = 250
 OCR_LANGUAGES = ("vie", "eng")

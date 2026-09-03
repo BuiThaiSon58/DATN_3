@@ -3,10 +3,13 @@
 Pipeline tối giản chuẩn bị fixed candidate pool cho RQ1/RQ2:
 
 ```text
-PDF/chunk corpus → query provenance → BM25 retrieval → Top-N candidate chunks
+PDF/chunk corpus → BM25 Top-N đã khóa
+                         ├── Hard Provenance Filtering
+                         └── Soft Provenance Reranking
 ```
 
-Pipeline không dùng `gold_provenance` hoặc Gold Evidence để retrieval/ranking.
+BM25 không dùng Gold. Hai stage provenance chỉ chạy sau khi candidate pool và lock
+được kiểm tra; chúng không chạy retrieval lại và không đọc relevance/Gold Evidence.
 
 ## Chạy chương trình
 
@@ -28,6 +31,8 @@ Chương trình không nhận command-line argument. Mọi cấu hình nằm tro
 - Gold lưu trữ, không dùng khi retrieval: `data/gold/`
 - Kết quả: `data/output/query_candidates.jsonl`
 - Khóa candidate pool: `data/output/query_candidates.lock.json`
+- Hard output: `data/output/hard_filtering_{gold,extracted}.jsonl`
+- Soft output: `data/output/soft_reranking_{gold,extracted}.jsonl`
 
 Mỗi dòng query tối thiểu:
 
@@ -45,6 +50,10 @@ Trong `config.py`:
 - `REBUILD_CHUNKS=False`: dùng corpus hiện có để chạy nhanh.
 - `REBUILD_CHUNKS=True`: chạy lại OCR/table/chunking từ `data/pdf/`.
 - `CANDIDATE_POOL_BUILD_ONCE=True`: lần đầu tạo và khóa pool; các lần sau chỉ đọc.
+- `RUN_HARD_FILTERING`, `RUN_SOFT_RERANKING`: bật/tắt độc lập hai stage provenance.
+- `RERANK_PROVENANCE_MODES`: chọn `gold`, `extracted`, hoặc cả hai.
+- `SOFT_LAMBDA`: trọng số provenance trong Soft reranking.
+- `PROVENANCE_FIELD_WEIGHTS`: trọng số từng field, mặc định bằng nhau.
 - Các cấu hình OCR/Tesseract được khai báo tập trung cùng file.
 
 ## Logic được bảo toàn
@@ -56,7 +65,9 @@ Pipeline build corpus tiếp tục tái sử dụng:
 - `src/parsing/period_parser.py`: phát hiện parent/child multi-row headers.
 - `src/parsing/evidence_period_parser.py`: chuẩn hóa Q1–Q4, H1/H2, YEAR và point-in-time.
 
-Retrieval hiện là baseline BM25 deterministic tại `src/retrieval/`. Hard filtering, Soft reranking, confidence-aware reranking và Gold Evidence evaluation chưa được triển khai trong bước này.
+Retrieval vẫn là baseline BM25 deterministic tại `src/retrieval/`. Hard filtering nằm
+trong `src/hard_filtering/`, Soft reranking nằm trong `src/soft_reranking/`; cả hai dùng
+chung `src/utils/provenance_matching.py`. Evaluation chưa thuộc pipeline này.
 
 ## Khóa candidate pool
 
@@ -65,3 +76,7 @@ Chạy `python main.py` lần đầu để tạo `query_candidates.jsonl` và fi
 của corpus, `query_id`/`query`, Top-N, retrieval version và output rồi chỉ đọc pool đã
 khóa. Thay đổi các field annotation như `gold_evidence` không làm thay đổi fingerprint.
 Nếu dữ liệu retrieval thay đổi, chương trình dừng và không tự tìm candidate lại.
+
+Gold mode chỉ chạy khi mọi frozen `chunk_id` đã có `annotation_status=ANNOTATED` trong
+`data/gold/candidate_provenance.jsonl`. Nếu chưa đủ, stage Gold dừng với thông báo rõ;
+extracted mode vẫn chạy độc lập từ provenance machine đã có trong frozen candidate.
