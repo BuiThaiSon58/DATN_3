@@ -1,11 +1,37 @@
 {
   "schema_version": "1.0",
   "state": "LOCKED",
+  "status": "FROZEN",
   "retrieval": "bm25-v1",
-  "top_n": 20,
-  "query_count": 24,
-  "chunk_count": 2396,
-  "query_fingerprint": "8c858e4bb51bc23deba7336a190d55c3bd42a0e58cbd4d820c8fb7a8cb15a8d4",
-  "corpus_sha256": "cb99b7f25538ad8c16adb89fce7fbe9d01b85cbc9f7ae34c098a45bd8b4b0668",
-  "output_sha256": "bd88fa683f97ffd5d8e58064ad9b736e34a84d2c0ab8a6232d533de35b1b779f"
+  "top_n": 30,
+  "query_count": 87,
+  "candidate_depth": 30,
+  "total_candidate_entries": 2610,
+  "chunk_count": 2383,
+  "query_fingerprint": "c8f31b748b610d4b4ed5be0bda84f7d730203858ae0ee7101f90f3c6d32cbe16",
+  "candidate_file": "data\\output\\query_candidates.jsonl",
+  "candidate_file_sha256": "2b26508cbbdfc5510e82042c685a4b0d0bdfbfc1826ad004c9a5f13ce8cb8ca5",
+  "output_sha256": "2b26508cbbdfc5510e82042c685a4b0d0bdfbfc1826ad004c9a5f13ce8cb8ca5",
+  "query_file": "data\\queries\\queries.jsonl",
+  "query_file_sha256": "9ff3f1dd0c5c236f597010cf22862a7a143c595d8cdc7eebc8047ec61f640a38",
+  "corpus_file": "data\\chunks\\chunks.jsonl",
+  "corpus_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+  "retriever": "BM25",
+  "bm25": {
+    "implementation": "src.retrieval.indexer.BM25Index",
+    "k1": 1.5,
+    "b": 0.75,
+    "tokenizer": "fold_vietnamese + casefold + regex [a-z0-9]+",
+    "searchable_chunk_fields": [
+      "text",
+      "context.row_label",
+      "context.table_title",
+      "context.section"
+    ],
+    "query_fields": [
+      "query_id",
+      "query"
+    ],
+    "provenance_used_in_scoring": false
+  }
 }

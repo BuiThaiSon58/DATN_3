@@ -1,0 +1,78 @@
+{
+  "config.py": {
+    "sha256": "c0626e47139a106f6c51213053da0cb69bedbf2bc076228bbc837d519e6ff052",
+    "bytes": 2033
+  },
+  "data/chunks/chunks.jsonl": {
+    "sha256": "cb99b7f25538ad8c16adb89fce7fbe9d01b85cbc9f7ae34c098a45bd8b4b0668",
+    "bytes": 5235168
+  },
+  "data/gold/candidate_annotations.jsonl": {
+    "sha256": "db75f2508291df179fd4f6de75a7d41a74bf5a4571561f57612e0e831eacac80",
+    "bytes": 146137
+  },
+  "data/gold/candidate_provenance.jsonl": {
+    "sha256": "0b1feaaa1c5c624e823ff5dd668c6dcba3a0f90092c347973f03deb922002673",
+    "bytes": 1138823
+  },
+  "data/gold/candidate_provenance_batches_temp/VNM_Baocaotaichinh_Q4_2025_Congtyme_candidate_provenance_groups.jsonl": {
+    "sha256": "c29517542ea0b52e4a24a167e44594c2538676fc909e5b04be902201abd96a14",
+    "bytes": 103984
+  },
+  "data/gold/gold_evidence.jsonl": {
+    "sha256": "01170dbc4fa09a3cee7227b471dbfde4e0c74e051b17ba68ddc12a7773171769",
+    "bytes": 3443
+  },
+  "data/metadata/documents.json": {
+    "sha256": "2890e969cef1206e8b3410b53c0d89c7d580055992639d90d33f8690390fe334",
+    "bytes": 2343
+  },
+  "data/output/evaluation/hard_diagnostics.json": {
+    "sha256": "6954db10d5b9fe8eab714e677625fccfeda9519ca41524ca694e2e2ca289f06b",
+    "bytes": 411
+  },
+  "data/output/evaluation/per_query_metrics.jsonl": {
+    "sha256": "11100c832c48d73bbfe8a060e515bea16cdf0fad58f30ebcad00fea99d9b4bc2",
+    "bytes": 29904
+  },
+  "data/output/evaluation/ranking_metrics.json": {
+    "sha256": "5f91d85fe80d066c3a79f66133b0b9990401b1bdd9f8a0b2f3436ff800cf9029",
+    "bytes": 2190
+  },
+  "data/output/evaluation/soft_diagnostics.json": {
+    "sha256": "7a4f013ffcd479ce7a3834fb06136b6f85a8520cf680fb67c476a28f09f6fbe4",
+    "bytes": 5506
+  },
+  "data/output/hard_filtering_gold.jsonl": {
+    "sha256": "cbbe33c5e96157394767f5241f572f0892feae5a4eb0681b4faa717a03bf870c",
+    "bytes": 172117
+  },
+  "data/output/query_candidates.jsonl": {
+    "sha256": "3e809a6ae05ed78f185f521f060de883ff04ae4ffe461a2677b900a3d983891f",
+    "bytes": 1570289
+  },
+  "data/output/query_candidates.lock.json": {
+    "sha256": "b8f3f18b353333111fe570ce773ddc0c648b3927c758e2c5a6c7301296e9ad5b",
+    "bytes": 412
+  },
+  "data/output/soft_reranking_gold.jsonl": {
+    "sha256": "b3280c2721cf393fe8c8932ee9aa9032800d14e3794719670ed7e3905636c08a",
+    "bytes": 170306
+  },
+  "data/output/unique_candidates_for_provenance.jsonl": {
+    "sha256": "614c43af98461865f45640257029012435cb7bd4ac6424678b6ca626493c021b",
+    "bytes": 877521
+  },
+  "data/pdf/VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf": {
+    "sha256": "0b141b5c2622a9b15c87a9ccc7c3b866b1b7844996a8979712bcbca51c5028a6",
+    "bytes": 3074443
+  },
+  "data/queries/queries.jsonl": {
+    "sha256": "8abeec37dc81cfa11b368d87568239fa1fa49302f91c3dec7e78f1de6af94844",
+    "bytes": 20589
+  },
+  "src/pipeline.py": {
+    "sha256": "934c1f68179960e6618394aa35b51b3e730d9b9d487dc6c1124e8c7bd51d97ba",
+    "bytes": 15432
+  }
+}

@@ -19,6 +19,16 @@ PROVENANCE_FIELDS = (
     "statement_type",
 )
 PROVENANCE_MODES = {"gold", "extracted"}
+STATEMENT_TYPES = frozenset({
+    "BALANCE_SHEET",
+    "INCOME_STATEMENT",
+    "CASH_FLOW",
+    "NOTES",
+    "REVIEW_REPORT",
+    "MANAGEMENT_REPORT",
+    "TABLE_OF_CONTENTS",
+    "CORPORATE_INFORMATION",
+})
 
 
 class GoldProvenanceUnavailableError(RuntimeError):
@@ -59,6 +69,10 @@ def _normalize_statement_type(value: Any) -> str | None:
         "CASH_FLOW": "CASH_FLOW",
         "CASH_FLOW_STATEMENT": "CASH_FLOW",
         "NOTES": "NOTES",
+        "REVIEW_REPORT": "REVIEW_REPORT",
+        "MANAGEMENT_REPORT": "MANAGEMENT_REPORT",
+        "TABLE_OF_CONTENTS": "TABLE_OF_CONTENTS",
+        "CORPORATE_INFORMATION": "CORPORATE_INFORMATION",
     }
     return aliases.get(normalized, normalized)
 
@@ -294,6 +308,13 @@ def load_gold_candidate_provenance(path: Path) -> dict[str, dict[str, Any]]:
         seen.add(chunk_id)
         provenance = row.get("gold_provenance")
         if row.get("annotation_status") == "ANNOTATED" and isinstance(provenance, dict):
+            statement_type = provenance.get("statement_type")
+            if statement_type not in STATEMENT_TYPES:
+                raise ValueError(
+                    "Invalid Gold statement_type for "
+                    f"chunk_id={chunk_id}: {statement_type!r}; "
+                    f"expected one of {sorted(STATEMENT_TYPES)}"
+                )
             lookup[chunk_id] = provenance
     return lookup
 

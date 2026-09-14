@@ -140,7 +140,15 @@ def extract_query_provenance(query: str, known_companies: Iterable[str] = ()) ->
         scope = "SEPARATE"
 
     statement_type = None
-    if re.search(r"\b(?:bang can doi|tinh hinh tai chinh|tai san|no phai tra)\b", folded):
+    if re.search(r"\bbao cao soat xet\b", folded):
+        statement_type = "REVIEW_REPORT"
+    elif re.search(r"\bbao cao cua ban (?:tong giam doc|giam doc|dieu hanh)\b", folded):
+        statement_type = "MANAGEMENT_REPORT"
+    elif re.search(r"\bmuc luc\b", folded):
+        statement_type = "TABLE_OF_CONTENTS"
+    elif re.search(r"\b(?:thong tin ve cong ty|thong tin doanh nghiep)\b", folded):
+        statement_type = "CORPORATE_INFORMATION"
+    elif re.search(r"\b(?:bang can doi|tinh hinh tai chinh|tai san|no phai tra)\b", folded):
         statement_type = "BALANCE_SHEET"
     elif re.search(r"\b(?:luu chuyen tien|dong tien)\b", folded):
         statement_type = "CASH_FLOW"

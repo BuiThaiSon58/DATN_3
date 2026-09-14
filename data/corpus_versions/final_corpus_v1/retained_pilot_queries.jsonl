@@ -1,0 +1,727 @@
+{
+  "query_id": "Q001",
+  "query": "Trên báo cáo tình hình tài chính hợp nhất Q1/2026 của FPT, hàng tồn kho tại ngày 31/03/2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2026-03-31",
+        "date": "2026-03-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q002",
+  "query": "Trên báo cáo kết quả hoạt động kinh doanh hợp nhất Q1/2026 của FPT, lợi nhuận gộp về bán hàng và cung cấp dịch vụ trong Q1/2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q1",
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q003",
+  "query": "Trên báo cáo lưu chuyển tiền tệ hợp nhất Q1/2026 của FPT, lưu chuyển tiền thuần từ hoạt động đầu tư trong Q1/2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q1",
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "CASH_FLOW"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q004",
+  "query": "Theo thuyết minh BCTC hợp nhất Q1/2026 của FPT, doanh thu bán hàng được ghi nhận khi đáp ứng những điều kiện nào?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q1",
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "evidence_periods": [],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q005",
+  "query": "Trên báo cáo kết quả hoạt động kinh doanh hợp nhất Q2/2025 của FPT, lợi nhuận sau thuế thu nhập doanh nghiệp trong Q2/2025 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q006",
+  "query": "Trên báo cáo lưu chuyển tiền tệ hợp nhất Q2/2025 của FPT, lưu chuyển tiền thuần từ hoạt động kinh doanh trong sáu tháng đầu năm 2025 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "CASH_FLOW"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q007",
+  "query": "Theo thuyết minh BCTC hợp nhất Q2/2025 của FPT, tài sản bộ phận tại ngày 30/06/2025 được trình bày như thế nào?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q008",
+  "query": "Theo thuyết minh BCTC hợp nhất Q2/2025 của FPT, doanh thu từ cung cấp dịch vụ được ghi nhận theo những điều kiện nào?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q009",
+  "query": "Trên báo cáo kết quả hoạt động kinh doanh riêng Q2/2026 của FPT, lợi nhuận sau thuế thu nhập doanh nghiệp trong Q2/2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q010",
+  "query": "Trên báo cáo kết quả hoạt động kinh doanh riêng Q2/2026 của FPT, tổng lợi nhuận kế toán trước thuế trong sáu tháng đầu năm 2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q011",
+  "query": "Trên báo cáo kết quả hoạt động kinh doanh riêng Q2/2026 của FPT, doanh thu hoạt động tài chính trong Q2/2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q012",
+  "query": "Trên báo cáo kết quả hoạt động kinh doanh riêng Q2/2026 của FPT, chi phí quản lý doanh nghiệp trong sáu tháng đầu năm 2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "FPT",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "INCOME_STATEMENT"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q013",
+  "query": "Trên bảng cân đối kế toán công ty mẹ Q2/2025 của HPG, chi phí xây dựng cơ bản dở dang tại ngày 30/06/2025 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q014",
+  "query": "Theo thuyết minh BCTC riêng Q2/2025 của HPG, doanh thu cung cấp dịch vụ trong Q2/2025 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-Q2",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "NOTES"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q015",
+  "query": "Trên bảng cân đối kế toán công ty mẹ Q2/2025 của HPG, chi phí trả trước dài hạn tại ngày 30/06/2025 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      }
+    ],
+    "scope": "SEPARATE",
+    "statement_type": "BALANCE_SHEET"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q016",
+  "query": "Trên báo cáo lưu chuyển tiền tệ hợp nhất Q2/2026 của HPG, tiền thu từ đi vay trong sáu tháng đầu năm 2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "CASH_FLOW"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q017",
+  "query": "Theo thuyết minh BCTC hợp nhất Q2/2026 của HPG, tổng doanh thu trong Q2/2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q018",
+  "query": "Theo thuyết minh BCTC hợp nhất Q2/2026 của HPG, lợi nhuận sau thuế trong Q2/2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "HPG",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-Q2",
+        "start": "2026-04-01",
+        "end": "2026-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q019",
+  "query": "Trên báo cáo lưu chuyển tiền tệ hợp nhất Q2/2025 của VNM, tiền chi mua tài sản cố định và tài sản dài hạn khác trong sáu tháng đầu năm 2025 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2025-H1",
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "CASH_FLOW"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q020",
+  "query": "Theo mục 12(a) 'Tài sản thuế thu nhập hoãn lại - thuần' trong thuyết minh BCTC hợp nhất Q2/2025 của VNM, tổng tài sản thuế thu nhập hoãn lại tại ngày 30/06/2025 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q2",
+      "start": "2025-04-01",
+      "end": "2025-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "POINT_IN_TIME",
+        "label": "2025-06-30",
+        "date": "2025-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q021",
+  "query": "Theo mục 5 ‘Chi phí bán hàng’ trong thuyết minh BCTC hợp nhất Q2/2026 của VNM, chi phí vận chuyển trong sáu tháng đầu năm 2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}
+{
+  "query_id": "Q022",
+  "query": "Theo thuyết minh BCTC hợp nhất Q2/2026 của VNM, lợi nhuận kế toán trước thuế trong sáu tháng đầu năm 2026 là bao nhiêu?",
+  "gold_query_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2026-Q2",
+      "start": "2026-04-01",
+      "end": "2026-06-30"
+    },
+    "evidence_periods": [
+      {
+        "type": "RANGE",
+        "label": "2026-H1",
+        "start": "2026-01-01",
+        "end": "2026-06-30"
+      }
+    ],
+    "scope": "CONSOLIDATED",
+    "statement_type": "NOTES"
+  },
+  "required_fields": [
+    "company",
+    "reporting_period",
+    "evidence_periods",
+    "scope",
+    "statement_type"
+  ],
+  "gold_evidence": [],
+  "annotation_status": "ANNOTATED",
+  "annotation_note": "",
+  "annotator": "058"
+}

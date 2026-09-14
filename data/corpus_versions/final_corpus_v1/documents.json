@@ -1,0 +1,74 @@
+[
+  {
+    "document_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat",
+    "source_file": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+    "company": "FPT",
+    "reporting_period": "2025-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED"
+  },
+  {
+    "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "FPT",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED"
+  },
+  {
+    "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+    "source_file": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "company": "FPT",
+    "reporting_period": "2026-Q2",
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED"
+  },
+  {
+    "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+    "source_file": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf",
+    "company": "VNM",
+    "reporting_period": "2025-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED"
+  },
+  {
+    "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+    "source_file": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme.pdf",
+    "company": "VNM",
+    "reporting_period": "2025-Q1",
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED"
+  },
+  {
+    "document_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat",
+    "source_file": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf",
+    "company": "VNM",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED"
+  },
+    {
+    "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "HPG",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED"
+  },
+  {
+    "document_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme",
+    "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+    "company": "HPG",
+    "reporting_period": "2025-Q2",
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED"
+  }
+]

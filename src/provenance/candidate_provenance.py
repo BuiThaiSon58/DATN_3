@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import json
+import math
 from copy import deepcopy
+from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Mapping
@@ -41,6 +44,14 @@ class CandidateProvenancePreparationStats:
     new_unannotated_created: int
     candidate_provenance_records: int
     orphan_records: int
+
+
+@dataclass(frozen=True)
+class CandidateProvenanceBatchStats:
+    source_files: int
+    groups: int
+    unannotated_chunks: int
+    output_files: tuple[Path, ...]
 
 
 def _canonical_candidate(candidate: Mapping[str, Any]) -> dict[str, Any]:
@@ -156,6 +167,8 @@ def _merge_candidate_provenance(
     unique_candidates: list[dict[str, Any]],
     existing_rows: list[dict[str, Any]],
     existing_lookup: dict[str, dict[str, Any]],
+    *,
+    preserve_orphans: bool,
 ) -> tuple[list[dict[str, Any]], set[str], int, int, int]:
     frozen_ids = {str(row["chunk_id"]) for row in unique_candidates}
     annotated_preserved = 0
@@ -184,7 +197,8 @@ def _merge_candidate_provenance(
             unannotated_preserved += 1
 
     orphan_ids = set(existing_lookup) - frozen_ids
-    merged.extend(deepcopy(row) for row in existing_rows if row.get("chunk_id") in orphan_ids)
+    if preserve_orphans:
+        merged.extend(deepcopy(row) for row in existing_rows if row.get("chunk_id") in orphan_ids)
     return (
         sorted(merged, key=_candidate_sort_key),
         orphan_ids,
@@ -219,6 +233,8 @@ def _validate_outputs(
                     f"New candidate provenance record is not blank: {chunk_id}; field={field}"
                 )
     for chunk_id, existing in existing_lookup.items():
+        if chunk_id not in by_id:
+            continue
         record = by_id[chunk_id]
         for field in ANNOTATION_FIELDS:
             if field in existing and record.get(field) != existing.get(field):
@@ -242,13 +258,19 @@ def prepare_candidate_provenance(
     candidate_provenance_path: Path,
     *,
     project_root: Path | None = None,
+    preserve_orphans: bool = True,
 ) -> CandidateProvenancePreparationStats:
     """Create deterministic unique candidates and merge the annotation dataset."""
     frozen_pool = read_jsonl(frozen_pool_path)
     unique_candidates, candidate_pairs = _deduplicate_candidates(frozen_pool)
     existing_rows, existing_lookup = _load_existing_annotations(candidate_provenance_path)
     candidate_provenance, orphan_ids, annotated, unannotated, new_count = (
-        _merge_candidate_provenance(unique_candidates, existing_rows, existing_lookup)
+        _merge_candidate_provenance(
+            unique_candidates,
+            existing_rows,
+            existing_lookup,
+            preserve_orphans=preserve_orphans,
+        )
     )
     new_chunk_ids = {
         str(row["chunk_id"]) for row in unique_candidates
@@ -290,7 +312,8 @@ def prepare_candidate_provenance(
     print(f"Existing unannotated chunks preserved: {stats.existing_unannotated_preserved}")
     print(f"New unannotated chunks created: {stats.new_unannotated_created}")
     if orphan_ids:
-        print(f"WARNING: Existing orphan records preserved: {len(orphan_ids)}")
+        action = "preserved" if preserve_orphans else "excluded from active output"
+        print(f"WARNING: Existing orphan records {action}: {len(orphan_ids)}")
         print(f"Examples: {', '.join(sorted(orphan_ids)[:8])}")
     print()
     print(f"candidate_provenance records: {stats.candidate_provenance_records}")
@@ -302,3 +325,159 @@ def prepare_candidate_provenance(
     print("Frozen candidate pool was NOT modified.")
     print("Retrieval was NOT executed.")
     return stats
+
+
+def _balanced_group_sizes(total: int, maximum: int) -> list[int]:
+    group_count = max(1, math.ceil(total / maximum))
+    base, remainder = divmod(total, group_count)
+    return [base + (1 if index < remainder else 0) for index in range(group_count)]
+
+
+def prepare_candidate_provenance_batches(
+    candidate_provenance_path: Path,
+    output_dir: Path,
+    *,
+    maximum_group_size: int = 20,
+) -> CandidateProvenanceBatchStats:
+    """Group only UNANNOTATED candidates by source report for human annotation."""
+    if maximum_group_size < 1:
+        raise ValueError("maximum_group_size must be positive")
+    if output_dir.exists() and any(output_dir.iterdir()):
+        raise FileExistsError(f"Refusing to overwrite non-empty batch directory: {output_dir}")
+
+    rows = read_jsonl(candidate_provenance_path)
+    seen: set[str] = set()
+    grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for index, row in enumerate(rows, 1):
+        chunk_id = row.get("chunk_id")
+        if not isinstance(chunk_id, str) or not chunk_id:
+            raise ValueError(f"Candidate provenance record {index} has invalid chunk_id")
+        if chunk_id in seen:
+            raise ValueError(f"Duplicate candidate provenance chunk_id: {chunk_id}")
+        seen.add(chunk_id)
+        if row.get("annotation_status") != "UNANNOTATED":
+            continue
+        source_file = row.get("source_file")
+        if not isinstance(source_file, str) or not source_file:
+            raise ValueError(f"UNANNOTATED candidate {chunk_id} has no source_file")
+        grouped[source_file].append(row)
+
+    output_dir.mkdir(parents=True, exist_ok=True)
+    output_files: list[Path] = []
+    group_total = 0
+    for source_file in sorted(grouped):
+        source_rows = grouped[source_file]
+        sizes = _balanced_group_sizes(len(source_rows), maximum_group_size)
+        cursor = 0
+        lines: list[str] = []
+        for group_number, size in enumerate(sizes, 1):
+            group = source_rows[cursor:cursor + size]
+            cursor += size
+            group_total += 1
+            lines.extend(
+                [
+                    "// ============================================================================",
+                    f"// BEGIN GROUP {group_number:02d}",
+                    f"// source_file: {source_file}",
+                    f"// chunk_count: {len(group)}",
+                    f"// first_chunk_id: {group[0]['chunk_id']}",
+                    f"// last_chunk_id: {group[-1]['chunk_id']}",
+                    "// ============================================================================",
+                ]
+            )
+            lines.extend(
+                json.dumps(row, ensure_ascii=False, separators=(",", ":"))
+                for row in group
+            )
+            lines.extend(
+                [
+                    "// ============================================================================",
+                    f"// END GROUP {group_number:02d} | chunk_count: {len(group)}",
+                    "// ============================================================================",
+                    "",
+                ]
+            )
+        if cursor != len(source_rows):
+            raise RuntimeError(f"Batch grouping lost candidates for {source_file}")
+        stem = Path(source_file).stem
+        output_path = output_dir / f"{stem}_candidate_provenance_groups.jsonl"
+        output_path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
+        output_files.append(output_path)
+
+    return CandidateProvenanceBatchStats(
+        source_files=len(grouped),
+        groups=group_total,
+        unannotated_chunks=sum(len(values) for values in grouped.values()),
+        output_files=tuple(output_files),
+    )
+
+
+def validate_candidate_provenance_batches(
+    candidate_provenance_path: Path,
+    output_dir: Path,
+) -> CandidateProvenanceBatchStats:
+    """Verify that batch files copy every UNANNOTATED record exactly once."""
+    source_rows = read_jsonl(candidate_provenance_path)
+    expected = {
+        str(row["chunk_id"]): row
+        for row in source_rows
+        if row.get("annotation_status") == "UNANNOTATED"
+    }
+    files = tuple(sorted(output_dir.glob("*_candidate_provenance_groups.jsonl")))
+    actual: dict[str, dict[str, Any]] = {}
+    group_count = 0
+    source_files: set[str] = set()
+
+    for path in files:
+        open_group: int | None = None
+        declared_count: int | None = None
+        records_in_group = 0
+        for line_number, raw_line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            line = raw_line.strip()
+            if not line:
+                continue
+            if line.startswith("// BEGIN GROUP "):
+                if open_group is not None:
+                    raise ValueError(f"Nested group in {path}:{line_number}")
+                open_group = int(line.rsplit(" ", 1)[1])
+                declared_count = None
+                records_in_group = 0
+                group_count += 1
+                continue
+            if line.startswith("// source_file: "):
+                source_files.add(line.removeprefix("// source_file: "))
+                continue
+            if line.startswith("// chunk_count: "):
+                declared_count = int(line.removeprefix("// chunk_count: "))
+                continue
+            if line.startswith("// END GROUP "):
+                if open_group is None or declared_count != records_in_group:
+                    raise ValueError(f"Invalid group boundary/count in {path}:{line_number}")
+                open_group = None
+                declared_count = None
+                continue
+            if line.startswith("//"):
+                continue
+            if open_group is None:
+                raise ValueError(f"Candidate outside group in {path}:{line_number}")
+            row = json.loads(line)
+            chunk_id = row.get("chunk_id")
+            if not isinstance(chunk_id, str) or chunk_id in actual:
+                raise ValueError(f"Invalid or duplicate batch chunk_id: {chunk_id}")
+            if expected.get(chunk_id) != row:
+                raise ValueError(f"Batch content differs from source: {chunk_id}")
+            actual[chunk_id] = row
+            records_in_group += 1
+        if open_group is not None:
+            raise ValueError(f"Unclosed group in {path}")
+
+    if set(actual) != set(expected):
+        missing = sorted(set(expected) - set(actual))
+        extra = sorted(set(actual) - set(expected))
+        raise ValueError(f"Batch coverage mismatch; missing={missing[:8]}, extra={extra[:8]}")
+    return CandidateProvenanceBatchStats(
+        source_files=len(source_files),
+        groups=group_count,
+        unannotated_chunks=len(actual),
+        output_files=files,
+    )

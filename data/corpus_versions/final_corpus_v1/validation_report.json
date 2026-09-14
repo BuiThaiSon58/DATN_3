@@ -1,0 +1,298 @@
+{
+  "validation_status": "PASS_WITH_RECORDED_MACHINE_EXTRACTION_ISSUES",
+  "document": {
+    "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+    "source_file": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme.pdf",
+    "company": "VNM",
+    "machine_reporting_period": {
+      "label": "2025-Q1",
+      "type": "QUARTER",
+      "year": 2025,
+      "quarter": 1,
+      "start": "2025-01-01",
+      "end": "2025-03-31"
+    },
+    "gold_reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q1",
+      "start": "2025-01-01",
+      "end": "2025-03-31"
+    },
+    "scope": "SEPARATE",
+    "number_of_pages": 53
+  },
+  "chunks": {
+    "total": 343,
+    "by_chunk_type": {
+      "text": 170,
+      "table_row": 173
+    },
+    "by_statement_type": {
+      "BALANCE_SHEET": 38,
+      "INCOME_STATEMENT": 22,
+      "CASH_FLOW": 28,
+      "NOTES": 254,
+      "REVIEW_REPORT": 0,
+      "UNKNOWN": 1
+    }
+  },
+  "periods": {
+    "by_chunk": {
+      "empty_evidence_periods": 159,
+      "chunks_with_point": 184,
+      "chunks_with_range": 0,
+      "chunks_with_other_or_mixed": 0
+    },
+    "period_entry_types": {
+      "POINT_IN_TIME": 374
+    }
+  },
+  "new_document_integrity": {
+    "duplicate_chunk_id_count": 0,
+    "missing_document_id_count": 0,
+    "wrong_document_id_count": 0,
+    "invalid_non_null_statement_type_count": 0,
+    "unknown_or_missing_statement_type_count": 1,
+    "malformed_period_count": 0
+  },
+  "active_corpus_integrity": {
+    "total_documents": 8,
+    "total_chunks": 2383,
+    "duplicate_chunk_id_count": 0,
+    "chunk_document_ids_missing_metadata": [],
+    "metadata_document_ids_without_chunks": []
+  },
+  "representative_chunks": [
+    {
+      "source_section_for_human_review": "BALANCE_SHEET",
+      "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0008_table_003",
+      "text": "Tài sản cố định | 31/3/2025: 5.400.703.820.574 | 1/1/2025: 5.574.368.629.942",
+      "machine_provenance": {
+        "document_metadata": {
+          "company": "VNM",
+          "reporting_period": "2025-Q1",
+          "scope": "SEPARATE",
+          "report_type": "FINANCIAL_STATEMENT",
+          "reporting_period_detail": {
+            "label": "2025-Q1",
+            "type": "QUARTER",
+            "year": 2025,
+            "quarter": 1,
+            "start": "2025-01-01",
+            "end": "2025-03-31"
+          }
+        },
+        "statement_type": "BALANCE_SHEET",
+        "evidence_periods": [
+          {
+            "type": "POINT_IN_TIME",
+            "label": "2025-03-31",
+            "date": "2025-03-31",
+            "raw_text": "31/3/2025",
+            "role": "TABLE_PERIOD",
+            "source": "TABLE_COLUMN_HEADER"
+          },
+          {
+            "type": "POINT_IN_TIME",
+            "label": "2025-01-01",
+            "date": "2025-01-01",
+            "raw_text": "1/1/2025",
+            "role": "TABLE_PERIOD",
+            "source": "TABLE_COLUMN_HEADER"
+          }
+        ]
+      }
+    },
+    {
+      "source_section_for_human_review": "INCOME_STATEMENT",
+      "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_004",
+      "text": "Doanh thu hoạt động tài chính | 31/3/2025: 326.657.201.229 | 31/3/2024: 311.152.744.349",
+      "machine_provenance": {
+        "document_metadata": {
+          "company": "VNM",
+          "reporting_period": "2025-Q1",
+          "scope": "SEPARATE",
+          "report_type": "FINANCIAL_STATEMENT",
+          "reporting_period_detail": {
+            "label": "2025-Q1",
+            "type": "QUARTER",
+            "year": 2025,
+            "quarter": 1,
+            "start": "2025-01-01",
+            "end": "2025-03-31"
+          }
+        },
+        "statement_type": "INCOME_STATEMENT",
+        "evidence_periods": [
+          {
+            "type": "POINT_IN_TIME",
+            "label": "2025-03-31",
+            "date": "2025-03-31",
+            "raw_text": "31/3/2025",
+            "role": "TABLE_PERIOD",
+            "source": "TABLE_COLUMN_HEADER"
+          },
+          {
+            "type": "POINT_IN_TIME",
+            "label": "2024-03-31",
+            "date": "2024-03-31",
+            "raw_text": "31/3/2024",
+            "role": "TABLE_PERIOD",
+            "source": "TABLE_COLUMN_HEADER"
+          }
+        ]
+      }
+    },
+    {
+      "source_section_for_human_review": "CASH_FLOW",
+      "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_008",
+      "text": "Biến động hàng tồn kho | 31/3/2025: (971.005.686.692) | 31/3/2024: (232.654.395.883)",
+      "machine_provenance": {
+        "document_metadata": {
+          "company": "VNM",
+          "reporting_period": "2025-Q1",
+          "scope": "SEPARATE",
+          "report_type": "FINANCIAL_STATEMENT",
+          "reporting_period_detail": {
+            "label": "2025-Q1",
+            "type": "QUARTER",
+            "year": 2025,
+            "quarter": 1,
+            "start": "2025-01-01",
+            "end": "2025-03-31"
+          }
+        },
+        "statement_type": "CASH_FLOW",
+        "evidence_periods": [
+          {
+            "type": "POINT_IN_TIME",
+            "label": "2025-03-31",
+            "date": "2025-03-31",
+            "raw_text": "31/3/2025",
+            "role": "TABLE_PERIOD",
+            "source": "TABLE_COLUMN_HEADER"
+          },
+          {
+            "type": "POINT_IN_TIME",
+            "label": "2024-03-31",
+            "date": "2024-03-31",
+            "raw_text": "31/3/2024",
+            "role": "TABLE_PERIOD",
+            "source": "TABLE_COLUMN_HEADER"
+          }
+        ]
+      }
+    },
+    {
+      "source_section_for_human_review": "NOTES",
+      "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+      "text": "Công ty C6 phần Sữa Việt Nam\n\nThuyết minh báo cáo tài chính riêng giữa niên độ cho giai đoạn ba tháng kết thúc\n\nngày 31 tháng 3 năm 2025 (tiép theo)\n\n_ Mẫu B09a- DN\n\n(Ban hành theo Thông tư số 200 2014 TT-BTC\n\nngày 22 thang 12 năm 2014 của Bộ Tài chính)\n\n5. Hàng tồn kho\n\nHang tồn kho được phan ánh theo giá thấp hơn giữa giá gốc va giá trị thuần có thể thực hiện được.\n\nGiá gốc được tính theo phương pháp bình quân gia quyển và bao gồm tat cả các chi phí phát sinh để\n\ncó được hàng tồn kho ở địa điểm và trạng thái hiện tại. Đối với thành phẩm và sản phẩm dở dang, giá\n\ngoc bao gôm nguyên vật liệu, chi phí nhân công trực tiếp và các chi phí sản xuất chung được phân bỏ.",
+      "machine_provenance": {
+        "document_metadata": {
+          "company": "VNM",
+          "reporting_period": "2025-Q1",
+          "scope": "SEPARATE",
+          "report_type": "FINANCIAL_STATEMENT",
+          "reporting_period_detail": {
+            "label": "2025-Q1",
+            "type": "QUARTER",
+            "year": 2025,
+            "quarter": 1,
+            "start": "2025-01-01",
+            "end": "2025-03-31"
+          }
+        },
+        "statement_type": "NOTES",
+        "evidence_periods": []
+      }
+    },
+    {
+      "source_section_for_human_review": "REVIEW_REPORT",
+      "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+      "text": "Kết luận của kiểm toán viên\n\nCăn cứ trên kết quả soát xét của chúng tôi, chúng tôi không thay có van đề gì khiến chúng tôi\n\ncho rằng báo cáo tài chính riêng giữa niên độ đính kèm đã không phản ánh trung thực và hợp lý,\n\ntrên các khía cạnh trọng yêu, tình hình tài chính trước hợp nhật của Công ty Cô phan Sữa Việt\n\nNam tại ngày 31 tháng 3 năm 2025, két quả hoạt động kinh doanh trước hợp nhất và lưu chuyên\n\ntiền tệ trước hợp nhất của Công ty cho giai đoạn ba tháng kết thúc cùng ngày, phù hợp với các\n\nChuẩn mực Kế toán Việt Nam, Chế độ Kế toán Doanh nghiệp Việt Nam và các quy định pháp lý\n\ncó liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ.",
+      "machine_provenance": {
+        "document_metadata": {
+          "company": "VNM",
+          "reporting_period": "2025-Q1",
+          "scope": "SEPARATE",
+          "report_type": "FINANCIAL_STATEMENT",
+          "reporting_period_detail": {
+            "label": "2025-Q1",
+            "type": "QUARTER",
+            "year": 2025,
+            "quarter": 1,
+            "start": "2025-01-01",
+            "end": "2025-03-31"
+          }
+        },
+        "statement_type": "INCOME_STATEMENT",
+        "evidence_periods": [
+          {
+            "type": "POINT_IN_TIME",
+            "label": "2025-03-31",
+            "date": "2025-03-31",
+            "raw_text": "ngày 31 tháng 3 năm 2025",
+            "role": "EVIDENCE_PERIOD",
+            "source": "PARAGRAPH_TEXT"
+          }
+        ]
+      }
+    }
+  ],
+  "unresolved_machine_extraction_issues": [
+    "Review-report chunks on pages 5-6 are not emitted as REVIEW_REPORT by the current extractor; the representative review conclusion remains machine-labeled INCOME_STATEMENT.",
+    "Income-statement, cash-flow and some notes table columns are emitted as POINT_IN_TIME dates although their financial semantics may require RANGE during later human gold-provenance annotation.",
+    "The cover-page chunk has no machine statement_type and is counted as UNKNOWN."
+  ],
+  "migration_integrity": {
+    "old_active_document_references": 0,
+    "old_active_chunk_references": 0,
+    "old_active_candidate_provenance_records": 0,
+    "new_document_metadata_records": 1,
+    "new_chunk_records": 343,
+    "new_chunks_equal_staged_pipeline_output": true,
+    "new_machine_chunks_contain_gold_provenance": false,
+    "non_migrated_chunk_lines_unchanged": true,
+    "non_migrated_metadata_records_unchanged": true,
+    "active_query_ids": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010",
+      "Q011",
+      "Q012",
+      "Q013",
+      "Q014",
+      "Q015",
+      "Q016",
+      "Q017",
+      "Q018",
+      "Q019",
+      "Q020",
+      "Q021",
+      "Q022"
+    ],
+    "retired_query_ids_absent_from_active": true,
+    "q001_q022_objects_unchanged": true,
+    "pilot_artifact_checksums_preserved": {
+      "data/output/query_candidates.jsonl": true,
+      "data/output/query_candidates.lock.json": true,
+      "data/gold/candidate_annotations.jsonl": true,
+      "data/gold/gold_evidence.jsonl": true,
+      "data/output/hard_filtering_gold.jsonl": true,
+      "data/output/soft_reranking_gold.jsonl": true,
+      "data/output/evaluation/ranking_metrics.json": true,
+      "data/output/evaluation/per_query_metrics.jsonl": true,
+      "data/output/evaluation/hard_diagnostics.json": true,
+      "data/output/evaluation/soft_diagnostics.json": true
+    },
+    "all_pilot_artifact_checksums_preserved": true,
+    "final_bm25_output_or_lock_created": false
+  }
+}

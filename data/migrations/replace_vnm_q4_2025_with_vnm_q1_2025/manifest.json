@@ -1,0 +1,160 @@
+{
+  "migration": "replace_vnm_q4_2025_with_vnm_q1_2025",
+  "status": "CORPUS_FROZEN_FINAL_QUERY_SET_PENDING",
+  "final_corpus_version": "final_corpus_v1",
+  "final_corpus_manifest": "data/corpus_versions/final_corpus_v1/manifest.json",
+  "old_document": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+  "new_document": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+  "canonical_new_document_reporting_period": {
+    "type": "QUARTER",
+    "label": "2025-Q1",
+    "start": "2025-01-01",
+    "end": "2025-03-31"
+  },
+  "timestamp": "2026-09-04T23:34:59+07:00",
+  "corpus_finalized_timestamp": "2026-09-05T15:30:42+07:00",
+  "old_pool_preserved": true,
+  "old_queries_retrieved_again": false,
+  "new_queries_use_new_pool": false,
+  "new_query_pool_status": "NOT_CREATED_PENDING_HUMAN_APPROVAL",
+  "experiments_blocked_pending_approval": true,
+  "affected_queries": [
+    "Q001",
+    "Q002",
+    "Q003",
+    "Q004",
+    "Q005",
+    "Q006",
+    "Q007",
+    "Q008",
+    "Q009",
+    "Q010",
+    "Q011",
+    "Q012",
+    "Q014",
+    "Q016",
+    "Q017",
+    "Q019",
+    "Q020",
+    "Q021",
+    "Q022",
+    "Q023",
+    "Q024"
+  ],
+  "unchanged_queries": [
+    "Q013",
+    "Q015",
+    "Q018"
+  ],
+  "contaminated_negative_queries": [
+    "Q001",
+    "Q002",
+    "Q003",
+    "Q004",
+    "Q005",
+    "Q006",
+    "Q007",
+    "Q008",
+    "Q009",
+    "Q010",
+    "Q011",
+    "Q012",
+    "Q014",
+    "Q016",
+    "Q017",
+    "Q019",
+    "Q020",
+    "Q021",
+    "Q022"
+  ],
+  "contaminated_gold_queries": [],
+  "retired_queries": [
+    "Q023",
+    "Q024"
+  ],
+  "new_query_ids": [],
+  "active_retained_pilot_query_count": 22,
+  "active_query_ids_reserved_and_retired": [
+    "Q023",
+    "Q024"
+  ],
+  "proposed_query_count": 7,
+  "active_corpus": {
+    "documents": 8,
+    "chunks": 2383,
+    "old_chunks_removed": 356,
+    "new_chunks_added": 343,
+    "new_text_chunks": 170,
+    "new_table_chunks": 173,
+    "new_pages": 53,
+    "new_ocr_success_pages": 53,
+    "new_ocr_failed_pages": 0,
+    "duplicate_chunk_ids": 0,
+    "chunk_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+    "metadata_sha256": "60c9b2b97d77435b1ed1d4e5bc03d0e3066bb7b71c46c8f6e6fff285dd5a0740",
+    "new_staged_chunks_sha256": "cf4a8ac1658234c45c63913c010dc005c61cbeb774c3f68ed7876b9b70373a82",
+    "new_pdf_sha256": "64c3a4de0f2032e0a76ee61ab3bd5cbbc9e031099ac17d5c1e6c1fa2de00cb83"
+  },
+  "active_gold_candidate_provenance": {
+    "records": 263,
+    "old_records_removed": 38,
+    "non_old_records_semantically_preserved": true,
+    "sha256": "4fe50c999d0d2093047986c4920d3bb0bbb0e3d7622b9a4872ebc8c9dfa6d722"
+  },
+  "historical_v1_artifacts": {
+    "candidate_pool": {
+      "path": "data/output/query_candidates.jsonl",
+      "sha256": "3e809a6ae05ed78f185f521f060de883ff04ae4ffe461a2677b900a3d983891f"
+    },
+    "candidate_lock": {
+      "path": "data/output/query_candidates.lock.json",
+      "sha256": "b8f3f18b353333111fe570ce773ddc0c648b3927c758e2c5a6c7301296e9ad5b"
+    },
+    "gold_evidence": {
+      "path": "data/gold/gold_evidence.jsonl",
+      "sha256": "01170dbc4fa09a3cee7227b471dbfde4e0c74e051b17ba68ddc12a7773171769"
+    },
+    "candidate_annotations": {
+      "path": "data/gold/candidate_annotations.jsonl",
+      "sha256": "db75f2508291df179fd4f6de75a7d41a74bf5a4571561f57612e0e831eacac80"
+    },
+    "queries": {
+      "path": "data/queries/queries.jsonl",
+      "sha256": "8abeec37dc81cfa11b368d87568239fa1fa49302f91c3dec7e78f1de6af94844"
+    },
+    "snapshot_root": "data/migrations/replace_vnm_q4_2025_with_vnm_q1_2025/pre_migration_snapshot"
+  },
+  "validation": {
+    "old_active_chunks": 0,
+    "old_active_metadata_records": 0,
+    "old_pdf_in_active_pdf_directory": false,
+    "new_active_chunks": 343,
+    "new_active_metadata_records": 1,
+    "new_pdf_in_active_pdf_directory": true,
+    "active_chunk_ids_unique": true,
+    "active_chunk_documents_all_have_metadata": true,
+    "active_metadata_documents_all_have_chunks": true,
+    "proposed_evidence_chunk_ids_exist": true,
+    "frozen_pool_query_count": 24,
+    "frozen_pool_candidate_pairs": 480,
+    "frozen_pool_rank_and_chunk_validation_passed": true,
+    "candidate_annotation_pairs_match_frozen_pool": true,
+    "historical_files_match_pre_migration_checksums": true,
+    "historical_old_candidate_pairs_retained": 59,
+    "historical_gold_evidence_records_for_old_document_retained": 2,
+    "historical_references_are_not_active_corpus_records": true
+  },
+  "machine_extraction_observations": [
+    "The current parser did not emit REVIEW_REPORT for pages 5-6; review-report text remains machine-labeled as another statement type and was not silently repaired.",
+    "The current parser emitted POINT_IN_TIME evidence periods for income-statement, cash-flow and several notes table columns; RANGE semantics remain a separate human gold-provenance task.",
+    "One exact-text pair occurs in different source sections for profit before tax; chunk IDs and source locations are distinct, so neither record was removed."
+  ],
+  "annotation_work_remaining": [
+    "Build and human-review the planned final query set; the seven existing proposals are not active or approved queries.",
+    "Assign new query IDs only after human approval and never reuse Q023 or Q024.",
+    "Human-annotate gold provenance for approved evidence and new Top-20 candidates, including REVIEW_REPORT and RANGE semantics.",
+    "Run BM25 once on final_corpus_v1 plus the frozen final query set, then create a new final Top-20 lock.",
+    "Classify final candidate pairs as REUSED, ADDED or REMOVED before annotation work."
+  ],
+  "notes": "The document/chunk corpus is frozen as final_corpus_v1. The current candidate pool and lock remain immutable historical pilot v1 artifacts tied to the pre-migration corpus. They must not be represented as retrieval output for the final corpus. The final query set is incomplete, so BM25, Hard, Soft and evaluation remain disabled."
+}

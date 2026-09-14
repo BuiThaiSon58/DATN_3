@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "query_count": 87,
+  "expected_query_count": 87,
+  "candidate_depth": 30,
+  "total_candidate_entries": 2610,
+  "expected_candidate_entries": 2610,
+  "parse_errors": [],
+  "errors": [],
+  "warnings": [],
+  "duplicate_query_ids": [],
+  "missing_query_ids": [],
+  "unexpected_query_ids": [],
+  "queries_with_fewer_than_depth": [],
+  "zero_score_candidate_count": 0,
+  "candidate_manifest_written": true,
+  "candidate_manifest_path": "artifacts\\rq1a\\candidate_pool_manifest.json",
+  "candidate_manifest_sha256": "710cf83920bc580815a3b54d568705da3998599f7adacfe88f0bf5ad8e0ade2f"
+}

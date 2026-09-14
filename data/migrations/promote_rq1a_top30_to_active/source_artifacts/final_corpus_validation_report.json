@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "document_count": 8,
+  "chunk_count": 2383,
+  "parse_errors": [],
+  "errors": [],
+  "warnings": [
+    {
+      "message": "Exact duplicate chunk text detected.",
+      "duplicate_group_count": 2,
+      "duplicate_chunk_instances": 4
+    }
+  ],
+  "duplicate_chunk_ids": [],
+  "duplicate_evidence_ids": [],
+  "exact_duplicate_text_group_count": 2,
+  "exact_duplicate_text_groups": [
+    {
+      "chunk_ids": [
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_001",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_005"
+      ],
+      "occurrences": 2
+    },
+    {
+      "chunk_ids": [
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0013_table_001",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_table_001"
+      ],
+      "occurrences": 2
+    }
+  ],
+  "documents_without_chunks": [],
+  "counts": {
+    "chunks_per_document": {
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat": 328,
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat": 323,
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme": 202,
+      "HPG_Baocaotaichinh_Q2_2025_Congtyme": 124,
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat": 191,
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme": 343,
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat": 445,
+      "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat": 427
+    },
+    "chunk_type": {
+      "table_row": 1114,
+      "text": 1269
+    },
+    "machine_statement_type": {
+      "BALANCE_SHEET": 393,
+      "CASH_FLOW": 150,
+      "INCOME_STATEMENT": 169,
+      "NOTES": 1652,
+      "None": 19
+    }
+  },
+  "validation_policy": {
+    "machine_provenance_used_for_bm25_scoring": false,
+    "duplicate_text_is_warning_only": true,
+    "corpus_mutated": false
+  },
+  "corpus_path": "data\\chunks\\chunks.jsonl",
+  "documents_path": "data\\metadata\\documents.json",
+  "corpus_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+  "documents_sha256": "60c9b2b97d77435b1ed1d4e5bc03d0e3066bb7b71c46c8f6e6fff285dd5a0740",
+  "manifest_written": true,
+  "manifest_path": "artifacts\\rq1a\\final_corpus_manifest.json",
+  "manifest_sha256": "7111d510322c4449a5bd3326eaef13522b5bc010ebbade666861272369cf846c"
+}

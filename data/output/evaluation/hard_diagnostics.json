@@ -1,0 +1,51 @@
+{
+  "hard_gold": {
+    "method": "hard_gold",
+    "filtered_candidate_count": 2213,
+    "failed_field_counts": {
+      "company": 1226,
+      "evidence_periods": 1946,
+      "reporting_period": 1459,
+      "scope": 857,
+      "statement_type": 995
+    },
+    "gold_in_frozen_pool": 97,
+    "gold_survived_hard": 93,
+    "gold_filtered_by_hard": 4,
+    "gold_survival_rate": 0.958762886598,
+    "filtered_gold_audit": [
+      {
+        "query_id": "Q069",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+        "original_rank": 5,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q070",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q070",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_002",
+        "original_rank": 21,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q080",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      }
+    ]
+  }
+}

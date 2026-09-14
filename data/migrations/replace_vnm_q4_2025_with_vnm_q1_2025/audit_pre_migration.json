@@ -1,0 +1,72 @@
+{
+  "migration": "replace_vnm_q4_2025_with_vnm_q1_2025",
+  "audit_timestamp": "2026-09-04T23:25:43+07:00",
+  "old_document_id": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+  "old_source_file": "VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+  "new_document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+  "new_source_file": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme.pdf",
+  "affected_files": [
+    "data/pdf/VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+    "data/metadata/documents.json",
+    "data/chunks/chunks.jsonl",
+    "data/output/query_candidates.jsonl",
+    "data/output/unique_candidates_for_provenance.jsonl",
+    "data/output/hard_filtering_gold.jsonl",
+    "data/output/soft_reranking_gold.jsonl",
+    "data/output/evaluation/per_query_metrics.jsonl",
+    "data/output/evaluation/soft_diagnostics.json",
+    "data/gold/candidate_annotations.jsonl",
+    "data/gold/candidate_provenance.jsonl",
+    "data/gold/candidate_provenance_batches_temp/VNM_Baocaotaichinh_Q4_2025_Congtyme_candidate_provenance_groups.jsonl",
+    "data/gold/gold_evidence.jsonl"
+  ],
+  "archival_files_with_old_references_preserved": [
+    "gold_provenance_archive/annotation_dataset.jsonl",
+    "gold_provenance_archive/gold_pilot_48.jsonl",
+    "gold_provenance_archive/gold_pilot_48_multirow_reannotation.jsonl",
+    "gold_provenance_archive/gold_pilot_48_report.json"
+  ],
+  "affected_chunks": 356,
+  "affected_queries": [
+    "Q001",
+    "Q002",
+    "Q003",
+    "Q004",
+    "Q005",
+    "Q006",
+    "Q007",
+    "Q008",
+    "Q009",
+    "Q010",
+    "Q011",
+    "Q012",
+    "Q014",
+    "Q016",
+    "Q017",
+    "Q019",
+    "Q020",
+    "Q021",
+    "Q022",
+    "Q023",
+    "Q024"
+  ],
+  "affected_candidate_pairs": 59,
+  "affected_gold_provenance_records": 38,
+  "affected_gold_evidence_records": 2,
+  "candidate_pair_relevance": {
+    "relevance_0": 57,
+    "relevance_1": 2
+  },
+  "query_classification_counts": {
+    "CONTAMINATED_NEGATIVE": 19,
+    "UNCHANGED": 3,
+    "RETIRED_QUERY": 2
+  },
+  "queries_to_retire_or_replace": [
+    "Q023",
+    "Q024"
+  ],
+  "new_pdf_found": true,
+  "new_metadata_found": false,
+  "new_chunks_before_migration": 0
+}

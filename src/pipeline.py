@@ -12,11 +12,16 @@ from typing import Any
 
 import config
 from src.chunking.pipeline import run_pipeline
+from src.evaluation import evaluate_rankings
 from src.hard_filtering import run_hard_filtering
-from src.provenance import prepare_candidate_provenance
+from src.provenance import (
+    prepare_candidate_provenance,
+    prepare_candidate_provenance_batches,
+)
 from src.provenance.query_provenance import extract_query_provenance
 from src.retrieval.indexer import BM25Index
 from src.retrieval.retriever import retrieve
+from src.rq1a.gold_evidence import build_gold_evidence
 from src.schemas.models import PipelineConfig
 from src.soft_reranking import run_soft_reranking
 from src.utils.io import read_jsonl, write_jsonl
@@ -125,6 +130,30 @@ def _load_locked_pool(
     if actual_queries != expected_queries:
         raise RuntimeError("Locked candidate pool does not match the current query list")
     _validate_frozen_pool(pool)
+    return pool
+
+
+def _load_pinned_frozen_pool(
+    queries: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Load the frozen pool for downstream stages without chunking or retrieval."""
+    if _sha256(config.OUTPUT_FILE) != config.FROZEN_POOL_SHA256:
+        raise RuntimeError(
+            "Frozen candidate pool SHA-256 changed; refusing to continue"
+        )
+    if _sha256(config.CANDIDATE_LOCK_FILE) != config.FROZEN_LOCK_SHA256:
+        raise RuntimeError(
+            "Frozen candidate lock SHA-256 changed; refusing to continue"
+        )
+
+    pool = read_jsonl(config.OUTPUT_FILE)
+    _validate_frozen_pool(pool)
+    expected_queries = [(row["query_id"], row["query"]) for row in queries]
+    actual_queries = [(row.get("query_id"), row.get("query")) for row in pool]
+    if actual_queries != expected_queries:
+        raise RuntimeError(
+            "Frozen candidate pool does not match the current query list"
+        )
     return pool
 
 
@@ -257,16 +286,80 @@ def _run_provenance_stages(
         print(f"Same-information check passed: provenance_mode={mode}")
         print()
 
+    if config.RUN_EVALUATION:
+        metrics = evaluate_rankings(
+            frozen_pool_path=config.OUTPUT_FILE,
+            gold_evidence_path=config.GOLD_EVIDENCE_FILE,
+            output_dir=config.EVALUATION_OUTPUT_DIR,
+            hard_output_paths={
+                f"hard_{mode}": hard_paths[mode] for mode in hard_results
+            },
+            soft_output_paths={
+                f"soft_{mode}": soft_paths[mode] for mode in soft_results
+            },
+        )
+        counts = metrics["query_counts"]
+        print("[Evaluation]")
+        print(f"total_queries={counts['total_queries']}")
+        print(
+            "candidate_answerable_queries="
+            f"{counts['candidate_answerable_queries']}"
+        )
+        print(f"candidate_miss_queries={counts['candidate_miss_queries']}")
+        print(f"saved={_display_path(config.EVALUATION_OUTPUT_DIR)}")
+        print()
+
 
 def run() -> None:
     logging.basicConfig(level=logging.WARNING, format="%(levelname)s: %(message)s")
+    if config.FINAL_QUERY_SET_PENDING:
+        raise RuntimeError(
+            "Final corpus is frozen, but the final query set and BM25 lock do not "
+            "exist; retrieval and experiments are disabled"
+        )
     if config.PREPARE_CANDIDATE_PROVENANCE:
         prepare_candidate_provenance(
             config.OUTPUT_FILE,
             config.UNIQUE_CANDIDATES_PATH,
             config.CANDIDATE_PROVENANCE_PATH,
             project_root=config.PROJECT_ROOT,
+            preserve_orphans=False,
         )
+        return
+    if config.PREPARE_CANDIDATE_PROVENANCE_BATCHES:
+        stats = prepare_candidate_provenance_batches(
+            config.CANDIDATE_PROVENANCE_PATH,
+            config.CANDIDATE_PROVENANCE_BATCH_DIR,
+        )
+        print(
+            "Candidate provenance batches: "
+            f"{stats.source_files} files / {stats.groups} groups / "
+            f"{stats.unannotated_chunks} chunks"
+        )
+        print(_display_path(config.CANDIDATE_PROVENANCE_BATCH_DIR))
+        return
+    if config.BUILD_GOLD_EVIDENCE:
+        rows = build_gold_evidence(
+            config.QUERY_FILE,
+            config.OUTPUT_FILE,
+            config.CANDIDATE_ANNOTATIONS_PATH,
+            config.GOLD_EVIDENCE_FILE,
+        )
+        print(f"Gold evidence written for {len(rows)} queries")
+        print(_display_path(config.GOLD_EVIDENCE_FILE))
+        return
+
+    if config.RUN_FROZEN_PROVENANCE_STAGES_ONLY:
+        queries = _load_queries(config.QUERY_FILE)
+        frozen_pool = _load_pinned_frozen_pool(queries)
+        candidate_count = sum(len(row["candidates"]) for row in frozen_pool)
+        print(
+            f"Loaded pinned frozen candidate pool: {len(frozen_pool)} queries / "
+            f"{candidate_count} candidates"
+        )
+        print("No chunking or retrieval was executed")
+        print()
+        _run_provenance_stages(queries, frozen_pool)
         return
 
     chunks = _load_chunks()

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "state": "LOCKED",
+  "status": "FROZEN",
+  "retrieval": "bm25-v1",
+  "top_n": 30,
+  "query_count": 87,
+  "candidate_depth": 30,
+  "total_candidate_entries": 2610,
+  "chunk_count": 2383,
+  "query_fingerprint": "c8f31b748b610d4b4ed5be0bda84f7d730203858ae0ee7101f90f3c6d32cbe16",
+  "candidate_file": "data\\output\\query_candidates.jsonl",
+  "candidate_file_sha256": "e0c0472e79de2105e7f884b8f2365f3ff5b5928f3126fdb61f291a62d0e6167a",
+  "output_sha256": "e0c0472e79de2105e7f884b8f2365f3ff5b5928f3126fdb61f291a62d0e6167a",
+  "query_file": "data\\queries\\queries.jsonl",
+  "query_file_sha256": "9ff3f1dd0c5c236f597010cf22862a7a143c595d8cdc7eebc8047ec61f640a38",
+  "corpus_file": "data\\chunks\\chunks.jsonl",
+  "corpus_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+  "retriever": "BM25",
+  "bm25": {
+    "implementation": "src.retrieval.indexer.BM25Index",
+    "k1": 1.5,
+    "b": 0.75,
+    "tokenizer": "fold_vietnamese + casefold + regex [a-z0-9]+",
+    "searchable_chunk_fields": [
+      "text",
+      "context.row_label",
+      "context.table_title",
+      "context.section"
+    ],
+    "query_fields": [
+      "query_id",
+      "query"
+    ],
+    "provenance_used_in_scoring": false
+  }
+}

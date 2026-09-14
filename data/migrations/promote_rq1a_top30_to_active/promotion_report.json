@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "query_count": 87,
+  "candidate_entries": 2610,
+  "unique_candidate_chunks": 842,
+  "annotation_status": {
+    "ANNOTATED": 386,
+    "UNANNOTATED": 2224
+  },
+  "candidate_provenance_status": {
+    "ANNOTATED": 254,
+    "UNANNOTATED": 588
+  },
+  "interim_gold_evidence_queries": 22,
+  "new_query_gold_evidence_pending": 65,
+  "compact_pool_preserved": true,
+  "files": {
+    "data/output/query_candidates.jsonl": "e0c0472e79de2105e7f884b8f2365f3ff5b5928f3126fdb61f291a62d0e6167a",
+    "data/output/query_candidates.lock.json": "a1863015a62f0911ccb3646cf4bef1c8b821eb0eb148201348e6c72b6ae80a89",
+    "data/output/unique_candidates_for_provenance.jsonl": "d42caf32d64568301aaf3766329a5f599a5e5fb882aca88e1c0764434eeb1cda",
+    "data/gold/candidate_annotations.jsonl": "404fa7bb909bdd70aad9e4561edb89d6a45e8c2c59917175964651ffb1c957f7",
+    "data/gold/candidate_provenance.jsonl": "5779a84fb9f063237be19e344ebe5ae696fb7756b3fe6f4bebb6e92ff41806ef",
+    "data/gold/gold_evidence.jsonl": "d522ebc4ac7f3ad80eb4b376a7390af3fc4a715993f6e20cc8b3ae01bdc7d939"
+  },
+  "candidate_provenance_reused": 254,
+  "candidate_provenance_new_unannotated": 588,
+  "candidate_provenance_orphans_archived": 9,
+  "gold_evidence_status": "INCOMPLETE_PENDING_RELEVANCE_ANNOTATION",
+  "gold_relevance_inferred": false,
+  "retrieval_rerun_during_promotion": false,
+  "source_artifacts": "data/migrations/promote_rq1a_top30_to_active/source_artifacts",
+  "temporary_provenance_batches_archived_at": "data/migrations/promote_rq1a_top30_to_active/archived_inputs/candidate_provenance_batches_temp",
+  "historical_snapshot": "data/migrations/promote_rq1a_top30_to_active/pre_promotion_snapshot",
+  "historical_snapshot_preserved": true
+}

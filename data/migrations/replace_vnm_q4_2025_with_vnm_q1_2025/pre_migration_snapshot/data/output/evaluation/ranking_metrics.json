@@ -1,0 +1,80 @@
+{
+  "evaluation_policy": {
+    "relevance": "binary Gold Evidence membership",
+    "empty_gold_query_metrics": 0.0,
+    "candidate_conditional_subset": "queries with at least one Gold Evidence chunk in the frozen BM25 pool",
+    "gold_used_for_ranking": false
+  },
+  "query_counts": {
+    "total_queries": 24,
+    "candidate_answerable_queries": 19,
+    "candidate_miss_queries": 5
+  },
+  "bm25": {
+    "all_queries": {
+      "method": "bm25",
+      "evaluation_view": "all_queries",
+      "num_queries": 24,
+      "mrr": 0.580439814815,
+      "ndcg_at_5": 0.516994778409,
+      "hit_at_1": 0.5,
+      "hit_at_5": 0.625,
+      "recall_at_5": 0.541666666667
+    },
+    "candidate_conditional": {
+      "method": "bm25",
+      "evaluation_view": "candidate_conditional",
+      "num_queries": 19,
+      "mrr": 0.733187134503,
+      "ndcg_at_5": 0.653046035885,
+      "hit_at_1": 0.631578947368,
+      "hit_at_5": 0.789473684211,
+      "recall_at_5": 0.684210526316
+    }
+  },
+  "hard_gold": {
+    "all_queries": {
+      "method": "hard_gold",
+      "evaluation_view": "all_queries",
+      "num_queries": 24,
+      "mrr": 0.770833333333,
+      "ndcg_at_5": 0.776288739732,
+      "hit_at_1": 0.75,
+      "hit_at_5": 0.791666666667,
+      "recall_at_5": 0.791666666667
+    },
+    "candidate_conditional": {
+      "method": "hard_gold",
+      "evaluation_view": "candidate_conditional",
+      "num_queries": 19,
+      "mrr": 0.973684210526,
+      "ndcg_at_5": 0.980575250188,
+      "hit_at_1": 0.947368421053,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0
+    }
+  },
+  "soft_gold": {
+    "all_queries": {
+      "method": "soft_gold",
+      "evaluation_view": "all_queries",
+      "num_queries": 24,
+      "mrr": 0.729166666667,
+      "ndcg_at_5": 0.730836261281,
+      "hit_at_1": 0.666666666667,
+      "hit_at_5": 0.791666666667,
+      "recall_at_5": 0.791666666667
+    },
+    "candidate_conditional": {
+      "method": "soft_gold",
+      "evaluation_view": "candidate_conditional",
+      "num_queries": 19,
+      "mrr": 0.921052631579,
+      "ndcg_at_5": 0.923161593197,
+      "hit_at_1": 0.842105263158,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0
+    }
+  },
+  "metric_degradation": {}
+}

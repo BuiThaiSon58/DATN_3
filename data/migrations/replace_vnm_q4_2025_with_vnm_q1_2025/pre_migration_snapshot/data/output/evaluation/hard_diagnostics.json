@@ -1,0 +1,18 @@
+{
+  "hard_gold": {
+    "method": "hard_gold",
+    "filtered_candidate_count": 389,
+    "failed_field_counts": {
+      "company": 247,
+      "evidence_periods": 320,
+      "reporting_period": 291,
+      "scope": 142,
+      "statement_type": 134
+    },
+    "gold_in_frozen_pool": 25,
+    "gold_survived_hard": 25,
+    "gold_filtered_by_hard": 0,
+    "gold_survival_rate": 1.0,
+    "filtered_gold_audit": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "FROZEN",
+  "query_count": 87,
+  "candidate_depth": 30,
+  "total_candidate_entries": 2610,
+  "candidate_file": "artifacts\\rq1a\\final_bm25_candidates_top30.jsonl",
+  "candidate_file_sha256": "7a183173e7071607b8e0fbf35e8945872b6d4e39794efc3070f29f25785a8e25",
+  "query_file": "data\\queries\\queries_rq1a_final.jsonl",
+  "query_file_sha256": "a10bff59596566a4e6fbe5b514d5b82c6e0dd8750024d23c55b758e64676a88f",
+  "corpus_file": "data\\chunks\\chunks.jsonl",
+  "corpus_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+  "retriever": "BM25",
+  "bm25": {
+    "implementation": "src.retrieval.indexer.BM25Index",
+    "k1": 1.5,
+    "b": 0.75,
+    "tokenizer": "fold_vietnamese + casefold + regex [a-z0-9]+",
+    "searchable_chunk_fields": [
+      "text",
+      "context.row_label",
+      "context.table_title",
+      "context.section"
+    ],
+    "query_fields": [
+      "query_id",
+      "query"
+    ],
+    "provenance_used_in_scoring": false
+  }
+}
