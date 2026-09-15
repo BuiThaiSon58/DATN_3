@@ -2,17 +2,19 @@
 
 **Project:** Đồ án tốt nghiệp  
 **Current priority version:** Nghiên cứu xử lý OCR / provenance cho báo cáo tài chính  
-**Version:** 1.0  
-**Last updated:** 2026-09-09
+**Version:** 1.1  
+**Last updated:** 2026-09-15
 
 ---
 
 ## 1. Phiên bản đề tài hiện tại
 
 ### Tiếng Việt
+
 **Trích xuất và chuẩn hóa thông tin nguồn từ báo cáo tài chính PDF để hỗ trợ xếp hạng bằng chứng và đánh giá độ đầy đủ trong hỏi–đáp.**
 
 ### Tiếng Anh
+
 **OCR-Based Provenance Extraction and Normalization from Financial Report PDFs for Evidence Ranking and Sufficiency Evaluation in Question Answering.**
 
 > Multi-Agent/LangGraph không phải contribution chính. Nếu có sử dụng agent thì chỉ xem như implementation/orchestration.
@@ -45,176 +47,522 @@ Optional: Downstream QA / grounded answer generation
 
 ## 3. Bài toán nghiên cứu
 
-Báo cáo tài chính có nhiều đoạn/bảng giống nhau về mặt ngữ nghĩa nhưng khác:
+Báo cáo tài chính có nhiều đoạn hoặc bảng tương tự nhau về mặt nội dung nhưng khác:
+
 - công ty;
-- kỳ báo cáo;
-- năm/quý;
-- báo cáo hợp nhất / công ty mẹ;
+- kỳ của báo cáo;
+- kỳ thực sự của fact/evidence;
+- hợp nhất / riêng;
 - loại báo cáo;
 - bảng / dòng / cột;
 - trang;
 - kỳ so sánh.
 
-Do đó semantic/dense retrieval có thể tìm đúng chủ đề nhưng sai provenance.
+Do đó content retrieval có thể tìm được chunk đúng chủ đề nhưng sai provenance.
 
-Provenance được dùng như tín hiệu bổ sung cho retrieval/reranking.
+Khóa luận nghiên cứu ba vấn đề liên tiếp:
+
+1. provenance chính xác có giúp ranking evidence tốt hơn hay không;
+2. hiệu quả đó thay đổi thế nào khi candidate provenance được tự động trích xuất và có lỗi;
+3. ranking tốt hơn có dẫn đến một tập evidence đủ để hỗ trợ toàn bộ câu trả lời hay không.
+
+Provenance là tín hiệu bổ sung cho content retrieval/ranking, không thay thế content relevance.
 
 ---
 
-## 4. RQ1 — Evidence Ranking
+## 4. RQ1 — Provenance-aware Evidence Ranking
 
 ### RQ1a — Gold / Accurate Provenance
 
-**Câu hỏi:**  
-Khi provenance metadata là chính xác, Soft Provenance Reranking có cải thiện chất lượng truy xuất bằng chứng so với Same-Information Hard Filtering và Semantic/Hybrid Retrieval hay không?
+**Câu hỏi nghiên cứu:**
 
-### RQ1b — Extracted / Uncertain Provenance
+Khi Candidate Provenance là human-verified Gold provenance, việc sử dụng provenance thông qua Same-Information Hard Filtering hoặc Soft Provenance Reranking ảnh hưởng thế nào đến chất lượng ranking so với BM25 baseline?
 
-**Câu hỏi:**  
-Khi provenance metadata được tự động trích xuất từ PDF và có độ không chắc chắn, Confidence-Aware Soft Provenance Reranking có cải thiện chất lượng truy xuất so với Same-Information Hard Filtering và có duy trì hiệu năng tốt hơn khi provenance bị nhiễu hay không?
-
----
-
-## 5. Nguyên tắc Same-Information
-
-Hard và Soft phải nhận **cùng lượng provenance metadata**.
-
-Ví dụ đúng:
+Controlled experiment:
 
 ```text
-Hard:
-company + reporting_period + scope + statement_type
+same queries
+same frozen BM25 Top-30
+same Gold relevance
+same required_fields
+same matcher
 
-Soft:
-company + reporting_period + scope + statement_type
+→ BM25 baseline
+→ Hard + Gold Candidate Provenance
+→ Soft + Gold Candidate Provenance
 ```
 
-Khác biệt chỉ nằm ở **cách sử dụng provenance**.
+### RQ1b — Extracted / Imperfect Provenance
 
-RQ1b có thể sử dụng confidence do provenance extractor sinh ra, nhưng không được cấp thêm gold information riêng cho Soft.
+**Câu hỏi nghiên cứu:**
 
----
+Khi Candidate Provenance được tự động trích xuất từ PDF/document parsing và có thể thiếu hoặc sai, Hard Filtering và Soft Provenance Reranking suy giảm thế nào so với điều kiện Gold provenance, và phương pháp nào robust hơn trước extraction errors?
 
-## 6. Gold Provenance vs Extracted Provenance
-
-### Gold provenance
-- được annotate/verify thủ công;
-- được coi là ground truth;
-- dùng cho RQ1a và evaluation.
-
-### Extracted provenance
-- do OCR/document parser + provenance extractor + normalizer tạo ra;
-- có thể có confidence;
-- có thể sai dù OCR text tương đối đúng;
-- dùng cho RQ1b.
-
----
-
-## 7. Candidate Retrieval
-
-First-stage retrieval theo hướng:
-- BM25;
-- Dense retrieval;
-- Hybrid BM25 + Dense.
-
-Workflow:
+Controlled experiment:
 
 ```text
-Query
-  ↓
-Base Hybrid Retriever
-  ↓
-Top-N candidate pool
-  ↓
-FREEZE candidate pool
-  ↓
-├── Baseline ranking
-├── Hard provenance filtering
-└── Soft provenance reranking
-  ↓
-Evaluation
+same queries
+same frozen BM25 Top-30
+same Gold relevance
+same required_fields
+same matcher
+same Soft lambda / weights
+
+RQ1a:
+Candidate Provenance = Gold
+
+RQ1b:
+Candidate Provenance = Extracted
 ```
 
-Không để mỗi reranker nhận candidate pool khác nhau trong controlled experiment.
+Không reretrieve candidate pool giữa RQ1a và RQ1b.
+
+RQ1b hiện tại **không phải confidence-aware reranking experiment**.
+
+Confidence chưa tham gia current Soft scoring.
 
 ---
 
-## 8. Hard Provenance Filtering
+## 5. Same-Information Principle
 
-Hard Filtering dùng provenance như điều kiện nhị phân:
-
-```text
-match    → giữ
-mismatch → loại
-```
-
-Rủi ro: nếu extracted provenance sai một field, gold evidence có thể bị loại hoàn toàn.
-
----
-
-## 9. Soft Provenance Reranking
-
-Dạng tổng quát:
-
-```text
-Score(q,e)
-=
-content_score(q,e)
-+
-λ × provenance_score(q,e)
-```
+Hard và Soft phải nhận cùng provenance information cho cùng query.
 
 Ví dụ:
 
 ```text
-ProvScore(q,e)
-=
-w_company   S_company
-+ w_period  S_period
-+ w_scope   S_scope
-+ w_statement S_statement
-+ ...
+required_fields(q) =
+company
+reporting_period
+scope
+statement_type
 ```
 
-Confidence-aware version có thể đưa confidence của extractor vào scoring.
+thì Hard và Soft đều chỉ sử dụng bốn field đó.
 
-> Không xem công thức trên là công thức cuối cùng nếu implementation mới thay đổi.
+`required_fields` là Gold query semantics được freeze trước ranking.
+
+Runtime không được:
+
+- tự suy lại required fields từ query text;
+- cho Soft nhiều provenance field hơn Hard;
+- thay required fields dựa trên ranking result.
+
+Các query khác nhau có thể có `required_fields` khác nhau nếu semantics khác nhau.
 
 ---
 
-## 10. RQ2 — Evidence Sufficiency
+## 6. Provenance Schema
 
-RQ2 nằm sau evidence ranking.
+Schema chuẩn hiện tại:
+
+```text
+company
+reporting_period
+evidence_periods
+scope
+statement_type
+```
+
+### 6.1 reporting_period
+
+Xác định kỳ của tài liệu hoặc báo cáo nguồn.
+
+Ví dụ:
+
+```text
+2025-Q1
+2026-Q2
+```
+
+### 6.2 evidence_periods
+
+Xác định temporal identity thực sự của fact/evidence được biểu đạt.
+
+Ví dụ:
+
+```text
+POINT_IN_TIME 2025-03-31
+RANGE 2025-Q1
+RANGE 2026-H1
+```
+
+Nguyên tắc:
+
+```text
+reporting_period ≠ evidence_periods
+```
+
+và:
+
+```text
+POINT_IN_TIME ≠ RANGE
+```
+
+Hai temporal type không được coi equivalent chỉ vì POINT date bằng RANGE end date.
+
+Matcher hiện dùng typed exact keys, không dùng endpoint equivalence hoặc interval overlap.
+
+---
+
+## 7. Khi nào evidence_periods là required?
+
+`evidence_periods` được đưa vào `required_fields` khi temporal identity là một phần của fact cần trả lời.
+
+Ví dụ:
+
+```text
+"số dư tại 30/06/2026"
+→ POINT_IN_TIME required
+
+"doanh thu trong Q2/2026"
+→ RANGE required
+
+"thay đổi từ 31/12/2025 đến 30/06/2026"
+→ các temporal evidence tương ứng required
+```
+
+Nếu thời gian chỉ dùng để xác định đúng report chứa một non-temporal policy narrative:
+
+```text
+"Theo BCTC Q1/2025, chính sách hàng tồn kho là gì?"
+```
+
+thì:
+
+```text
+reporting_period = Q1/2025
+evidence_periods = []
+```
+
+và `evidence_periods` không nằm trong `required_fields`.
+
+Không dùng rule:
+
+```text
+statement_type = NOTES
+→ evidence_periods = []
+```
+
+`statement_type` không quyết định temporal semantics.
+
+---
+
+## 8. Gold Provenance vs Extracted Provenance
+
+### Gold Candidate Provenance
+
+Gold Candidate Provenance:
+
+- human-verified;
+- là ground truth cho RQ1a;
+- intrinsic to the chunk;
+- không phụ thuộc query đang xét;
+- annotate một lần theo unique `chunk_id`.
+
+Không thay Candidate Gold Provenance để làm candidate match một query cụ thể.
+
+### Extracted Candidate Provenance
+
+Extracted Candidate Provenance được tạo từ machine-generated fields của document parsing pipeline.
+
+Current sources:
+
+```text
+company
+← document_metadata
+
+reporting_period
+← document_metadata / reporting_period_detail
+
+scope
+← document_metadata
+
+evidence_periods
+← context.evidence_periods
+
+statement_type
+← context.statement_type
+```
+
+Extracted Provenance:
+
+- có thể thiếu hoặc sai;
+- không fallback sang Gold;
+- không được sửa thủ công bằng Gold để cải thiện RQ1b;
+- giữ extraction error để đo degradation/robustness.
+
+Ví dụ:
+
+```text
+Gold:
+statement_type = REVIEW_REPORT
+evidence_periods = POINT + RANGE
+
+Extracted:
+statement_type = INCOME_STATEMENT
+evidence_periods = POINT only
+```
+
+Đây là extraction error.
+
+Không giảm nhẹ Gold query requirement để làm Extracted Provenance pass.
+
+---
+
+## 9. Candidate Retrieval
+
+Current controlled RQ1 benchmark sử dụng:
+
+```text
+BM25
+→ Top-30 candidate pool
+→ freeze
+→ BM25 / Hard / Soft
+```
+
+Current Top-N:
+
+```text
+TOP_N = 30
+```
+
+Dense/Hybrid retrieval không phải first-stage retriever active của current RQ1 benchmark.
+
+Frozen pool được chia sẻ cho:
+
+```text
+BM25 baseline
+Hard Gold
+Soft Gold
+Hard Extracted
+Soft Extracted
+```
+
+---
+
+## 10. Retrieval Invalidation Rule
+
+Nếu chỉ thay:
+
+```text
+gold_query_provenance
+required_fields
+annotation_note
+annotator
+```
+
+mà không đổi query text, corpus hoặc retriever:
+
+```text
+→ không cần BM25 retrieval lại
+```
+
+Nếu thay:
+
+```text
+query text
+corpus/searchable content
+tokenizer
+BM25/retrieval configuration
+```
+
+thì candidate retrieval có thể thay đổi và phải tạo candidate pool version tương ứng.
+
+Không re-pin một pool được sinh từ query text cũ rồi coi đó là retrieval result của query text mới.
+
+Metadata snapshot stale trong pool có thể được sync nếu candidate ranking thực tế đã được retrieve bằng query text đúng.
+
+Metadata-only repair không làm thay:
+
+```text
+candidate IDs
+BM25 score
+BM25 rank
+Top-30 membership
+```
+
+nhưng file hash/lock phải được regenerate.
+
+---
+
+## 11. Hard Provenance Filtering
+
+Hard Filtering dùng strict constraints trên các field trong `required_fields`.
+
+```text
+all required field matches = 1
+→ keep
+
+otherwise
+→ filter
+```
+
+Current behavior:
+
+- giữ BM25 relative order giữa các candidate còn lại;
+- không fallback;
+- candidate fail Hard không nằm trong final Hard ranking;
+- typed exact temporal matching;
+- candidate có extra evidence periods không bị phạt nếu cover đủ required periods.
+
+Rủi ro:
+
+Nếu Extracted Candidate Provenance thiếu hoặc sai một required field, relevant candidate có thể bị loại hoàn toàn.
+
+---
+
+## 12. Soft Provenance Reranking
+
+Current Soft không dùng confidence.
+
+Trong frozen Top-30:
+
+```text
+B_i = min-max normalized BM25 score
+```
+
+Provenance score:
+
+```text
+P_i =
+weighted average of field match scores
+over required_fields only
+```
+
+Current field weights:
+
+```text
+company          = 1.0
+reporting_period = 1.0
+evidence_periods = 1.0
+scope            = 1.0
+statement_type   = 1.0
+```
+
+Current final score:
+
+```text
+S_i = (1 - λ) B_i + λ P_i
+```
+
+Current:
+
+```text
+λ = 0.5
+```
+
+Soft giữ toàn bộ candidate và rerank theo final score.
+
+Tie-breaking:
+
+```text
+final_score descending
+→ raw BM25 score descending
+→ original rank ascending
+→ chunk_id
+```
+
+Provenance compatibility không đồng nghĩa content relevance.
+
+Một candidate có thể có provenance score hoàn hảo nhưng vẫn sai topic.
+
+---
+
+## 13. Candidate Provenance vs Query-specific Relevance
+
+Hai loại annotation phải được tách.
+
+### Candidate provenance
+
+```text
+chunk_id
+→ Gold Candidate Provenance
+```
+
+Là intrinsic property của chunk.
+
+Có thể reuse giữa các query hoặc benchmark version nếu:
+
+- `chunk_id` giống;
+- source/content identity không đổi.
+
+### Relevance
+
+```text
+(query_id, chunk_id)
+→ relevance
+```
+
+Là query-specific.
+
+Không coi relevance là intrinsic property của chunk.
+
+Khi query semantics thay đổi, relevance của retained candidates cũng phải được review.
+
+Không reuse relevance chỉ vì `query_id` và `chunk_id` giống version trước.
+
+`appears_in_queries` chỉ là audit metadata.
+
+Frozen candidate pool là authoritative query ↔ candidate mapping.
+
+---
+
+## 14. RQ2 — Evidence Sufficiency
+
+RQ2 nằm downstream của RQ1.
 
 Phân biệt:
 
-- **Relevance:** evidence có liên quan đến câu hỏi.
-- **Sufficiency:** tập evidence có đủ thông tin để suy ra câu trả lời.
+- **Relevance:** chunk cung cấp thông tin liên quan/trực tiếp cho query.
+- **Sufficiency:** tập evidence đã chứa đủ mọi thông tin cần thiết để hỗ trợ toàn bộ câu trả lời.
 
 Ví dụ:
 
 ```text
 Question:
-Tổng tài sản tăng bao nhiêu phần trăm từ 31/12/2024 đến 30/06/2025?
+Khoản X thay đổi thế nào từ đầu kỳ đến cuối kỳ?
 
-Evidence chỉ có:
-30/06/2025 = X
+Evidence set:
+chỉ có ending balance
 ```
 
-Evidence này relevant nhưng chưa sufficient.
+Evidence có thể relevant nhưng chưa sufficient.
 
-Cần ít nhất:
-- X tại 30/06/2025;
-- Y tại 31/12/2024;
-- đúng row/metric;
-- đúng scope/document;
-- đúng kỳ.
+RQ2 đánh giá evidence ở **set level**, không chỉ individual-chunk level.
+
+High-level contribution của RQ2:
+
+```text
+move from relevance-oriented ranking evaluation
+to evidence-set sufficiency evaluation
+```
+
+Exact annotation schema và metric chưa được freeze.
+
+Tentative hướng operationalization:
+
+```text
+query
+→ required evidence units
+→ evaluate Top-k coverage
+→ sufficient / insufficient
+```
+
+Possible metrics:
+
+```text
+Sufficiency@k
+Evidence-unit Coverage@k
+```
+
+Các phần trên vẫn tentative cho đến khi Decision Log freeze exact RQ2 methodology.
 
 ---
 
-## 11. Financial PDF / OCR / Table Rules
+## 15. Financial PDF / OCR / Table Rules
 
 Có thể gặp:
+
 - native PDF;
 - scanned PDF;
 - bảng dọc;
@@ -227,11 +575,13 @@ Có thể gặp:
 - KQKD;
 - lưu chuyển tiền tệ.
 
-Nguyên tắc đọc cell:
+Một financial value phải được hiểu theo:
 
 ```text
-VALUE = row identity + column identity + cell value
+row identity + column identity + cell value
 ```
+
+Không lấy số mà làm mất row/column context.
 
 Ví dụ:
 
@@ -241,25 +591,25 @@ Các khoản phải thu ngắn hạn
 | 01/01/2025: 382.019.681.921
 ```
 
-Không được lấy số mà làm mất column header.
-
 Với scan ngang:
+
 - phát hiện orientation;
-- rotate nếu cần;
-- không tin raw OCR order nếu layout đã bị phá.
+- rotate khi cần;
+- không tin raw OCR order nếu layout bị phá.
 
 ---
 
-## 12. Query Dataset Rules
+## 16. Query Dataset Rules
 
 Query cần:
-- intended document rõ ràng;
+
+- intended document rõ;
 - evidence tồn tại;
-- xác định được gold evidence;
+- xác định được Gold evidence/relevance;
 - không mơ hồ không cần thiết;
-- không đòi thông tin ngoài document;
-- period/company/scope nhất quán;
-- đủ operands nếu là câu hỏi tính toán.
+- không yêu cầu thông tin ngoài document;
+- company/reporting_period/scope nhất quán;
+- đủ operands nếu là calculation query.
 
 Workflow:
 
@@ -268,212 +618,316 @@ proposal generation
 → query filtering / selection
 → schema normalization
 → evidence annotation
+→ retrieval benchmark freeze
 ```
 
-Nếu các batch query khác schema:
-**normalize schema trước khi annotate**.
+Nếu các query batch khác schema:
+
+```text
+normalize schema trước khi annotate
+```
+
+Query provenance và Candidate Provenance có vai trò khác nhau:
+
+```text
+Query Provenance:
+what source/context does the query require?
+
+Candidate Provenance:
+what source/context does this chunk actually have?
+```
+
+Không query-condition Candidate Gold Provenance.
 
 ---
 
-## 13. Evidence Annotation Workflow
+## 17. Evidence Annotation Workflow
 
-Workflow hiện tại:
+Workflow:
 
-1. AI annotate batch.
-2. ChatGPT kiểm tra batch.
+1. AI có thể hỗ trợ annotation batch.
+2. Human/ChatGPT review.
 3. Kiểm tra label/provenance/evidence.
-4. Chỉ yêu cầu PDF/page image nếu extracted text không đủ chắc chắn.
-5. Không yêu cầu PDF cho mọi batch.
+4. Chỉ yêu cầu PDF/page image khi extracted text không đủ.
+5. Không sửa machine-extracted fields để làm giống Gold.
+6. Gold correction phải có evidence.
 
-Batch kiểm tra khoảng **40 records/lần**.
+Khi correction annotation phải ghi:
 
-Khi review annotation phải chỉ rõ:
-- record nào đúng;
-- record nào cần sửa;
-- field nào cần sửa;
-- current value;
-- proposed value;
-- reason;
-- PDF needed: YES/NO.
+```text
+record
+field
+current value
+proposed value
+reason
+PDF needed YES/NO
+```
+
+Batch review khoảng 40 records/lần khi phù hợp.
 
 ---
 
-## 14. Khi nào cần PDF/page image?
+## 18. Khi nào cần PDF/page image?
 
 Chỉ yêu cầu khi:
-- OCR phá cấu trúc bảng;
-- không xác định được row-column intersection;
-- header bị mất;
+
+- OCR phá bảng;
+- row-column mapping không xác định;
+- header mất;
 - continuation table;
-- trang xoay;
+- rotation;
 - hai cột bị trộn;
-- không biết số thuộc kỳ nào;
+- period/cell association ambiguous;
 - ambiguous statement type;
 - bbox/text extraction có vẻ sai;
-- text hiện tại không đủ xác định provenance.
+- text hiện tại không đủ xác minh Gold.
 
-Nếu cần PDF, chỉ rõ **document + page**.
+Nếu cần PDF phải chỉ rõ:
+
+```text
+document
+page
+```
+
+Không dùng PDF để repair Extracted Provenance cho RQ1b.
 
 ---
 
-## 15. Metrics
+## 19. Evaluation
 
-Các metric chính:
-- Recall@K;
-- MRR;
-- nDCG@K.
+Current RQ1 metrics:
 
-Các K từng thảo luận:
-- 5;
-- 10;
-- 20.
+```text
+MRR
+nDCG@5
+Hit@1
+Hit@5
+Recall@5
+```
 
-Có thể bổ sung Precision@K nếu cần.
+Báo cáo hai view:
+
+```text
+All queries
+Candidate-conditional queries
+```
+
+Candidate-conditional query là query có ít nhất một Gold relevant candidate trong frozen pool.
 
 Phải tách:
-- Candidate-generation failure;
-- Reranking failure.
 
-Nếu gold evidence không có trong Top-N thì reranker không thể cứu được.
+```text
+candidate-generation failure
+≠
+reranking failure
+```
+
+Nếu Gold evidence không nằm trong Top-N:
+
+```text
+Hard/Soft cannot recover it
+```
+
+Nếu Gold Evidence chỉ được annotate trong frozen Top-30 thì không gọi candidate-answerable rate là corpus-level recall.
 
 ---
 
-## 16. Hard Negatives
+## 20. Error Analysis
 
-Đặc biệt quan tâm:
+Quan tâm:
+
 - đúng metric sai year;
 - đúng company sai quarter;
 - đúng period sai scope;
 - đúng statement sai company;
 - đúng row sai comparison column;
-- cùng table sai cell;
-- cùng số nhưng context khác.
+- same provenance nhưng sai topic;
+- missing evidence period;
+- wrong statement type;
+- partial temporal extraction;
+- Gold relevant candidate outside Top-30.
 
-Error analysis nên group theo provenance mismatch type.
+RQ1b cần đặc biệt phân tích:
+
+```text
+Gold Candidate Provenance match = full
+Extracted Candidate Provenance match = partial / mismatch
+```
+
+và liên kết loại extraction error với thay đổi ranking.
 
 ---
 
-## 17. Contribution Framing
+## 21. Contribution Framing
 
-Không trình bày contribution đơn thuần là:
+Không trình bày contribution là:
 
 > “So sánh Hard và Soft.”
 
-Contribution nên framing theo:
-1. trích xuất và chuẩn hóa provenance từ financial PDF;
-2. mô hình hóa uncertainty/confidence của provenance tự động;
-3. confidence-aware soft provenance reranking;
-4. controlled same-information evaluation;
-5. robustness analysis khi provenance bị lỗi/nhiễu;
-6. liên kết evidence ranking với evidence sufficiency.
+Không claim current Hard/Soft formula là novel neural reranker.
 
-Phải tách:
-- research contribution;
-- engineering implementation.
+Không claim confidence-aware contribution khi confidence không tham gia experiment.
+
+Current contribution framing:
+
+### C1 — Operational financial provenance representation
+
+Biểu diễn provenance bằng:
+
+```text
+company
+reporting_period
+evidence_periods
+scope
+statement_type
+```
+
+với distinction giữa report period và evidence period.
+
+### C2 — Controlled provenance-aware ranking evaluation
+
+So sánh:
+
+```text
+BM25
+Hard
+Soft
+```
+
+trên cùng frozen candidate pool và Same-Information principle.
+
+Đánh giá cả:
+
+```text
+Gold Candidate Provenance
+vs
+Extracted Candidate Provenance
+```
+
+### C3 — Robustness and extraction-error analysis
+
+Đo mức degradation khi provenance tự động không hoàn hảo và phân tích loại lỗi gây ảnh hưởng cho Hard/Soft.
+
+### C4 — Evidence-set sufficiency evaluation
+
+Đánh giá liệu retrieved/reranked evidence set có đủ hỗ trợ toàn bộ information requirement của query hay không.
+
+### Supporting contribution — Reproducible benchmark methodology
+
+Bao gồm:
+
+- versioned query set;
+- frozen candidate pool;
+- Gold Candidate Provenance;
+- Extracted Candidate Provenance;
+- pair-specific relevance;
+- validation;
+- file hashes;
+- run manifest.
+
+Phải tách research contribution khỏi engineering implementation.
 
 ---
 
-## 18. Research Gap Rules
+## 22. Research Gap Rules
 
-Khi viết literature review/research gap:
-- ưu tiên foundational / peer-reviewed papers;
-- không phụ thuộc quá nhiều preprint 2026;
-- kiểm tra độ tin cậy nguồn;
-- không claim “chưa ai làm” nếu chưa đủ bằng chứng.
+Literature review/research gap phải:
+
+- ưu tiên peer-reviewed/foundational work;
+- kiểm tra paper gốc;
+- không phụ thuộc quá nhiều vào preprint mới;
+- không claim “chưa ai làm” nếu chưa đủ evidence.
 
 Gap nên đi từ:
 
 ```text
 financial PDF complexity
-+ numeric/table retrieval limitations
-+ provenance/source metadata
-+ uncertain automatic extraction
-+ vulnerability of hard constraints
-→ need for soft, confidence-aware provenance use
++ similar content across different reports
++ source/provenance ambiguity
++ automatic provenance extraction errors
++ brittleness of hard provenance constraints
++ relevance not equal to sufficiency
+→ need for controlled provenance-aware ranking
+  and evidence-set sufficiency evaluation
 ```
 
 ---
 
-## 19. Quy tắc làm việc với file
+## 23. Quy tắc làm việc với file
 
 Khi có file mới:
-- đọc file trước;
-- dùng schema thực tế của file;
-- không tự invent field;
-- không ép về schema cũ;
-- nếu file mới rõ ràng là version mới hơn thì ưu tiên file mới.
 
-Nếu có xung đột:
+- đọc schema thực tế trước;
+- không invent field;
+- không tự rename;
+- không ép file mới về schema cũ;
+- ưu tiên version mới nếu rõ ràng newer.
+
+Context priority:
+
 1. instruction/file mới nhất;
-2. phiên bản đề tài “Nghiên cứu xử lý OCR”;
-3. Master Context;
-4. proposal/thiết kế cũ.
+2. CURRENT_STATE;
+3. ACTIVE decision mới nhất trong DECISION_LOG;
+4. MASTER_CONTEXT;
+5. chat cũ.
+
+Không sử dụng decision DEPRECATED.
 
 ---
 
-## 20. Quy tắc khi check dataset
+## 24. Quy tắc khi check dataset
 
 Kiểm tra tối thiểu:
+
 - schema consistency;
 - missing field;
 - invalid label;
 - duplicate;
 - provenance consistency;
-- period consistency;
+- temporal consistency;
 - document consistency;
-- evidence/query consistency;
-- annotation consistency;
+- query ↔ evidence consistency;
+- annotation coverage;
+- source/content identity;
 - suspicious OCR/table extraction.
 
 Dataset lớn:
-- thống kê lỗi trước;
-- sau đó liệt kê record cần sửa.
+
+```text
+statistics first
+→ delta audit
+→ exact human-action list
+```
+
+Không yêu cầu annotate lại toàn bộ nếu old annotation có thể reuse một cách có kiểm chứng.
 
 ---
 
-## 21. Quy tắc trả lời
+## 25. Thứ tự ưu tiên nghiên cứu
 
-Ưu tiên:
-- cụ thể;
-- technical;
-- actionable;
-- nêu chính xác field cần sửa;
-- phản biện như GVHD/reviewer;
-- phát hiện sớm nguy cơ “chỉ là comparison”.
-
-Khi nói:
-- **gold** → human-verified ground truth;
-- **extracted** → provenance tự động suy ra từ PDF;
-- **hard** → same-information hard provenance filtering;
-- **soft** → provenance-based soft reranking;
-- **RQ1b** → uncertainty/noise + robustness của confidence-aware method.
+1. Hoàn tất benchmark v2 annotation.
+2. Resolve metadata/validator consistency.
+3. Rebuild Gold Evidence.
+4. Full validation.
+5. Freeze final benchmark hashes/config.
+6. Run final RQ1a.
+7. Run RQ1b trên cùng frozen benchmark.
+8. Error/robustness analysis.
+9. Finalize exact RQ2 annotation/evaluation methodology.
+10. Run RQ2.
+11. Optional downstream QA nếu còn thời gian.
 
 ---
 
-## 22. Thứ tự ưu tiên hiện tại
+## 26. Rule for future sessions
 
-1. Hoàn thiện và clean dataset.
-2. Hoàn thiện gold provenance annotation.
-3. Validate query ↔ evidence ↔ intended document.
-4. Xây provenance extractor + normalizer.
-5. Đánh giá extraction accuracy/confidence.
-6. Build BM25/Dense/Hybrid candidate pool.
-7. Freeze candidate pool.
-8. Run RQ1a.
-9. Run RQ1b.
-10. Error analysis + robustness analysis.
-11. RQ2 Evidence Sufficiency.
-12. Optional downstream QA nếu còn thời gian.
+Khi bắt đầu session mới:
 
----
-
-## 23. Rule for future sessions
-
-Khi bắt đầu chat mới:
 - đọc MASTER_CONTEXT.md;
 - đọc CURRENT_STATE.md;
 - đọc DECISION_LOG.md;
-- ưu tiên Current State và decision ACTIVE mới nhất khi có xung đột;
-- không tự quay lại thiết kế DEPRECATED.
+- ưu tiên Current State và ACTIVE decision mới nhất;
+- không quay lại DEPRECATED design;
+- không coi historical metrics là final nếu benchmark version đã thay đổi.
 
-Không cần tóm tắt lại toàn bộ context; xử lý trực tiếp task tiếp theo.
+Không cần tóm tắt lại toàn bộ context nếu task hiện tại không yêu cầu.
