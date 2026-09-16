@@ -1,0 +1,76 @@
+{
+  "status": "SYNCED_PENDING_HUMAN_ANNOTATION",
+  "pool_version": "rq1a_pool_v2_q070_q084_semantic_fix",
+  "pool_path": "E:\\DATN\\Gold provenance\\data\\output\\query_candidates_v2.jsonl",
+  "pool_sha256": "4a10993d03d2f943660a6c60a6e86ba805e8018231ff9d38745a9ae48124726b",
+  "before_sha256": {
+    "E:\\DATN\\Gold provenance\\data\\output\\query_candidates.jsonl": "2b26508cbbdfc5510e82042c685a4b0d0bdfbfc1826ad004c9a5f13ce8cb8ca5",
+    "E:\\DATN\\Gold provenance\\data\\output\\query_candidates_v2.jsonl": "4a10993d03d2f943660a6c60a6e86ba805e8018231ff9d38745a9ae48124726b",
+    "E:\\DATN\\Gold provenance\\data\\migrations\\promote_rq1a_top30_to_active\\source_artifacts\\queries_rq1a_final.jsonl": "a10bff59596566a4e6fbe5b514d5b82c6e0dd8750024d23c55b758e64676a88f",
+    "E:\\DATN\\Gold provenance\\data\\queries\\queries.jsonl": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
+    "E:\\DATN\\Gold provenance\\data\\chunks\\chunks.jsonl": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+    "E:\\DATN\\Gold provenance\\data\\gold\\candidate_provenance.jsonl": "8378f5505cc0a3b747c0e0c156d99c0e27ba991381763d7b220f9992ab9aafae",
+    "E:\\DATN\\Gold provenance\\data\\gold\\candidate_annotations.jsonl": "cec91f5087813eac6732dcc4585d8b9faa3714ad1092584f4c014393dc7cadcc",
+    "E:\\DATN\\Gold provenance\\data\\gold\\gold_evidence.jsonl": "02808313d3d34418c60d5fe486d0ced269f406e67103b2e3aa0d0946067fb90e",
+    "E:\\DATN\\Gold provenance\\data\\output\\query_candidates_v2.lock.json": "216c24dc779d78887f4a995b73507a9232e0f5f66e52f67ff34f4e93dce42d9e",
+    "E:\\DATN\\Gold provenance\\config.py": "5781882bfbc8a4cb68d1c0a8fe88d0217e8d85906f7860af4c42d798915cbbd9",
+    "E:\\DATN\\Gold provenance\\data\\output\\query_candidates.lock.json": "d809c9cd7c9f60a21f3fbeacfed08d1146e634a823a6d395e95ba5217f938e5c"
+  },
+  "pending_relevance_queries": [
+    "Q070",
+    "Q084"
+  ],
+  "relevance_reused": 2550,
+  "relevance_needs_review": 60,
+  "provenance_reused": 838,
+  "provenance_unannotated": 3,
+  "retired_active_provenance_ids": [
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_002",
+    "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0011_text_002",
+    "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_002",
+    "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0024_text_005"
+  ],
+  "new_provenance_ids": [
+    "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0019_text_003",
+    "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0027_text_005",
+    "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0030_text_001"
+  ],
+  "gold_evidence_policy": "85 completed queries only. Q070/Q084 pending, NOT retrieval misses. Existing evaluator must reject this incomplete set. Rebuild Gold Evidence only after human relevance review.",
+  "query_extraction_check": {
+    "Q070": {
+      "matches_fresh_extraction": true,
+      "machine_evidence_periods": [
+        {
+          "type": "RANGE",
+          "label": "2025-Q1",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        }
+      ],
+      "gold_evidence_periods": [],
+      "finding": "Machine extractor conflates source-report quarter with evidence period; not a stale copied row. Frozen machine output preserved."
+    },
+    "Q084": {
+      "matches_fresh_extraction": true,
+      "machine_evidence_periods": [
+        {
+          "type": "RANGE",
+          "label": "2026-Q2",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        }
+      ],
+      "gold_evidence_periods": [],
+      "finding": "Machine extractor conflates source-report quarter with evidence period; not a stale copied row. Frozen machine output preserved."
+    }
+  },
+  "config_unchanged": true,
+  "pool_unchanged": true,
+  "readiness": "NOT_READY_FOR_EXPERIMENTS",
+  "historical_taxonomy_backup_unchanged": true,
+  "after_sha256": {
+    "E:\\DATN\\Gold provenance\\data\\gold\\candidate_annotations.jsonl": "f1e55c6a4ceda0efd38178d6e471e77d33806a92ef3fec0503a80edeb20bccec",
+    "E:\\DATN\\Gold provenance\\data\\gold\\candidate_provenance.jsonl": "b322e35e0c951f7b7942c60758c63810af21620fe97dd17be41d670c463a6bc0",
+    "E:\\DATN\\Gold provenance\\data\\gold\\gold_evidence.jsonl": "f035ffe202369d016a3747c3be89a857f49b3373e44715e8a644695a06eab253"
+  }
+}

@@ -1,8 +1,8 @@
 # CURRENT_STATE.md
 
 **Project:** Đồ án tốt nghiệp  
-**Snapshot date:** 2026-09-15  
-**State version:** 1.1
+**Snapshot date:** 2026-09-17
+**State version:** 1.4
 
 > File này phản ánh operational state hiện tại.
 > Không dùng để thay thế MASTER_CONTEXT hoặc DECISION_LOG.
@@ -11,27 +11,15 @@
 
 ## 1. Current Research Phase
 
-Current phase:
+Current phase: **RQ1a v2 Gold run, read-only evaluation audit and visualization completed; validation/reproducibility follow-up and RQ1b preparation.**
 
-```text
-Final benchmark migration / annotation
-before final RQ1a + RQ1b
-```
-
-Immediate goal:
-
-```text
-complete pool v2 annotation
-→ fix metadata / validator consistency
-→ regenerate Gold Evidence
-→ validate
-→ freeze benchmark
-→ run RQ1a
-→ run RQ1b
-→ finalize RQ2
-```
-
-Final experiment chưa nên chạy tại snapshot này.
+- 841/841 candidate provenance and 2610/2610 relevance records are ANNOTATED.
+- Gold Evidence has 87 records, 97 positive query-chunk pairs, 65 candidate-answerable queries and 22 misses.
+- Hard Gold / Soft Gold / evaluation completed using pinned v2; no retrieval or chunking in that run.
+- Completion means data merge/runtime checks and the recorded experiment succeeded. It does NOT mean every independent validator passed or final research sign-off.
+- Standalone query validator now accepts explicitly annotated required-field subsets: 87 queries PASS, 0 warnings. The obsolete query-ID-based five-field rule was removed; no query, matcher or ranking change was made (section 23).
+- Per-query diagnostics and representative cases have been inspected; 10 figures (PNG/PDF) are available. This is descriptive analysis, not significance testing or RQ1b.
+- Next: reconcile the local dependency environment, preserve a reproducible run snapshot, complete research error analysis, then run RQ1b on the same benchmark. Exact RQ2 design remains tentative.
 
 ---
 
@@ -221,110 +209,75 @@ This pool is no longer the final benchmark because Q070/Q084 query text changed.
 
 ---
 
-## 7. Candidate Pool v2 — Current Migration Target
+## 7. Candidate Pool v2 - Active Runtime Benchmark
 
-Current status:
-
-```text
-READY_FOR_ANNOTATION
-```
-
-Counts from delta audit:
+Version: `rq1a_pool_v2_q070_q084_semantic_fix`.
 
 ```text
 Queries: 87
 Candidates/query: 30
 Total query-candidate pairs: 2610
 Unique candidate chunks: 841
-Pool structural errors: 0
+Duplicate query/candidate pairs: 0
 ```
 
-Pool file:
+Pool: `data/output/query_candidates_v2.jsonl`
 
+SHA256:
 ```text
-data/output/query_candidates_v2.jsonl
+52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f
 ```
 
-Last known SHA256:
+Lock: `data/output/query_candidates_v2.lock.json`
 
+SHA256:
 ```text
-4a10993d03d2f943660a6c60a6e86ba805e8018231ff9d38745a9ae48124726b
+3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be
 ```
 
-Lock:
+Both hashes are pinned in current config. Pool/lock are frozen artifacts used by the completed v2 run. This is distinct from full validator/reproducibility sign-off.
 
-```text
-data/output/query_candidates_v2.lock.json
-```
+Historical initial-v2 hashes, BEFORE the user-approved embedded query metadata correction:
+- pool: `4a10993d03d2f943660a6c60a6e86ba805e8018231ff9d38745a9ae48124726b`
+- lock: `216c24dc779d78887f4a995b73507a9232e0f5f66e52f67ff34f4e93dce42d9e`
 
-Last known lock SHA256:
+Only Q070/Q084 were retrieved again; the other 85 query candidate lists were copied unchanged.
 
-```text
-216c24dc779d78887f4a995b73507a9232e0f5f66e52f67ff34f4e93dce42d9e
-```
+| Query | Retained pairs | Added pairs | Removed pairs |
+|---|---:|---:|---:|
+| Q070 | 19 | 11 | 11 |
+| Q084 | 20 | 10 | 10 |
 
-Pool v2 is not yet considered final frozen benchmark.
+Global pair delta: 2589 retained, 21 added, 21 removed. Global chunk delta: 838 retained, 3 introduced, 4 removed. Rank changes of retained candidates are not new pairs.
+
+`migration_status=READY_FOR_DELTA_AUDIT`, `annotation_migrated=false` and `benchmark_ready_for_experiments=false` inside the migration lock are historical creation-time fields, not updated completion facts. Do not overwrite these artifacts during context maintenance; read current completion state and actual annotation files separately.
 
 ---
 
-## 8. Candidate Gold Provenance Migration
+## 8. Candidate Gold Provenance Migration - Completed
 
-Previous Gold Candidate Provenance file:
-
+Canonical: `data/gold/candidate_provenance.jsonl`.
+Current SHA256:
 ```text
-data/gold/candidate_provenance.jsonl
+772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085
 ```
 
-Last known old-file SHA256:
+Verified current state: **841 unique records, 841 ANNOTATED; 0 UNANNOTATED / NEEDS_REVIEW / NEED_FIX / NEEDS_PDF_CHECK status records.** Status completeness is not proof of a fresh exhaustive PDF audit.
 
-```text
-8378f5505cc0a3b747c0e0c156d99c0e27ba991381763d7b220f9992ab9aafae
-```
-
-v1 historical state:
-
-```text
-842 unique chunks
-842 ANNOTATED
-```
-
-v2 audit:
-
-```text
-Total unique chunks: 841
-Safe provenance reuse: 838
-New provenance annotations required: 3
-Content mismatch: 0
-```
-
-Three new chunks:
+Historical v1: 842 records, 842 ANNOTATED; hash `8378f5505cc0a3b747c0e0c156d99c0e27ba991381763d7b220f9992ab9aafae`.
+Migration reused 838 intrinsic provenance annotations after source checks and added three newly reviewed records:
 
 ```text
 VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0019_text_003
-
 VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0027_text_005
-
 VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0030_text_001
 ```
 
-Current verified completion state:
-
-```text
-838 reusable
-3 pending commit / final verification
-```
-
-Do not write:
-
-```text
-841/841 complete
-```
-
-until the actual final v2 file is verified.
+Four obsolete active records were removed from active membership, not erased from backups. `appears_in_queries` was synchronized to v2. Canonical source fields and pool candidate machine provenance were preserved.
 
 ---
 
-## 9. Proposed Gold Provenance for the 3 New Chunks
+## 9. Accepted Gold Provenance for the 3 New Chunks
 
 ### Chunk 1
 
@@ -375,61 +328,27 @@ Observed content concerns trademark accounting/amortization policy.
 
 The “3 years” mentioned in the policy is a useful-life parameter, not an evidence period.
 
-These annotations were reviewed conceptually in the session but final file commit is still NOT YET VERIFIED.
+These annotations were supplied/reviewed by the user, accepted against schema and chunk content, and merged into the canonical file. All three are ANNOTATED; no source text or machine context was changed.
 
 ---
 
-## 10. Relevance Migration
+## 10. Relevance Migration - Completed
 
-Old relevance file:
-
+Canonical: `data/gold/candidate_annotations.jsonl`.
+Current SHA256:
 ```text
-data/gold/candidate_annotations.jsonl
+d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c
 ```
 
-Last known old-file SHA256:
+Verified: 2610 unique query-chunk pairs, all ANNOTATED, exact v2 membership; 97 positive pairs and 2513 negative pairs. 65 queries have at least one positive and 22 have none in the pool.
 
-```text
-cec91f5087813eac6732dcc4585d8b9faa3714ad1092584f4c014393dc7cadcc
-```
+- 2550 annotations retained for unchanged queries.
+- All 60 Q070/Q084 pairs were reviewed and imported: 2 positive, 58 negative.
+- Retained candidate IDs alone were not accepted as relevance reuse for changed queries.
 
-Historical v1:
+Historical v1: 2610 ANNOTATED, 97 positive pairs, 64 answerable queries / 23 misses. Old hash: `cec91f5087813eac6732dcc4585d8b9faa3714ad1092584f4c014393dc7cadcc`.
 
-```text
-Pairs: 2610
-Annotated: 2610
-relevance=1: 97
-queries with ≥1 relevant candidate: 64
-queries without relevant candidate in Top-30: 23
-```
-
-v2 delta audit:
-
-```text
-Total pairs: 2610
-Safe relevance reuse: 2550
-Pairs requiring query-version review: 60
-Content mismatch: 0
-```
-
-The 60 pairs are:
-
-```text
-Q070 Top-30
-Q084 Top-30
-```
-
-Reason:
-
-```text
-query semantics changed
-```
-
-Final relevance commit status:
-
-```text
-NOT YET VERIFIED
-```
+All 60 temporary records were completed and canonical import verified. The temporary files were deleted during the 2026-09-16 cleanup after comparison with canonical records (section 35). This is not a claim that the changes have been committed to Git.
 
 ---
 
@@ -464,16 +383,12 @@ costs to bring inventory to present location/condition
 Current review conclusion:
 
 ```text
-proposed relevance = 1
+confirmed relevance = 1
 ```
 
 The other reviewed Top-30 candidates were considered non-direct-answer candidates.
 
-Final annotation file commit:
-
-```text
-NOT YET VERIFIED
-```
+Canonical file import: VERIFIED. The other 29 candidates for this query are relevance=0; Git commit status is separate.
 
 ---
 
@@ -507,16 +422,12 @@ weighted-average cost
 Current review conclusion:
 
 ```text
-proposed relevance = 1
+confirmed relevance = 1
 ```
 
 The other reviewed Top-30 candidates were considered non-direct-answer candidates.
 
-Final annotation file commit:
-
-```text
-NOT YET VERIFIED
-```
+Canonical file import: VERIFIED. The other 29 candidates for this query are relevance=0; Git commit status is separate.
 
 ---
 
@@ -623,59 +534,53 @@ Metadata sync does not justify changing candidate IDs/ranks/scores.
 
 ---
 
-## 16. Current RQ1a Status
+## 16. Current RQ1a Status - v2 Run Completed
 
-Systems:
+Systems: BM25 frozen baseline, Hard Gold, Soft Gold.
+Hard: all required matches equal 1, no fallback, preserves relative BM25 order.
+Soft: min-max BM25 plus weighted provenance score; lambda=0.5; five configured weights=1.0, averaging only required fields. Confidence is not used.
 
+Verified run:
 ```text
-BM25 baseline
-Hard Gold
-Soft Gold
+queries: 87
+input pairs: 2610
+Hard kept: 413
+Soft ranked: 2610
+same-information check: PASS
+chunking/retrieval executed during this run: NO
+Gold provenance/relevance unchanged by run: YES
+historical v1 outputs preserved: YES
 ```
 
-Hard:
-
+Output files:
 ```text
-strict match over required_fields
-no fallback
+data/output/v2/hard_filtering_gold.jsonl
+data/output/v2/soft_reranking_gold.jsonl
+data/output/v2/evaluation/ranking_metrics.json
+data/output/v2/evaluation/per_query_metrics.jsonl
+data/output/v2/evaluation/hard_diagnostics.json
+data/output/v2/evaluation/soft_diagnostics.json
 ```
 
-Soft:
+Observed filesystem mtimes (local Asia/Saigon): Hard 2026-09-15 21:58:38; Soft 21:58:38; evaluation 21:58:40. These are mtimes, not a full run manifest.
 
-```text
-BM25 min-max normalization
-+
-weighted provenance score
-```
+### All queries - 87
 
-Current lambda:
+| Method | MRR | nDCG@5 | Hit@1 | Hit@5 | Recall@5 |
+|---|---:|---:|---:|---:|---:|
+| BM25 | 0.425990132727 | 0.369568321836 | 0.356321839080 | 0.528735632184 | 0.440613026820 |
+| Hard Gold | 0.674233716475 | 0.671566279879 | 0.632183908046 | 0.735632183908 | 0.724137931034 |
+| Soft Gold | 0.559966661691 | 0.550697746376 | 0.459770114943 | 0.712643678161 | 0.664750957854 |
 
-```text
-0.5
-```
+### Candidate-conditional - fixed subset of 65
 
-Field weights:
+| Method | MRR | nDCG@5 | Hit@1 | Hit@5 | Recall@5 |
+|---|---:|---:|---:|---:|---:|
+| BM25 | 0.570171408419 | 0.494652984612 | 0.476923076923 | 0.707692307692 | 0.589743589744 |
+| Hard Gold | 0.902435897436 | 0.898865636146 | 0.846153846154 | 0.984615384615 | 0.969230769231 |
+| Soft Gold | 0.749493839494 | 0.737087752842 | 0.615384615385 | 0.953846153846 | 0.889743589744 |
 
-```text
-company = 1.0
-reporting_period = 1.0
-evidence_periods = 1.0
-scope = 1.0
-statement_type = 1.0
-```
-
-Status:
-
-```text
-Candidate retrieval implemented: YES
-Hard implemented: YES
-Soft implemented: YES
-Gold provenance v1 completed: YES
-Gold provenance v2 final verified: NO
-Relevance v2 final verified: NO
-Benchmark v2 frozen: NO
-Final RQ1a run: NO
-```
+Source: actual `data/output/v2/evaluation/ranking_metrics.json`. These are observed Gold-mode results, not statistical superiority or extracted-mode robustness evidence. `metric_degradation={}` because extracted runs were not included. Comparing v1 and v2 is not a controlled matcher ablation: query/pool/annotation versions changed.
 
 ---
 
@@ -724,7 +629,7 @@ Historical candidate misses:
 23
 ```
 
-These counts must be recomputed after final v2 Gold Evidence is built.
+These are historical v1 counts only. Recomputed v2 counts are 65 answerable / 22 misses (section 16); do not mix the subsets.
 
 ---
 
@@ -841,124 +746,78 @@ Experiment: NOT STARTED
 
 ---
 
-## 20. Current Known Problem P001 — 3 New Gold Provenance Records
+## 20. P001 - Three New Gold Provenance Records - RESOLVED
 
-```text
-3 chunks require final annotation/commit verification
-```
+All three user-reviewed annotations were validated against record content/schema and merged into canonical provenance. Evidence periods=[], statement_type=NOTES. Statement source is PARAGRAPH_TEXT for p0019_text_003 and p0027_text_005, SECTION_TITLE for p0030_text_001.
 
-Do not claim:
+Correction audit for each of the three full IDs in section 8:
+- `gold_provenance.evidence_periods`: null -> []; non-temporal accounting-policy narrative.
+- `gold_provenance.statement_type`: null -> NOTES; paragraph/notes heading supports source section.
+- matching provenance_source fields: null -> PARAGRAPH_TEXT / SECTION_TITLE as above.
+- annotation_status: NEEDS_REVIEW in temp (UNANNOTATED in canonical before merge) -> ANNOTATED.
+- company/reporting_period/scope: retained from document metadata.
+- PDF needed: NO for these supplied chunks; no claim of new PDF verification.
 
-```text
-841 / 841 completed
-```
-
-until actual v2 file is checked.
-
----
-
-## 21. Current Known Problem P002 — 60 Relevance Reviews
-
-```text
-Q070: 30 pairs
-Q084: 30 pairs
-```
-
-The session produced review conclusions, but final file commit is not yet verified.
+The correction was accepted by the user and completed; source text/context/document_metadata remain unchanged.
 
 ---
 
-## 22. Current Known Problem P003 — Stale Embedded Query Provenance
+## 21. P002 - 60 Relevance Reviews - RESOLVED
 
-Observed in Q070/Q084 v2 candidate artifacts:
-
-```text
-new query text
-+
-old query_provenance.evidence_periods = RANGE
-```
-
-Current authoritative query provenance is:
-
-```text
-evidence_periods = []
-```
-
-This is metadata inconsistency.
-
-Required fix:
-
-```text
-sync embedded query_provenance
-from authoritative queries.jsonl
-```
-
-Do not reretrieve BM25 solely for this repair.
-
-After file-byte change:
-
-```text
-regenerate pool SHA256
-regenerate lock
-```
-
-Expected candidate changes:
-
-```text
-candidate membership = 0 changes
-rank = 0 changes
-BM25 score = 0 changes
-```
+Q070 30/30 and Q084 30/30 are now ANNOTATED in canonical relevance. Each query has one confirmed positive. The 60 records were joined by `(query_id, chunk_id)` and checked against new Top-30 membership. No labels were inferred from provenance compatibility.
 
 ---
 
-## 23. Current Known Problem P004 — Validator Conflict
+## 22. P003 - Embedded Query Provenance - Corrected; Cause Clarified
 
-Latest audit found:
+The initial v2 embedded RANGE values were NOT proven stale copies: fresh production extraction from the new Q070/Q084 texts produced the same ranges. The parser conflated report-identifying quarter with evidence period.
 
+User-approved correction (PDF needed NO; based on explicit query semantics):
 ```text
-validator:
-expects all five required fields for Q025–Q089
+Q070 query_provenance.evidence_periods:
+RANGE 2025-Q1 -> []
+Q084 query_provenance.evidence_periods:
+RANGE 2026-Q2 -> []
 ```
 
-while runtime semantics allow:
+Only those embedded fields were edited, then the three v2 pool-hash fields in its lock were re-pinned. Candidate IDs, list order, ranks, scores and machine provenance were not changed. Current hashes are in section 7.
 
-```text
-Q070/Q084:
-4 required fields
-```
+Hard/Soft runtime reads Gold Query Provenance and required_fields from `queries.jsonl`; pool v2 query records have no required_fields field. Both queries require company/reporting_period/scope/statement_type only.
 
-Validator must support semantic `required_fields`.
-
-Current fix status:
-
-```text
-NOT YET CONFIRMED
-```
+The query extractor itself was NOT fixed and still emits RANGE for these texts. Do not treat corrected embedded query metadata as original extraction output or apply this correction to candidate extracted provenance.
 
 ---
 
-## 24. Current Known Problem P005 — Gold Evidence v2
+## 23. P004 - Validator Conflict - RESOLVED
 
-Existing Gold Evidence file:
+Read-only execution of `src.rq1a.query_validation.validate_queries` against current queries returned FAIL on 2026-09-15:
+- Q070: Q025-Q089 must contain all five required fields in canonical order.
+- Q084: same error.
+- parse/schema/provenance errors: none in that validation result.
 
+Historical cause: `_validate_required_fields` hard-coded the five-field rule for Q025-Q089. Runtime already accepted explicit non-empty valid four-field requirements and did not invoke the full standalone validator in `main.py`.
+
+Completed correction in `src/rq1a/query_validation.py`: removed the fixed five-field/canonical-order rule and its unused constant. Validate a non-empty list of unique, allowed field names with valid corresponding provenance values; required evidence_periods cannot be empty. The existing full provenance schema/date checks remain. No query-ID exception, automatic field selection or semantic inference was introduced. Whether a temporal constraint is appropriate remains an annotation responsibility under D018, not something inferred by this validator.
+
+Latest read-only validation, confirmed 2026-09-17: **87 queries PASS, 0 warnings**. Regression probes accepted valid subsets and rejected empty lists, duplicates, unknown names, invalid containers/elements and empty/null required values. Input records were not mutated. Q070/Q084 remain unchanged with four required fields.
+
+This fixes an independent validation inconsistency, not the ranking algorithm. Frozen pool, queries, annotations, config, matcher, Hard/Soft and saved evaluation results were unchanged. No experiment rerun was needed or performed for this fix. PASS for these checks is not full reproducibility/research sign-off.
+
+---
+
+## 24. P005 - Gold Evidence v2 - RESOLVED
+
+Canonical: `data/gold/gold_evidence.jsonl`.
+SHA256:
 ```text
-data/gold/gold_evidence.jsonl
+15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc
 ```
 
-Last known SHA256:
+87 records with exactly `query_id` and `gold_evidence`. Derived/checked from completed v2 relevance, 97 positive pairs, 65 queries with non-empty Gold, 22 empty.
 
-```text
-02808313d3d34418c60d5fe486d0ced269f406e67103b2e3aa0d0946067fb90e
-```
+During migration Q070/Q084 were temporarily absent from active Gold Evidence to force evaluator rejection while relevance was pending. After review both records were restored using confirmed positive IDs, not by copying empty temporary placeholders. All other 85 query records were retained.
 
-This belongs to the pre-v2 relevance state.
-
-Required:
-
-```text
-regenerate after final v2 relevance annotation
-```
+Historical pre-v2 hash: `02808313d3d34418c60d5fe486d0ced269f406e67103b2e3aa0d0946067fb90e`.
 
 ---
 
@@ -988,161 +847,84 @@ without an independent exhaustive corpus-level Gold set.
 
 ---
 
-## 26. Current Known Problem P007 — Reproducibility Snapshot
+## 26. P007 - Reproducibility Snapshot - OPEN
 
-Last audited Git state:
-
+Current read-only Git check:
 ```text
-HEAD:
-ed09609815ba69c70b93eb424f55e27a2115baad
+HEAD: 6ee91f41343c695b1941c77ca65b2b063895101c
+worktree: DIRTY
 ```
 
-Last audited worktree state:
+The older `ed09609815ba69c70b93eb424f55e27a2115baad` belongs to a previous audit.
+On 2026-09-17, Git reports modified CURRENT_STATE, DECISION_LOG, config, canonical Gold, queries, requirements.txt and src/rq1a/query_validation.py; .gitattributes, .gitignore, v2 pool/lock/output, migration backup directories, audit output and plot_evaluation.py are untracked. Temporary annotation files and three one-shot migration scripts have been removed (section 35). This context update changes CURRENT_STATE only; the existing DECISION_LOG worktree change predates it. No changes are staged; current snapshot has not been committed/pushed by the assistant. Remote freshness/push access: NOT VERIFIED.
 
-```text
-DIRTY
-```
+No complete run manifest binding code/worktree, config, query/pool/annotation hashes and outputs was found for the completed v2 Gold experiment. Migration manifests are not experiment run manifests. Mtimes do not establish historical code identity.
 
-Current state after that audit:
+Required future run provenance: Git commit/worktree diff, query/pool/lock/Gold hashes, config, TOP_N, lambda/weights, timestamp, output hashes. Existing input hashes are recorded in section 32 but must not be presented as an automatically captured run-time manifest.
 
-```text
-UNKNOWN
-```
-
-Final experiment needs a run manifest containing at least:
-
-```text
-Git commit / worktree state
-query SHA
-pool SHA
-candidate_provenance SHA
-candidate_annotations SHA
-gold_evidence SHA
-config
-TOP_N
-Soft lambda
-field weights
-timestamp
-```
+Parent v1 lock lacked retriever code hashes. Migration verified corpus hash, query retrieval fingerprint, BM25 settings and pinned the audited current implementation. Exact historical implementation identity remains unproven. OLD_QUERIES full-file hash differs from old lock's full query hash although query ID/text/order fingerprint matches; manifest records this limitation.
 
 ---
 
 ## 27. Current Work Unit
 
-Last completed:
+Completed: v2 migration/delta audit; 60 relevance reviews; 3 new Gold provenance annotations; canonical merge; embedded query correction/re-pin; v2 config selection; Hard Gold/Soft Gold/evaluation.
 
-```text
-candidate pool v2 generation
-+
-v1→v2 delta audit
-+
-Q070/Q084 semantic review
-```
+Also completed: read-only implementation/output audit, per-query diagnostic analysis, evaluation visualization, scoped cleanup, standalone validator repair and Git/dependency housekeeping. Current: reconcile local dependency environment and provenance of run artifacts, develop the final error-analysis narrative from the inspected v2 outputs. Do not restart annotation or BM25 merely because old reports say pending.
 
-Current:
-
-```text
-1. finalize 3 new candidate provenance annotations
-2. finalize 60 Q070/Q084 relevance labels
-3. synchronize stale query_provenance metadata
-4. verify/fix query validator
-```
-
-Next:
-
-```text
-1. regenerate candidate_provenance v2
-2. regenerate candidate_annotations v2
-3. regenerate Gold Evidence v2
-4. validate complete benchmark
-5. freeze hashes and manifest
-6. run final RQ1a
-7. run final RQ1b
-8. error analysis
-```
+Next: preserve run snapshot; run Hard Extracted/Soft Extracted under D019; compare degradation on identical benchmark; finalize exact RQ2 methodology.
 
 ---
 
-## 28. Freeze Acceptance Criteria
-
-Before final RQ1 experiments:
+## 28. Validation / Freeze Acceptance Status
 
 ```text
-queries                         = 87
-candidates/query                = 30
-query-candidate pairs           = 2610
-unique candidate chunks         = 841
-
-Gold Candidate Provenance       = complete
-relevance annotation            = complete
-
-query ↔ pool metadata           = MATCH
-duplicate candidate/query       = 0
-content mismatch                = 0
-unannotated                     = 0
-
-Q070 evidence_periods           = []
-Q084 evidence_periods           = []
-
-Q070 required_fields            = 4
-Q084 required_fields            = 4
-
-final pool hash                 = recorded
-final lock hash                 = recorded
-Gold provenance hash            = recorded
-relevance hash                  = recorded
-Gold Evidence hash              = recorded
+queries / candidates per query / pairs = 87 / 30 / 2610
+unique candidate chunks                = 841
+Gold provenance complete               = 841 ANNOTATED
+relevance complete                     = 2610 ANNOTATED
+Gold Evidence records                  = 87
+query IDs/text/order vs v2 pool         = MATCH
+candidate/annotation coverage          = MATCH
+duplicate pairs/chunk IDs              = 0
+Q070/Q084 embedded evidence_periods    = []
+Q070/Q084 required_fields               = 4
+pool/lock SHA pins                       = MATCH
+runtime matching/evaluation validation  = PASS
+same-information                        = PASS
+standalone query validator              = PASS, 87 queries / 0 warnings (section 23)
+complete reproducibility/run manifest   = NOT YET CREATED
 ```
 
-Exact final hashes after repair are currently:
-
-```text
-UNKNOWN
-```
+Only Q070/Q084 embedded provenance was manually synchronized; do not claim every embedded machine query provenance equals Gold query provenance. Gold/Extracted distinctions remain intact at candidate level. Schema/coverage checks are not an exhaustive new temporal-semantic/PDF audit of all 841 chunks.
 
 ---
 
 ## 29. Current TODO
 
-### Immediate
+### Validation / reproducibility
 
-1. Finalize three new Candidate Gold Provenance records.
-2. Commit/review all 60 Q070/Q084 relevance pairs.
-3. Sync embedded Q070/Q084 `query_provenance`.
-4. Verify candidate membership/rank/score unchanged after metadata sync.
-5. Fix/verify validator.
-6. Regenerate Gold Evidence v2.
-7. Run full benchmark validation.
-
-### Freeze
-
-8. Record final hashes.
-9. Create run manifest.
-10. Update config pins to final v2 pool/lock.
-11. Ensure final code/worktree state is reproducible.
+1. Standalone validator conflict with D018 is RESOLVED. Reconcile local OpenCV installation with requirements before claiming environment reproducibility; do not change dataset/matcher or rerun v2 evaluation for this validator-only fix.
+2. Preserve current code/worktree/config/input/output snapshot with a complete run manifest; verify commit/push rather than assume.
+3. Reconcile stale auxiliary metadata deliberately: initial delta audit, sync manifest, creation-time v2 lock flags and unique-candidate preparation file. Do not use those as current authoritative annotation state. Temporary Gold Evidence placeholders were deleted on 2026-09-16, not imported into canonical Gold.
+4. Complete/report any outstanding whole-dataset temporal audit separately; current ANNOTATED counts do not certify exhaustive semantic review.
 
 ### RQ1a
 
-12. Run BM25.
-13. Run Hard Gold.
-14. Run Soft Gold.
-15. Evaluate All queries.
-16. Evaluate Candidate-conditional queries.
-17. Perform per-query error analysis.
+5. Consolidate the completed v2 per-query/Hard/Soft audit and figures into the thesis. Gold run, both evaluation views and initial diagnostic analysis are complete (sections 33-34).
+6. Statistical significance tests have not been established by this run; do not claim significance.
+7. Do NOT rerun BM25: baseline is frozen v2 rank. Re-running main overwrites v2 ranking/evaluation outputs; snapshot first when needed.
 
 ### RQ1b
 
-18. Run Hard Extracted.
-19. Run Soft Extracted.
-20. Compute Gold→Extracted degradation.
-21. Group errors by provenance field/type.
+8. Run Hard Extracted and Soft Extracted on exactly the same v2 benchmark.
+9. Preserve Gold outputs while arranging evaluation across both modes; current main with only extracted mode does not automatically include old Gold results for degradation.
+10. Compute Gold-to-Extracted degradation and extraction-error analysis; no confidence-aware claim.
 
 ### RQ2
 
-22. Freeze exact sufficiency annotation schema.
-23. Annotate sufficiency requirements.
-24. Implement set-level evaluation.
-25. Run RQ2 on frozen RQ1 rankings.
+11. Freeze exact sufficiency annotation schema and metrics after methodology review.
+12. Annotate requirements, implement set-level evaluation and run RQ2 on frozen rankings. These remain pending.
 
 ---
 
@@ -1172,7 +954,7 @@ UNKNOWN
   - 60 pairs require query-version review.
 - Reviewed Q070 Top-30 and identified `p0020_text_001` as the direct answer candidate.
 - Reviewed Q084 Top-30 and identified `p0028_text_003` as the direct answer candidate.
-- Identified stale embedded `query_provenance` in Q070/Q084 candidate artifacts.
+- Initially described embedded Q070/Q084 query provenance as stale; later source inspection established fresh parser output with incorrect temporal semantics (section 22).
 - Confirmed stale metadata does not by itself require reretrieval.
 - Clarified RQ2 contribution as evidence-set sufficiency evaluation.
 - Kept exact evidence-unit operationalization tentative.
@@ -1180,23 +962,237 @@ UNKNOWN
 
 ---
 
+### Completion delta - 2026-09-15
+
+- Created three scoped temp files: 60 relevance pairs, 36 unique provenance records and 2 pending Gold Evidence placeholders.
+- Accepted the user's three new provenance annotations; all 36 temporary provenance records now ANNOTATED.
+- Imported all 60 user-completed relevance records (2 positive/58 negative); reused 2550 existing records.
+- Canonical provenance now 841/841 ANNOTATED; canonical relevance 2610/2610 ANNOTATED.
+- Rebuilt canonical Gold Evidence for 87 queries: 97 positive pairs, 65 answerable/22 misses.
+- Preserved pre-merge Gold files under `data/migrations/finalize_gold_q070_q084/`; earlier v1 snapshots remain under `data/migrations/sync_gold_to_pool_v2/`.
+- User explicitly corrected only embedded evidence_periods for Q070/Q084 to []; v2 lock hashes updated, candidate rankings and machine provenance preserved.
+- Switched config pool/lock/pins and output paths to v2. Gold-only frozen run completed with Hard keeping 413 and Soft ranking 2610; same-information PASS.
+- Verified protected input and historical output hashes unchanged by the run. No BM25/chunking or extracted-mode experiment executed.
+- Rechecked standalone validator: still two required-field errors. Current HEAD/worktree and exact hashes recorded; full run manifest is still missing.
+
+---
+
+### Latest maintenance delta - verified 2026-09-17
+
+- Fixed standalone required_fields validation under the existing D018 rule; 87 queries PASS, 0 warnings.
+- Added .gitattributes and .gitignore, and declared matplotlib>=3.10,<4 in requirements.txt.
+- Rechecked 52 active Python files, dataset joins/ranks/hashes and saved evaluation/ranking consistency. No main.py run, retrieval, Gold overwrite or evaluation rewrite.
+- Identified local OpenCV dependency mismatch; environment unchanged. Commit/push and complete run manifest remain pending. See section 36 for scope and limitations.
+
+---
+
 ## 31. Update Checklist
 
 ```text
-[ ] 3 new provenance records committed?
-[ ] Q070 30/30 relevance committed?
-[ ] Q084 30/30 relevance committed?
-[ ] stale query_provenance fixed?
-[ ] validator fixed?
-[ ] Gold Evidence v2 regenerated?
-[ ] full validation passed?
-[ ] final pool hash recorded?
-[ ] final lock hash recorded?
-[ ] final annotation hashes recorded?
-[ ] run manifest created?
-[ ] final RQ1a complete?
-[ ] final RQ1b complete?
-[ ] RQ2 design frozen?
+[x] 3 new provenance records merged into canonical file (not a Git commit claim)
+[x] Q070 30/30 relevance merged
+[x] Q084 30/30 relevance merged
+[x] embedded query_provenance corrected and v2 lock re-pinned
+[x] standalone validator fixed and current query set passes
+[x] Gold Evidence v2 rebuilt from completed relevance
+[x] runtime/coverage/evaluator checks passed
+[x] performed query/runtime/evaluator consistency checks passed
+[ ] full environment/reproducibility acceptance completed
+[x] current pool, lock and annotation hashes recorded
+[ ] complete experiment run manifest created
+[x] RQ1a v2 Gold execution/evaluation complete
+[x] read-only implementation/output consistency audit completed
+[x] evaluation plotting script and 10 PNG/PDF figure pairs created
+[x] scoped temporary-file/one-shot-script cleanup completed
+[ ] final reproducibility/research sign-off
+[ ] RQ1b execution complete
+[ ] RQ2 exact design frozen
 ```
 
-Do not infer completion from planned work.
+Do not infer completion from planned work or conflate annotation file updates with Git commits.
+
+---
+
+## 32. Current Files, Schema and Source-of-Truth Notes
+
+### Active paths and runtime
+
+- queries / Gold Query Provenance / required_fields: `data/queries/queries.jsonl`.
+- frozen pool and candidate machine snapshots: `data/output/query_candidates_v2.jsonl`.
+- frozen lock: `data/output/query_candidates_v2.lock.json`.
+- Gold Candidate Provenance: `data/gold/candidate_provenance.jsonl`.
+- query-specific relevance: `data/gold/candidate_annotations.jsonl`.
+- evaluator Gold: `data/gold/gold_evidence.jsonl` (not query-file placeholders).
+- Gold outputs/evaluation: `data/output/v2/` (section 16).
+
+Current config: TOP_N=30; frozen-only=True; REBUILD_CHUNKS=False; CANDIDATE_POOL_BUILD_ONCE=True; FINAL_QUERY_SET_PENDING=False; PREPARE_CANDIDATE_PROVENANCE=False; PREPARE_CANDIDATE_PROVENANCE_BATCHES=False; BUILD_GOLD_EVIDENCE=False; RUN_HARD_FILTERING=True; RUN_SOFT_RERANKING=True; RUN_EVALUATION=True; RERANK_PROVENANCE_MODES=("gold",). Extracted output paths are under v2 too, but no extracted files were created. Re-running `python -B main.py` writes over existing v2 outputs, not historical v1.
+
+BM25 baseline evaluation observes candidate.rank. Hard/Soft use final_rank. Implementation detail: Soft's secondary tie-break uses stored normalized/rounded `base_score`, not an independently stored raw BM25 score; MASTER_CONTEXT's "raw BM25" shorthand should not be read literally.
+
+### Actual canonical schemas
+
+- candidate annotations: query_id, chunk_id, relevance, negative_type, annotation_status, annotation_note, annotator.
+- candidate provenance: chunk_id, document_id, source_file, source_location, chunk_type, text, context, document_metadata, appears_in_queries, gold_provenance, provenance_source, annotation_status, annotation_note, annotator.
+- gold_provenance/provenance_source: company, reporting_period, evidence_periods, scope, statement_type.
+- Gold Evidence: query_id, gold_evidence only; no rank/status in canonical records.
+- Periods: reporting object; evidence list of POINT_IN_TIME or RANGE. Unknown fields were null while pending; verified policy chunks use [].
+
+Historical temporary schema: `gold_evidence_q070_q084_temp.jsonl` had extra annotation_status/annotation_note and two NEEDS_REVIEW empty placeholders, NOT a new canonical schema. Temporary provenance had 36 ANNOTATED records and relevance had 60 ANNOTATED records. All three temporary files were deleted on 2026-09-16 after canonical verification; their placeholder statuses are not current annotation work remaining.
+
+### Auxiliary artifacts / history
+
+- `audit_pool_delta.py`: DELETED on 2026-09-16; formerly a comparison helper requiring the corresponding v1 annotation snapshot.
+- `migrate_candidate_pool_v2.py`: DELETED on 2026-09-16; formerly the one-shot migration. Its original extracted query metadata differed from the later approved embedded correction.
+- `sync_gold_to_pool_v2.py`: DELETED on 2026-09-16; formerly one-shot preparation, not a finalization runner. Do not instruct future sessions to execute these absent scripts.
+- `data/output/audit/pool_delta_report.*`: historical pre-annotation delta; hashes/status are not the latest completion state.
+- `data/migrations/sync_gold_to_pool_v2/manifest.json`: pending/pre-finalization snapshot, retains old pool hash. Do not interpret it as current run manifest.
+- `data/output/unique_candidates_for_provenance.jsonl`: not refreshed in the v2 canonical sync; do not use it as active membership source. PREPARE flag is off.
+- `candidate_provenance.before_statement_taxonomy_migration.jsonl`: historical backup, not active provenance.
+
+### Current input hashes (audit snapshot, not retroactive run manifest)
+
+| Artifact | SHA256 |
+|---|---|
+| queries.jsonl | 970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc |
+| chunks.jsonl | 9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26 |
+| query_candidates_v2.jsonl | 52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f |
+| query_candidates_v2.lock.json | 3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be |
+| candidate_provenance.jsonl | 772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085 |
+| candidate_annotations.jsonl | d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c |
+| gold_evidence.jsonl | 15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc |
+| config.py | 31604bbd859a79e7103bc50c42c407d6ed6500d263841666b02dace35305db10 |
+
+Corpus still has 2383 chunks; document-level freeze/migration is unchanged by this session. No new RQ, scoring formula, canonical schema, or confidence-aware method was adopted. MASTER_CONTEXT stays version 1.1/content unchanged; D022 records the active benchmark version choice.
+
+---
+
+## 33. Read-only Evaluation Audit and Diagnostic Findings - 2026-09-16
+
+Session audit read the implementations and call sites in main.py, config.py, provenance_matching.py, hard_filter.py, soft_reranker.py and ranking_metrics.py, together with current v2 inputs/outputs. It did not run retrieval, alter annotations or overwrite experiment outputs.
+
+Checks completed during the session:
+
+- Structural loading/validation of BM25, Gold Evidence and method outputs passed.
+- In-memory evaluation reproduced the saved aggregate metrics and all 261 per-query records; Hard/Soft diagnostics also matched saved results.
+- In-memory Hard/Soft calls with no output path reproduced saved rankings under current inputs/config. This establishes current reproducibility, not historical proof of the code version used on September 15.
+- Both methods had the same required_fields and field_matches for all 2610 pairs.
+- Canonical relevance membership matched v2 pairs; relevance=1 membership matched the separate Gold Evidence file.
+- Pool/lock pins matched. Current input hashes in section 32 were rechecked unchanged on September 16.
+
+### Diagnostics from current v2 files
+
+Hard filters 2197/2610 pairs and retains 413. All 97/97 relevant query-chunk pairs survive; filtered_gold_audit is empty. Failed-field counts are overlapping: company=1221, reporting_period=1459, evidence_periods=1884, scope=857, statement_type=997. They must not be summed as distinct filtered candidates.
+
+Soft promotes 60 relevant pairs, leaves 37 unchanged and demotes 0. Rank change is BM25 rank minus Soft final rank; mean=4.79381443299, median=2. Relevant provenance score mean/median=1.0/1.0. For 2513 non-relevant pairs, mean=0.488818145643 and median=0.4; 316 non-relevant pairs still score 1.0. Provenance compatibility is not content relevance. No-demotion in this Gold run is not evidence of extracted-mode robustness.
+
+Candidate-conditional Hit@5 query counts: BM25=46/65, Hard=64/65, Soft=62/65. The subset is fixed from frozen pool + Gold Evidence, not selected separately by method. There are 29 queries with multiple Gold IDs and 31 queries with BM25 best Gold rank 1.
+
+| Query | BM25 best Gold rank | Hard best Gold rank | Soft best Gold rank | Observation |
+|---|---:|---:|---:|---|
+| Q069 | 5 | 1 | 3 | Historical Hard-loss case no longer applies to current v2 |
+| Q070 | 3 | 1 | 1 | Revised policy query has four required fields |
+| Q080 | 10 | 1 | 2 | Current Hard retains the Gold evidence |
+| Q084 | 22 | 5 | 7 | Soft improves 15 positions but still misses Top-5 |
+| Q017 | 26 | 2 | 11 | Hard hits Top-5; Soft does not |
+| Q032 | 13 | 8 | 10 | Both methods miss Top-5 despite retaining Gold |
+| Q044 | 30 | 1 | 5 | Largest Soft per-pair promotion: 25 positions |
+
+Among answerable queries, Soft misses Top-5 for Q017/Q032/Q084; Hard misses only Q032. Historical v1 claims of four Gold losses at Q069/Q070/Q080 must not be mixed with these results. Changes across benchmark versions are not a controlled matcher ablation.
+
+### Unresolved implementation/validation findings
+
+- Historical standalone query validator conflict: subsequently RESOLVED (section 23). Other findings below remain open.
+- Audit probes found missing finite-number validation for scores/weights and incomplete period interval validation (including start > end). These are validation gaps; they do not establish corrupted values in the current run. No fix was applied.
+- The evaluator alone is not an annotation-sync/hash gate. The session explicitly checked sync/pins; do not assume any future evaluator invocation does so automatically.
+- main.py can overwrite current v2 ranking/evaluation outputs. Failure/skip paths can leave existing files, so file existence alone is not evidence of a fresh successful run.
+- No complete historical experiment manifest was found. Exact historical code identity remains unproven even though current in-memory outputs match.
+- No statistical-significance result or Gold-to-Extracted result is established. RQ2 sufficiency is not measured by these ranking metrics.
+
+Audit conclusion: current v2 descriptive Gold results are internally consistent, with open validation/reproducibility issues. No critical metric-calculation discrepancy was observed in the performed checks. This is not a new exhaustive PDF/temporal annotation audit.
+
+---
+
+## 34. Evaluation Visualization and Presentation Preparation
+
+Implemented root script `plot_evaluation.py`. It reads only ranking_metrics.json, per_query_metrics.jsonl, hard_diagnostics.json and soft_diagnostics.json from the specified evaluation directory; it validates consistency and prints summaries/representative queries before plotting. No Gold labels or experimental metrics are generated by the plotter.
+
+```powershell
+py plot_evaluation.py --evaluation-dir data/output/v2/evaluation
+```
+
+`--evaluation-dir` is required; running without it produces an argparse error. Optional `--output-dir` changes the figure destination. Default destination: `data/output/v2/evaluation/figures/`. Re-running replaces figure files only; it does not run main.py. PNG uses 300 dpi; PDF is vector; no interactive plt.show() by default.
+
+Verified output: 10 figures / 20 files, each stem below has .png and .pdf:
+
+1. `01_rq1a_candidate_conditional` - primary ranking comparison on the fixed 65-query subset.
+2. `02_improvement_over_bm25` - absolute metric gains, not percentage changes.
+3. `03_candidate_pool_coverage` - 65 answerable / 22 pool misses, not corpus-level recall.
+4. `04_hard_gold_filtering` - candidate filtering and Gold survival.
+5. `04b_hard_field_failures` - overlapping mismatch counts, not stacked exclusive categories.
+6. `05_soft_gold_rank_movement` - promoted/unchanged/demoted relevant pairs.
+7. `06_provenance_vs_relevance` - aggregate mean/median scores and non-relevant score=1 count; no invented raw distribution.
+8. `07_soft_rank_change_distribution` - actual per-Gold-pair rank changes.
+9. `08_q084_case_study` - ranks read from per-query output; no invented query text from that file.
+10. `09_all_vs_candidate_conditional` - two views of the same benchmark, not independent datasets.
+
+Plot validation passed; representative images were visually inspected. In-memory invalid-input probes covered duplicate per-query records, inconsistent aggregates and rank-change sign inconsistencies. No separate test script was created. The four source evaluation files were unchanged.
+
+Recommended main-slide figures: 01, 04, 06 and optionally 08; others support the report/appendix. These are presentation suggestions, not a new research decision. Slide-ready provenance representation/matching content was supplied in chat; no actual presentation file was created in this session.
+
+Interpretation constraints: Gold results only; metric_degradation={} means no degradation result, not zero degradation. No claims of statistical significance, extraction robustness, corpus-level miss rates or evidence sufficiency follow from these figures.
+
+---
+
+## 35. Cleanup and Latest Session Delta - 2026-09-16
+
+Removed from data/gold after checking against canonical files:
+
+- `candidate_annotations_q070_q084_temp.jsonl` - 60 reviewed pairs already imported.
+- `candidate_provenance_q070_q084_temp.jsonl` - 36 reviewed records already imported; temporary appears_in_queries was scoped to the two queries.
+- `gold_evidence_q070_q084_temp.jsonl` - two obsolete empty NEEDS_REVIEW placeholders, not authoritative Gold.
+
+Removed root one-shot scripts after checking runtime references:
+
+- `audit_pool_delta.py`
+- `migrate_candidate_pool_v2.py`
+- `sync_gold_to_pool_v2.py`
+
+These scripts were not part of the current main/src execution path. They were untracked at deletion; do not claim Git can restore their exact source. A recoverable source copy has NOT been verified. Migration data/manifests/backups remain, but those are not a substitute for the deleted implementation when reproducing the migration itself.
+
+Preserved: main.py, config.py, plot_evaluation.py, all src modules, historical config snapshots including config.before_hard_soft_run_20260911.py, both frozen pools/locks, canonical Gold, migration archives and experiment/figure outputs. Cleanup hash comparisons found only the intended deletions; active data/config/experiment files were not modified. Syntax checks of 52 active Python files and non-running imports of main/plot_evaluation passed. No retrieval, chunking or experiment was triggered by cleanup.
+
+Current annotation work remaining is NOT represented by the deleted placeholder files. The validator policy conflict was subsequently resolved (section 23). Still open: environment consistency, complete reproducibility snapshot, RQ1b execution/error analysis and exact RQ2 design. An exhaustive temporal-content audit cannot be inferred from ANNOTATED counts.
+
+The earlier v1.3 context refresh preserved MASTER_CONTEXT v1.1 and DECISION_LOG v1.2 byte-for-byte; the current snapshot advances CURRENT_STATE to v1.4. No new decision was adopted or deprecated. MASTER_CONTEXT's research sequence is a design roadmap, not a claim that already completed annotation/RQ1a steps are still pending; the operational state above takes precedence.
+
+---
+
+## 36. Pre-push Maintenance and Verification - Snapshot 2026-09-17
+
+### Completed changes outside experiment logic
+
+- `src/rq1a/query_validation.py`: validates the explicit annotated required-field subset; no five-field rule tied to query IDs. This implements existing D018, not a new research design.
+- `.gitattributes`: `*.json -text` and `*.jsonl -text` disable Git text/newline conversion for hash-sensitive artifacts. Python/Markdown/text files use LF checkout. Git attribute checks confirmed text conversion disabled for active query/corpus/pool/lock files. No dataset renormalization, lock re-pin or Git index rewrite was performed. A fresh-clone round trip has not been tested.
+- `.gitignore`: ignores Python caches/local environments and .env credential files, while preserving benchmark data and experiment outputs. Ignore checks passed. This does not remove any already tracked secret or prove that all secrets are absent.
+- `requirements.txt`: added `matplotlib>=3.10,<4`; installed matplotlib is 3.10.9. No package was installed/uninstalled as part of this maintenance.
+
+### Validation evidence
+
+- 52 active Python files passed syntax checks; main/plot_evaluation imports succeeded without executing their entry points.
+- Query validator: 87/87 PASS, zero warnings; invalid-input probes still reject malformed required_fields.
+- Pool: 87 queries, 30 candidates each, 2610 distinct query-chunk pairs; candidate IDs reference the 2383-chunk corpus.
+- Canonical provenance: 841 unique ANNOTATED records with exact pool chunk membership. Relevance: 2610 ANNOTATED pairs; Gold Evidence matches the 97 positives.
+- Current query/pool IDs, text and order match; candidate ranks are continuous; query/corpus/pool/lock SHA256 checks pass.
+- Evaluation validation passed for 261 per-query records. Saved Hard/Soft final ranks, ranking sizes and relevant ranks agree with per-query metrics. Counts remain 65 answerable / 22 pool misses; Hard retains 97/97 Gold; Soft promotes 60, leaves 37 unchanged, demotes 0.
+- Hash comparisons across the workspace confirmed the maintenance changed only the validator, requirements and the two new Git configuration files. The subsequent verification was read-only. This context update is separate; it does not change experimental artifacts.
+- Secret-pattern scan found no matches for the tested key/token formats; not an exhaustive security audit. No Git-visible file exceeded 50 MiB; largest observed file was about 10.17 MiB.
+
+### Remaining limitations / release readiness
+
+- Local interpreter has `opencv-python 5.0.0.93`; `opencv-python-headless` is not installed, whereas requirements declares `opencv-python-headless>=4.10,<5`. Do not claim environment parity. This did not change saved evaluation; preprocessing was not re-executed. Resolve in a controlled environment, not by silently adjusting requirements to the current machine.
+- Earlier repository-wide strict line-by-line JSONL screening flagged 22 historical/archive files using legacy formatting. These were not active v2 inputs and were not repaired; a JSONL-format warning is not proof of corrupted historical content.
+- Prior git diff --check reported Markdown trailing spaces in context files. These are formatting warnings, not ranking/data failures; unchanged DECISION_LOG may still carry its two pre-existing warnings. No blanket whitespace cleanup or version bump of unchanged context files is authorized here.
+- Git worktree is dirty and no files were staged at inspection. A local checkpoint commit/push is reasonable, but successful remote push, fresh-clone execution and full release reproducibility have NOT been established.
+- No complete experiment run manifest or dependency lock has been created. No new RQ1a/RQ1b/statistical/sufficiency experiment was run for these maintenance changes.
+
+Next: review/stage the coherent v2 snapshot (including current queries and their dependent lock/pool/Gold files), preserve code/config/input/output provenance, verify remote status, and address environment consistency before the next experimental phase. Do not exclude current queries while committing a lock that pins their current hash.

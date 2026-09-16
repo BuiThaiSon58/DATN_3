@@ -1,0 +1,13 @@
+# Local Python environments and generated caches only.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials; do not ignore benchmark data or experiment outputs.
+.env
+.env.*
+!.env.example

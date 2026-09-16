@@ -1,0 +1,87 @@
+{"query_id": "Q001", "gold_evidence": ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_012"]}
+{"query_id": "Q002", "gold_evidence": ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005"]}
+{"query_id": "Q003", "gold_evidence": []}
+{"query_id": "Q004", "gold_evidence": []}
+{"query_id": "Q005", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0009_text_001"]}
+{"query_id": "Q006", "gold_evidence": []}
+{"query_id": "Q007", "gold_evidence": []}
+{"query_id": "Q008", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0018_text_004"]}
+{"query_id": "Q009", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002"]}
+{"query_id": "Q010", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_014"]}
+{"query_id": "Q011", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005"]}
+{"query_id": "Q012", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_009"]}
+{"query_id": "Q013", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0003_table_013"]}
+{"query_id": "Q014", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0022_table_001", "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0022_text_001"]}
+{"query_id": "Q015", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0003_table_017"]}
+{"query_id": "Q016", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_text_001"]}
+{"query_id": "Q017", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001"]}
+{"query_id": "Q018", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0037_text_001"]}
+{"query_id": "Q019", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001"]}
+{"query_id": "Q020", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_text_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_table_002"]}
+{"query_id": "Q021", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0063_table_010"]}
+{"query_id": "Q022", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_table_001", "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_text_001"]}
+{"query_id": "Q025", "gold_evidence": ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_007"]}
+{"query_id": "Q026", "gold_evidence": []}
+{"query_id": "Q027", "gold_evidence": ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009"]}
+{"query_id": "Q028", "gold_evidence": []}
+{"query_id": "Q029", "gold_evidence": ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0008_text_004", "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_018", "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0008_text_001"]}
+{"query_id": "Q030", "gold_evidence": []}
+{"query_id": "Q031", "gold_evidence": ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0025_text_001", "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_001"]}
+{"query_id": "Q032", "gold_evidence": ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_table_004"]}
+{"query_id": "Q033", "gold_evidence": ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_table_005", "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_text_002"]}
+{"query_id": "Q034", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0004_table_002"]}
+{"query_id": "Q035", "gold_evidence": []}
+{"query_id": "Q036", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010"]}
+{"query_id": "Q037", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004"]}
+{"query_id": "Q038", "gold_evidence": []}
+{"query_id": "Q039", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_table_001", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_text_003"]}
+{"query_id": "Q040", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_table_001", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_text_001"]}
+{"query_id": "Q041", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_table_001"]}
+{"query_id": "Q042", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0004_table_011"]}
+{"query_id": "Q043", "gold_evidence": []}
+{"query_id": "Q044", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002"]}
+{"query_id": "Q045", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016"]}
+{"query_id": "Q046", "gold_evidence": []}
+{"query_id": "Q047", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_table_001", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002"]}
+{"query_id": "Q048", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0021_table_001"]}
+{"query_id": "Q049", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_table_001", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_text_001"]}
+{"query_id": "Q050", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_table_002"]}
+{"query_id": "Q051", "gold_evidence": ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_table_001", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002"]}
+{"query_id": "Q052", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_table_002", "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_text_001"]}
+{"query_id": "Q053", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_003"]}
+{"query_id": "Q054", "gold_evidence": []}
+{"query_id": "Q055", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_table_002", "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_text_002"]}
+{"query_id": "Q056", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_table_003"]}
+{"query_id": "Q057", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_table_001", "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001"]}
+{"query_id": "Q058", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001", "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_table_001"]}
+{"query_id": "Q059", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_table_004", "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_text_002"]}
+{"query_id": "Q060", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_001", "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001"]}
+{"query_id": "Q061", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_table_001", "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_text_002"]}
+{"query_id": "Q062", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0027_table_001", "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0027_text_001"]}
+{"query_id": "Q063", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_002", "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001"]}
+{"query_id": "Q064", "gold_evidence": ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_003", "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001"]}
+{"query_id": "Q065", "gold_evidence": []}
+{"query_id": "Q066", "gold_evidence": []}
+{"query_id": "Q067", "gold_evidence": []}
+{"query_id": "Q068", "gold_evidence": ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003"]}
+{"query_id": "Q069", "gold_evidence": ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002"]}
+{"query_id": "Q070", "gold_evidence": ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001", "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_002"]}
+{"query_id": "Q071", "gold_evidence": ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_table_017", "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_text_003"]}
+{"query_id": "Q072", "gold_evidence": []}
+{"query_id": "Q073", "gold_evidence": ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001"]}
+{"query_id": "Q074", "gold_evidence": ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001", "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001"]}
+{"query_id": "Q075", "gold_evidence": []}
+{"query_id": "Q076", "gold_evidence": []}
+{"query_id": "Q077", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_008"]}
+{"query_id": "Q078", "gold_evidence": []}
+{"query_id": "Q079", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003"]}
+{"query_id": "Q080", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"]}
+{"query_id": "Q081", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001"]}
+{"query_id": "Q082", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001"]}
+{"query_id": "Q083", "gold_evidence": []}
+{"query_id": "Q084", "gold_evidence": []}
+{"query_id": "Q085", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0048_table_012"]}
+{"query_id": "Q086", "gold_evidence": []}
+{"query_id": "Q087", "gold_evidence": []}
+{"query_id": "Q088", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001"]}
+{"query_id": "Q089", "gold_evidence": ["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001", "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001"]}

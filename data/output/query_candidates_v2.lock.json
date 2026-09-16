@@ -1,0 +1,503 @@
+{
+  "schema_version": "1.0",
+  "benchmark_version": "rq1a_pool_v2_q070_q084_semantic_fix",
+  "created_at": "2026-09-14T13:38:57.845293+00:00",
+  "state": "LOCKED",
+  "status": "FROZEN",
+  "migration_status": "READY_FOR_DELTA_AUDIT",
+  "annotation_migrated": false,
+  "benchmark_ready_for_experiments": false,
+  "query_file": "E:\\DATN\\Gold provenance\\data\\queries\\queries.jsonl",
+  "query_file_sha256": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
+  "query_fingerprint": "0a65e68cc8c6dd3f6cdb1e67ca8382b226c708bfbb3c8bc961130359c4557dad",
+  "corpus_file": "E:\\DATN\\Gold provenance\\data\\chunks\\chunks.jsonl",
+  "corpus_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+  "candidate_file": "E:\\DATN\\Gold provenance\\data\\output\\query_candidates_v2.jsonl",
+  "pool_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+  "candidate_file_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+  "output_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+  "top_n": 30,
+  "candidate_depth": 30,
+  "retrieval": "bm25-v1",
+  "retriever": "BM25",
+  "bm25": {
+    "implementation": "src.retrieval.indexer.BM25Index",
+    "k1": 1.5,
+    "b": 0.75,
+    "tokenizer": "fold_vietnamese + casefold + regex [a-z0-9]+",
+    "searchable_chunk_fields": [
+      "text",
+      "context.row_label",
+      "context.table_title",
+      "context.section"
+    ],
+    "query_fields": [
+      "query_id",
+      "query"
+    ],
+    "provenance_used_in_scoring": false
+  },
+  "query_count": 87,
+  "total_candidate_entries": 2610,
+  "chunk_count": 2383,
+  "changed_query_ids": [
+    "Q070",
+    "Q084"
+  ],
+  "reused_query_candidate_lists": 85,
+  "parent_pool_sha256": "2b26508cbbdfc5510e82042c685a4b0d0bdfbfc1826ad004c9a5f13ce8cb8ca5",
+  "parent_lock_sha256": "d809c9cd7c9f60a21f3fbeacfed08d1146e634a823a6d395e95ba5217f938e5c",
+  "input_sha256": {
+    "old_pool": "2b26508cbbdfc5510e82042c685a4b0d0bdfbfc1826ad004c9a5f13ce8cb8ca5",
+    "old_lock": "d809c9cd7c9f60a21f3fbeacfed08d1146e634a823a6d395e95ba5217f938e5c",
+    "old_queries": "a10bff59596566a4e6fbe5b514d5b82c6e0dd8750024d23c55b758e64676a88f",
+    "new_queries": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
+    "corpus": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26"
+  },
+  "retriever_code_sha256": {
+    "indexer": "b49593654158975aeb487f333f8b8d55c1258aca156752c56f22f79507acbd66",
+    "retriever": "c8bc2d4d82f14e8943b62142918f47863122a8e62d4e16e1874309a68283d11d",
+    "fold_vietnamese": "c47cc10799cfe9d2a9745597ebc0bbae80902707582bd83925f4cbb17a843f23"
+  },
+  "python_version": "3.12.6",
+  "python_hash_seed": "0",
+  "query_snapshot_matches_parent_file_hash": false,
+  "query_snapshot_retrieval_fingerprint_verified": true,
+  "compatibility_limits": [
+    "Parent lock contains no historical code hash; configuration matches and current production code is pinned to the reviewed implementation.",
+    "Old query snapshot full-file hash may differ from parent lock; query ID/text/order verified against both parent pool and retrieval fingerprint."
+  ],
+  "new_unique_chunk_ids": [
+    "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0019_text_003",
+    "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0027_text_005",
+    "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0030_text_001"
+  ],
+  "changed_query_deltas": [
+    {
+      "query_id": "Q070",
+      "old_top_30": [
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_001",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0018_text_001",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0004_text_002",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0004_text_002",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_002",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0022_text_003",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0024_text_005",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0011_text_003",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_004",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0016_text_003",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0014_text_005",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_006",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_006",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0026_text_003",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0012_text_006",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0024_text_001",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_002",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_006",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0011_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0004_text_002",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0011_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0024_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0017_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0025_text_002"
+      ],
+      "new_top_30": [
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_001",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0014_text_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0026_text_003",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0012_text_006",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_002",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_006",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_006",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0024_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_006",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0048_table_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0043_table_005",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0019_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0025_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0062_table_007",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0004_text_002",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0004_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0018_text_001",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0013_text_001",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0004_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0027_text_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0007_text_003",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0018_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_001"
+      ],
+      "retained": [
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_001",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0014_text_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0026_text_003",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0012_text_006",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_002",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_006",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_006",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0024_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_006",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0025_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0004_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0004_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0018_text_001",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0004_text_002"
+      ],
+      "removed": [
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0022_text_003",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0024_text_005",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0011_text_003",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_004",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0016_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_002",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0011_text_003",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0011_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0024_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0017_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_003"
+      ],
+      "added": [
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0048_table_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0043_table_005",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0019_text_003",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0062_table_007",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0013_text_001",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0027_text_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0007_text_003",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0018_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_001"
+      ],
+      "rank_changes": [
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_001",
+          "old_rank": 1,
+          "new_rank": 1
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_002",
+          "old_rank": 2,
+          "new_rank": 2
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+          "old_rank": 4,
+          "new_rank": 3
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_005",
+          "old_rank": 8,
+          "new_rank": 4
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_005",
+          "old_rank": 9,
+          "new_rank": 5
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0014_text_005",
+          "old_rank": 15,
+          "new_rank": 6
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0026_text_003",
+          "old_rank": 18,
+          "new_rank": 7
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0012_text_006",
+          "old_rank": 19,
+          "new_rank": 8
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_002",
+          "old_rank": 7,
+          "new_rank": 9
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_001",
+          "old_rank": 22,
+          "new_rank": 10
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_006",
+          "old_rank": 16,
+          "new_rank": 11
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_006",
+          "old_rank": 17,
+          "new_rank": 12
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0024_text_001",
+          "old_rank": 20,
+          "new_rank": 13
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_006",
+          "old_rank": 23,
+          "new_rank": 14
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0025_text_002",
+          "old_rank": 30,
+          "new_rank": 19
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0004_text_002",
+          "old_rank": 5,
+          "new_rank": 21
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0004_text_002",
+          "old_rank": 25,
+          "new_rank": 23
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0018_text_001",
+          "old_rank": 3,
+          "new_rank": 24
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0004_text_002",
+          "old_rank": 6,
+          "new_rank": 26
+        }
+      ]
+    },
+    {
+      "query_id": "Q084",
+      "old_top_30": [
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_001",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0004_text_002",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0004_text_002",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0022_text_003",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0024_text_005",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0018_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_005",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_004",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0016_text_003",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_006",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0014_text_005",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_006",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_006",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0048_table_005",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_002",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0026_text_003",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0012_text_006",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0062_table_007",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0011_text_003",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0029_text_001",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_001",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0011_text_003",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0013_text_006",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0043_table_005"
+      ],
+      "new_top_30": [
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_001",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0014_text_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0026_text_003",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_002",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0012_text_006",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_006",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0048_table_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_006",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_006",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0062_table_007",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0004_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_001",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_001",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0004_text_002",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0043_table_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0013_text_006",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0030_text_001",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0007_text_003",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_003",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0022_text_003",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0018_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0036_text_001",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0027_text_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0023_text_003",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0025_text_003"
+      ],
+      "retained": [
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_001",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0014_text_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0026_text_003",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_002",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0012_text_006",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_006",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0048_table_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_006",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_006",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0062_table_007",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0004_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_001",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0004_text_002",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0043_table_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0013_text_006",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0022_text_003"
+      ],
+      "removed": [
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0024_text_005",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0018_text_001",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_004",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0016_text_003",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_002",
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0011_text_003",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0029_text_001",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0011_text_003"
+      ],
+      "added": [
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0013_text_001",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0030_text_001",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0007_text_003",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_003",
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0018_text_002",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0036_text_001",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0027_text_005",
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0023_text_003",
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0025_text_003"
+      ],
+      "rank_changes": [
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_001",
+          "old_rank": 1,
+          "new_rank": 1
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0012_text_002",
+          "old_rank": 2,
+          "new_rank": 2
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+          "old_rank": 8,
+          "new_rank": 3
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_005",
+          "old_rank": 10,
+          "new_rank": 4
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_005",
+          "old_rank": 11,
+          "new_rank": 5
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0014_text_005",
+          "old_rank": 15,
+          "new_rank": 6
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0026_text_003",
+          "old_rank": 20,
+          "new_rank": 7
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0011_text_002",
+          "old_rank": 7,
+          "new_rank": 8
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0012_text_006",
+          "old_rank": 21,
+          "new_rank": 9
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0014_text_006",
+          "old_rank": 16,
+          "new_rank": 10
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0048_table_005",
+          "old_rank": 18,
+          "new_rank": 11
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0015_text_006",
+          "old_rank": 17,
+          "new_rank": 12
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0012_text_006",
+          "old_rank": 14,
+          "new_rank": 13
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0062_table_007",
+          "old_rank": 22,
+          "new_rank": 14
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0004_text_002",
+          "old_rank": 3,
+          "new_rank": 15
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0033_text_001",
+          "old_rank": 27,
+          "new_rank": 16
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0004_text_002",
+          "old_rank": 4,
+          "new_rank": 18
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0043_table_005",
+          "old_rank": 30,
+          "new_rank": 19
+        },
+        {
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0013_text_006",
+          "old_rank": 29,
+          "new_rank": 20
+        },
+        {
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0022_text_003",
+          "old_rank": 5,
+          "new_rank": 25
+        }
+      ]
+    }
+  ]
+}

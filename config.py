@@ -10,19 +10,19 @@ METADATA_FILE = PROJECT_ROOT / "data" / "metadata" / "documents.json"
 CHUNK_DIR = PROJECT_ROOT / "data" / "chunks"
 CHUNK_FILE = CHUNK_DIR / "chunks.jsonl"
 QUERY_FILE = PROJECT_ROOT / "data" / "queries" / "queries.jsonl"
-OUTPUT_FILE = PROJECT_ROOT / "data" / "output" / "query_candidates.jsonl"
-CANDIDATE_LOCK_FILE = PROJECT_ROOT / "data" / "output" / "query_candidates.lock.json"
+OUTPUT_FILE = PROJECT_ROOT / "data" / "output" / "query_candidates_v2.jsonl"
+CANDIDATE_LOCK_FILE = PROJECT_ROOT / "data" / "output" / "query_candidates_v2.lock.json"
 CANDIDATE_ANNOTATIONS_PATH = PROJECT_ROOT / "data" / "gold" / "candidate_annotations.jsonl"
 CANDIDATE_PROVENANCE_PATH = PROJECT_ROOT / "data" / "gold" / "candidate_provenance.jsonl"
 CANDIDATE_PROVENANCE_BATCH_DIR = PROJECT_ROOT / "data" / "gold" / "candidate_provenance_batches_temp"
 UNIQUE_CANDIDATES_PATH = PROJECT_ROOT / "data" / "output" / "unique_candidates_for_provenance.jsonl"
 GOLD_EVIDENCE_FILE = PROJECT_ROOT / "data" / "gold" / "gold_evidence.jsonl"
-EVALUATION_OUTPUT_DIR = PROJECT_ROOT / "data" / "output" / "evaluation"
+EVALUATION_OUTPUT_DIR = PROJECT_ROOT / "data" / "output" / "v2" / "evaluation"
 
-HARD_GOLD_OUTPUT = PROJECT_ROOT / "data" / "output" / "hard_filtering_gold.jsonl"
-HARD_EXTRACTED_OUTPUT = PROJECT_ROOT / "data" / "output" / "hard_filtering_extracted.jsonl"
-SOFT_GOLD_OUTPUT = PROJECT_ROOT / "data" / "output" / "soft_reranking_gold.jsonl"
-SOFT_EXTRACTED_OUTPUT = PROJECT_ROOT / "data" / "output" / "soft_reranking_extracted.jsonl"
+HARD_GOLD_OUTPUT = PROJECT_ROOT / "data" / "output" / "v2" / "hard_filtering_gold.jsonl"
+HARD_EXTRACTED_OUTPUT = PROJECT_ROOT / "data" / "output" / "v2" / "hard_filtering_extracted.jsonl"
+SOFT_GOLD_OUTPUT = PROJECT_ROOT / "data" / "output" / "v2" / "soft_reranking_gold.jsonl"
+SOFT_EXTRACTED_OUTPUT = PROJECT_ROOT / "data" / "output" / "v2" / "soft_reranking_extracted.jsonl"
 
 TOP_N = 30
 REBUILD_CHUNKS = False
@@ -30,8 +30,8 @@ CANDIDATE_POOL_BUILD_ONCE = True
 FINAL_QUERY_SET_PENDING = False
 
 RUN_FROZEN_PROVENANCE_STAGES_ONLY = True
-FROZEN_POOL_SHA256 = "2b26508cbbdfc5510e82042c685a4b0d0bdfbfc1826ad004c9a5f13ce8cb8ca5"
-FROZEN_LOCK_SHA256 = "d809c9cd7c9f60a21f3fbeacfed08d1146e634a823a6d395e95ba5217f938e5c"
+FROZEN_POOL_SHA256 = "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f"
+FROZEN_LOCK_SHA256 = "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be"
 
 PREPARE_CANDIDATE_PROVENANCE = False
 PREPARE_CANDIDATE_PROVENANCE_BATCHES = False

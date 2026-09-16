@@ -38,13 +38,6 @@ TOP_LEVEL_FIELDS = frozenset(
 PROVENANCE_FIELDS = frozenset(
     {"company", "reporting_period", "evidence_periods", "scope", "statement_type"}
 )
-NEW_REQUIRED_FIELDS = (
-    "company",
-    "reporting_period",
-    "evidence_periods",
-    "scope",
-    "statement_type",
-)
 ALLOWED_COMPANIES = frozenset({"FPT", "HPG", "VNM"})
 ALLOWED_SCOPES = frozenset({"CONSOLIDATED", "SEPARATE"})
 ALLOWED_STATEMENT_TYPES = frozenset(
@@ -226,16 +219,10 @@ def _validate_required_fields(row: JsonObject, errors: list[Issue]) -> None:
     unknown = sorted(set(value) - PROVENANCE_FIELDS)
     if unknown:
         errors.append(issue("Unknown required fields.", query_id=query_id, field="required_fields", values=unknown))
-    if query_id in EXPECTED_QUERY_IDS[22:] and value != list(NEW_REQUIRED_FIELDS):
-        errors.append(
-            issue(
-                "Q025-Q089 must contain all five required fields in canonical order.",
-                query_id=query_id,
-                field="required_fields",
-                expected=list(NEW_REQUIRED_FIELDS),
-                actual=value,
-            )
-        )
+    # Validate the explicit annotated constraints, as the shared matcher does.
+    # Do not infer constraints from text, query IDs, or a fixed five-field rule.
+    if not value:
+        errors.append(issue("required_fields must be non-empty.", query_id=query_id, field="required_fields"))
     provenance = row.get("gold_query_provenance")
     if isinstance(provenance, dict):
         for name in value:

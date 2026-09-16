@@ -1,0 +1,11 @@
+# Preserve exact bytes of frozen data and manifests across Git checkouts.
+# Do not run renormalization or change existing dataset hashes.
+*.json -text
+*.jsonl -text
+
+# Source and documentation use a consistent checkout line ending.
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

@@ -1,7 +1,7 @@
 # DECISION_LOG.md
 
 **Project:** Đồ án tốt nghiệp  
-**Log version:** 1.1  
+**Log version:** 1.2
 **Last updated:** 2026-09-15
 
 > Không xóa decision cũ.
@@ -670,6 +670,46 @@ BM25 ranking depends on textual retrieval inputs, not Gold Query Provenance.
 - **schema:** authoritative query metadata must remain synchronized.
 - **experiment:** no unnecessary reretrieval for annotation-only changes.
 - **report:** pool version must match actual retrieval inputs.
+
+---
+
+### D022 — Active v2 benchmark and isolated experiment outputs
+
+Date: 2026-09-15  
+Status: ACTIVE  
+Supersedes: none (operational version selection under D004, D017, D018 and D021)
+
+Decision:
+Use `data/output/query_candidates_v2.jsonl` and its separate v2 lock for active
+RQ1 runs. Preserve v1 pool/lock and historical outputs. Retrieve again only the
+text-changed Q070/Q084 when corpus and retrieval compatibility checks pass;
+reuse the other 85 candidate lists without rescoring. Review all 60 new-version
+query–candidate relevance pairs, including retained candidates. Reuse Candidate
+Gold Provenance only after checking source/content identity.
+
+The user-approved correction of embedded `query_provenance.evidence_periods`
+to `[]` for Q070/Q084 is a query-level metadata correction after retrieval.
+Re-pin v2 pool hashes without changing candidate membership, ranks, scores or
+candidate machine provenance. Do not describe corrected embedded metadata as
+untouched extractor output: the production query extractor still emits RANGE.
+Hard/Soft continue to read `gold_query_provenance` and `required_fields` from
+`data/queries/queries.jsonl`, not the embedded pool query metadata.
+
+Store active results under `data/output/v2/`; use frozen-only execution and keep
+annotation-preparation/Gold-Evidence-building stages disabled during ranking.
+Changing to extracted mode later must follow D019 on the same benchmark inputs.
+
+Reason:
+Query text changes invalidate the corresponding old retrieval result. Separate
+versions preserve reproducibility and prevent stale v1 rankings/annotations from
+being presented as v2 results. Correcting query metadata is not permission to
+repair extracted candidate provenance using Gold.
+
+Impact:
+- dataset: v2 is active; v1 and annotation backups remain historical artifacts.
+- schema: no canonical schema or matcher change; query-specific required fields remain explicit.
+- experiment: Gold runs use v2 pins and isolated paths; no BM25 rerun during Hard/Soft.
+- report: identify benchmark version and distinguish current v2 results from historical v1; no statistical or RQ1b robustness claim from Gold results alone.
 
 ---
 
