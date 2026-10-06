@@ -1,8 +1,8 @@
 # CURRENT_STATE.md
 
 **Project:** Đồ án tốt nghiệp  
-**Snapshot date:** 2026-09-17
-**State version:** 1.4
+**Snapshot date:** 2026-09-21
+**State version:** 1.5
 
 > File này phản ánh operational state hiện tại.
 > Không dùng để thay thế MASTER_CONTEXT hoặc DECISION_LOG.
@@ -11,15 +11,17 @@
 
 ## 1. Current Research Phase
 
-Current phase: **RQ1a v2 Gold run, read-only evaluation audit and visualization completed; validation/reproducibility follow-up and RQ1b preparation.**
+Current phase: **RQ1a and controlled RQ1b execution/evaluation completed; RQ1b error-analysis artifact and paired statistical tests frozen; repository tracking and thesis Results/Discussion remain.**
 
 - 841/841 candidate provenance and 2610/2610 relevance records are ANNOTATED.
 - Gold Evidence has 87 records, 97 positive query-chunk pairs, 65 candidate-answerable queries and 22 misses.
 - Hard Gold / Soft Gold / evaluation completed using pinned v2; no retrieval or chunking in that run.
 - Completion means data merge/runtime checks and the recorded experiment succeeded. It does NOT mean every independent validator passed or final research sign-off.
 - Standalone query validator now accepts explicitly annotated required-field subsets: 87 queries PASS, 0 warnings. The obsolete query-ID-based five-field rule was removed; no query, matcher or ranking change was made (section 23).
-- Per-query diagnostics and representative cases have been inspected; 10 figures (PNG/PDF) are available. This is descriptive analysis, not significance testing or RQ1b.
-- Next: reconcile the local dependency environment, preserve a reproducible run snapshot, complete research error analysis, then run RQ1b on the same benchmark. Exact RQ2 design remains tentative.
+- Per-query diagnostics and representative cases have been inspected; 10 RQ1a figures (PNG/PDF) are available.
+- Controlled RQ1b Hard/Soft Extracted outputs, combined evaluation and run manifest are complete. The run used in-memory configuration overrides and did not modify `config.py`.
+- A separate post-hoc RQ1b error-analysis artifact now freezes unique-chunk comparison, Gold-pair impact, query transitions, representative cases and statistical tests. It was not used by retrieval or ranking.
+- Next: review/stage and commit the RQ1b snapshot, draft Results/Discussion, and resolve the local dependency-environment limitation. Exact RQ2 design remains tentative.
 
 ---
 
@@ -695,10 +697,71 @@ NOT USED in current Soft scoring
 Status:
 
 ```text
-Final Hard Extracted run: NOT STARTED
-Final Soft Extracted run: NOT STARTED
-Final robustness/error analysis: NOT STARTED
+Final Hard Extracted run: COMPLETE
+Final Soft Extracted run: COMPLETE
+Combined RQ1b evaluation: COMPLETE
+RQ1b run manifest: COMPLETE
+Deterministic error-analysis artifact: COMPLETE
+Paired statistical tests: COMPLETE
+Thesis Results/Discussion: NOT YET DRAFTED
 ```
+
+Current RQ1b paths:
+
+```text
+data/output/v2/hard_filtering_extracted.jsonl
+data/output/v2/soft_reranking_extracted.jsonl
+data/output/v2/evaluation_rq1b/
+data/output/v2/rq1b_run_manifest.json
+data/output/v2/error_analysis_rq1b/
+```
+
+Controlled-run validation:
+
+```text
+87 queries
+2610 frozen query-candidate pairs
+841 unique chunks
+65 candidate-answerable queries
+22 candidate-miss queries
+97 Gold pairs in the frozen pool
+retrieval executed: false
+preprocessing executed: false
+canonical inputs unchanged: true
+```
+
+Candidate-conditional Gold-to-Extracted absolute degradation:
+
+| Method | MRR | nDCG@5 | Hit@1 | Hit@5 | Recall@5 |
+|---|---:|---:|---:|---:|---:|
+| Hard | 0.295512820513 | 0.396765734577 | 0.276923076923 | 0.307692307692 | 0.461538461538 |
+| Soft | 0.034853479853 | 0.053058537402 | 0.030769230769 | 0.030769230769 | 0.058974358974 |
+
+Error-analysis state:
+
+```text
+341/841 unique chunks have a semantic Gold-Extracted mismatch
+322 evidence_periods mismatches
+34 statement_type mismatches
+15 chunks overlap both fields
+48/97 Gold pairs filtered by Hard Extracted
+21 queries lose all Gold under Hard Extracted
+22 unique chunks form the priority all-Gold-lost review set
+22/22 priority chunks reviewed from existing Gold/source evidence and current-code trace
+historical generation-time root cause fully proven: false
+```
+
+Statistical-testing policy/results:
+
+- View: the fixed 65-query candidate-conditional subset.
+- Hit@1/Hit@5: two-sided exact McNemar.
+- RR, nDCG@5 and Recall@5: two-sided Monte Carlo paired permutation, 20,000 resamples.
+- Paired bootstrap 95% confidence intervals: 20,000 resamples.
+- Holm correction is applied separately to primary and secondary test families.
+- Primary Hard Gold vs Hard Extracted: all five metrics remain significant after Holm correction.
+- Primary Soft Gold vs Soft Extracted: nDCG@5 remains significant after Holm correction; RR, Hit@1, Hit@5 and Recall@5 do not.
+- Secondary Hard Extracted vs Soft Extracted: nDCG@5, Hit@5 and Recall@5 remain significant after Holm; RR and Hit@1 do not.
+- Statistical significance does not establish practical importance, external generalizability or evidence sufficiency.
 
 ---
 
@@ -999,13 +1062,16 @@ Only Q070/Q084 embedded provenance was manually synchronized; do not claim every
 [x] performed query/runtime/evaluator consistency checks passed
 [ ] full environment/reproducibility acceptance completed
 [x] current pool, lock and annotation hashes recorded
-[ ] complete experiment run manifest created
+[x] complete RQ1b experiment run manifest created
 [x] RQ1a v2 Gold execution/evaluation complete
 [x] read-only implementation/output consistency audit completed
 [x] evaluation plotting script and 10 PNG/PDF figure pairs created
 [x] scoped temporary-file/one-shot-script cleanup completed
 [ ] final reproducibility/research sign-off
-[ ] RQ1b execution complete
+[x] RQ1b execution complete
+[x] RQ1b error-analysis artifact frozen
+[x] paired RQ1b statistical tests completed
+[ ] RQ1b Results/Discussion drafted
 [ ] RQ2 exact design frozen
 ```
 
@@ -1023,9 +1089,10 @@ Do not infer completion from planned work or conflate annotation file updates wi
 - Gold Candidate Provenance: `data/gold/candidate_provenance.jsonl`.
 - query-specific relevance: `data/gold/candidate_annotations.jsonl`.
 - evaluator Gold: `data/gold/gold_evidence.jsonl` (not query-file placeholders).
-- Gold outputs/evaluation: `data/output/v2/` (section 16).
+- Gold and Extracted outputs/evaluation: `data/output/v2/` (sections 16 and 18).
+- RQ1b error analysis/statistics: `data/output/v2/error_analysis_rq1b/`.
 
-Current config: TOP_N=30; frozen-only=True; REBUILD_CHUNKS=False; CANDIDATE_POOL_BUILD_ONCE=True; FINAL_QUERY_SET_PENDING=False; PREPARE_CANDIDATE_PROVENANCE=False; PREPARE_CANDIDATE_PROVENANCE_BATCHES=False; BUILD_GOLD_EVIDENCE=False; RUN_HARD_FILTERING=True; RUN_SOFT_RERANKING=True; RUN_EVALUATION=True; RERANK_PROVENANCE_MODES=("gold",). Extracted output paths are under v2 too, but no extracted files were created. Re-running `python -B main.py` writes over existing v2 outputs, not historical v1.
+Current config: TOP_N=30; frozen-only=True; REBUILD_CHUNKS=False; CANDIDATE_POOL_BUILD_ONCE=True; FINAL_QUERY_SET_PENDING=False; PREPARE_CANDIDATE_PROVENANCE=False; PREPARE_CANDIDATE_PROVENANCE_BATCHES=False; BUILD_GOLD_EVIDENCE=False; RUN_HARD_FILTERING=True; RUN_SOFT_RERANKING=True; RUN_EVALUATION=True; RERANK_PROVENANCE_MODES=("gold",). RQ1b was run with a recorded in-memory override to Extracted mode; `config.py` remains Gold mode. Re-running `python -B main.py` therefore runs/writes Gold-mode v2 outputs and does not reproduce RQ1b unless the mode is deliberately changed or the manifest procedure is followed.
 
 BM25 baseline evaluation observes candidate.rank. Hard/Soft use final_rank. Implementation detail: Soft's secondary tie-break uses stored normalized/rounded `base_score`, not an independently stored raw BM25 score; MASTER_CONTEXT's "raw BM25" shorthand should not be read literally.
 
@@ -1106,7 +1173,7 @@ Among answerable queries, Soft misses Top-5 for Q017/Q032/Q084; Hard misses only
 - The evaluator alone is not an annotation-sync/hash gate. The session explicitly checked sync/pins; do not assume any future evaluator invocation does so automatically.
 - main.py can overwrite current v2 ranking/evaluation outputs. Failure/skip paths can leave existing files, so file existence alone is not evidence of a fresh successful run.
 - No complete historical experiment manifest was found. Exact historical code identity remains unproven even though current in-memory outputs match.
-- No statistical-significance result or Gold-to-Extracted result is established. RQ2 sufficiency is not measured by these ranking metrics.
+- The original RQ1a-only audit had no statistical-significance or Gold-to-Extracted result. Those RQ1b results are now recorded in section 18 and section 37. RQ2 sufficiency is still not measured by these ranking metrics.
 
 Audit conclusion: current v2 descriptive Gold results are internally consistent, with open validation/reproducibility issues. No critical metric-calculation discrepancy was observed in the performed checks. This is not a new exhaustive PDF/temporal annotation audit.
 
@@ -1139,7 +1206,7 @@ Plot validation passed; representative images were visually inspected. In-memory
 
 Recommended main-slide figures: 01, 04, 06 and optionally 08; others support the report/appendix. These are presentation suggestions, not a new research decision. Slide-ready provenance representation/matching content was supplied in chat; no actual presentation file was created in this session.
 
-Interpretation constraints: Gold results only; metric_degradation={} means no degradation result, not zero degradation. No claims of statistical significance, extraction robustness, corpus-level miss rates or evidence sufficiency follow from these figures.
+Interpretation constraints for these RQ1a figures: they visualize Gold results only; their historical `metric_degradation={}` means no degradation result in that RQ1a file, not zero degradation. RQ1b degradation and statistical tests now live in separate artifacts described in sections 18 and 37. Neither experiment measures corpus-level miss rates or RQ2 evidence sufficiency.
 
 ---
 
@@ -1161,7 +1228,7 @@ These scripts were not part of the current main/src execution path. They were un
 
 Preserved: main.py, config.py, plot_evaluation.py, all src modules, historical config snapshots including config.before_hard_soft_run_20260911.py, both frozen pools/locks, canonical Gold, migration archives and experiment/figure outputs. Cleanup hash comparisons found only the intended deletions; active data/config/experiment files were not modified. Syntax checks of 52 active Python files and non-running imports of main/plot_evaluation passed. No retrieval, chunking or experiment was triggered by cleanup.
 
-Current annotation work remaining is NOT represented by the deleted placeholder files. The validator policy conflict was subsequently resolved (section 23). Still open: environment consistency, complete reproducibility snapshot, RQ1b execution/error analysis and exact RQ2 design. An exhaustive temporal-content audit cannot be inferred from ANNOTATED counts.
+Current annotation work remaining is NOT represented by the deleted placeholder files. The validator policy conflict was subsequently resolved (section 23). RQ1b execution and the scoped priority error analysis are now complete (sections 18 and 37). Still open: environment consistency, Git/release tracking, thesis Results/Discussion and exact RQ2 design. An exhaustive temporal-content audit cannot be inferred from ANNOTATED counts.
 
 The earlier v1.3 context refresh preserved MASTER_CONTEXT v1.1 and DECISION_LOG v1.2 byte-for-byte; the current snapshot advances CURRENT_STATE to v1.4. No new decision was adopted or deprecated. MASTER_CONTEXT's research sequence is a design roadmap, not a claim that already completed annotation/RQ1a steps are still pending; the operational state above takes precedence.
 
@@ -1196,3 +1263,86 @@ The earlier v1.3 context refresh preserved MASTER_CONTEXT v1.1 and DECISION_LOG 
 - No complete experiment run manifest or dependency lock has been created. No new RQ1a/RQ1b/statistical/sufficiency experiment was run for these maintenance changes.
 
 Next: review/stage the coherent v2 snapshot (including current queries and their dependent lock/pool/Gold files), preserve code/config/input/output provenance, verify remote status, and address environment consistency before the next experimental phase. Do not exclude current queries while committing a lock that pins their current hash.
+
+---
+
+## 37. RQ1b Execution, Error Analysis and Statistical Testing - Snapshot 2026-09-21
+
+### Experiment completion
+
+RQ1b was completed on the same pinned v2 benchmark as RQ1a. Only Candidate Provenance changed from Gold to Extracted. The run used `src.pipeline.run` with in-memory overrides `RERANK_PROVENANCE_MODES=("extracted",)` and `RUN_EVALUATION=False`, followed by the shared evaluator writing to a separate RQ1b evaluation directory. `config.py` was not modified. Retrieval, preprocessing and chunking were not executed.
+
+The run manifest records input/code/output hashes, the Git commit, Python version, the in-memory overrides, validation results and limitations:
+
+```text
+data/output/v2/rq1b_run_manifest.json
+```
+
+### Frozen error-analysis artifact
+
+Generator:
+
+```text
+src/evaluation/rq1b_analysis.py
+```
+
+Invocation:
+
+```powershell
+python -m src.evaluation.rq1b_analysis
+```
+
+The generator refuses to overwrite an existing artifact. It hashes all canonical inputs before and after generation, writes through a temporary directory and publishes only after validation.
+
+Output:
+
+```text
+data/output/v2/error_analysis_rq1b/
+├── chunk_provenance_comparison.jsonl  # 841 unique chunks
+├── gold_pair_error_audit.jsonl        # 97 Gold query-chunk pairs in pool
+├── per_query_transitions.jsonl        # 65 candidate-answerable queries
+├── representative_cases.jsonl         # 8 cases
+├── statistical_tests.json
+├── summary.json
+└── manifest.json
+```
+
+Validation passed:
+
+- all input hashes still match the RQ1b source artifacts;
+- all manifest output hashes match;
+- JSON/JSONL parsing and expected record counts pass;
+- all 22 priority unique chunks have `REVIEWED_EXISTING_EVIDENCE` based on existing human Gold/PDF notes, frozen source text/table context and current-code tracing;
+- no canonical Gold, Extracted snapshot, query, pool or ranking file was modified;
+- no retrieval, Hard/Soft rerun or evaluation rerun occurred during error-analysis generation.
+
+Root-cause interpretation remains intentionally scoped. Current implementation reproduces several mechanisms, including date-role rejection, chunk-local header-context loss, multi-row-header flattening, statement-section carry-over and missing comparative-period propagation. The artifact does not claim that every historical mismatch was produced by the exact current-code branch, and it does not describe all mismatch as OCR error.
+
+### Statistical tests
+
+Tests use paired values from the same 65 candidate-answerable queries. The primary family contains Hard Gold vs Hard Extracted and Soft Gold vs Soft Extracted across five metrics. Secondary comparisons are Hard Extracted vs Soft Extracted and each Extracted method vs BM25. Exact McNemar is used for binary Hit metrics; Monte Carlo paired permutation and paired bootstrap use a fixed seed and 20,000 resamples. Holm correction is applied within each declared family.
+
+Primary corrected results:
+
+- Hard Gold vs Hard Extracted: RR, nDCG@5, Hit@1, Hit@5 and Recall@5 are significant after Holm correction.
+- Soft Gold vs Soft Extracted: only nDCG@5 is significant after Holm correction; corrected evidence is insufficient for RR, Hit@1, Hit@5 and Recall@5 at alpha 0.05.
+
+These results support only paired claims on this fixed benchmark/subset. They do not by themselves establish practical importance, external generalizability, universal method superiority or RQ2 sufficiency.
+
+### Remaining work
+
+```text
+[x] controlled RQ1b run
+[x] RQ1b run manifest
+[x] aggregate/per-query metrics and diagnostics
+[x] deterministic error-analysis artifact
+[x] 22 priority unique chunks reviewed from available evidence
+[x] paired statistical tests and corrected p-values
+[ ] RQ1b outputs/code/context staged and committed
+[ ] remote push/fresh-clone reproducibility verified
+[ ] RQ1b Results and Discussion drafted
+[ ] environment dependency mismatch resolved
+[ ] RQ2 exact design frozen
+```
+
+Git state at artifact generation remains dirty because the RQ1b outputs, analysis artifact and generator are not yet tracked. File creation is not a commit or push claim.

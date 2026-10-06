@@ -1,0 +1,52 @@
+{
+  "artifact": "rq1b_error_analysis_v1",
+  "created_at": "2026-09-21T09:49:35.348389+00:00",
+  "git_head": "17f28c93b04b41636d66eb0168a4971dda8a1cc6",
+  "git_status_at_generation": [
+    "M  CURRENT_STATE.md",
+    "A  data/output/v2/evaluation_rq1b/hard_diagnostics.json",
+    "A  data/output/v2/evaluation_rq1b/per_query_metrics.jsonl",
+    "A  data/output/v2/evaluation_rq1b/ranking_metrics.json",
+    "A  data/output/v2/evaluation_rq1b/soft_diagnostics.json",
+    "A  data/output/v2/hard_filtering_extracted.jsonl",
+    "A  data/output/v2/rq1b_run_manifest.json",
+    "A  data/output/v2/soft_reranking_extracted.jsonl",
+    "AM src/evaluation/rq1b_analysis.py"
+  ],
+  "generator": "src/evaluation/rq1b_analysis.py",
+  "generator_sha256": "18e497288497adf54b85992009684a3e513cd1929569071db81fd544e8af452b",
+  "random_seed": 20260921,
+  "statistical_resamples": 20000,
+  "input_sha256": {
+    "queries": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
+    "pool": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "pool_lock": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "candidate_provenance": "772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085",
+    "candidate_annotations": "d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c",
+    "gold_evidence": "15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc",
+    "hard_gold": "160ef91dea19a4eb05cb52c71bd6fba23eb0501ab9f9f43a9c908d1fcfdff674",
+    "hard_extracted": "ecee2866cc804b7d5e1fda0769c3526292d010c83413b4dbad643fc930e8c574",
+    "soft_gold": "111755f5139377e3ff440a1aab08448bdcdf181489155b5b3e76ee5078011804",
+    "soft_extracted": "1b0f7d53aba7afa228cedfa121e4f12c90aeb07d405e03a650968f6a3923c07b",
+    "ranking_metrics": "618ff218f31332e01b7b2f84bbb4fb7e8164c7680d1a92d0b37b72510d98fdea",
+    "per_query_metrics": "8eb9ec4a6f0401449a721eb35e155a3225ba4d7ddc290635cf9c604543934d63",
+    "hard_diagnostics": "8678f0cc070739a33c3f1a53a2b2a149f2a5631c77c996fd19cca313743a9ff2",
+    "soft_diagnostics": "bcbe1967f29815380bd9c55ac188c08af028ad230a2ff6fb9ffee1340f22d3ef",
+    "rq1b_manifest": "735a1a45213be091a0983cd838c2b9bc27d754669ee463bfca20260434a00971"
+  },
+  "output_sha256": {
+    "chunk_provenance_comparison.jsonl": "d02378664dc947a29d55509f683a0bfac8305417d39a20c395603c68b360a944",
+    "gold_pair_error_audit.jsonl": "fff1aa79dbf47616ea78e3ad741ff8915e0586044a81d9e9b8e1570ea1b20f3a",
+    "per_query_transitions.jsonl": "dac3437ca7f4ab5aca984d594ce4e451287081c4fd333801c1f7518a1189e87c",
+    "representative_cases.jsonl": "8ede47f7cd887809bbfe4689e3db2164918945b8ed75719fc3263feea233309c",
+    "statistical_tests.json": "6921e86b8d898f4c259f8bab54aa920c7e16c1cebbe8eb02c519aee4a18a0809",
+    "summary.json": "abf2a981e2f6adffcea18dd14e13b4bd2ec960757e9ab0a75b54107810b8aab2"
+  },
+  "safety": {
+    "canonical_inputs_modified": false,
+    "retrieval_executed": false,
+    "hard_soft_executed": false,
+    "gold_used_for_ranking": false,
+    "analysis_is_post_hoc": true
+  }
+}

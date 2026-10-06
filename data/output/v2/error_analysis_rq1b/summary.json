@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "scope": {
+    "total_queries": 87,
+    "candidate_answerable_queries": 65,
+    "candidate_miss_queries": 22,
+    "candidate_pairs": 2610,
+    "unique_chunks": 841,
+    "gold_pairs_in_frozen_pool": 97
+  },
+  "semantic_mismatch": {
+    "comparison_policy": "Normalized scalar fields; evidence periods compared as order-independent semantic period-key sets",
+    "unique_chunks_with_any_mismatch": 341,
+    "by_field": {
+      "evidence_periods": 322,
+      "statement_type": 34
+    },
+    "root_cause_label_counts_overlapping": {
+      "COMPARATIVE_PERIOD_NOT_PROPAGATED": 7,
+      "COMPOSITE_TEMPORAL_PHRASE_NOT_PARSED": 8,
+      "DATE_ROLE_MISCLASSIFICATION": 163,
+      "HEADER_CONTEXT_NOT_PROPAGATED": 18,
+      "MISSING_TEMPORAL_EXTRACTION": 25,
+      "MULTIROW_HEADER_FLATTENING": 51,
+      "PARTIAL_TEMPORAL_EXTRACTION": 14,
+      "STATEMENT_SECTION_CARRY_OVER": 12,
+      "STATEMENT_TYPE_MISCLASSIFICATION": 22,
+      "TABLE_HEADER_PERIOD_EXTRACTION_GAP": 1,
+      "TEMPORAL_TYPE_MISCLASSIFICATION": 40
+    },
+    "historical_generation_root_cause_fully_classified": false
+  },
+  "hard_extracted_gold_impact": {
+    "gold_pairs": 97,
+    "survived": 49,
+    "filtered": 48,
+    "queries_losing_all_gold": 21,
+    "all_gold_lost_query_ids": [
+      "Q002",
+      "Q010",
+      "Q011",
+      "Q012",
+      "Q016",
+      "Q019",
+      "Q027",
+      "Q036",
+      "Q037",
+      "Q044",
+      "Q068",
+      "Q069",
+      "Q073",
+      "Q074",
+      "Q077",
+      "Q079",
+      "Q080",
+      "Q081",
+      "Q082",
+      "Q088",
+      "Q089"
+    ],
+    "priority_filtered_pairs": 25,
+    "priority_unique_chunks": 22,
+    "priority_review_status": {
+      "REVIEWED_EXISTING_EVIDENCE": 22
+    }
+  },
+  "statistical_testing": {
+    "completed": true,
+    "view": "candidate_conditional",
+    "n_queries": 65,
+    "primary_test_count": 10,
+    "secondary_test_count": 15,
+    "correction": "Holm correction applied separately to the preregistered primary and secondary families"
+  },
+  "interpretation_constraints": [
+    "Mismatch establishes a Gold–Extracted difference, not automatically an OCR error.",
+    "Current-code mechanism labels do not prove the historical generation-time branch unless a trace exists.",
+    "This post-hoc artifact was not used by retrieval, Hard/Soft ranking, or relevance annotation.",
+    "Q033 is a temporal-provenance loss case, not a relevance concern or query-level Top-5 failure."
+  ]
+}
