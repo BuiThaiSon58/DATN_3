@@ -1,9 +1,16 @@
 {
-  "artifact": "rq1b_error_analysis_v1",
-  "created_at": "2026-09-21T09:49:35.348389+00:00",
+  "artifact": "rq1b_error_analysis_v2",
+  "created_at": "2026-10-06T15:20:58.079142+00:00",
   "git_head": "17f28c93b04b41636d66eb0168a4971dda8a1cc6",
   "git_status_at_generation": [
-    "M  CURRENT_STATE.md",
+    "MM CURRENT_STATE.md",
+    "A  data/output/v2/error_analysis_rq1b/chunk_provenance_comparison.jsonl",
+    "A  data/output/v2/error_analysis_rq1b/gold_pair_error_audit.jsonl",
+    "A  data/output/v2/error_analysis_rq1b/manifest.json",
+    "A  data/output/v2/error_analysis_rq1b/per_query_transitions.jsonl",
+    "A  data/output/v2/error_analysis_rq1b/representative_cases.jsonl",
+    "A  data/output/v2/error_analysis_rq1b/statistical_tests.json",
+    "A  data/output/v2/error_analysis_rq1b/summary.json",
     "A  data/output/v2/evaluation_rq1b/hard_diagnostics.json",
     "A  data/output/v2/evaluation_rq1b/per_query_metrics.jsonl",
     "A  data/output/v2/evaluation_rq1b/ranking_metrics.json",
@@ -11,10 +18,13 @@
     "A  data/output/v2/hard_filtering_extracted.jsonl",
     "A  data/output/v2/rq1b_run_manifest.json",
     "A  data/output/v2/soft_reranking_extracted.jsonl",
-    "AM src/evaluation/rq1b_analysis.py"
+    " M plot_evaluation.py",
+    "AM src/evaluation/rq1b_analysis.py",
+    "?? data/output/v2/error_analysis_rq1b/figures/",
+    "?? prompt.md"
   ],
   "generator": "src/evaluation/rq1b_analysis.py",
-  "generator_sha256": "18e497288497adf54b85992009684a3e513cd1929569071db81fd544e8af452b",
+  "generator_sha256": "0482573a5a8f48ac7bf9feed46490848f7567910afe848ed1a05e6806d761c1f",
   "random_seed": 20260921,
   "statistical_resamples": 20000,
   "input_sha256": {
@@ -35,12 +45,12 @@
     "rq1b_manifest": "735a1a45213be091a0983cd838c2b9bc27d754669ee463bfca20260434a00971"
   },
   "output_sha256": {
-    "chunk_provenance_comparison.jsonl": "d02378664dc947a29d55509f683a0bfac8305417d39a20c395603c68b360a944",
-    "gold_pair_error_audit.jsonl": "fff1aa79dbf47616ea78e3ad741ff8915e0586044a81d9e9b8e1570ea1b20f3a",
+    "chunk_provenance_comparison.jsonl": "e414ea5cc9a01c548a841f97fc0f7a0763dad11bca7f660c9004a8e8e810d57b",
+    "gold_pair_error_audit.jsonl": "98d50ba3727e0aaa767b9c97097b8c19262a83b65202895df75f8484b701c0c7",
     "per_query_transitions.jsonl": "dac3437ca7f4ab5aca984d594ce4e451287081c4fd333801c1f7518a1189e87c",
-    "representative_cases.jsonl": "8ede47f7cd887809bbfe4689e3db2164918945b8ed75719fc3263feea233309c",
-    "statistical_tests.json": "6921e86b8d898f4c259f8bab54aa920c7e16c1cebbe8eb02c519aee4a18a0809",
-    "summary.json": "abf2a981e2f6adffcea18dd14e13b4bd2ec960757e9ab0a75b54107810b8aab2"
+    "representative_cases.jsonl": "dcfe82bdb65566f7a7b2da5e9dcb635fbe2c637d7521b41901451e3b37ec7b0c",
+    "statistical_tests.json": "c78376641720024e4e71d4be8997487c012ce0611b41a0c8498e2414e858f30f",
+    "summary.json": "a4c035a166c7db40e211f15191a55bbfa0a65cc718f6925c90d202195fa7c392"
   },
   "safety": {
     "canonical_inputs_modified": false,

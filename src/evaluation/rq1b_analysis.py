@@ -184,7 +184,7 @@ def _same_page_candidates(unique_candidates: Mapping[str, dict[str, Any]]) -> di
     return pages
 
 
-def _diagnose_root_causes(
+def _diagnose_failure_mechanisms(
     candidate: Mapping[str, Any],
     gold: Mapping[str, Any],
     extracted: Mapping[str, Any],
@@ -209,7 +209,7 @@ def _diagnose_root_causes(
                 "status": "SUPPORTED_BY_TEXT_AND_CODE",
                 "implementation_evidence": [
                     "heading_parser recognizes REVIEW_REPORT from BAO CAO SOAT XET but not the continuation heading Kết luận của kiểm toán viên",
-                    "chunking pipeline carries the previous statement type across pages when no recognized heading is found",
+                    "The current chunking pipeline reproduces statement-type carry-over across pages when no recognized heading is found",
                 ],
             })
         else:
@@ -240,7 +240,7 @@ def _diagnose_root_causes(
             "status": "SUPPORTED_BY_TEXT_AND_CODE",
             "implementation_evidence": [
                 "Text expresses a same-period/prior-year comparison but the extracted period list omits at least one Gold comparative period",
-                "period parser does not derive an omitted comparative interval solely from same-period wording",
+                "The current period parser does not derive an omitted comparative interval solely from same-period wording",
             ],
         })
 
@@ -301,7 +301,7 @@ def _diagnose_root_causes(
             "status": "CONFIRMED_CURRENT_IMPLEMENTATION",
             "implementation_evidence": [
                 "The Gold chunk contains no locally recognized date while a same-page sibling contains temporal header/context",
-                "text_chunker extracts periods independently from each chunk content and does not propagate sibling header periods",
+                "The current text_chunker extracts periods independently from each chunk content and does not propagate sibling header periods",
             ],
         })
 
@@ -317,7 +317,7 @@ def _diagnose_root_causes(
             status = "SUPPORTED_BY_TEXT_AND_CODE"
             evidence = [
                 "Frozen row contains repeated year-only columns while Gold identifies quarter and/or cumulative ranges",
-                "The row representation lost the parent multi-row header semantics; duplicated year periods remain in machine context",
+                "The frozen row representation lacks the parent multi-row-header semantics; the current implementation reproduces the resulting year-only representation",
             ]
         elif points_to_ranges:
             label = "TEMPORAL_TYPE_MISCLASSIFICATION"
@@ -346,12 +346,12 @@ def _diagnose_root_causes(
             "field": "evidence_periods",
             "label": label,
             "status": "HYPOTHESIZED",
-            "implementation_evidence": ["Observed Gold–Extracted period-key difference; exact generation-time cause remains unverified"],
+            "implementation_evidence": ["Observed Gold–Extracted period-key difference; the historical generation-time cause could not be fully established"],
         })
     return items
 
 
-def _root_cause_status(items: Sequence[Mapping[str, Any]]) -> str:
+def _mechanism_status(items: Sequence[Mapping[str, Any]]) -> str:
     if not items:
         return "NOT_APPLICABLE"
     statuses = {str(item["status"]) for item in items}
@@ -457,7 +457,7 @@ def _statistical_tests(per_query_rows: Sequence[dict[str, Any]]) -> dict[str, An
                     "mean_method_a": round(fmean(left), 12),
                     "mean_method_b": round(fmean(right), 12),
                     "mean_paired_difference_a_minus_b": round(fmean(differences), 12),
-                    "bootstrap_95_ci_mean_difference": [round(low, 12), round(high, 12)],
+                    "unadjusted_paired_bootstrap_95_ci_mean_difference": [round(low, 12), round(high, 12)],
                     "bootstrap_resamples": RESAMPLES,
                 }
                 if metric in {"hit_at_1", "hit_at_5"}:
@@ -483,7 +483,14 @@ def _statistical_tests(per_query_rows: Sequence[dict[str, Any]]) -> dict[str, An
         "query_ids": query_ids,
         "difference_convention": "method_a - method_b",
         "alpha": ALPHA,
-        "multiple_comparison_policy": "Holm correction applied separately to the preregistered primary and secondary families",
+        "analysis_design": "Primary and secondary comparison families were defined for this post-hoc analysis.",
+        "bootstrap_interval_policy": (
+            "Unadjusted 95% paired bootstrap confidence intervals are reported for the mean paired difference."
+        ),
+        "multiple_comparison_policy": "Holm correction was applied separately within each family.",
+        "significance_policy": (
+            "Statistical significance is determined using Holm-adjusted p-values within each comparison family."
+        ),
         "primary_family": families["primary"],
         "secondary_family": families["secondary"],
         "interpretation_limits": [
@@ -608,16 +615,16 @@ def build_analysis(output_dir: Path) -> dict[str, Any]:
         location = candidate.get("source_location") or {}
         same_page = pages.get((str(candidate.get("document_id")), location.get("page")), [])
         note = str(provenance_row.get("annotation_note") or "")
-        root_items = _diagnose_root_causes(candidate, gold, extracted, differences, same_page, note)
+        mechanism_items = _diagnose_failure_mechanisms(candidate, gold, extracted, differences, same_page, note)
         pdf_verified = "verified against pdf" in note.casefold()
-        verification_sources = ["FROZEN_CHUNK", "CURRENT_CODE_TRACE"] if root_items else ["FROZEN_CHUNK"]
+        verification_sources = ["FROZEN_CHUNK", "CURRENT_CODE_TRACE"] if mechanism_items else ["FROZEN_CHUNK"]
         if pdf_verified:
             verification_sources.append("EXISTING_PDF_VERIFICATION_NOTE")
-        root_status = _root_cause_status(root_items)
+        mechanism_status = _mechanism_status(mechanism_items)
         priority = chunk_id in priority_chunk_ids
         if not priority:
             review_status = "NOT_PRIORITY_REVIEW_SET"
-        elif pdf_verified or root_status == "ESTABLISHED_FOR_CURRENT_IMPLEMENTATION":
+        elif pdf_verified or mechanism_status == "ESTABLISHED_FOR_CURRENT_IMPLEMENTATION":
             review_status = "REVIEWED_EXISTING_EVIDENCE"
         else:
             review_status = "TARGETED_HUMAN_REVIEW_RECOMMENDED"
@@ -636,8 +643,8 @@ def build_analysis(output_dir: Path) -> dict[str, Any]:
             "extracted_evidence_period_keys": _period_keys(extracted_norm["evidence_periods"]),
             "difference_fields": differences,
             "has_semantic_mismatch": bool(differences),
-            "root_cause_status": root_status,
-            "root_cause_items": root_items,
+            "mechanism_status": mechanism_status,
+            "mechanism_items": mechanism_items,
             "verification_source": verification_sources,
             "pdf_verified": pdf_verified,
             "priority_all_gold_lost_review": priority,
@@ -684,8 +691,8 @@ def build_analysis(output_dir: Path) -> dict[str, Any]:
                     "hard_extracted_survived": chunk_id in hard_extracted_ranks[query_id],
                     "soft_extracted_hit_at_5": soft_extracted_ranks[query_id][chunk_id] <= 5,
                 },
-                "root_cause_status": analysis["root_cause_status"],
-                "root_cause_items": analysis["root_cause_items"],
+                "mechanism_status": analysis["mechanism_status"],
+                "mechanism_items": analysis["mechanism_items"],
                 "verification_source": analysis["verification_source"],
                 "pdf_verified": analysis["pdf_verified"],
                 "review_status": analysis["review_status"],
@@ -759,8 +766,8 @@ def build_analysis(output_dir: Path) -> dict[str, Any]:
 
     statistical_results = _statistical_tests(per_query_rows)
     mismatch_rows = [row for row in chunk_rows if row["has_semantic_mismatch"]]
-    root_counts = Counter(
-        item["label"] for row in mismatch_rows for item in row["root_cause_items"]
+    mechanism_counts = Counter(
+        item["label"] for row in mismatch_rows for item in row["mechanism_items"]
     )
     priority_rows = [row for row in chunk_rows if row["priority_all_gold_lost_review"]]
     priority_status_counts = Counter(row["review_status"] for row in priority_rows)
@@ -778,8 +785,8 @@ def build_analysis(output_dir: Path) -> dict[str, Any]:
             "comparison_policy": "Normalized scalar fields; evidence periods compared as order-independent semantic period-key sets",
             "unique_chunks_with_any_mismatch": len(mismatch_rows),
             "by_field": dict(sorted(Counter(field for row in mismatch_rows for field in row["difference_fields"]).items())),
-            "root_cause_label_counts_overlapping": dict(sorted(root_counts.items())),
-            "historical_generation_root_cause_fully_classified": False,
+            "observed_or_reproduced_mechanism_label_counts_overlapping": dict(sorted(mechanism_counts.items())),
+            "historical_generation_cause_fully_established": False,
         },
         "hard_extracted_gold_impact": {
             "gold_pairs": hard_diagnostics["hard_extracted"]["gold_in_frozen_pool"],
@@ -797,11 +804,15 @@ def build_analysis(output_dir: Path) -> dict[str, Any]:
             "n_queries": len(answerable_query_ids),
             "primary_test_count": len(statistical_results["primary_family"]),
             "secondary_test_count": len(statistical_results["secondary_family"]),
+            "analysis_design": statistical_results["analysis_design"],
+            "bootstrap_interval_policy": statistical_results["bootstrap_interval_policy"],
             "correction": statistical_results["multiple_comparison_policy"],
+            "significance_policy": statistical_results["significance_policy"],
         },
         "interpretation_constraints": [
             "Mismatch establishes a Gold–Extracted difference, not automatically an OCR error.",
-            "Current-code mechanism labels do not prove the historical generation-time branch unless a trace exists.",
+            "Labels describe observed provenance differences or failure mechanisms reproduced with the current implementation. They do not establish the historical generation-time cause.",
+            "Without a contemporaneous generation-time trace or log, the historical generation-time cause could not be fully established.",
             "This post-hoc artifact was not used by retrieval, Hard/Soft ranking, or relevance annotation.",
             "Q033 is a temporal-provenance loss case, not a relevance concern or query-level Top-5 failure.",
         ],
@@ -821,7 +832,7 @@ def build_analysis(output_dir: Path) -> dict[str, Any]:
             raise RuntimeError("An input changed while analysis was running; artifact not frozen")
         artifact_files = sorted(path for path in temp_dir.iterdir() if path.is_file())
         manifest = {
-            "artifact": "rq1b_error_analysis_v1",
+            "artifact": "rq1b_error_analysis_v2",
             "created_at": datetime.now(timezone.utc).isoformat(),
             "git_head": git_head_at_generation,
             "git_status_at_generation": git_status_at_generation,

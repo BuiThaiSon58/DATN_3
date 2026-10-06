@@ -15,7 +15,7 @@
       "evidence_periods": 322,
       "statement_type": 34
     },
-    "root_cause_label_counts_overlapping": {
+    "observed_or_reproduced_mechanism_label_counts_overlapping": {
       "COMPARATIVE_PERIOD_NOT_PROPAGATED": 7,
       "COMPOSITE_TEMPORAL_PHRASE_NOT_PARSED": 8,
       "DATE_ROLE_MISCLASSIFICATION": 163,
@@ -28,7 +28,7 @@
       "TABLE_HEADER_PERIOD_EXTRACTION_GAP": 1,
       "TEMPORAL_TYPE_MISCLASSIFICATION": 40
     },
-    "historical_generation_root_cause_fully_classified": false
+    "historical_generation_cause_fully_established": false
   },
   "hard_extracted_gold_impact": {
     "gold_pairs": 97,
@@ -70,11 +70,15 @@
     "n_queries": 65,
     "primary_test_count": 10,
     "secondary_test_count": 15,
-    "correction": "Holm correction applied separately to the preregistered primary and secondary families"
+    "analysis_design": "Primary and secondary comparison families were defined for this post-hoc analysis.",
+    "bootstrap_interval_policy": "Unadjusted 95% paired bootstrap confidence intervals are reported for the mean paired difference.",
+    "correction": "Holm correction was applied separately within each family.",
+    "significance_policy": "Statistical significance is determined using Holm-adjusted p-values within each comparison family."
   },
   "interpretation_constraints": [
     "Mismatch establishes a Gold–Extracted difference, not automatically an OCR error.",
-    "Current-code mechanism labels do not prove the historical generation-time branch unless a trace exists.",
+    "Labels describe observed provenance differences or failure mechanisms reproduced with the current implementation. They do not establish the historical generation-time cause.",
+    "Without a contemporaneous generation-time trace or log, the historical generation-time cause could not be fully established.",
     "This post-hoc artifact was not used by retrieval, Hard/Soft ranking, or relevance annotation.",
     "Q033 is a temporal-provenance loss case, not a relevance concern or query-level Top-5 failure."
   ]

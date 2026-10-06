@@ -70,7 +70,10 @@
   ],
   "difference_convention": "method_a - method_b",
   "alpha": 0.05,
-  "multiple_comparison_policy": "Holm correction applied separately to the preregistered primary and secondary families",
+  "analysis_design": "Primary and secondary comparison families were defined for this post-hoc analysis.",
+  "bootstrap_interval_policy": "Unadjusted 95% paired bootstrap confidence intervals are reported for the mean paired difference.",
+  "multiple_comparison_policy": "Holm correction was applied separately within each family.",
+  "significance_policy": "Statistical significance is determined using Holm-adjusted p-values within each comparison family.",
   "primary_family": [
     {
       "family": "primary",
@@ -82,7 +85,7 @@
       "mean_method_a": 0.902435897436,
       "mean_method_b": 0.606923076923,
       "mean_paired_difference_a_minus_b": 0.295512820513,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         0.185256410256,
         0.407692307692
       ],
@@ -104,7 +107,7 @@
       "mean_method_a": 0.898865636146,
       "mean_method_b": 0.502099901569,
       "mean_paired_difference_a_minus_b": 0.396765734577,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         0.292708422881,
         0.502055572985
       ],
@@ -126,7 +129,7 @@
       "mean_method_a": 0.846153846154,
       "mean_method_b": 0.569230769231,
       "mean_paired_difference_a_minus_b": 0.276923076923,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         0.153846153846,
         0.4
       ],
@@ -148,7 +151,7 @@
       "mean_method_a": 0.984615384615,
       "mean_method_b": 0.676923076923,
       "mean_paired_difference_a_minus_b": 0.307692307692,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         0.184615384615,
         0.430769230769
       ],
@@ -170,7 +173,7 @@
       "mean_method_a": 0.969230769231,
       "mean_method_b": 0.507692307692,
       "mean_paired_difference_a_minus_b": 0.461538461538,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         0.353846153846,
         0.569230769231
       ],
@@ -192,7 +195,7 @@
       "mean_method_a": 0.749493839494,
       "mean_method_b": 0.71464035964,
       "mean_paired_difference_a_minus_b": 0.034853479853,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         0.001282051282,
         0.072637820513
       ],
@@ -214,7 +217,7 @@
       "mean_method_a": 0.737087752842,
       "mean_method_b": 0.684029215439,
       "mean_paired_difference_a_minus_b": 0.053058537402,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         0.023292000263,
         0.085919884676
       ],
@@ -236,7 +239,7 @@
       "mean_method_a": 0.615384615385,
       "mean_method_b": 0.584615384615,
       "mean_paired_difference_a_minus_b": 0.030769230769,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.030769230769,
         0.092307692308
       ],
@@ -258,7 +261,7 @@
       "mean_method_a": 0.953846153846,
       "mean_method_b": 0.923076923077,
       "mean_paired_difference_a_minus_b": 0.030769230769,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         0.0,
         0.076923076923
       ],
@@ -280,7 +283,7 @@
       "mean_method_a": 0.889743589744,
       "mean_method_b": 0.830769230769,
       "mean_paired_difference_a_minus_b": 0.058974358974,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         0.015384615385,
         0.112820512821
       ],
@@ -304,7 +307,7 @@
       "mean_method_a": 0.606923076923,
       "mean_method_b": 0.71464035964,
       "mean_paired_difference_a_minus_b": -0.107717282717,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.197200258075,
         -0.017559107559
       ],
@@ -326,7 +329,7 @@
       "mean_method_a": 0.502099901569,
       "mean_method_b": 0.684029215439,
       "mean_paired_difference_a_minus_b": -0.181929313871,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.275332120509,
         -0.086283603571
       ],
@@ -348,7 +351,7 @@
       "mean_method_a": 0.569230769231,
       "mean_method_b": 0.584615384615,
       "mean_paired_difference_a_minus_b": -0.015384615385,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.123076923077,
         0.092307692308
       ],
@@ -370,7 +373,7 @@
       "mean_method_a": 0.676923076923,
       "mean_method_b": 0.923076923077,
       "mean_paired_difference_a_minus_b": -0.246153846154,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.369230769231,
         -0.123076923077
       ],
@@ -392,7 +395,7 @@
       "mean_method_a": 0.507692307692,
       "mean_method_b": 0.830769230769,
       "mean_paired_difference_a_minus_b": -0.323076923077,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.446153846154,
         -0.2
       ],
@@ -414,7 +417,7 @@
       "mean_method_a": 0.570171408419,
       "mean_method_b": 0.606923076923,
       "mean_paired_difference_a_minus_b": -0.036751668504,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.141177301318,
         0.06859269695
       ],
@@ -436,7 +439,7 @@
       "mean_method_a": 0.494652984612,
       "mean_method_b": 0.502099901569,
       "mean_paired_difference_a_minus_b": -0.007446916957,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.11819159748,
         0.104107810343
       ],
@@ -458,7 +461,7 @@
       "mean_method_a": 0.476923076923,
       "mean_method_b": 0.569230769231,
       "mean_paired_difference_a_minus_b": -0.092307692308,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.215384615385,
         0.030769230769
       ],
@@ -480,7 +483,7 @@
       "mean_method_a": 0.707692307692,
       "mean_method_b": 0.676923076923,
       "mean_paired_difference_a_minus_b": 0.030769230769,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.123076923077,
         0.184615384615
       ],
@@ -502,7 +505,7 @@
       "mean_method_a": 0.589743589744,
       "mean_method_b": 0.507692307692,
       "mean_paired_difference_a_minus_b": 0.082051282051,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.066666666667,
         0.225641025641
       ],
@@ -524,7 +527,7 @@
       "mean_method_a": 0.570171408419,
       "mean_method_b": 0.71464035964,
       "mean_paired_difference_a_minus_b": -0.144468951221,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.201176501927,
         -0.095642489893
       ],
@@ -546,7 +549,7 @@
       "mean_method_a": 0.494652984612,
       "mean_method_b": 0.684029215439,
       "mean_paired_difference_a_minus_b": -0.189376230828,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.245690771214,
         -0.135122066163
       ],
@@ -568,7 +571,7 @@
       "mean_method_a": 0.476923076923,
       "mean_method_b": 0.584615384615,
       "mean_paired_difference_a_minus_b": -0.107692307692,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.184615384615,
         -0.030769230769
       ],
@@ -590,7 +593,7 @@
       "mean_method_a": 0.707692307692,
       "mean_method_b": 0.923076923077,
       "mean_paired_difference_a_minus_b": -0.215384615385,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.323076923077,
         -0.123076923077
       ],
@@ -612,7 +615,7 @@
       "mean_method_a": 0.589743589744,
       "mean_method_b": 0.830769230769,
       "mean_paired_difference_a_minus_b": -0.241025641026,
-      "bootstrap_95_ci_mean_difference": [
+      "unadjusted_paired_bootstrap_95_ci_mean_difference": [
         -0.341025641026,
         -0.146153846154
       ],
