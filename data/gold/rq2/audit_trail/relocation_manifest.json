@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "relocation_date": "2026-10-11",
+  "operation": "Move RQ2 working/audit history at explicit user request; no deletion or semantic edits",
+  "source_root": "data/output/rq2",
+  "archive_root": "data/gold/rq2/audit_trail",
+  "archive_is_canonical_gold": false,
+  "internal_historical_paths_rewritten": false,
+  "source_directory_retained_empty": true,
+  "moved_file_count": 34,
+  "files": [
+    {
+      "source_path": "data/output/rq2/artifact_index.json",
+      "current_path": "data/gold/rq2/audit_trail/artifact_index.json",
+      "sha256": "17d90bb9c3cde31643de4b6e655221e2ad70ecb94fcd738da38ac48b1cd9bcbd",
+      "bytes": 3785
+    },
+    {
+      "source_path": "data/output/rq2/artifact_structure_report.md",
+      "current_path": "data/gold/rq2/audit_trail/artifact_structure_report.md",
+      "sha256": "94102eb9f0b0eac8e9fa66073ad3107a475b3d4973cc49149a76a2d6423c7f78",
+      "bytes": 4165
+    },
+    {
+      "source_path": "data/output/rq2/archive/b2a_v1_v2_20261010/b2_review_manifest.json",
+      "current_path": "data/gold/rq2/audit_trail/archive/b2a_v1_v2_20261010/b2_review_manifest.json",
+      "sha256": "191056e409250050d975647f4d94132fa367a656d4c3d58f191967b0a6f0fdd5",
+      "bytes": 5062
+    },
+    {
+      "source_path": "data/output/rq2/archive/b2a_v1_v2_20261010/b2_review_manifest_v2.json",
+      "current_path": "data/gold/rq2/audit_trail/archive/b2a_v1_v2_20261010/b2_review_manifest_v2.json",
+      "sha256": "4c224f8dcce244fb5e3be6725e375ff0ab40af4e191448c419cbf183297fcc59",
+      "bytes": 26395
+    },
+    {
+      "source_path": "data/output/rq2/archive/b2a_v1_v2_20261010/b2_review_report.md",
+      "current_path": "data/gold/rq2/audit_trail/archive/b2a_v1_v2_20261010/b2_review_report.md",
+      "sha256": "c78eb2459faa63905b5194a55a14088b9145b4bc602d60588d5009e62f29df02",
+      "bytes": 5826
+    },
+    {
+      "source_path": "data/output/rq2/archive/b2a_v1_v2_20261010/b2_review_report_v2.md",
+      "current_path": "data/gold/rq2/audit_trail/archive/b2a_v1_v2_20261010/b2_review_report_v2.md",
+      "sha256": "7519582bebe56974b9571049fb9bf4b40f5bbbadb7de66fdbf62383e199ee07d",
+      "bytes": 6336
+    },
+    {
+      "source_path": "data/output/rq2/archive/b2a_v1_v2_20261010/b2_review_resolution.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/archive/b2a_v1_v2_20261010/b2_review_resolution.jsonl",
+      "sha256": "5be2e9234093ad4a1907dce8657bd3ea33b8082071777ea5207712c0b3c66d46",
+      "bytes": 40340
+    },
+    {
+      "source_path": "data/output/rq2/archive/b2a_v1_v2_20261010/b2_review_resolution_v2.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/archive/b2a_v1_v2_20261010/b2_review_resolution_v2.jsonl",
+      "sha256": "1c7d1e7a4af2046cefd2044cd6f72f8aaee9d8418ffa35549deb2c712718ff29",
+      "bytes": 42576
+    },
+    {
+      "source_path": "data/output/rq2/archive/b2a_v1_v2_20261010/b2_review_summary.json",
+      "current_path": "data/gold/rq2/audit_trail/archive/b2a_v1_v2_20261010/b2_review_summary.json",
+      "sha256": "c912ba35eb948e2ea5f040ef100e19dfdbb717ace6005cb1653f350efe5b813d",
+      "bytes": 104
+    },
+    {
+      "source_path": "data/output/rq2/archive/b2a_v1_v2_20261010/b2_review_summary_v2.json",
+      "current_path": "data/gold/rq2/audit_trail/archive/b2a_v1_v2_20261010/b2_review_summary_v2.json",
+      "sha256": "eed027b6bdbcd2b261ecd8aa4da68d363175209f244f6245d2b84c7d418aa821",
+      "bytes": 456
+    },
+    {
+      "source_path": "data/output/rq2/archive/b2a_v1_v2_20261010/README.md",
+      "current_path": "data/gold/rq2/audit_trail/archive/b2a_v1_v2_20261010/README.md",
+      "sha256": "07086f815af54958855704aac6fc5c902ec70cd32f9508854ab38ece1feb6931",
+      "bytes": 809
+    },
+    {
+      "source_path": "data/output/rq2/b2a_review_20261009/b2_review_manifest_v3.json",
+      "current_path": "data/gold/rq2/audit_trail/b2a_review_20261009/b2_review_manifest_v3.json",
+      "sha256": "57535fbdbb86a1be5a63e7172ccc005a092ba80d3acef7737e77e7488a31cd0d",
+      "bytes": 28947
+    },
+    {
+      "source_path": "data/output/rq2/b2a_review_20261009/b2_review_report_v3.md",
+      "current_path": "data/gold/rq2/audit_trail/b2a_review_20261009/b2_review_report_v3.md",
+      "sha256": "313e627e993c0a298792d25180b595aa4b640446ebc13fced96b0eedb01ac42a",
+      "bytes": 5957
+    },
+    {
+      "source_path": "data/output/rq2/b2a_review_20261009/b2_review_resolution_v3.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/b2a_review_20261009/b2_review_resolution_v3.jsonl",
+      "sha256": "1664bb9b9ec5b8b5dea839871046522d6ae95bc1111e55d88ea519ac130d4e89",
+      "bytes": 44867
+    },
+    {
+      "source_path": "data/output/rq2/b2a_review_20261009/b2_review_summary_v3.json",
+      "current_path": "data/gold/rq2/audit_trail/b2a_review_20261009/b2_review_summary_v3.json",
+      "sha256": "2a1be53dc72c7a53e5888f329d45b78784815f7ba74986353c2628e16fdd76c2",
+      "bytes": 370
+    },
+    {
+      "source_path": "data/output/rq2/b2a_review_20261009/rq2_exclusions.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/b2a_review_20261009/rq2_exclusions.jsonl",
+      "sha256": "143e8685224f642bed82ed6f7eb87e06760d9f230a3fb9c1b40de9c46378f0ca",
+      "bytes": 782
+    },
+    {
+      "source_path": "data/output/rq2/query_audit_b1_20261009/manifest.json",
+      "current_path": "data/gold/rq2/audit_trail/query_audit_b1_20261009/manifest.json",
+      "sha256": "a0192500b4810bf5699dece587b83af0de954ec1061fcc0d5defe7398ee4ccd6",
+      "bytes": 1398
+    },
+    {
+      "source_path": "data/output/rq2/query_audit_b1_20261009/needs_review.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/query_audit_b1_20261009/needs_review.jsonl",
+      "sha256": "c98b8064e866cb6833a972a34f28f054516943d13ad9e93b9ab36717894be6e9",
+      "bytes": 10560
+    },
+    {
+      "source_path": "data/output/rq2/query_audit_b1_20261009/query_audit.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/query_audit_b1_20261009/query_audit.jsonl",
+      "sha256": "84ef0e7cdf99449161ce0a33ae475af1cf28d4fe65be52506deebcd8d430198f",
+      "bytes": 53047
+    },
+    {
+      "source_path": "data/output/rq2/query_audit_b1_20261009/report.md",
+      "current_path": "data/gold/rq2/audit_trail/query_audit_b1_20261009/report.md",
+      "sha256": "07fd88a20f4a71294a52a100fb45ff8874fc4808015adc28ad5016600b164668",
+      "bytes": 11754
+    },
+    {
+      "source_path": "data/output/rq2/query_audit_b1_20261009/summary.json",
+      "current_path": "data/gold/rq2/audit_trail/query_audit_b1_20261009/summary.json",
+      "sha256": "e24e803c0077805e222cb55212f0dfcdc46db8a0c0d8735c094de114ceea686a",
+      "bytes": 1375
+    },
+    {
+      "source_path": "data/output/rq2/ready_query_requirements/v1/annotation_manifest.json",
+      "current_path": "data/gold/rq2/audit_trail/ready_query_requirements/v1/annotation_manifest.json",
+      "sha256": "264561fb63eb680e61d33a94f4a163fa338fe55e179e5abe3ca3ac079d8d6f62",
+      "bytes": 15336
+    },
+    {
+      "source_path": "data/output/rq2/ready_query_requirements/v1/annotation_report.md",
+      "current_path": "data/gold/rq2/audit_trail/ready_query_requirements/v1/annotation_report.md",
+      "sha256": "8a91212b8ad968dce6dd7db23b459cad99b413844861340d9c6919f9017e202e",
+      "bytes": 10574
+    },
+    {
+      "source_path": "data/output/rq2/ready_query_requirements/v1/annotation_summary.json",
+      "current_path": "data/gold/rq2/audit_trail/ready_query_requirements/v1/annotation_summary.json",
+      "sha256": "16859c77d228b099f8a29c4377bf09a37f184064c6aef08600a92f17e51bd122",
+      "bytes": 307
+    },
+    {
+      "source_path": "data/output/rq2/ready_query_requirements/v1/needs_escalation.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/ready_query_requirements/v1/needs_escalation.jsonl",
+      "sha256": "4f08220f338492eb5265fdcb464c09f9f18d349ce8a4e1af7b0df87f7e1851d0",
+      "bytes": 3995
+    },
+    {
+      "source_path": "data/output/rq2/ready_query_requirements/v1/required_evidence_units_draft.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/ready_query_requirements/v1/required_evidence_units_draft.jsonl",
+      "sha256": "1fbced93238dde73e01dcb68edc3c6dbf1bbb3821d813b507a7c18eb701802fa",
+      "bytes": 126804
+    },
+    {
+      "source_path": "data/output/rq2/requirement_annotation/human_review/v1/escalation_decisions.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/requirement_annotation/human_review/v1/escalation_decisions.jsonl",
+      "sha256": "70b129edf197e4385b72c3380292bb946322bda67865ecbc0a4cae5a7fddedb9",
+      "bytes": 11560
+    },
+    {
+      "source_path": "data/output/rq2/requirement_annotation/human_review/v1/escalation_review_manifest.json",
+      "current_path": "data/gold/rq2/audit_trail/requirement_annotation/human_review/v1/escalation_review_manifest.json",
+      "sha256": "418857755e6d72b346a7d3209cf4e9551b3be7dd8eab4b2ed7c993af5fc705fa",
+      "bytes": 23964
+    },
+    {
+      "source_path": "data/output/rq2/requirement_annotation/human_review/v1/escalation_review_report.md",
+      "current_path": "data/gold/rq2/audit_trail/requirement_annotation/human_review/v1/escalation_review_report.md",
+      "sha256": "de7ef249afdd0337cb8498eb79189ef96efcf4fdc98fc6d351f7a6f690ddfbdb",
+      "bytes": 4573
+    },
+    {
+      "source_path": "data/output/rq2/requirement_annotation/human_review/v1/escalation_review_summary.json",
+      "current_path": "data/gold/rq2/audit_trail/requirement_annotation/human_review/v1/escalation_review_summary.json",
+      "sha256": "5d77842b395ae0d31580003d4f328a30814847a4fee8c579ca85a3fcb48871e3",
+      "bytes": 885
+    },
+    {
+      "source_path": "data/output/rq2/requirement_annotation/human_review/v1/required_evidence_units_reviewed.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/requirement_annotation/human_review/v1/required_evidence_units_reviewed.jsonl",
+      "sha256": "fc1d9dc81ac51d6b8ca5851f229c23d9faa0a99a9fca8a2e08346d24ee6362b3",
+      "bytes": 128836
+    },
+    {
+      "source_path": "data/output/rq2/requirement_annotation/human_review/v1/rq2_exclusions_reviewed.jsonl",
+      "current_path": "data/gold/rq2/audit_trail/requirement_annotation/human_review/v1/rq2_exclusions_reviewed.jsonl",
+      "sha256": "3e2603f83478e96af34155269d255415df5331570eec39a0279b2a1410061827",
+      "bytes": 3193
+    },
+    {
+      "source_path": "data/output/rq2/requirement_merge/finalization_manifest.json",
+      "current_path": "data/gold/rq2/audit_trail/requirement_merge/finalization_manifest.json",
+      "sha256": "e6855142f6f152ea25d075ec57d2c3b6bc197273bad2cef7b350a9ca096bfa98",
+      "bytes": 23483
+    },
+    {
+      "source_path": "data/output/rq2/requirement_merge/finalization_report.md",
+      "current_path": "data/gold/rq2/audit_trail/requirement_merge/finalization_report.md",
+      "sha256": "1b94816826efb2dcdbbf0290698d705753a78ce5c0cab95123bb938471573f4c",
+      "bytes": 5534
+    }
+  ],
+  "protected_hashes": [
+    {
+      "path": "data/output/rq1/rq1a/v1/hard_filtering_gold.jsonl",
+      "sha256": "e2204997b0dfe8e31e41acfe005f04ee9bbf0cb2d43b40409f7440458aeed836"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v1/soft_reranking_gold.jsonl",
+      "sha256": "169cd509eb326f2e1bca9b8f32ea4edc606e128c5147f1c98bdd17f8db59654f"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v1/evaluation/hard_diagnostics.json",
+      "sha256": "27c741637801ef33279ad0daf74fa27470dfea6bb0f332ce431c3602b93ac1bd"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v1/evaluation/per_query_metrics.jsonl",
+      "sha256": "50d0b3082936c7df88109e5cf73eb82a5049964989f95111bff594ab4ff277e4"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v1/evaluation/ranking_metrics.json",
+      "sha256": "4e22327a9d9873c586ba5f20a6f6245e0b99d13983eeab59ecbcf690165be39d"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v1/evaluation/soft_diagnostics.json",
+      "sha256": "5b3565ddbaf128b9e1b9a69daa9672324942520f57a248cce7ff79fbc66b61f6"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/hard_filtering_gold.jsonl",
+      "sha256": "160ef91dea19a4eb05cb52c71bd6fba23eb0501ab9f9f43a9c908d1fcfdff674"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/soft_reranking_gold.jsonl",
+      "sha256": "111755f5139377e3ff440a1aab08448bdcdf181489155b5b3e76ee5078011804"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/hard_diagnostics.json",
+      "sha256": "84523b0b52ee9f1dd70b34959a649bcd9943eafdeb57b7d5c3ca8875ec40ad2a"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/per_query_metrics.jsonl",
+      "sha256": "f26d21e7b639915ae5b1a8c743134c0db1ba162d65a7cbd445b15a7ff49516d4"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/ranking_metrics.json",
+      "sha256": "267940857cd95cc49713fe84957849096cadd9c3425652e1454d5d87ae774e47"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/soft_diagnostics.json",
+      "sha256": "eec3415c2c2e89c05ceb776c072be9a5919576a830f04480146b60b0e18826f8"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/01_rq1a_candidate_conditional.pdf",
+      "sha256": "a070a61a4f872769003ec22ad673f0c6c8372cda660ddf40317f58cd70595156"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/01_rq1a_candidate_conditional.png",
+      "sha256": "ae405c48ede64e86d849624315883232d1a75adff99513fd57a1008a56e52330"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/02_improvement_over_bm25.pdf",
+      "sha256": "83e362a03072f071986e18d071a8ebc8eaa0e13941e03bd5f591625c27cdb6e6"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/02_improvement_over_bm25.png",
+      "sha256": "f6860df07650f9c7fdda7bf5e8ddaece153dc888df838b58dd01324628e5806d"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/03_candidate_pool_coverage.pdf",
+      "sha256": "6d3fe23ba78f56ec373980c1e70718c0883fa653a1fe6e18a0e10c29b78619e8"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/03_candidate_pool_coverage.png",
+      "sha256": "506f51471b29d57e08683cbcf0338669e7067dd4d0b5d14c682f9cb5c1f5b5df"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/04b_hard_field_failures.pdf",
+      "sha256": "90c3e7f221d603c65c12cb936b3a88a71544203c11d8d74b97c1a6e0c37445df"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/04b_hard_field_failures.png",
+      "sha256": "ea9b0c4872fda03accb9d967d31317c8a8c44feed170ae612083d0ab82c7bb86"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/04_hard_gold_filtering.pdf",
+      "sha256": "46ccf6d72d24af21f85333a8afd2b737a4c1632f117a89f9e067c3d635d9eb0d"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/04_hard_gold_filtering.png",
+      "sha256": "53f4dddbd5e5f29b7c21da5845063515149ee06483b5219da566826cfc890538"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/05_soft_gold_rank_movement.pdf",
+      "sha256": "b8eaa4e8f4f116677ee57d40624c6cc429b75a4ca627bf7ae1dead7967175798"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/05_soft_gold_rank_movement.png",
+      "sha256": "821f243d79ecd6e0875d17a81ca3b40f4527568230e3b287f5272ea1f1f8ead5"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/06_provenance_vs_relevance.pdf",
+      "sha256": "e3362c003d6006a86138701a3c5f5b7166d8e3a5f185f22c87ad7df49f0d6c92"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/06_provenance_vs_relevance.png",
+      "sha256": "a521df58f0a3a04cdda8c8f8ce4f74d7a6c7e4ee20261287a817c9450c1e1362"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/07_soft_rank_change_distribution.pdf",
+      "sha256": "2c8d4c9c42f862459ec85fc99c6245aaeaa73cafa0f4845992cf2cee7e720175"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/07_soft_rank_change_distribution.png",
+      "sha256": "f1298e6310d321ce8dd8a9176f00792bc1c071f2f3f3a20b8b4a6e8a032c4598"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/08_q084_case_study.pdf",
+      "sha256": "a18edc4c8dc3d92ce8cf5a4d0d4801ff105820f10914a69284e64d6c9244cf8f"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/08_q084_case_study.png",
+      "sha256": "28a28d19637587f8ccec17d7a7ed66aa137c7cd1a0a6631e0c44036519b05b4d"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/09_all_vs_candidate_conditional.pdf",
+      "sha256": "aec3af25e77a0a29103af8fdbf8c2ca4fac2cccd8deff1838117d6ad6f1fd2b8"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/evaluation/figures/09_all_vs_candidate_conditional.png",
+      "sha256": "f178003e1693e663992773ce09531633bd710853b853b89474bc336f2cb572ee"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/method_evidence/hard_gold_evidence.jsonl",
+      "sha256": "e02a8b85d21cbbea6762f5e02265e49ececcec9a7abf45197fab3b5f48467b2c"
+    },
+    {
+      "path": "data/output/rq1/rq1a/v2/method_evidence/soft_gold_evidence.jsonl",
+      "sha256": "d40012bad5bd0dc0f63805699bb22c88af8c9d95e0fd0dce46b233f6ca7e2d92"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/hard_filtering_extracted.jsonl",
+      "sha256": "ecee2866cc804b7d5e1fda0769c3526292d010c83413b4dbad643fc930e8c574"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/rq1b_run_manifest.json",
+      "sha256": "735a1a45213be091a0983cd838c2b9bc27d754669ee463bfca20260434a00971"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/soft_reranking_extracted.jsonl",
+      "sha256": "1b0f7d53aba7afa228cedfa121e4f12c90aeb07d405e03a650968f6a3923c07b"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/chunk_provenance_comparison.jsonl",
+      "sha256": "e414ea5cc9a01c548a841f97fc0f7a0763dad11bca7f660c9004a8e8e810d57b"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/gold_pair_error_audit.jsonl",
+      "sha256": "98d50ba3727e0aaa767b9c97097b8c19262a83b65202895df75f8484b701c0c7"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/manifest.json",
+      "sha256": "cab93536fde0177886997bba587b78f2666934e51b1204e05acc9c04fe08b1d4"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/per_query_transitions.jsonl",
+      "sha256": "dac3437ca7f4ab5aca984d594ce4e451287081c4fd333801c1f7518a1189e87c"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/representative_cases.jsonl",
+      "sha256": "dcfe82bdb65566f7a7b2da5e9dcb635fbe2c637d7521b41901451e3b37ec7b0c"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/statistical_tests.json",
+      "sha256": "c78376641720024e4e71d4be8997487c012ce0611b41a0c8498e2414e858f30f"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/summary.json",
+      "sha256": "a4c035a166c7db40e211f15191a55bbfa0a65cc718f6925c90d202195fa7c392"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/10_rq1b_provenance_mismatch_overview.pdf",
+      "sha256": "5effab8826c86b840f40996790abbabea17269451711e759f44156aacbc7809e"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/10_rq1b_provenance_mismatch_overview.png",
+      "sha256": "e47c9bd401666b46322998d177bd22cc286c3f25f1887f265bf4b8e16273978e"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/11_rq1b_failure_mechanisms.pdf",
+      "sha256": "c24fe8050e81c4de7caaad2c998145784b763acb0a05b1904fa422aab8769b03"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/11_rq1b_failure_mechanisms.png",
+      "sha256": "55a976a8b1f32b1ace65eb7b31401a87a5176ebb9153bddf5020da115b5d47cf"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/12_rq1b_hard_extracted_impact.pdf",
+      "sha256": "2579fdee437ba74e7a4e21adef854878f0b5dcd208a793422fca1149a33a9f81"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/12_rq1b_hard_extracted_impact.png",
+      "sha256": "0acae1a9473021297ba168039b6edad5b59d6b475bd03084d3f59e656181f94b"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/13_rq1b_gold_to_extracted_degradation.pdf",
+      "sha256": "55ae4ee4eca909fcadcc67ce4a994ac999b74277be9a7252dd95f13052872ba4"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/13_rq1b_gold_to_extracted_degradation.png",
+      "sha256": "43fbbdae638830ee9096b1ce4b9132b40598a248d4fc5896a826e00e762b83c8"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/14_rq1b_filtered_gold_failed_fields.pdf",
+      "sha256": "b6c6a2ff1c57d0dd4141d7c07d4b1f3daf2a35f12e9e233d4328227ff7e30416"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/14_rq1b_filtered_gold_failed_fields.png",
+      "sha256": "03befc162343e365f6e8b83603503b760ddbb490e38fbffa38b6d070538f5e80"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/15_rq1b_priority_mechanisms.pdf",
+      "sha256": "703d6301dbc1ba0b823afdf99263bd3d4b3d5676718ba7167f0dcb565c201b85"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/error_analysis/figures/15_rq1b_priority_mechanisms.png",
+      "sha256": "cb996dfc55ac1fa2e2e3eed29a328b137316d45da8e267da6d4aed0b4d32793f"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/evaluation/hard_diagnostics.json",
+      "sha256": "8678f0cc070739a33c3f1a53a2b2a149f2a5631c77c996fd19cca313743a9ff2"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/evaluation/per_query_metrics.jsonl",
+      "sha256": "8eb9ec4a6f0401449a721eb35e155a3225ba4d7ddc290635cf9c604543934d63"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/evaluation/ranking_metrics.json",
+      "sha256": "618ff218f31332e01b7b2f84bbb4fb7e8164c7680d1a92d0b37b72510d98fdea"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/evaluation/soft_diagnostics.json",
+      "sha256": "bcbe1967f29815380bd9c55ac188c08af028ad230a2ff6fb9ffee1340f22d3ef"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/method_evidence/hard_extracted_evidence.jsonl",
+      "sha256": "e68e78c75a56e21e0f0ab82a47b3a2f60a9e74d50638bb032a740a89eab2d442"
+    },
+    {
+      "path": "data/output/rq1/rq1b/v2/method_evidence/soft_extracted_evidence.jsonl",
+      "sha256": "1794348f31b85c7d728f79e3331f440d8450f414704902f9e589f06eaaa28893"
+    },
+    {
+      "path": "data/output/rq1/shared/unique_candidates_for_provenance.jsonl",
+      "sha256": "d42caf32d64568301aaf3766329a5f599a5e5fb882aca88e1c0764434eeb1cda"
+    },
+    {
+      "path": "data/output/rq1/shared/audit/pool_delta_report.json",
+      "sha256": "cc44258e1a73efaaa03523aff8758ebcf98ffb8617c9bc65302e920a02aa6383"
+    },
+    {
+      "path": "data/output/rq1/shared/audit/pool_delta_report.md",
+      "sha256": "5da8e3ee43fd5260d7ee43a96c6451f3713a208b97ad6999bf56f2d16559126e"
+    },
+    {
+      "path": "data/output/rq1/shared/method_evidence/manifest.json",
+      "sha256": "9a832b72539ba9065d9a350757049cba5d4fcda8427eaa197925f8816e6ad794"
+    },
+    {
+      "path": "data/output/rq1/shared/method_evidence/README.md",
+      "sha256": "27fb8b326a230498b1d9de64a40ec7fdb1ee738931c75acce724e8bee49aaec4"
+    },
+    {
+      "path": "data/output/rq1/shared/v1/query_candidates.audit.json",
+      "sha256": "bd6e1f4ce63be4c33c8acc854de15f818febb83d23918735a5c1bc37ff7df1c6"
+    },
+    {
+      "path": "data/output/rq1/shared/v1/query_candidates.jsonl",
+      "sha256": "2b26508cbbdfc5510e82042c685a4b0d0bdfbfc1826ad004c9a5f13ce8cb8ca5"
+    },
+    {
+      "path": "data/output/rq1/shared/v1/query_candidates.lock.before_repin_20260911.json",
+      "sha256": "a1863015a62f0911ccb3646cf4bef1c8b821eb0eb148201348e6c72b6ae80a89"
+    },
+    {
+      "path": "data/output/rq1/shared/v1/query_candidates.lock.json",
+      "sha256": "d809c9cd7c9f60a21f3fbeacfed08d1146e634a823a6d395e95ba5217f938e5c"
+    },
+    {
+      "path": "data/output/rq1/shared/v2/query_candidates_v2.jsonl",
+      "sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f"
+    },
+    {
+      "path": "data/output/rq1/shared/v2/query_candidates_v2.lock.json",
+      "sha256": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be"
+    },
+    {
+      "path": "data/gold/candidate_annotations.jsonl",
+      "sha256": "d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c"
+    },
+    {
+      "path": "data/gold/candidate_provenance.before_statement_taxonomy_migration.jsonl",
+      "sha256": "b1b1b6ac8e04e11df3e06631dfcc41ead3a75a1b3f81231c9e82d99d1b405b41"
+    },
+    {
+      "path": "data/gold/candidate_provenance.jsonl",
+      "sha256": "772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085"
+    },
+    {
+      "path": "data/gold/gold_evidence.jsonl",
+      "sha256": "15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc"
+    },
+    {
+      "path": "data/gold/rq2/manifest.json",
+      "sha256": "cb682eac64264c3c0381d4eeeac6a658c25ee8b474f9829fd47d12d253790e95"
+    },
+    {
+      "path": "data/gold/rq2/query_requirements.jsonl",
+      "sha256": "688b69b4a74353f282fa6cad82858dfd483aab93999f1ea98008c691e26252e3"
+    },
+    {
+      "path": "data/gold/rq2/rq2_exclusions.jsonl",
+      "sha256": "b7fff78e252058cf0f620af07e43e19976403e49a2f1e29c6571af074a90669d"
+    },
+    {
+      "path": "data/queries/queries.jsonl",
+      "sha256": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc"
+    },
+    {
+      "path": "data/chunks/chunks.jsonl",
+      "sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26"
+    },
+    {
+      "path": "config.py",
+      "sha256": "5bcc177997abfdb29033e47bf0d9d8f92496789277f00e78bb2cb7f2ca30d40b"
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "all_34_moved_files_byte_identical": true,
+    "all_83_protected_files_unchanged": true,
+    "source_directory_empty": true
+  },
+  "historical_path_resolution": "For historical paths starting data/output/rq2/, resolve using files[].source_path -> files[].current_path. Archived reports/manifests and the canonical frozen manifest retain original source paths and hashes.",
+  "historical_scripts": "Generators under scripts/ retain freeze-time code and hashes; their historical paths are not rewritten. Resolve archived inputs using this manifest before any separately authorized future maintenance.",
+  "no_retrieval_ranking_annotation_metrics_or_experiment_run": true
+}

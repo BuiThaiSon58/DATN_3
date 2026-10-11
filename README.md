@@ -29,10 +29,11 @@ Chương trình không nhận command-line argument. Mọi cấu hình nằm tro
 - Chunk corpus: `data/chunks/chunks.jsonl`
 - Query: `data/queries/queries.jsonl`
 - Gold lưu trữ, không dùng khi retrieval: `data/gold/`
-- Kết quả: `data/output/query_candidates.jsonl`
-- Khóa candidate pool: `data/output/query_candidates.lock.json`
-- Hard output: `data/output/hard_filtering_{gold,extracted}.jsonl`
-- Soft output: `data/output/soft_reranking_{gold,extracted}.jsonl`
+- Frozen pool: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`
+- Khóa candidate pool: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`
+- Gold outputs: `data/output/rq1/rq1a/v2/{hard_filtering,soft_reranking}_gold.jsonl`
+- Extracted outputs: `data/output/rq1/rq1b/v2/{hard_filtering,soft_reranking}_extracted.jsonl`
+- Cấu trúc output và ánh xạ đường dẫn lịch sử: [data/output/README.md](data/output/README.md).
 
 Mỗi dòng query tối thiểu:
 
@@ -75,8 +76,8 @@ chung `src/utils/provenance_matching.py`. Evaluation chưa thuộc pipeline này
 
 ## Khóa candidate pool
 
-Chạy `python main.py` lần đầu để tạo `query_candidates.jsonl` và fingerprint trong
-`query_candidates.lock.json`. Từ lần chạy thứ hai, chương trình kiểm tra fingerprint
+Candidate pool hiện tại là `query_candidates_v2.jsonl`, fingerprint nằm trong
+`query_candidates_v2.lock.json` dưới `data/output/rq1/shared/v2/`. Chương trình kiểm tra fingerprint
 của corpus, `query_id`/`query`, Top-N, retrieval version và output rồi chỉ đọc pool đã
 khóa. Thay đổi các field annotation như `gold_evidence` không làm thay đổi fingerprint.
 Nếu dữ liệu retrieval thay đổi, chương trình dừng và không tự tìm candidate lại.
@@ -109,10 +110,10 @@ cần chạy thêm baseline provenance do máy trích xuất, đổi thành
 
 Khi `RUN_EVALUATION=True`, pipeline đánh giá BM25 và các output Hard/Soft vừa tạo rồi ghi:
 
-- `data/output/evaluation/ranking_metrics.json`
-- `data/output/evaluation/per_query_metrics.jsonl`
-- `data/output/evaluation/hard_diagnostics.json`
-- `data/output/evaluation/soft_diagnostics.json`
+- `data/output/rq1/rq1a/v2/evaluation/ranking_metrics.json`
+- `data/output/rq1/rq1a/v2/evaluation/per_query_metrics.jsonl`
+- `data/output/rq1/rq1a/v2/evaluation/hard_diagnostics.json`
+- `data/output/rq1/rq1a/v2/evaluation/soft_diagnostics.json`
 
 Evaluation dùng `data/gold/gold_evidence.jsonl` làm relevance binary và join bằng
 `query_id + chunk_id`. Query không có Gold trong frozen Top-30 nhận metric bằng `0` trong
@@ -121,8 +122,8 @@ view `all_queries`; view `candidate_conditional` chỉ gồm query có Gold tron
 ## Canonical RQ1a dataset paths
 
 - Final query set: `data/queries/queries.jsonl` (87 queries).
-- Frozen BM25 Top-30 pool: `data/output/query_candidates.jsonl`.
-- Candidate lock and checksums: `data/output/query_candidates.lock.json`.
+- Frozen BM25 Top-30 pool: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`.
+- Candidate lock and checksums: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`.
 - Relevance annotation: `data/gold/candidate_annotations.jsonl`, keyed by
   `query_id + chunk_id`.
 - Candidate Gold provenance: `data/gold/candidate_provenance.jsonl`, keyed by

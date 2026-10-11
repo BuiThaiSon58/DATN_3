@@ -679,6 +679,8 @@ Date: 2026-09-15
 Status: ACTIVE  
 Supersedes: none (operational version selection under D004, D017, D018 and D021)
 
+Storage-path update (2026-10-09): the original paths below record the decision-time layout. The same active pool/lock now live in `data/output/rq1/shared/v2/`; Gold outputs in `data/output/rq1/rq1a/v2/`; Extracted outputs/comparison analysis in `data/output/rq1/rq1b/v2/`. RQ2 remains outside RQ1 under `data/output/rq2/`. This is a storage relocation with unchanged artifact bytes and experiment design; see `data/output/relocation_manifest_20261009.json`.
+
 Decision:
 Use `data/output/query_candidates_v2.jsonl` and its separate v2 lock for active
 RQ1 runs. Preserve v1 pool/lock and historical outputs. Retrieve again only the

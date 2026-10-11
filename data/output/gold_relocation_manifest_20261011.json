@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "relocation_date": "2026-10-11",
+  "source_directory": "data/gold",
+  "target_directory": "data/gold/rq1",
+  "scope": "Move four RQ1 Gold files and update Python readers; path-only changes, no annotation or experimental change",
+  "files": [
+    {
+      "old_path": "data/gold/candidate_annotations.jsonl",
+      "new_path": "data/gold/rq1/candidate_annotations.jsonl",
+      "sha256": "d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c"
+    },
+    {
+      "old_path": "data/gold/candidate_provenance.before_statement_taxonomy_migration.jsonl",
+      "new_path": "data/gold/rq1/candidate_provenance.before_statement_taxonomy_migration.jsonl",
+      "sha256": "b1b1b6ac8e04e11df3e06631dfcc41ead3a75a1b3f81231c9e82d99d1b405b41"
+    },
+    {
+      "old_path": "data/gold/candidate_provenance.jsonl",
+      "new_path": "data/gold/rq1/candidate_provenance.jsonl",
+      "sha256": "772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085"
+    },
+    {
+      "old_path": "data/gold/gold_evidence.jsonl",
+      "new_path": "data/gold/rq1/gold_evidence.jsonl",
+      "sha256": "15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc"
+    }
+  ],
+  "python_path_updates": [
+    {
+      "path": "config.py",
+      "sha256_before": "5bcc177997abfdb29033e47bf0d9d8f92496789277f00e78bb2cb7f2ca30d40b",
+      "sha256_after": "768b058c61cc82b12e3a36293102abaa2b3a9145ad8e41805080e593e175d495"
+    },
+    {
+      "path": "src/evaluation/rq1b_analysis.py",
+      "sha256_before": "b41da668f6bcdda9e1863051b08324890f4042d283fc67502ff6cd207c902ff7",
+      "sha256_after": "779ba09c1ca024ba62d8d6591c1fb1fe89b63264db60633102a81bbe0e3231f9"
+    },
+    {
+      "path": "src/evaluation/export_method_evidence.py",
+      "sha256_before": "f8eb8bdf8b9b8869daa82e54a59cc031da2e9d2914c1fc5cf2b59ba6b2465197",
+      "sha256_after": "738d37aa2c07549ef045d35beabfd2107b8552699fd7c12533e7659b755cec46"
+    },
+    {
+      "path": "scripts/rq2_b2a_resolution.py",
+      "sha256_before": "380d83ec40302946bb5eaa0343f81c77b1154945d026619ecb7cf0ed657b5307",
+      "sha256_after": "192ba1e5628828705588ad8ed9344ab28aa4f69644a7cad945e69aedbee2531b"
+    },
+    {
+      "path": "scripts/annotate_ready_query_requirements.py",
+      "sha256_before": "3537301c6b8b5d378d0eb0432806fc2e7adae175d90733f61d1f0bccb549aa5a",
+      "sha256_after": "34d8c1ce15c454323c1b435cf7761ce6a4b6ce502e1c9fe07b3abdcb1d1d57c7"
+    }
+  ],
+  "historical_snapshots_preserved": [
+    "config.before_hard_soft_run_20260911.py",
+    "data/migrations/promote_rq1a_top30_to_active/pre_promotion_snapshot/config.py",
+    "data/migrations/replace_vnm_q4_2025_with_vnm_q1_2025/pre_migration_snapshot/config.py"
+  ],
+  "historical_manifest_policy": "Frozen RQ1/RQ2 manifests retain original paths and hashes. Resolve the four relocated file paths using files[].old_path -> files[].new_path; do not rewrite frozen content.",
+  "validation": {
+    "status": "PASS",
+    "four_Gold_file_hashes_unchanged": true,
+    "protected_file_count": 116,
+    "RQ1_outputs_RQ2_gold_and_audit_queries_chunks_unchanged": true,
+    "five_Python_files_syntax_checked": true,
+    "config_Gold_paths_exist": true
+  },
+  "retrieval_ranking_evaluation_experiment_run": false
+}

@@ -33,27 +33,31 @@ from src.utils.provenance_matching import (
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "data" / "output" / "v2" / "error_analysis_rq1b"
+RQ1_GOLD_DIR = PROJECT_ROOT / "data" / "gold" / "rq1"
+RQ1_ROOT = PROJECT_ROOT / "data" / "output" / "rq1"
+RQ1A_V2 = RQ1_ROOT / "rq1a" / "v2"
+RQ1B_V2 = RQ1_ROOT / "rq1b" / "v2"
+DEFAULT_OUTPUT_DIR = RQ1B_V2 / "error_analysis"
 RANDOM_SEED = 20260921
 RESAMPLES = 20_000
 ALPHA = 0.05
 
 INPUT_PATHS = {
     "queries": PROJECT_ROOT / "data" / "queries" / "queries.jsonl",
-    "pool": PROJECT_ROOT / "data" / "output" / "query_candidates_v2.jsonl",
-    "pool_lock": PROJECT_ROOT / "data" / "output" / "query_candidates_v2.lock.json",
-    "candidate_provenance": PROJECT_ROOT / "data" / "gold" / "candidate_provenance.jsonl",
-    "candidate_annotations": PROJECT_ROOT / "data" / "gold" / "candidate_annotations.jsonl",
-    "gold_evidence": PROJECT_ROOT / "data" / "gold" / "gold_evidence.jsonl",
-    "hard_gold": PROJECT_ROOT / "data" / "output" / "v2" / "hard_filtering_gold.jsonl",
-    "hard_extracted": PROJECT_ROOT / "data" / "output" / "v2" / "hard_filtering_extracted.jsonl",
-    "soft_gold": PROJECT_ROOT / "data" / "output" / "v2" / "soft_reranking_gold.jsonl",
-    "soft_extracted": PROJECT_ROOT / "data" / "output" / "v2" / "soft_reranking_extracted.jsonl",
-    "ranking_metrics": PROJECT_ROOT / "data" / "output" / "v2" / "evaluation_rq1b" / "ranking_metrics.json",
-    "per_query_metrics": PROJECT_ROOT / "data" / "output" / "v2" / "evaluation_rq1b" / "per_query_metrics.jsonl",
-    "hard_diagnostics": PROJECT_ROOT / "data" / "output" / "v2" / "evaluation_rq1b" / "hard_diagnostics.json",
-    "soft_diagnostics": PROJECT_ROOT / "data" / "output" / "v2" / "evaluation_rq1b" / "soft_diagnostics.json",
-    "rq1b_manifest": PROJECT_ROOT / "data" / "output" / "v2" / "rq1b_run_manifest.json",
+    "pool": RQ1_ROOT / "shared" / "v2" / "query_candidates_v2.jsonl",
+    "pool_lock": RQ1_ROOT / "shared" / "v2" / "query_candidates_v2.lock.json",
+    "candidate_provenance": RQ1_GOLD_DIR / "candidate_provenance.jsonl",
+    "candidate_annotations": RQ1_GOLD_DIR / "candidate_annotations.jsonl",
+    "gold_evidence": RQ1_GOLD_DIR / "gold_evidence.jsonl",
+    "hard_gold": RQ1A_V2 / "hard_filtering_gold.jsonl",
+    "hard_extracted": RQ1B_V2 / "hard_filtering_extracted.jsonl",
+    "soft_gold": RQ1A_V2 / "soft_reranking_gold.jsonl",
+    "soft_extracted": RQ1B_V2 / "soft_reranking_extracted.jsonl",
+    "ranking_metrics": RQ1B_V2 / "evaluation" / "ranking_metrics.json",
+    "per_query_metrics": RQ1B_V2 / "evaluation" / "per_query_metrics.jsonl",
+    "hard_diagnostics": RQ1B_V2 / "evaluation" / "hard_diagnostics.json",
+    "soft_diagnostics": RQ1B_V2 / "evaluation" / "soft_diagnostics.json",
+    "rq1b_manifest": RQ1B_V2 / "rq1b_run_manifest.json",
 }
 
 METRICS = ("rr", "ndcg_at_5", "hit_at_1", "hit_at_5", "recall_at_5")

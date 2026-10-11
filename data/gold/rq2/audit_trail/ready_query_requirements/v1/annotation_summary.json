@@ -1,0 +1,13 @@
+{
+  "input_ready_queries": 69,
+  "annotated_draft": 64,
+  "needs_escalation": 5,
+  "total_required_units": 96,
+  "single_unit_queries": 32,
+  "multi_unit_queries": 32,
+  "numeric_units": 93,
+  "narrative_units": 3,
+  "review_priority_low": 18,
+  "review_priority_medium": 25,
+  "review_priority_high": 26
+}

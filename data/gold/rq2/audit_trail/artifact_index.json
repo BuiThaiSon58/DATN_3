@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "organization_date": "2026-10-10",
+  "last_updated": "2026-10-11",
+  "organization_strategy": "retain_existing_paths_with_logical_index",
+  "path_base": "repository_root",
+  "canonical_directory": "data/gold/rq2",
+  "canonical": {
+    "query_requirements": "data/gold/rq2/query_requirements.jsonl",
+    "rq2_exclusions": "data/gold/rq2/rq2_exclusions.jsonl",
+    "unit_support": null,
+    "manifest": "data/gold/rq2/manifest.json"
+  },
+  "working": {
+    "query_audit": {
+      "status": "complete",
+      "path": "data/output/rq2/query_audit_b1_20261009/query_audit.jsonl",
+      "artifact_directory": "data/output/rq2/query_audit_b1_20261009",
+      "future_target_directory": "data/output/rq2/query_audit"
+    },
+    "difficult_query_requirements": {
+      "status": "frozen",
+      "scope": "difficult_query_subset_only_not_whole_RQ2_Gold",
+      "path": "data/output/rq2/b2a_review_20261009/b2_review_resolution_v3.jsonl",
+      "artifact_directory": "data/output/rq2/b2a_review_20261009",
+      "history_directory": "data/output/rq2/archive/b2a_v1_v2_20261010",
+      "future_target_directory": "data/output/rq2/requirement_annotation/difficult_queries"
+    },
+    "reviewed_exclusions": {
+      "status": "historical_reviewed_set_published_as_canonical",
+      "path": "data/output/rq2/requirement_annotation/human_review/v1/rq2_exclusions_reviewed.jsonl",
+      "canonical_path": "data/gold/rq2/rq2_exclusions.jsonl"
+    },
+    "ready_query_requirements": {
+      "status": "historical_draft_superseded_by_human_approved_canonical",
+      "path": "data/output/rq2/ready_query_requirements/v1/required_evidence_units_draft.jsonl",
+      "artifact_directory": "data/output/rq2/ready_query_requirements/v1",
+      "canonical_path": "data/gold/rq2/query_requirements.jsonl",
+      "future_target_directory": "data/output/rq2/requirement_annotation/ready_queries/v1"
+    },
+    "ready_query_escalations": {
+      "status": "closed_by_human_adjudication",
+      "path": "data/output/rq2/ready_query_requirements/v1/needs_escalation.jsonl",
+      "decision_path": "data/output/rq2/requirement_annotation/human_review/v1/escalation_decisions.jsonl"
+    },
+    "ready_query_human_review": {
+      "status": "complete_requirements_published",
+      "path": "data/output/rq2/requirement_annotation/human_review/v1/required_evidence_units_reviewed.jsonl",
+      "note": "Historical adjudication snapshot; final approval is recorded in the finalization manifest and canonical Gold, not rewritten into this old payload.",
+      "final_approval_manifest": "data/output/rq2/requirement_merge/finalization_manifest.json",
+      "future_target_directory": "data/output/rq2/requirement_annotation/human_review"
+    },
+    "requirement_merge": {
+      "status": "complete_frozen",
+      "path": "data/output/rq2/requirement_merge/finalization_manifest.json",
+      "future_target_directory": "data/output/rq2/requirement_merge"
+    },
+    "support_annotation": {
+      "status": "not_started",
+      "path": null,
+      "future_target_directory": "data/output/rq2/support_annotation"
+    },
+    "evaluation": {
+      "status": "not_started",
+      "path": null,
+      "future_target_directory": "data/output/rq2/evaluation"
+    }
+  },
+  "rules": {
+    "existing_artifacts_moved": false,
+    "existing_artifacts_copied": false,
+    "existing_artifacts_overwritten": false,
+    "annotation_history_preserved": true,
+    "live_index_and_gold_readme_updated_after_requirements_freeze": true,
+    "new_runs_use_target_structure": true,
+    "versions_are_append_only": true,
+    "experimental_gold_must_be_canonical": true,
+    "canonical_requirements_require_complete_human_approval_and_freeze": true,
+    "empty_target_directories_are_not_completed_annotations": true
+  }
+}

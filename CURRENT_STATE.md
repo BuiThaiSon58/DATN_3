@@ -187,7 +187,7 @@ Unique chunks: 842
 File:
 
 ```text
-data/output/query_candidates.jsonl
+data/output/rq1/shared/v1/query_candidates.jsonl
 ```
 
 Historical SHA256:
@@ -199,7 +199,7 @@ Historical SHA256:
 Historical lock:
 
 ```text
-data/output/query_candidates.lock.json
+data/output/rq1/shared/v1/query_candidates.lock.json
 ```
 
 Historical lock SHA256:
@@ -224,14 +224,14 @@ Unique candidate chunks: 841
 Duplicate query/candidate pairs: 0
 ```
 
-Pool: `data/output/query_candidates_v2.jsonl`
+Pool: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`
 
 SHA256:
 ```text
 52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f
 ```
 
-Lock: `data/output/query_candidates_v2.lock.json`
+Lock: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`
 
 SHA256:
 ```text
@@ -557,12 +557,12 @@ historical v1 outputs preserved: YES
 
 Output files:
 ```text
-data/output/v2/hard_filtering_gold.jsonl
-data/output/v2/soft_reranking_gold.jsonl
-data/output/v2/evaluation/ranking_metrics.json
-data/output/v2/evaluation/per_query_metrics.jsonl
-data/output/v2/evaluation/hard_diagnostics.json
-data/output/v2/evaluation/soft_diagnostics.json
+data/output/rq1/rq1a/v2/hard_filtering_gold.jsonl
+data/output/rq1/rq1a/v2/soft_reranking_gold.jsonl
+data/output/rq1/rq1a/v2/evaluation/ranking_metrics.json
+data/output/rq1/rq1a/v2/evaluation/per_query_metrics.jsonl
+data/output/rq1/rq1a/v2/evaluation/hard_diagnostics.json
+data/output/rq1/rq1a/v2/evaluation/soft_diagnostics.json
 ```
 
 Observed filesystem mtimes (local Asia/Saigon): Hard 2026-09-15 21:58:38; Soft 21:58:38; evaluation 21:58:40. These are mtimes, not a full run manifest.
@@ -583,7 +583,7 @@ Observed filesystem mtimes (local Asia/Saigon): Hard 2026-09-15 21:58:38; Soft 2
 | Hard Gold | 0.902435897436 | 0.898865636146 | 0.846153846154 | 0.984615384615 | 0.969230769231 |
 | Soft Gold | 0.749493839494 | 0.737087752842 | 0.615384615385 | 0.953846153846 | 0.889743589744 |
 
-Source: actual `data/output/v2/evaluation/ranking_metrics.json`. These are observed Gold-mode results, not statistical superiority or extracted-mode robustness evidence. `metric_degradation={}` because extracted runs were not included. Comparing v1 and v2 is not a controlled matcher ablation: query/pool/annotation versions changed.
+Source: actual `data/output/rq1/rq1a/v2/evaluation/ranking_metrics.json`. These are observed Gold-mode results, not statistical superiority or extracted-mode robustness evidence. `metric_degradation={}` because extracted runs were not included. Comparing v1 and v2 is not a controlled matcher ablation: query/pool/annotation versions changed.
 
 ---
 
@@ -710,11 +710,11 @@ Thesis Results/Discussion: NOT YET DRAFTED
 Current RQ1b paths:
 
 ```text
-data/output/v2/hard_filtering_extracted.jsonl
-data/output/v2/soft_reranking_extracted.jsonl
-data/output/v2/evaluation_rq1b/
-data/output/v2/rq1b_run_manifest.json
-data/output/v2/error_analysis_rq1b/
+data/output/rq1/rq1b/v2/hard_filtering_extracted.jsonl
+data/output/rq1/rq1b/v2/soft_reranking_extracted.jsonl
+data/output/rq1/rq1b/v2/evaluation/
+data/output/rq1/rq1b/v2/rq1b_run_manifest.json
+data/output/rq1/rq1b/v2/error_analysis/
 ```
 
 Controlled-run validation:
@@ -1091,13 +1091,13 @@ Do not infer completion from planned work or conflate annotation file updates wi
 ### Active paths and runtime
 
 - queries / Gold Query Provenance / required_fields: `data/queries/queries.jsonl`.
-- frozen pool and candidate machine snapshots: `data/output/query_candidates_v2.jsonl`.
-- frozen lock: `data/output/query_candidates_v2.lock.json`.
+- frozen pool and candidate machine snapshots: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`.
+- frozen lock: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`.
 - Gold Candidate Provenance: `data/gold/candidate_provenance.jsonl`.
 - query-specific relevance: `data/gold/candidate_annotations.jsonl`.
 - evaluator Gold: `data/gold/gold_evidence.jsonl` (not query-file placeholders).
-- Gold and Extracted outputs/evaluation: `data/output/v2/` (sections 16 and 18).
-- RQ1b error analysis/statistics: `data/output/v2/error_analysis_rq1b/`.
+- Gold and Extracted outputs/evaluation: `data/output/rq1/` (sections 16 and 18).
+- RQ1b error analysis/statistics: `data/output/rq1/rq1b/v2/error_analysis/`.
 
 Current config: TOP_N=30; frozen-only=True; REBUILD_CHUNKS=False; CANDIDATE_POOL_BUILD_ONCE=True; FINAL_QUERY_SET_PENDING=False; PREPARE_CANDIDATE_PROVENANCE=False; PREPARE_CANDIDATE_PROVENANCE_BATCHES=False; BUILD_GOLD_EVIDENCE=False; RUN_HARD_FILTERING=True; RUN_SOFT_RERANKING=True; RUN_EVALUATION=True; RERANK_PROVENANCE_MODES=("gold",). RQ1b was run with a recorded in-memory override to Extracted mode; `config.py` remains Gold mode. Re-running `python -B main.py` therefore runs/writes Gold-mode v2 outputs and does not reproduce RQ1b unless the mode is deliberately changed or the manifest procedure is followed.
 
@@ -1118,9 +1118,9 @@ Historical temporary schema: `gold_evidence_q070_q084_temp.jsonl` had extra anno
 - `audit_pool_delta.py`: DELETED on 2026-09-16; formerly a comparison helper requiring the corresponding v1 annotation snapshot.
 - `migrate_candidate_pool_v2.py`: DELETED on 2026-09-16; formerly the one-shot migration. Its original extracted query metadata differed from the later approved embedded correction.
 - `sync_gold_to_pool_v2.py`: DELETED on 2026-09-16; formerly one-shot preparation, not a finalization runner. Do not instruct future sessions to execute these absent scripts.
-- `data/output/audit/pool_delta_report.*`: historical pre-annotation delta; hashes/status are not the latest completion state.
+- `data/output/rq1/shared/audit/pool_delta_report.*`: historical pre-annotation delta; hashes/status are not the latest completion state.
 - `data/migrations/sync_gold_to_pool_v2/manifest.json`: pending/pre-finalization snapshot, retains old pool hash. Do not interpret it as current run manifest.
-- `data/output/unique_candidates_for_provenance.jsonl`: not refreshed in the v2 canonical sync; do not use it as active membership source. PREPARE flag is off.
+- `data/output/rq1/shared/unique_candidates_for_provenance.jsonl`: not refreshed in the v2 canonical sync; do not use it as active membership source. PREPARE flag is off.
 - `candidate_provenance.before_statement_taxonomy_migration.jsonl`: historical backup, not active provenance.
 
 ### Current input hashes (audit snapshot, not retroactive run manifest)
@@ -1196,8 +1196,8 @@ Implemented root script `plot_evaluation.py`. It supports two independent read-o
 No Gold labels, ranking outputs or experimental metrics are generated by the plotter.
 
 ```powershell
-py plot_evaluation.py --evaluation-dir data/output/v2/evaluation
-python plot_evaluation.py --error-analysis-dir data/output/v2/error_analysis_rq1b
+py plot_evaluation.py --evaluation-dir data/output/rq1/rq1a/v2/evaluation
+python plot_evaluation.py --error-analysis-dir data/output/rq1/rq1b/v2/error_analysis
 ```
 
 At least one of `--evaluation-dir` or `--error-analysis-dir` is required. Optional `--output-dir` changes the figure destination when plotting one input folder. Default destinations are the respective input folder's `figures/` directory. Re-running replaces figure files only; it does not run main.py. PNG uses 300 dpi; PDF is vector; no interactive plt.show() by default.
@@ -1221,7 +1221,7 @@ Recommended main-slide figures: 01, 04, 06 and optionally 08; others support the
 
 Interpretation constraints for these RQ1a figures: they visualize Gold results only; their historical `metric_degradation={}` means no degradation result in that RQ1a file, not zero degradation. RQ1b degradation and statistical tests now live in separate artifacts described in sections 18 and 37. Neither experiment measures corpus-level miss rates or RQ2 evidence sufficiency.
 
-RQ1b error-analysis visualization validation passed and source hashes remained unchanged. Six additional stems (12 files, PNG/PDF) are present under `data/output/v2/error_analysis_rq1b/figures/`:
+RQ1b error-analysis visualization validation passed and source hashes remained unchanged. Six additional stems (12 files, PNG/PDF) are present under `data/output/rq1/rq1b/v2/error_analysis/figures/`:
 
 1. `10_rq1b_provenance_mismatch_overview` - 500 no-mismatch vs 341 mismatch chunks; field counts overlap.
 2. `11_rq1b_failure_mechanisms` - overlapping observed/current-implementation-reproduced mechanism labels, not proven historical causes.
@@ -1299,7 +1299,7 @@ RQ1b was completed on the same pinned v2 benchmark as RQ1a. Only Candidate Prove
 The run manifest records input/code/output hashes, the Git commit, Python version, the in-memory overrides, validation results and limitations:
 
 ```text
-data/output/v2/rq1b_run_manifest.json
+data/output/rq1/rq1b/v2/rq1b_run_manifest.json
 ```
 
 ### Generated and validated error-analysis artifact
@@ -1321,7 +1321,7 @@ The generator refuses to overwrite an existing artifact. It hashes all canonical
 Output:
 
 ```text
-data/output/v2/error_analysis_rq1b/
+data/output/rq1/rq1b/v2/error_analysis/
 ├── chunk_provenance_comparison.jsonl  # 841 unique chunks
 ├── gold_pair_error_audit.jsonl        # 97 Gold query-chunk pairs in pool
 ├── per_query_transitions.jsonl        # 65 candidate-answerable queries
@@ -1380,7 +1380,7 @@ Git state at artifact generation remains dirty because the RQ1b outputs, analysi
 
 - Extended `plot_evaluation.py` with independent `--error-analysis-dir` support while preserving the existing `--evaluation-dir` mode.
 - Added read-only validation for the seven RQ1b error-analysis files: record counts, unique IDs/pairs, mismatch-field totals, Hard Gold-pair conservation, all-Gold-lost query membership, priority-chunk counts, statistical p-value/CI shape and manifest output hashes.
-- Generated and visually inspected six RQ1b error-analysis figures, each as PNG (300 dpi) and PDF vector, under `data/output/v2/error_analysis_rq1b/figures/`.
+- Generated and visually inspected six RQ1b error-analysis figures, each as PNG (300 dpi) and PDF vector, under `data/output/rq1/rq1b/v2/error_analysis/figures/`.
 - Re-ran plotting validation: 841 chunks, 341 mismatches, 97 Gold pairs, 49 Hard survivors, 48 Hard-filtered Gold pairs, 21 all-Gold-lost queries, 22 priority unique chunks and 65 paired statistical queries. Validation PASS; all seven source-file SHA256 values remained unchanged during plotting.
 - No query, frozen pool, Gold annotation, Extracted snapshot, ranking output or evaluation metric was modified. Retrieval, preprocessing, Hard, Soft and evaluation were not executed.
 
@@ -1415,3 +1415,17 @@ commit/push/fresh-clone verification: NOT COMPLETED
 ```
 
 Do not delete or commit `prompt.md` based only on this context update; its role is UNKNOWN and requires user confirmation or an independent content audit.
+
+---
+
+## 39. Output directory reorganization — 2026-10-09
+
+RQ1 outputs now live under `data/output/rq1/`: Gold results in `rq1a/v1` and `rq1a/v2`, Extracted results and controlled comparison analyses in `rq1b/v2`, and common frozen pools/locks/audits in `shared`. RQ2 stays under `data/output/rq2/`.
+
+Method evidence is split into `rq1a/v2/method_evidence` (Gold) and `rq1b/v2/method_evidence` (Extracted). Its original four-method manifest/README remain under `shared/method_evidence`.
+
+The relocation changes paths only: 73 RQ1 files were moved with identical SHA-256, and all five RQ2 audit files retained their locations and hashes. No retrieval, Hard/Soft ranking, metric evaluation or figure generation was executed. Experiment parameters, query/Gold annotations and frozen pool/lock bytes remain unchanged.
+
+Active paths in config.py and the analysis/evidence exporters were updated. Path references in this document now point to relocated artifacts. Historical run manifests, code/config hashes and lock path strings retain their original generation-time meaning; the file-by-file mapping is `data/output/relocation_manifest_20261009.json`. D022's original output paths are historical storage locations; its benchmark/scoring decision is unchanged by this storage migration.
+
+See `data/output/README.md` for the current layout and read-only access guidance. No commit or push is claimed by this reorganization.

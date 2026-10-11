@@ -1,0 +1,77 @@
+{
+  "artifact": "method_evidence_v1",
+  "created_at": "2026-10-09T13:52:55.009891+00:00",
+  "generator": "src/evaluation/export_method_evidence.py",
+  "generator_sha256": "e86cc2e30d2a832f32253f24dc2033291ec860605d41bd6c9cff938a28902f4f",
+  "source_sha256": {
+    "config.py": "31604bbd859a79e7103bc50c42c407d6ed6500d263841666b02dace35305db10",
+    "data/gold/candidate_annotations.jsonl": "d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c",
+    "data/gold/candidate_provenance.jsonl": "772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085",
+    "data/gold/gold_evidence.jsonl": "15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc",
+    "data/output/query_candidates_v2.jsonl": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "data/output/query_candidates_v2.lock.json": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "data/output/v2/error_analysis_rq1b/chunk_provenance_comparison.jsonl": "e414ea5cc9a01c548a841f97fc0f7a0763dad11bca7f660c9004a8e8e810d57b",
+    "data/output/v2/error_analysis_rq1b/gold_pair_error_audit.jsonl": "98d50ba3727e0aaa767b9c97097b8c19262a83b65202895df75f8484b701c0c7",
+    "data/output/v2/error_analysis_rq1b/manifest.json": "cab93536fde0177886997bba587b78f2666934e51b1204e05acc9c04fe08b1d4",
+    "data/output/v2/error_analysis_rq1b/per_query_transitions.jsonl": "dac3437ca7f4ab5aca984d594ce4e451287081c4fd333801c1f7518a1189e87c",
+    "data/output/v2/error_analysis_rq1b/representative_cases.jsonl": "dcfe82bdb65566f7a7b2da5e9dcb635fbe2c637d7521b41901451e3b37ec7b0c",
+    "data/output/v2/error_analysis_rq1b/statistical_tests.json": "c78376641720024e4e71d4be8997487c012ce0611b41a0c8498e2414e858f30f",
+    "data/output/v2/error_analysis_rq1b/summary.json": "a4c035a166c7db40e211f15191a55bbfa0a65cc718f6925c90d202195fa7c392",
+    "data/output/v2/evaluation/hard_diagnostics.json": "84523b0b52ee9f1dd70b34959a649bcd9943eafdeb57b7d5c3ca8875ec40ad2a",
+    "data/output/v2/evaluation/per_query_metrics.jsonl": "f26d21e7b639915ae5b1a8c743134c0db1ba162d65a7cbd445b15a7ff49516d4",
+    "data/output/v2/evaluation/ranking_metrics.json": "267940857cd95cc49713fe84957849096cadd9c3425652e1454d5d87ae774e47",
+    "data/output/v2/evaluation/soft_diagnostics.json": "eec3415c2c2e89c05ceb776c072be9a5919576a830f04480146b60b0e18826f8",
+    "data/output/v2/evaluation_rq1b/hard_diagnostics.json": "8678f0cc070739a33c3f1a53a2b2a149f2a5631c77c996fd19cca313743a9ff2",
+    "data/output/v2/evaluation_rq1b/per_query_metrics.jsonl": "8eb9ec4a6f0401449a721eb35e155a3225ba4d7ddc290635cf9c604543934d63",
+    "data/output/v2/evaluation_rq1b/ranking_metrics.json": "618ff218f31332e01b7b2f84bbb4fb7e8164c7680d1a92d0b37b72510d98fdea",
+    "data/output/v2/evaluation_rq1b/soft_diagnostics.json": "bcbe1967f29815380bd9c55ac188c08af028ad230a2ff6fb9ffee1340f22d3ef",
+    "data/output/v2/hard_filtering_extracted.jsonl": "ecee2866cc804b7d5e1fda0769c3526292d010c83413b4dbad643fc930e8c574",
+    "data/output/v2/hard_filtering_gold.jsonl": "160ef91dea19a4eb05cb52c71bd6fba23eb0501ab9f9f43a9c908d1fcfdff674",
+    "data/output/v2/rq1b_run_manifest.json": "735a1a45213be091a0983cd838c2b9bc27d754669ee463bfca20260434a00971",
+    "data/output/v2/soft_reranking_extracted.jsonl": "1b0f7d53aba7afa228cedfa121e4f12c90aeb07d405e03a650968f6a3923c07b",
+    "data/output/v2/soft_reranking_gold.jsonl": "111755f5139377e3ff440a1aab08448bdcdf181489155b5b3e76ee5078011804",
+    "data/queries/queries.jsonl": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc"
+  },
+  "methods": {
+    "hard_gold": {
+      "queries": 87,
+      "evidence_chunks": 413,
+      "empty_evidence_queries": 11,
+      "saved_ranking_entries_preserved": true,
+      "output_sha256": "e02a8b85d21cbbea6762f5e02265e49ececcec9a7abf45197fab3b5f48467b2c"
+    },
+    "soft_gold": {
+      "queries": 87,
+      "evidence_chunks": 2610,
+      "empty_evidence_queries": 0,
+      "saved_ranking_entries_preserved": true,
+      "output_sha256": "d40012bad5bd0dc0f63805699bb22c88af8c9d95e0fd0dce46b233f6ca7e2d92"
+    },
+    "hard_extracted": {
+      "queries": 87,
+      "evidence_chunks": 296,
+      "empty_evidence_queries": 32,
+      "saved_ranking_entries_preserved": true,
+      "output_sha256": "e68e78c75a56e21e0f0ab82a47b3a2f60a9e74d50638bb032a740a89eab2d442"
+    },
+    "soft_extracted": {
+      "queries": 87,
+      "evidence_chunks": 2610,
+      "empty_evidence_queries": 0,
+      "saved_ranking_entries_preserved": true,
+      "output_sha256": "1794348f31b85c7d728f79e3331f440d8450f414704902f9e589f06eaaa28893"
+    }
+  },
+  "validation": {
+    "protected_files_unchanged": true,
+    "query_pool_rank_score_joins_validated": true,
+    "retrieval_ranking_evaluation_executed": false
+  },
+  "interpretation": [
+    "Evidence contains all saved ranked chunks, without a new Top-k choice or padding.",
+    "All saved method metadata, scores, weights and decisions are copied without recomputation.",
+    "audit_only is post-hoc annotation and is not part of evidence payload or ranking input.",
+    "Mechanisms do not establish historical generation-time causes.",
+    "Relevance is not sufficiency; covered units and RQ2 sufficiency are not annotated."
+  ]
+}
