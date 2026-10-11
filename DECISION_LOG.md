@@ -1,393 +1,336 @@
 # DECISION_LOG.md
 
-**Project:** Đồ án tốt nghiệp  
-**Log version:** 1.3
-**Last updated:** 2026-10-11
+**Dự án:** Đồ án tốt nghiệp
+**Phiên bản nhật ký:** 1.4
+**Cập nhật lần cuối:** 2026-10-11
 
-> Không xóa decision cũ.
-> Nếu decision không còn áp dụng, đổi thành DEPRECATED và ghi decision superseding.
+> Không xóa quyết định cũ.
+> Nếu quyết định không còn áp dụng, đổi trạng thái thành DEPRECATED và ghi rõ quyết định thay thế.
+> Đây là bản chuyển ngữ; không bổ sung hoặc thay đổi quyết định nghiên cứu.
 
----
+## Quy ước thuật ngữ và trạng thái
 
-## Status Values
+Trong tài liệu này, “dữ liệu chuẩn” là dữ liệu Gold đã được con người kiểm chứng; “dữ liệu trích xuất” là dữ liệu Extracted do chương trình tạo ra. “Thông tin nguồn gốc” mô tả doanh nghiệp, kỳ báo cáo, kỳ của bằng chứng, phạm vi báo cáo và loại báo cáo. “Chốt cố định” nghĩa là đã xác nhận phiên bản và không được âm thầm sửa đổi.
+
+Tên phương pháp Hard/Soft, mã quyết định, tên trường dữ liệu, đường dẫn và mã trạng thái được giữ nguyên để đối chiếu với chương trình:
 
 - `ACTIVE` — đang áp dụng.
-- `TENTATIVE` — chưa freeze/chốt hoàn toàn.
-- `OPTIONAL` — chỉ làm nếu đủ thời gian.
+- `TENTATIVE` — chưa chốt hoàn toàn.
+- `OPTIONAL` — chỉ thực hiện nếu đủ thời gian.
 - `DEPRECATED` — không còn áp dụng.
 
 ---
 
-# Active Decisions
+# Các quyết định đang áp dụng
 
-## D001 — Current thesis direction
+## D001 — Hướng nghiên cứu hiện tại của khóa luận
 
-**Date:** 2026-09-09  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-09-09
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Đề tài tập trung vào:
+Đề tài tập trung vào trích xuất và chuẩn hóa thông tin nguồn gốc bằng OCR từ báo cáo tài chính PDF, phục vụ xếp hạng bằng chứng và đánh giá mức độ đầy đủ của tập bằng chứng.
 
-**OCR-based provenance extraction and normalization from financial report PDFs for evidence ranking and evidence sufficiency evaluation.**
+Hệ thống nhiều tác tử/LangGraph không phải đóng góp chính.
 
-Multi-Agent/LangGraph không phải contribution chính.
+### Lý do
 
-### Reason
+Trọng tâm là thông tin nguồn gốc của báo cáo tài chính, mức độ vững của kết quả xếp hạng khi thông tin này có lỗi và mức độ đầy đủ của bằng chứng.
 
-Research focus là provenance của financial PDF, ranking robustness và sufficiency.
+### Ảnh hưởng
 
-### Impact
-
-- **dataset:** cần Gold/Extracted provenance.
-- **schema:** provenance fields được quản lý rõ.
-- **experiment:** RQ1 + RQ2.
-- **report:** không framing agent orchestration là novelty chính.
+- **Dữ liệu:** cần tách thông tin nguồn gốc chuẩn và thông tin tự động trích xuất.
+- **Cấu trúc dữ liệu:** quản lý rõ các trường thông tin nguồn gốc.
+- **Thực nghiệm:** RQ1 và RQ2.
+- **Trình bày:** không coi việc điều phối tác tử là điểm mới chính.
 
 ---
 
-## D002 — RQ1 split
+## D002 — Phân chia RQ1
 
-**Date:** 2026-08 / 2026-09  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-08 / 2026-09
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-RQ1 gồm:
+RQ1 gồm hai phần:
 
-```text
-RQ1a: Gold/accurate Candidate Provenance
-RQ1b: Extracted/imperfect Candidate Provenance + robustness
-```
+- RQ1a: sử dụng thông tin nguồn gốc chuẩn của đoạn ứng viên.
+- RQ1b: sử dụng thông tin nguồn gốc tự động trích xuất, có thể không chính xác; đánh giá độ vững trước lỗi.
 
-### Reason
+### Lý do
 
-Cần tách upper-bound effect của correct provenance khỏi effect khi provenance tự động có lỗi.
+Cần tách hiệu quả trong điều kiện thông tin nguồn gốc chính xác, dùng làm mốc giới hạn trên, khỏi hiệu quả khi thông tin tự động có lỗi.
 
-### Impact
+### Ảnh hưởng
 
-- **dataset:** Gold và Extracted provenance phải tách.
-- **schema:** cùng provenance field set.
-- **experiment:** Gold vs Extracted controlled comparison.
-- **report:** RQ1a/RQ1b phải báo riêng.
+- **Dữ liệu:** tách hai loại thông tin nguồn gốc.
+- **Cấu trúc dữ liệu:** sử dụng cùng tập trường ngữ nghĩa.
+- **Thực nghiệm:** so sánh có kiểm soát giữa dữ liệu chuẩn và dữ liệu trích xuất.
+- **Trình bày:** báo cáo riêng RQ1a và RQ1b.
 
 ---
 
-## D003 — Same-Information Principle
+## D003 — Nguyên tắc cung cấp cùng thông tin
 
-**Date:** 2026-08  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-08
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Hard và Soft nhận cùng provenance information cho cùng query.
+Hard và Soft nhận cùng thông tin nguồn gốc cho cùng một câu hỏi. Không cung cấp thêm siêu dữ liệu chuẩn riêng cho Soft.
 
-Không để Soft nhận thêm Gold metadata.
+### Lý do
 
-### Reason
+Bảo đảm so sánh công bằng và có kiểm soát.
 
-Đảm bảo fair controlled comparison.
+### Ảnh hưởng
 
-### Impact
-
-- **dataset:** `required_fields` phải được freeze.
-- **schema:** same query provenance fields cho Hard và Soft.
-- **experiment:** khác biệt chỉ nằm ở cách sử dụng provenance.
-- **report:** phải nêu Same-Information explicitly.
+- **Dữ liệu:** phải chốt cố định `required_fields`.
+- **Cấu trúc dữ liệu:** Hard và Soft sử dụng cùng các trường nguồn gốc của câu hỏi.
+- **Thực nghiệm:** khác biệt chỉ nằm ở cách sử dụng thông tin nguồn gốc.
+- **Trình bày:** nêu rõ nguyên tắc cùng thông tin.
 
 ---
 
-## D004 — Frozen Candidate Pool
+## D004 — Chốt cố định tập ứng viên
 
-**Date:** 2026-08  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-08
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-First-stage candidate pool phải được freeze trước khi so sánh:
+Tập ứng viên từ bước truy xuất ban đầu phải được chốt cố định trước khi so sánh phương pháp cơ sở, Hard và Soft.
 
-```text
-baseline
-Hard
-Soft
-```
+### Lý do
 
-### Reason
+Không trộn khác biệt của bước tạo ứng viên với khác biệt của bước xếp hạng lại.
 
-Không trộn candidate-generation difference với reranking difference.
+### Ảnh hưởng
 
-### Impact
-
-- **dataset:** shared candidate pool.
-- **schema:** pool có query-candidate membership authoritative.
-- **experiment:** all methods use same pool.
-- **report:** controlled experiment.
+- **Dữ liệu:** dùng chung tập ứng viên.
+- **Cấu trúc dữ liệu:** tập đã chốt là căn cứ chính thức cho quan hệ câu hỏi–ứng viên.
+- **Thực nghiệm:** mọi phương pháp sử dụng cùng tập này.
+- **Trình bày:** mô tả đây là thực nghiệm có kiểm soát.
 
 ---
 
-## D005 — Separate Candidate-generation Failure from Reranking Failure
+## D005 — Tách lỗi tạo ứng viên khỏi lỗi xếp hạng lại
 
-**Date:** 2026-08  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-08
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Nếu relevant evidence không nằm trong frozen Top-N:
+Nếu bằng chứng liên quan không nằm trong N ứng viên đầu đã chốt, đó là lỗi ở bước tạo ứng viên, không phải lỗi xếp hạng lại.
 
-```text
-candidate-generation failure
-```
+### Lý do
 
-không phải reranking failure.
+Bộ xếp hạng lại không thể phục hồi một ứng viên vốn không có trong đầu vào.
 
-### Reason
+### Ảnh hưởng
 
-Reranker không thể phục hồi candidate không có trong pool.
-
-### Impact
-
-- **dataset:** cần biết query nào có relevant candidate trong pool.
-- **schema:** không đổi.
-- **experiment:** report All và Candidate-conditional.
-- **report:** không đổ lỗi cho reranker khi evidence ngoài pool.
+- **Dữ liệu:** xác định câu hỏi nào có ứng viên liên quan trong tập.
+- **Cấu trúc dữ liệu:** không thay đổi.
+- **Thực nghiệm:** báo cáo cả toàn bộ câu hỏi và nhóm có bằng chứng liên quan trong tập ứng viên.
+- **Trình bày:** không quy lỗi cho bộ xếp hạng lại khi bằng chứng nằm ngoài tập.
 
 ---
 
-## D006 — Annotation Review Batch Size
+## D006 — Quy mô mỗi đợt rà soát gán nhãn
 
-**Date:** 2026-09  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-09
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Khi review annotation lớn, ưu tiên batch khoảng:
+Khi rà soát lượng lớn nhãn, ưu tiên các đợt khoảng 40 bản ghi nếu phù hợp.
 
-```text
-40 records
-```
+### Lý do
 
-khi phù hợp.
+Dễ kiểm soát chất lượng và sửa lỗi.
 
-### Reason
+### Ảnh hưởng
 
-Dễ kiểm soát chất lượng và correction.
-
-### Impact
-
-- **dataset:** không đổi schema.
-- **schema:** none.
-- **experiment:** none.
-- **report:** none.
+- **Dữ liệu:** không đổi cấu trúc.
+- **Cấu trúc dữ liệu, thực nghiệm và trình bày:** không có thay đổi riêng.
 
 ---
 
-## D007 — PDF Only When Necessary
+## D007 — Chỉ yêu cầu PDF khi cần thiết
 
-**Date:** 2026-09  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-09
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Không yêu cầu PDF cho mọi annotation.
+Không yêu cầu PDF cho mọi bản ghi. Chỉ yêu cầu PDF hoặc ảnh trang khi văn bản OCR hay bố cục đã trích xuất không đủ để xác minh.
 
-Chỉ yêu cầu PDF/page image khi OCR/text/layout hiện tại không đủ xác minh.
+### Lý do
 
-### Reason
+Giảm công việc thủ công nhưng vẫn bảo vệ chất lượng dữ liệu chuẩn.
 
-Giảm manual overhead nhưng vẫn bảo vệ Gold quality.
+### Ảnh hưởng
 
-### Impact
-
-- **dataset:** chỉ các ambiguous record cần visual verification.
-- **schema:** none.
-- **experiment:** Gold quality.
-- **report:** annotation methodology.
+- **Dữ liệu:** chỉ các bản ghi mơ hồ cần kiểm tra trực quan.
+- **Cấu trúc dữ liệu:** không thay đổi.
+- **Thực nghiệm:** bảo vệ chất lượng dữ liệu chuẩn.
+- **Trình bày:** ghi rõ phương pháp gán nhãn.
 
 ---
 
-## D008 — Financial Table Cell Interpretation
+## D008 — Cách hiểu ô số liệu trong bảng tài chính
 
-**Date:** 2026-08 / 2026-09  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-08 / 2026-09
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Financial value phải được hiểu theo:
+Một giá trị tài chính phải được hiểu cùng tên dòng, tên cột và giá trị ô.
 
-```text
-row identity + column identity + cell value
-```
+### Lý do
 
-### Reason
+Một con số riêng lẻ không có đủ ý nghĩa tài chính nếu mất ngữ cảnh dòng/cột.
 
-Một số riêng lẻ không có đủ financial meaning nếu mất row/column context.
+### Ảnh hưởng
 
-### Impact
-
-- **dataset:** Gold evidence cần giữ cell context.
-- **schema:** row/column information quan trọng.
-- **experiment:** tránh false relevance.
-- **report:** financial-table annotation rule.
+- **Dữ liệu:** bằng chứng chuẩn phải giữ ngữ cảnh ô.
+- **Cấu trúc dữ liệu:** thông tin dòng/cột là thành phần quan trọng.
+- **Thực nghiệm:** tránh gán nhầm bằng chứng là liên quan.
+- **Trình bày:** nêu quy tắc gán nhãn bảng tài chính.
 
 ---
 
-## D009 — Query Schema Normalization Before Annotation
+## D009 — Chuẩn hóa cấu trúc câu hỏi trước khi gán nhãn
 
-**Date:** 2026-08 / 2026-09  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-08 / 2026-09
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Nếu query batches khác schema:
+Nếu các đợt câu hỏi có cấu trúc khác nhau, chuẩn hóa trước khi gán nhãn.
 
-```text
-normalize schema before annotation
-```
+### Lý do
 
-### Reason
+Không để quy tắc gán nhãn phụ thuộc định dạng của từng đợt.
 
-Không để annotation rules phụ thuộc batch format.
+### Ảnh hưởng
 
-### Impact
-
-- **dataset:** normalized query records.
-- **schema:** one active query schema.
-- **experiment:** consistent input.
-- **report:** reproducibility.
+- **Dữ liệu:** các bản ghi câu hỏi được chuẩn hóa.
+- **Cấu trúc dữ liệu:** chỉ một cấu trúc câu hỏi đang áp dụng.
+- **Thực nghiệm:** đầu vào nhất quán.
+- **Trình bày:** hỗ trợ tái lập kết quả.
 
 ---
 
-## D010 — Gold vs Extracted Provenance
+## D010 — Phân biệt nguồn gốc chuẩn và nguồn gốc trích xuất
 
-**Date:** 2026-08  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-08
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Gold provenance:
+Thông tin nguồn gốc chuẩn là dữ liệu tham chiếu được con người kiểm chứng. Thông tin nguồn gốc trích xuất do chương trình tự động tạo ra, có thể thiếu hoặc sai.
 
-```text
-human-verified ground truth
-```
+### Lý do
 
-Extracted provenance:
+Phân biệt dữ liệu chuẩn với đầu ra của máy.
 
-```text
-automatic machine-generated provenance
-may be incomplete or wrong
-```
+### Ảnh hưởng
 
-### Reason
-
-Cần phân biệt ground truth và machine output.
-
-### Impact
-
-- **dataset:** two provenance views.
-- **schema:** same semantic fields where possible.
-- **experiment:** RQ1a vs RQ1b.
-- **report:** separate Gold and Extracted definitions.
+- **Dữ liệu:** giữ hai cách biểu diễn nguồn gốc.
+- **Cấu trúc dữ liệu:** dùng cùng các trường ngữ nghĩa khi có thể.
+- **Thực nghiệm:** RQ1a và RQ1b.
+- **Trình bày:** định nghĩa rõ Gold và Extracted.
 
 ---
 
-## D011 — RQ2 Remains Downstream of RQ1
+## D011 — RQ2 sử dụng kết quả của RQ1
 
-**Date:** 2026-08 / 2026-09  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-08 / 2026-09
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-RQ2 dùng ranking/evidence output của RQ1.
+RQ2 sử dụng kết quả xếp hạng/bằng chứng của RQ1. Không mở rộng RQ2 thành một khóa luận độc lập.
 
-Không mở rộng RQ2 thành một thesis độc lập.
+### Lý do
 
-### Reason
+Giữ phạm vi phù hợp với khóa luận đại học.
 
-Giữ scope phù hợp khóa luận đại học.
+### Ảnh hưởng
 
-### Impact
-
-- **dataset:** reuse RQ1 query/evidence universe.
-- **schema:** RQ2 có thể bổ sung sufficiency labels.
-- **experiment:** RQ2 after RQ1 freeze.
-- **report:** RQ2 là downstream evaluation.
+- **Dữ liệu:** sử dụng lại câu hỏi và tập bằng chứng của RQ1.
+- **Cấu trúc dữ liệu:** RQ2 có thể bổ sung nhãn về mức độ đầy đủ.
+- **Thực nghiệm:** RQ2 thực hiện sau khi RQ1 đã chốt.
+- **Trình bày:** RQ2 đánh giá hệ quả của kết quả RQ1.
 
 ---
 
-## D012 — RQ3 Optional
+## D012 — RQ3 là phần tùy chọn
 
-**Date:** 2026-08  
-**Status:** OPTIONAL  
-**Supersedes:** none
+**Ngày:** 2026-08
+**Trạng thái:** OPTIONAL
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
 RQ3 chỉ thực hiện nếu còn đủ thời gian sau RQ1 và RQ2.
 
-### Reason
+### Lý do
 
-Bảo vệ core thesis scope.
+Bảo vệ phạm vi cốt lõi của khóa luận.
 
-### Impact
+### Ảnh hưởng
 
-- **dataset:** none required now.
-- **schema:** none.
-- **experiment:** no current dependency.
-- **report:** RQ3 không phải core requirement.
-
----
-
-## D014 — Literature Review Source Quality
-
-**Date:** 2026-08  
-**Status:** ACTIVE  
-**Supersedes:** none
-
-### Decision
-
-Ưu tiên:
-
-```text
-peer-reviewed
-foundational
-established work
-```
-
-Không claim “chưa ai làm” nếu chưa có evidence mạnh.
-
-### Reason
-
-Bảo đảm research gap có căn cứ.
-
-### Impact
-
-- **dataset:** none.
-- **schema:** none.
-- **experiment:** none.
-- **report:** literature/research gap quality.
+- **Dữ liệu và cấu trúc dữ liệu:** chưa có yêu cầu bổ sung.
+- **Thực nghiệm:** hiện không có phần việc phụ thuộc RQ3.
+- **Trình bày:** RQ3 không phải yêu cầu bắt buộc.
 
 ---
 
-## D015 — Context Management Workflow
+## D014 — Chất lượng nguồn tài liệu nghiên cứu
 
-**Date:** 2026-09-09  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-08
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Project context được quản lý bằng:
+Ưu tiên công trình được phản biện, nghiên cứu nền tảng và công trình đã được cộng đồng công nhận. Không tuyên bố “chưa ai làm” nếu chưa có bằng chứng mạnh.
+
+### Lý do
+
+Bảo đảm khoảng trống nghiên cứu có căn cứ.
+
+### Ảnh hưởng
+
+- **Dữ liệu, cấu trúc dữ liệu và thực nghiệm:** không thay đổi.
+- **Trình bày:** bảo đảm chất lượng tổng quan tài liệu và lập luận về khoảng trống nghiên cứu.
+
+---
+
+## D015 — Quy trình quản lý bối cảnh dự án
+
+**Ngày:** 2026-09-09
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
+
+### Quyết định
+
+Bối cảnh dự án được quản lý qua:
 
 ```text
 MASTER_CONTEXT.md
@@ -395,405 +338,303 @@ CURRENT_STATE.md
 DECISION_LOG.md
 ```
 
-Priority:
+Thứ tự ưu tiên: chỉ dẫn/tệp mới nhất → CURRENT_STATE → quyết định ACTIVE mới nhất → MASTER_CONTEXT → các trao đổi cũ.
 
-```text
-latest instruction/file
-→ CURRENT_STATE
-→ latest ACTIVE decision
-→ MASTER_CONTEXT
-→ old chats
-```
+### Lý do
 
-### Reason
+Tránh mất hoặc hiểu sai bối cảnh.
 
-Tránh context drift.
+### Ảnh hưởng
 
-### Impact
-
-- **dataset:** none.
-- **schema:** none.
-- **experiment:** version decisions traceable.
-- **report:** none.
+- **Dữ liệu, cấu trúc dữ liệu và trình bày:** không thay đổi.
+- **Thực nghiệm:** có thể truy vết các quyết định theo phiên bản.
 
 ---
 
-## D016 — BM25 Top-30 Controlled Candidate Pool
+## D016 — Tập 30 ứng viên BM25 dùng cho so sánh có kiểm soát
 
-**Date:** 2026-09-14  
-**Status:** ACTIVE  
-**Supersedes:** T001
+**Ngày:** 2026-09-14
+**Trạng thái:** ACTIVE
+**Thay thế:** T001
 
-### Decision
+### Quyết định
 
-Current controlled RQ1 benchmark uses:
+Bộ kiểm thử RQ1 hiện tại dùng BM25 để lấy 30 ứng viên đầu cho mỗi câu hỏi, sau đó chốt cố định tập ứng viên.
 
-```text
-BM25
-→ Top-30 candidates per query
-→ frozen candidate pool
-```
+Truy xuất bằng biểu diễn đặc hoặc kết hợp nhiều phương pháp không phải bước truy xuất ban đầu đang áp dụng trong RQ1.
 
-Dense/Hybrid is not the active first-stage retriever in current RQ1 benchmark.
+### Lý do
 
-### Reason
+Chương trình/cấu hình và bộ kiểm thử hiện dùng `TOP_N=30`. So sánh Hard/Soft cần một tập ứng viên ban đầu dùng chung.
 
-Current implementation/config and benchmark use `TOP_N=30`.
+### Ảnh hưởng
 
-A single shared first-stage pool is needed for controlled Hard/Soft comparison.
-
-### Impact
-
-- **dataset:** 30 candidates/query.
-- **schema:** pool unchanged structurally.
-- **experiment:** BM25 Top-30 shared by RQ1a/RQ1b.
-- **report:** describe active baseline as BM25, not Semantic/Hybrid.
+- **Dữ liệu:** 30 ứng viên/câu hỏi.
+- **Cấu trúc dữ liệu:** không đổi cấu trúc tập ứng viên.
+- **Thực nghiệm:** RQ1a/RQ1b dùng chung 30 ứng viên BM25.
+- **Trình bày:** mô tả phương pháp cơ sở là BM25, không phải truy xuất ngữ nghĩa/kết hợp.
 
 ---
 
-## D017 — Candidate Provenance Is Intrinsic; Relevance Is Query-specific
+## D017 — Nguồn gốc thuộc về đoạn; mức liên quan phụ thuộc câu hỏi
 
-**Date:** 2026-09-14  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-09-14
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Gold Candidate Provenance:
+Thông tin nguồn gốc chuẩn thuộc về bản thân đoạn:
 
 ```text
 chunk_id → provenance
 ```
 
-is intrinsic to the chunk.
-
-Relevance:
+Mức liên quan được gán theo từng cặp câu hỏi–đoạn:
 
 ```text
 (query_id, chunk_id) → relevance
 ```
 
-is query-specific.
+`appears_in_queries` chỉ là siêu dữ liệu truy vết. Tập ứng viên đã chốt là căn cứ chính thức cho quan hệ câu hỏi–ứng viên.
 
-`appears_in_queries` is audit metadata only.
+### Lý do
 
-Frozen candidate pool is authoritative query ↔ candidate mapping.
+Nguồn gốc mô tả bản chất của đoạn. Mức liên quan mô tả đoạn có trả lời một câu hỏi cụ thể hay không. Gán nguồn gốc của đoạn theo yêu cầu câu hỏi sẽ gây rò rỉ thông tin.
 
-### Reason
+### Ảnh hưởng
 
-Candidate provenance describes what the chunk actually is.
-
-Relevance describes whether that chunk answers a specific query.
-
-Query-conditioned candidate provenance would introduce leakage.
-
-### Impact
-
-- **dataset:** safe provenance reuse by unchanged chunk identity.
-- **schema:** provenance and relevance remain separate.
-- **experiment:** query requirements are compared against intrinsic candidate provenance.
-- **report:** distinguish provenance compatibility from relevance.
+- **Dữ liệu:** chỉ sử dụng lại nguồn gốc khi định danh và nội dung đoạn không đổi.
+- **Cấu trúc dữ liệu:** tách nguồn gốc và mức liên quan.
+- **Thực nghiệm:** đối chiếu yêu cầu của câu hỏi với nguồn gốc vốn có của đoạn.
+- **Trình bày:** phân biệt tương thích nguồn gốc với liên quan nội dung.
 
 ---
 
-## D018 — Temporal Evidence Requirement Rule
+## D018 — Quy tắc yêu cầu thời gian của bằng chứng
 
-**Date:** 2026-09-14  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-09-14
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-`evidence_periods` belongs in `required_fields` only when temporal identity is part of the fact required by the query.
+Chỉ đưa `evidence_periods` vào `required_fields` khi thời gian là một phần của thông tin mà câu hỏi yêu cầu.
 
-If time only identifies the source report for a non-temporal policy narrative:
+Nếu thời gian chỉ xác định báo cáo nguồn cho một câu hỏi chính sách không gắn với kỳ cụ thể:
 
 ```text
-reporting_period = required
+reporting_period = bắt buộc
 evidence_periods = []
-evidence_periods not required
+evidence_periods không bắt buộc
 ```
 
-Do not use:
+Không áp dụng quy tắc máy móc:
 
 ```text
 NOTES → evidence_periods=[]
 ```
 
-POINT_IN_TIME and RANGE are distinct temporal types.
+POINT_IN_TIME và RANGE là hai loại thời gian khác nhau.
 
-### Reason
+### Lý do
 
-Report period and fact/evidence period have different semantics.
+Kỳ báo cáo và kỳ của thông tin/bằng chứng có ý nghĩa khác nhau. Q070/Q084 cho thấy sự khác biệt này.
 
-Q070/Q084 exposed this distinction.
+### Ảnh hưởng
 
-### Impact
-
-- **dataset:** Q070/Q084 use empty `evidence_periods`.
-- **schema:** keep both reporting and evidence periods.
-- **experiment:** Hard/Soft use semantically justified fields.
-- **report:** explicitly distinguish report-time from evidence-time.
+- **Dữ liệu:** Q070/Q084 sử dụng `evidence_periods` rỗng.
+- **Cấu trúc dữ liệu:** giữ cả kỳ báo cáo và kỳ bằng chứng.
+- **Thực nghiệm:** Hard/Soft dùng các trường bắt buộc có căn cứ ngữ nghĩa.
+- **Trình bày:** phân biệt rõ thời gian báo cáo với thời gian bằng chứng.
 
 ---
 
-## D019 — RQ1b Uses Uncorrected Extracted Candidate Provenance
+## D019 — RQ1b sử dụng nguồn gốc trích xuất chưa sửa bằng dữ liệu chuẩn
 
-**Date:** 2026-09-14  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-09-14
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-RQ1b keeps constant:
+RQ1b giữ nguyên câu hỏi, thông tin nguồn gốc chuẩn của câu hỏi, `required_fields`, tập ứng viên đã chốt, điểm/thứ hạng BM25, nhãn liên quan chuẩn, bằng chứng chuẩn, bộ đối chiếu, hệ số lambda của Soft và trọng số các trường.
 
-```text
-queries
-Gold Query Provenance
-required_fields
-frozen candidate pool
-BM25 scores/ranks
-Gold relevance
-Gold Evidence
-matcher
-Soft lambda
-field weights
-```
+Chỉ thay thông tin nguồn gốc của đoạn ứng viên từ Gold sang Extracted. Không sửa nguồn gốc máy trích xuất bằng dữ liệu chuẩn trước khi chạy RQ1b.
 
-Only change:
+### Lý do
 
-```text
-Candidate Provenance:
-Gold → Extracted
-```
+RQ1b đo suy giảm do lỗi trích xuất nguồn gốc. Thay tập ứng viên hoặc dùng dữ liệu chuẩn sửa nguồn gốc trích xuất sẽ làm lẫn các yếu tố trong thực nghiệm.
 
-Machine-extracted provenance must not be repaired using Gold before RQ1b.
+### Ảnh hưởng
 
-### Reason
-
-RQ1b measures degradation caused by provenance extraction error.
-
-Changing candidate pool or correcting Extracted Provenance with Gold would confound the experiment.
-
-### Impact
-
-- **dataset:** preserve machine provenance as generated.
-- **schema:** Gold and Extracted remain separate views.
-- **experiment:** Hard Extracted / Soft Extracted use same frozen Top-30.
-- **report:** robustness under imperfect provenance.
+- **Dữ liệu:** giữ nguyên nguồn gốc máy như khi tạo.
+- **Cấu trúc dữ liệu:** tách bản chuẩn và bản trích xuất.
+- **Thực nghiệm:** Hard Extracted/Soft Extracted dùng cùng 30 ứng viên đã chốt.
+- **Trình bày:** đánh giá độ vững khi thông tin nguồn gốc không hoàn hảo.
 
 ---
 
-## D020 — Research Contribution Framing Without Confidence-aware Claim
+## D020 — Trình bày đóng góp không dựa trên tuyên bố về độ tin cậy
 
-**Date:** 2026-09-14  
-**Status:** ACTIVE  
-**Supersedes:** D013
+**Ngày:** 2026-09-14
+**Trạng thái:** ACTIVE
+**Thay thế:** D013
 
-### Decision
+### Quyết định
 
-Do not frame current contribution as:
+Không trình bày đóng góp hiện tại là thuật toán xếp hạng Hard–Soft mới hoặc bộ xếp hạng lại có xét độ tin cậy của nguồn gốc khi chương trình Soft chưa sử dụng độ tin cậy này.
 
-```text
-novel Hard-vs-Soft ranking algorithm
-```
+Cách trình bày đóng góp hiện tại:
 
-or:
+1. Biểu diễn thông tin nguồn gốc tài chính theo quy tắc có thể áp dụng.
+2. Đánh giá có kiểm soát việc xếp hạng sử dụng thông tin nguồn gốc.
+3. Phân tích lỗi và độ vững khi chuyển từ nguồn gốc chuẩn sang trích xuất.
+4. Đánh giá mức độ đầy đủ của tập bằng chứng.
+5. Phương pháp xây dựng bộ kiểm thử có thể tái lập.
 
-```text
-confidence-aware provenance reranker
-```
+### Lý do
 
-when confidence is not used in current Soft implementation.
+Soft hiện dùng điểm đối chiếu trường xác định và hệ số lambda cố định. Giá trị nghiên cứu mạnh nhất nằm ở phương pháp và kết quả thực nghiệm, không phải tính mới của thuật toán.
 
-Current contribution framing:
+### Ảnh hưởng
 
-```text
-1. operational financial provenance representation
-2. controlled provenance-aware ranking evaluation
-3. Gold-vs-Extracted robustness/error analysis
-4. evidence-set sufficiency evaluation
-5. reproducible benchmark methodology
-```
-
-### Reason
-
-Current Soft uses deterministic field-match scoring and fixed lambda.
-
-The strongest research value is methodological/empirical rather than algorithmic novelty.
-
-### Impact
-
-- **dataset:** no confidence field required for current RQ1.
-- **schema:** no change.
-- **experiment:** no confidence-aware claim without actual experiment.
-- **report:** avoid overclaiming novelty.
+- **Dữ liệu:** RQ1 hiện không yêu cầu trường độ tin cậy.
+- **Cấu trúc dữ liệu:** không thay đổi.
+- **Thực nghiệm:** không tuyên bố sử dụng độ tin cậy nếu chưa có thực nghiệm tương ứng.
+- **Trình bày:** tránh nói quá tính mới.
 
 ---
 
-## D021 — Retrieval Invalidation Rule
+## D021 — Quy tắc khi nào cần truy xuất lại
 
-**Date:** 2026-09-14  
-**Status:** ACTIVE  
-**Supersedes:** none
+**Ngày:** 2026-09-14
+**Trạng thái:** ACTIVE
+**Thay thế:** không có
 
-### Decision
+### Quyết định
 
-Changing only:
+Chỉ sửa thông tin nguồn gốc chuẩn của câu hỏi, `required_fields` hoặc siêu dữ liệu gán nhãn không đòi hỏi chạy lại BM25 nếu văn bản câu hỏi, kho văn bản và bộ truy xuất không đổi.
 
-```text
-Gold Query Provenance
-required_fields
-annotation metadata
-```
+Thay văn bản câu hỏi, nội dung có thể tìm kiếm trong kho, bộ tách từ hoặc cấu hình truy xuất thì phải có phiên bản truy xuất/tập ứng viên tương thích.
 
-does not require BM25 retrieval again if query text/corpus/retriever are unchanged.
+### Lý do
 
-Changing:
+Xếp hạng BM25 phụ thuộc đầu vào văn bản truy xuất, không phụ thuộc nguồn gốc chuẩn của câu hỏi.
 
-```text
-query text
-corpus/searchable content
-tokenizer
-retrieval configuration
-```
+### Ảnh hưởng
 
-requires a compatible retrieval/pool version.
-
-### Reason
-
-BM25 ranking depends on textual retrieval inputs, not Gold Query Provenance.
-
-### Impact
-
-- **dataset:** metadata repair may preserve candidate ranks.
-- **schema:** authoritative query metadata must remain synchronized.
-- **experiment:** no unnecessary reretrieval for annotation-only changes.
-- **report:** pool version must match actual retrieval inputs.
+- **Dữ liệu:** sửa siêu dữ liệu có thể giữ nguyên thứ hạng ứng viên.
+- **Cấu trúc dữ liệu:** siêu dữ liệu câu hỏi chính thức phải được đồng bộ.
+- **Thực nghiệm:** không truy xuất lại chỉ vì sửa nhãn.
+- **Trình bày:** phiên bản tập ứng viên phải khớp đầu vào truy xuất thực tế.
 
 ---
 
-### D022 — Active v2 benchmark and isolated experiment outputs
+### D022 — Bộ kiểm thử v2 đang áp dụng và đầu ra thực nghiệm tách biệt
 
-Date: 2026-09-15  
-Status: ACTIVE  
-Supersedes: none (operational version selection under D004, D017, D018 and D021)
+**Ngày:** 2026-09-15
+**Trạng thái:** ACTIVE
+**Thay thế:** không có; lựa chọn phiên bản vận hành theo D004, D017, D018 và D021.
 
-Storage-path update (2026-10-09): the original paths below record the decision-time layout. The same active pool/lock now live in `data/output/rq1/shared/v2/`; Gold outputs in `data/output/rq1/rq1a/v2/`; Extracted outputs/comparison analysis in `rq1b/v2/`. At that date RQ2 remained outside RQ1 under `data/output/rq2/`. This was a storage relocation with unchanged artifact bytes and experiment design; see `data/output/relocation_manifest_20261009.json`. D024 records the later 2026-10-11 Gold organization and RQ2 archive paths; D022's benchmark/scoring decision is unchanged.
+Cập nhật đường dẫn ngày 2026-10-09: các đường dẫn trong quyết định gốc bên dưới ghi lại bố trí tại thời điểm quyết định. Tập ứng viên/tệp khóa đang dùng đã chuyển sang `data/output/rq1/shared/v2/`; kết quả chuẩn sang `data/output/rq1/rq1a/v2/`; kết quả trích xuất và phân tích so sánh sang `rq1b/v2/`. Khi đó RQ2 vẫn ở ngoài RQ1, tại `data/output/rq2/`. Việc chuyển chỉ thay nơi lưu, không đổi nội dung hay thiết kế thực nghiệm; xem `data/output/relocation_manifest_20261009.json`. D024 ghi việc tổ chức dữ liệu chuẩn và chuyển lưu trữ RQ2 ngày 2026-10-11; quyết định về bộ kiểm thử/cách tính điểm trong D022 không đổi.
 
-Decision:
-Use `data/output/query_candidates_v2.jsonl` and its separate v2 lock for active
-RQ1 runs. Preserve v1 pool/lock and historical outputs. Retrieve again only the
-text-changed Q070/Q084 when corpus and retrieval compatibility checks pass;
-reuse the other 85 candidate lists without rescoring. Review all 60 new-version
-query–candidate relevance pairs, including retained candidates. Reuse Candidate
-Gold Provenance only after checking source/content identity.
+### Quyết định
 
-The user-approved correction of embedded `query_provenance.evidence_periods`
-to `[]` for Q070/Q084 is a query-level metadata correction after retrieval.
-Re-pin v2 pool hashes without changing candidate membership, ranks, scores or
-candidate machine provenance. Do not describe corrected embedded metadata as
-untouched extractor output: the production query extractor still emits RANGE.
-Hard/Soft continue to read `gold_query_provenance` and `required_fields` from
-`data/queries/queries.jsonl`, not the embedded pool query metadata.
+Dùng `data/output/query_candidates_v2.jsonl` và tệp khóa v2 riêng cho RQ1 đang áp dụng. Giữ tập/tệp khóa v1 và các kết quả lịch sử. Chỉ truy xuất lại Q070/Q084 đã đổi văn bản khi kiểm tra tính tương thích của kho văn bản và bộ truy xuất đạt yêu cầu; sử dụng lại danh sách ứng viên của 85 câu hỏi khác, không tính lại điểm. Rà soát toàn bộ 60 cặp câu hỏi–ứng viên phiên bản mới, kể cả ứng viên được giữ. Chỉ sử dụng lại nguồn gốc chuẩn của ứng viên sau khi kiểm tra định danh nguồn/nội dung.
 
-Store active results under `data/output/v2/`; use frozen-only execution and keep
-annotation-preparation/Gold-Evidence-building stages disabled during ranking.
-Changing to extracted mode later must follow D019 on the same benchmark inputs.
+Việc người dùng sửa `query_provenance.evidence_periods` nhúng thành `[]` cho Q070/Q084 là sửa siêu dữ liệu câu hỏi sau truy xuất. Cập nhật mã băm tập v2 trong tệp khóa, không thay tập ứng viên, thứ hạng, điểm hoặc nguồn gốc máy của đoạn ứng viên. Không gọi siêu dữ liệu câu hỏi đã sửa là đầu ra bộ trích xuất chưa chỉnh sửa: bộ trích xuất câu hỏi hiện vẫn trả RANGE. Hard/Soft tiếp tục đọc `gold_query_provenance` và `required_fields` từ `data/queries/queries.jsonl`, không đọc siêu dữ liệu câu hỏi nhúng trong tập ứng viên.
 
-Reason:
-Query text changes invalidate the corresponding old retrieval result. Separate
-versions preserve reproducibility and prevent stale v1 rankings/annotations from
-being presented as v2 results. Correcting query metadata is not permission to
-repair extracted candidate provenance using Gold.
+Theo bố trí gốc, lưu kết quả đang áp dụng dưới `data/output/v2/`; chỉ chạy trên tập đã chốt, tắt các bước chuẩn bị nhãn/xây dựng bằng chứng chuẩn trong khi xếp hạng. Khi chuyển sang chế độ trích xuất, tuân thủ D019 trên cùng đầu vào bộ kiểm thử.
 
-Impact:
-- dataset: v2 is active; v1 and annotation backups remain historical artifacts.
-- schema: no canonical schema or matcher change; query-specific required fields remain explicit.
-- experiment: Gold runs use v2 pins and isolated paths; no BM25 rerun during Hard/Soft.
-- report: identify benchmark version and distinguish current v2 results from historical v1; no statistical or RQ1b robustness claim from Gold results alone.
+### Lý do
+
+Đổi văn bản câu hỏi làm kết quả truy xuất cũ của câu hỏi đó không còn phù hợp. Tách phiên bản giúp tái lập và ngăn trình bày kết quả v1 cũ như v2. Sửa siêu dữ liệu câu hỏi không cho phép dùng dữ liệu chuẩn sửa nguồn gốc trích xuất của ứng viên.
+
+### Ảnh hưởng
+
+- **Dữ liệu:** v2 đang áp dụng; v1 và các bản sao nhãn là dữ liệu lịch sử.
+- **Cấu trúc dữ liệu:** không đổi cấu trúc chuẩn hay bộ đối chiếu; các trường bắt buộc theo câu hỏi vẫn được khai báo rõ.
+- **Thực nghiệm:** chạy chế độ chuẩn với mã băm v2 đã chốt và đường dẫn riêng; không chạy lại BM25 trong Hard/Soft.
+- **Trình bày:** xác định phiên bản bộ kiểm thử, phân biệt v2 với v1; không suy ra ý nghĩa thống kê hoặc độ vững RQ1b chỉ từ kết quả chuẩn.
 
 ---
 
-## D023 — RQ2 human-approved query requirements and semantic exclusions freeze
+## D023 — Chốt yêu cầu bằng chứng và danh sách loại trừ RQ2 đã được con người duyệt
 
-**Date:** 2026-10-11
+**Ngày:** 2026-10-11
+**Trạng thái:** ACTIVE
+**Thay thế:** chỉ phần biểu diễn/gán nhãn yêu cầu trong T003; quy tắc hỗ trợ bằng chứng/đánh giá vẫn chưa chốt.
 
-**Status:** ACTIVE
+### Quyết định
 
-**Supersedes:** the requirements representation/annotation portion of T003 only; support/evaluation operationalization remains tentative.
+Dữ liệu chuẩn chính thức cho quan hệ câu hỏi–đơn vị bằng chứng bắt buộc đã được chốt ở bản v1 trong `data/gold/rq2/query_requirements.jsonl`, cùng `rq2_exclusions.jsonl` và `manifest.json`. Người duyệt đã xác nhận rõ cả 64 bản nháp còn lại sau vòng kiểm tra câu hỏi khó và xử lý trường hợp cần phân xử; không suy ra phê duyệt từ nhãn READY hoặc việc AI tạo bản nháp.
 
-### Decision
+Quy mô: 87 câu hỏi RQ1 không đổi = 81 câu hỏi RQ2 đủ điều kiện đã duyệt + 6 câu hỏi loại trừ do ngữ nghĩa mơ hồ (Q031, Q050, Q051, Q058, Q062, Q085). Tệp đủ điều kiện có 155 đơn vị, gồm 117 NUMERIC_FACT và 38 NARRATIVE_ASSERTION, tính trực tiếp từ tệp hợp nhất. Câu hỏi đủ điều kiện có yêu cầu không rỗng; câu hỏi loại trừ có yêu cầu null, không dùng danh sách rỗng. Việc loại khỏi RQ2 không xóa/sửa câu hỏi RQ1 hoặc thay nhãn liên quan, nguồn gốc hay tập ứng viên RQ1.
 
-Canonical query-to-required-evidence-units Gold is frozen as release v1 in `data/gold/rq2/query_requirements.jsonl`, with `rq2_exclusions.jsonl` and `manifest.json` alongside it. The human reviewer explicitly approved all 64 remaining drafts after the separate difficult-query review and escalation adjudication; approval was not inferred from READY classification or AI draft generation.
+Giữ sáu quy tắc gán nhãn đã được duyệt:
 
-Population: 87 unchanged RQ1 queries = 81 human-approved RQ2 eligible queries + six human-approved semantic exclusions (Q031, Q050, Q051, Q058, Q062, Q085). The eligible file contains 155 units (117 NUMERIC_FACT, 38 NARRATIVE_ASSERTION), calculated directly from the merged file. Eligible records have nonempty requirements; excluded records have null requirements, never empty lists. Exclusions do not remove or rewrite any RQ1 query or change RQ1 relevance/provenance/candidates.
+1. Với câu hỏi yêu cầu danh sách đóng, mỗi điều kiện nội dung trong danh sách là một đơn vị.
+2. Với chính sách dạng văn bản, tách theo khía cạnh chính sách thực chất, không theo câu/mệnh đề.
+3. Nguyên tắc chung và quy tắc cụ thể có thể là hai đơn vị khi quy tắc cụ thể bổ sung thông tin cần thiết không suy ra đầy đủ từ nguyên tắc chung.
+4. Câu hỏi tính toán cần các toán hạng; kết quả suy ra không phải đơn vị bằng chứng bổ sung.
+5. Khi không thể khôi phục duy nhất vai trò tài chính mà câu hỏi muốn hỏi, con người có thể quyết định loại khỏi RQ2; không tự đoán vai trò hoặc tự cộng thành tổng.
+6. Cách trình bày chênh lệch có dấu hay trị tuyệt đối không làm thay đổi dữ liệu chuẩn nếu toán hạng vẫn giống nhau.
 
-Preserve the six previously approved annotation rules:
+Giữ nội dung và căn cứ nguồn đã duyệt của 16 câu hỏi khó cùng Q065. Q065 có hai toán hạng, phép toán RATIO và truy vết xác minh bố cục PDF. Chỉ thực hiện chỉnh sửa được cho phép: ghi chú Q017/Q030 và cách diễn đạt báo cáo riêng của Q073. Cảnh báo số liệu OCR của Q017/Q030 vẫn giữ; duyệt yêu cầu không có nghĩa số liệu đã được chứng nhận chính xác.
 
-1. Closed enumeration: each substantive condition in a queried closed list is a unit.
-2. Narrative policy: separate substantive policy dimensions, not sentences/clauses.
-3. General and specific rules may be separate when the specific rule adds materially necessary information not fully implied by the general rule.
-4. Calculations require operands; derived answers are not extra evidence units.
-5. Unrecoverable canonical financial-role ambiguity may justify explicit human-approved RQ2 exclusion, not guessed roles or aggregates.
-6. Signed/absolute arithmetic representation does not change Gold when the required operands are the same.
+Không thay yêu cầu hay danh sách loại trừ dựa trên kết quả RQ2. Lỗi gán nhãn thực tế phát hiện sau này phải được sửa bằng phiên bản mới có ghi nhận rõ; không âm thầm sửa bản chuẩn đã chốt. Không dùng kết quả xếp hạng/phương pháp để xác định yêu cầu.
 
-The 16 previously frozen eligible difficult queries and Q065 retain their approved semantics and source basis. Q065 has two operands, RATIO operation and PDF layout verification provenance. Only expressly authorized Q017/Q030 note cleanup and Q073 separate-statement wording cleanup were applied. Q017/Q030 OCR value warnings remain: requirement approval does not certify numerical values.
+### Giới hạn phạm vi
 
-Requirements and exclusions must not be changed based on RQ2 outcomes. A factual annotation correction requires a documented new version, never a silent edit of frozen Gold. No ranking/method outcome was used to decide requirements.
+`query_requirements_final=true`, `support_mapping_final=false`, `evaluation_ready=false`. Chưa tạo `unit_support.jsonl`, nhãn ứng viên–đơn vị, kết quả mức đầy đủ của tập ứng viên hay chỉ số RQ2. Quy tắc gán nhãn bằng chứng hỗ trợ, cách tính độ bao phủ/mức đầy đủ và K vẫn cần quy định rồi chốt. Quyết định này không tuyên bố thực nghiệm RQ2 hoàn tất và không thay phạm vi sử dụng kết quả RQ1 trong D011.
 
-### Scope boundary
+### Căn cứ và ảnh hưởng
 
-`query_requirements_final=true`, `support_mapping_final=false`, `evaluation_ready=false`. No `unit_support.jsonl`, candidate-to-unit labels, pool sufficiency or RQ2 metric result was created. Support-annotation rules, exact Coverage/Sufficiency operationalization and K remain to be specified/frozen. This decision does not declare the RQ2 experiment complete and does not supersede D011's downstream scope.
-
-### Evidence and impact
-
-- **dataset:** 81 eligible and six excluded IDs form a disjoint complete partition of the unchanged 87-query benchmark.
-- **schema:** canonical query_id/query_text/query_type/answer_operation/required_evidence_units with uniform approval/source provenance; exclusions are separate.
-- **experiment:** future evaluators read canonical requirements, never old working drafts; support/evaluation remain NOT STARTED.
-- **report:** manifest status FROZEN refers to requirements/exclusions only. Finalization evidence is archived under `data/gold/rq2/audit_trail/requirement_merge/finalization_report.md` and `finalization_manifest.json`; authoritative release status/hashes are in `data/gold/rq2/manifest.json`.
+- **Dữ liệu:** 81 mã đủ điều kiện và 6 mã loại trừ là hai tập không giao nhau, bao phủ đủ 87 câu hỏi.
+- **Cấu trúc dữ liệu:** các trường query_id/query_text/query_type/answer_operation/required_evidence_units, cùng thông tin phê duyệt/nguồn nhất quán; exclusions được lưu riêng.
+- **Thực nghiệm:** bộ đánh giá sau này phải đọc yêu cầu chuẩn chính thức, không đọc bản nháp cũ; gán nhãn hỗ trợ/đánh giá chưa bắt đầu.
+- **Trình bày:** trạng thái FROZEN chỉ áp dụng cho yêu cầu/danh sách loại trừ. Bằng chứng hoàn tất được lưu tại `data/gold/rq2/audit_trail/requirement_merge/finalization_report.md` và `finalization_manifest.json`; trạng thái/mã băm phát hành chính thức nằm trong `data/gold/rq2/manifest.json`.
 
 ---
 
-## D024 — RQ-specific Gold storage and non-canonical RQ2 audit archive
+## D024 — Lưu dữ liệu chuẩn theo câu hỏi nghiên cứu và tách phần truy vết RQ2
 
-**Date:** 2026-10-11
+**Ngày:** 2026-10-11
+**Trạng thái:** ACTIVE
+**Thay thế:** chỉ quy ước lưu lịch sử làm việc RQ2 trước đây theo yêu cầu rõ của người dùng; không đổi quyết định khoa học RQ1/RQ2.
 
-**Status:** ACTIVE
+### Quyết định
 
-**Supersedes:** earlier RQ2 working-history storage convention only, at the user's explicit request; no RQ1/RQ2 scientific decision is changed.
+Dữ liệu chuẩn RQ1 nằm trong `data/gold/rq1/`: `candidate_annotations.jsonl`, `candidate_provenance.jsonl`, `gold_evidence.jsonl` và bản sao lịch sử `candidate_provenance.before_statement_taxonomy_migration.jsonl`. Bản sao này không phải dữ liệu chuẩn đang dùng. Bốn tệp được chuyển nguyên byte và các chương trình Python đọc chúng đã cập nhật đường dẫn; tham số, nhãn và kết quả không đổi.
 
-### Decision
+Các tệp chính thức RQ2 ở cấp ngoài của `data/gold/rq2/`: `query_requirements.jsonl`, `rq2_exclusions.jsonl`, `manifest.json`, `README.md`. `unit_support.jsonl` dành cho giai đoạn hỗ trợ bằng chứng được duyệt sau này và hiện chưa có.
 
-RQ1 Gold files live in `data/gold/rq1/`: `candidate_annotations.jsonl`, `candidate_provenance.jsonl`, `gold_evidence.jsonl`, plus the historical `candidate_provenance.before_statement_taxonomy_migration.jsonl` backup. The backup is not active Gold. The four files were moved byte-identically and Python readers' paths were updated; parameters, annotations and results are unchanged.
+Toàn bộ 34 tệp kết quả/truy vết RQ2 trước đó được chuyển nguyên vẹn vào `data/gold/rq2/audit_trail/`, giữ các phiên bản và cấu trúc thư mục. `data/output/rq2/` được giữ và hiện trống. **Phần truy vết không phải dữ liệu chuẩn chính thức.** Không đọc đệ quy các bản nháp, danh sách loại trừ/trạng thái duyệt cũ và báo cáo ở đây làm dữ liệu chuẩn cho thực nghiệm. Chỉ dùng đường dẫn tệp chính thức; danh mục hiện tại là `audit_trail/current_artifact_index.json`.
 
-RQ2 authoritative files remain at the top level of `data/gold/rq2/`: `query_requirements.jsonl`, `rq2_exclusions.jsonl`, `manifest.json`, `README.md`; `unit_support.jsonl` is reserved for a later approved support phase and is absent now.
+Không sửa báo cáo/tệp kê khai đã chốt để thay đường dẫn hay mã băm chương trình lịch sử. Tra đường dẫn cũ bằng:
 
-All 34 pre-existing RQ2 output/audit files were moved intact to `data/gold/rq2/audit_trail/`, preserving versions and folder hierarchy. `data/output/rq2/` is retained and currently empty. **The archive is not canonical Gold.** Its drafts, historical exclusions/review statuses and reports must never be recursively loaded as experimental Gold. Use explicit canonical file paths; the current archive index is `audit_trail/current_artifact_index.json`.
+- `data/gold/rq2/audit_trail/relocation_manifest.json`: các đường dẫn kết quả RQ2 trước đây.
+- `data/output/gold_relocation_manifest_20261011.json`: các đường dẫn RQ1 từng ở cấp ngoài data/gold và thay đổi đường dẫn trong Python.
 
-Do not rewrite frozen manifests/reports to update historical paths or code hashes. Resolve old paths using:
+Giữ nguyên bản sao cấu hình và bản chụp các đợt chuyển dữ liệu. Đường dẫn làm việc RQ2 trong bộ tạo dữ liệu cũ là ghi nhận lịch sử; chuyển nơi lưu không cho phép chạy lại hay tái tạo. Tên tệp/thư mục mới mô tả vai trò, không dùng tên viết tắt của các bước trao đổi.
 
-- `data/gold/rq2/audit_trail/relocation_manifest.json` for former RQ2 output paths;
-- `data/output/gold_relocation_manifest_20261011.json` for former root-level RQ1 Gold paths and Python path-only changes.
+### Lý do và ảnh hưởng
 
-Historical backup configs and migration snapshots stay unchanged. Archived generators' original RQ2 working paths are historical; moving history does not authorize replay or regeneration. New folder/file names use descriptive roles rather than discussion shorthand.
-
-### Reason and impact
-
-- **dataset:** organize by research question while preserving Gold bytes and complete audit history; no query, unit, metric or population is changed by relocation.
-- **schema:** archive location is explicitly distinguished from canonical authority even within `data/gold/`.
-- **implementation:** path updates in config, RQ1b analysis/evidence exporter and two annotation scripts; syntax/path/hash checks passed, no retrieval/ranking/evaluation rerun.
-- **report:** preserve original generation-time provenance, resolve paths through manifests and do not equate archival cleanup with experiment or Git/release completion.
+- **Dữ liệu:** tổ chức theo câu hỏi nghiên cứu, giữ nguyên byte dữ liệu chuẩn và đầy đủ lịch sử; chuyển nơi lưu không thay câu hỏi, đơn vị bằng chứng, chỉ số hay quy mô.
+- **Cấu trúc dữ liệu:** phân biệt rõ nơi lưu lịch sử với dữ liệu chính thức, dù cùng dưới `data/gold/`.
+- **Chương trình:** cập nhật đường dẫn trong cấu hình, phân tích/xuất bằng chứng RQ1b và hai chương trình gán nhãn; kiểm tra cú pháp/đường dẫn/mã băm đạt yêu cầu; không chạy lại truy xuất/xếp hạng/đánh giá.
+- **Trình bày:** giữ nguồn gốc tại thời điểm tạo, tra đường dẫn qua tệp kê khai và không đánh đồng dọn thư mục với hoàn thành thực nghiệm hay kiểm chứng phát hành Git.
 
 ---
 
-# Tentative Decisions
+# Các quyết định chưa chốt
 
-## T002 — Evaluation K
+## T002 — Giá trị K trong đánh giá
 
-**Status:** TENTATIVE
+**Trạng thái:** TENTATIVE
 
-Previously discussed:
+Các giá trị từng được thảo luận:
 
 ```text
 5
@@ -801,7 +642,7 @@ Previously discussed:
 20
 ```
 
-Current implemented/reporting emphasis:
+Các chỉ số hiện được triển khai/trình bày:
 
 ```text
 MRR
@@ -811,90 +652,73 @@ Hit@5
 Recall@5
 ```
 
-Expansion to additional K values is not yet frozen.
+Việc mở rộng sang các giá trị K khác chưa được chốt.
 
 ---
 
-## T003 — RQ2 Required Evidence Units
+## T003 — Các đơn vị bằng chứng bắt buộc cho RQ2
 
-**Date:** 2026-09-14  
-**Status:** TENTATIVE
+**Ngày:** 2026-09-14
+**Trạng thái:** TENTATIVE
 
-**Update 2026-10-11:** requirements representation, human-approved requirements/exclusions and canonical release are adopted/frozen under D023. This tentative entry now applies only to the remaining unit-support policy, set-level sufficiency/coverage rules and K; it must not be read as saying query requirements are still draft.
+**Cập nhật 2026-10-11:** biểu diễn yêu cầu, yêu cầu/danh sách loại trừ được con người duyệt và bản chuẩn chính thức đã được áp dụng/chốt theo D023. Phần chưa chốt nay chỉ là quy tắc hỗ trợ đơn vị, độ bao phủ/mức đầy đủ ở cấp tập và K; không được hiểu rằng yêu cầu câu hỏi vẫn là bản nháp.
 
-### Decision under consideration
+### Quyết định đang xem xét
 
-Represent each query using:
+Biểu diễn mỗi câu hỏi bằng `required_evidence_units`; xác định tập bằng chứng là đủ khi bao phủ toàn bộ đơn vị bắt buộc.
 
-```text
-required_evidence_units
-```
-
-and define evidence-set sufficiency as coverage of all required units.
-
-Potential metrics:
+Các chỉ số dự kiến:
 
 ```text
 Sufficiency@k
 Evidence-unit Coverage@k
 ```
 
-### Reason
+### Lý do
 
-Individual relevant chunks may still be insufficient for multi-evidence questions.
+Từng đoạn có liên quan vẫn có thể không đủ cho câu hỏi cần nhiều bằng chứng.
 
-### Impact if adopted
+### Ảnh hưởng nếu áp dụng
 
-- **dataset:** requires Gold sufficiency/evidence-unit annotation.
-- **schema:** requires RQ2-specific schema.
-- **experiment:** evaluate Top-k evidence sets from BM25/Hard/Soft.
-- **report:** RQ2 becomes explicitly set-level.
+- **Dữ liệu:** cần gán nhãn mức đầy đủ/đơn vị bằng chứng chuẩn.
+- **Cấu trúc dữ liệu:** cần cấu trúc riêng cho RQ2.
+- **Thực nghiệm:** đánh giá k bằng chứng đầu của BM25/Hard/Soft.
+- **Trình bày:** RQ2 đánh giá rõ ở cấp tập bằng chứng.
 
-Query requirements are now final under D023. The complete operationalization, including support mapping and exact metric/K rules, is not yet final; no RQ2 experiment has been run.
-
----
-
-# Deprecated Decisions
-
-## D013 — Previous Confidence-aware Contribution Framing
-
-**Date:** 2026-08 / 2026-09  
-**Status:** DEPRECATED  
-**Superseded by:** D020
-
-### Old Decision
-
-Contribution was previously framed around:
-
-```text
-provenance extraction
-normalization
-uncertainty/confidence
-confidence-aware provenance use
-robustness
-evidence sufficiency
-```
-
-### Reason Deprecated
-
-Current Soft/RQ1b implementation does not use provenance confidence.
-
-Keeping confidence-aware wording would overstate the implemented experiment.
+Yêu cầu câu hỏi đã chốt theo D023. Toàn bộ cách triển khai, gồm ánh xạ hỗ trợ và quy tắc chỉ số/K, chưa hoàn tất; chưa chạy thực nghiệm RQ2.
 
 ---
 
-## T001 — Candidate Pool Top-N Around 20
+# Các quyết định không còn áp dụng
 
-**Status:** DEPRECATED  
-**Superseded by:** D016
+## D013 — Cách trình bày đóng góp trước đây có xét độ tin cậy
 
-### Old Decision
+**Ngày:** 2026-08 / 2026-09
+**Trạng thái:** DEPRECATED
+**Được thay bởi:** D020
 
-Top-N≈20 was previously considered but not frozen.
+### Quyết định cũ
 
-### Reason Deprecated
+Đóng góp trước đây được trình bày theo chuỗi: trích xuất nguồn gốc → chuẩn hóa → độ bất định/độ tin cậy → sử dụng nguồn gốc có xét độ tin cậy → độ vững trước lỗi → mức đầy đủ của bằng chứng.
 
-Current controlled benchmark uses:
+### Lý do không còn áp dụng
+
+Soft/RQ1b hiện không sử dụng độ tin cậy của nguồn gốc. Giữ cách diễn đạt đó sẽ nói quá phạm vi thực nghiệm đã triển khai.
+
+---
+
+## T001 — Tập ứng viên ban đầu khoảng 20 đoạn
+
+**Trạng thái:** DEPRECATED
+**Được thay bởi:** D016
+
+### Quyết định cũ
+
+Từng cân nhắc số ứng viên đầu khoảng 20 nhưng chưa chốt.
+
+### Lý do không còn áp dụng
+
+Bộ kiểm thử có kiểm soát hiện dùng:
 
 ```text
 TOP_N = 30
@@ -902,23 +726,23 @@ TOP_N = 30
 
 ---
 
-# Decision Template
+# Mẫu ghi quyết định
 
 ```text
-### DXXX — Short decision name
-Date: YYYY-MM-DD
-Status: ACTIVE / TENTATIVE / OPTIONAL / DEPRECATED
-Supersedes: [ID or none]
+### DXXX — Tên ngắn của quyết định
+Ngày: YYYY-MM-DD
+Trạng thái: ACTIVE / TENTATIVE / OPTIONAL / DEPRECATED
+Thay thế: [mã hoặc không có]
 
-Decision:
+Quyết định:
 ...
 
-Reason:
+Lý do:
 ...
 
-Impact:
-- dataset:
-- schema:
-- experiment:
-- report:
+Ảnh hưởng:
+- dữ liệu:
+- cấu trúc dữ liệu:
+- thực nghiệm:
+- trình bày:
 ```

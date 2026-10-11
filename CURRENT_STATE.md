@@ -1,46 +1,47 @@
 # CURRENT_STATE.md
 
-**Project:** Đồ án tốt nghiệp  
-**Snapshot date:** 2026-10-11
-**State version:** 1.8
+**Dự án:** Đồ án tốt nghiệp
+**Ngày ghi nhận trạng thái:** 2026-10-11
+**Phiên bản trạng thái:** 1.9
 
-> File này phản ánh operational state hiện tại.
-> Không dùng để thay thế MASTER_CONTEXT hoặc DECISION_LOG.
-
----
-
-## 1. Current Research Phase
-
-Current phase: **RQ1a/RQ1b execution and analysis completed; RQ2 query requirements and semantic exclusions human-approved and frozen. RQ2 support mapping, metric/K specification and evaluation remain pending; repository release verification and thesis writing remain.**
-
-- 841/841 candidate provenance and 2610/2610 relevance records are ANNOTATED.
-- Gold Evidence has 87 records, 97 positive query-chunk pairs, 65 candidate-answerable queries and 22 misses.
-- Hard Gold / Soft Gold / evaluation completed using pinned v2; no retrieval or chunking in that run.
-- Completion means data merge/runtime checks and the recorded experiment succeeded. It does NOT mean every independent validator passed or final research sign-off.
-- Standalone query validator now accepts explicitly annotated required-field subsets: 87 queries PASS, 0 warnings. The obsolete query-ID-based five-field rule was removed; no query, matcher or ranking change was made (section 23).
-- Per-query diagnostics and representative cases have been inspected; 10 RQ1a figures (PNG/PDF) are available.
-- Controlled RQ1b Hard/Soft Extracted outputs, combined evaluation and run manifest are complete. The run used in-memory configuration overrides and did not modify `config.py`.
-- A separate post-hoc RQ1b error-analysis artifact contains unique-chunk comparison, Gold-pair impact, query transitions, representative cases and statistical tests. It was not used by retrieval or ranking. The wording/schema-finalized `rq1b_error_analysis_v2` artifact is validated and frozen at the artifact level (sections 18, 37 and 38).
-- Six RQ1b error-analysis figures (PNG/PDF pairs) were generated from the validated artifact without modifying its inputs.
-- RQ2 requirements v1: 81/81 eligible queries HUMAN_APPROVED, 155 evidence units, six HUMAN_APPROVED_EXCLUSION; all 87 RQ1 queries are retained unchanged. Requirements freeze does not certify OCR numerical values or establish supporting chunks.
-- Canonical Gold: `data/gold/rq1/` and top-level files in `data/gold/rq2/`. RQ2 historical drafts/reviews are archived under `data/gold/rq2/audit_trail/`, which is non-canonical; `data/output/rq2/` is currently empty.
-- Next: specify/annotate and freeze RQ2 unit support, finalize sufficiency/coverage rules and K before evaluation. Also review/stage and commit the coherent snapshot, perform push/fresh-clone verification, draft Results/Discussion and resolve the local dependency-environment limitation. Requirements annotation itself is no longer pending.
+> Tệp này phản ánh trạng thái thực hiện hiện tại, không thay thế MASTER_CONTEXT hoặc DECISION_LOG.
+> Phiên bản 1.9 chuyển phần diễn giải sang tiếng Việt; không thay đổi dữ liệu, kết quả hoặc quyết định nghiên cứu.
+> “Dữ liệu chuẩn” chỉ dữ liệu Gold đã được kiểm tra; “dữ liệu trích xuất” chỉ dữ liệu Extracted từ hệ thống tự động; “thông tin nguồn gốc” tương ứng với provenance. Các tên trường, mã trạng thái, tên phương pháp và đường dẫn được giữ nguyên để đối chiếu với mã nguồn.
 
 ---
 
-## 2. Current Thesis Direction
+## 1. Giai đoạn nghiên cứu hiện tại
+
+RQ1a/RQ1b đã hoàn tất chạy và phân tích. Yêu cầu thông tin của truy vấn và các trường hợp loại trừ ngữ nghĩa trong RQ2 đã được người dùng phê duyệt và chốt cố định. Ánh xạ bằng chứng hỗ trợ từng đơn vị, đặc tả chỉ số/K và đánh giá RQ2 còn chờ thực hiện; việc kiểm tra bản phát hành của kho mã và viết khóa luận cũng chưa hoàn tất.
+
+- 841/841 bản ghi thông tin nguồn gốc ứng viên và 2610/2610 bản ghi mức độ liên quan có trạng thái ANNOTATED.
+- Gold Evidence có 87 bản ghi, 97 cặp truy vấn–đoạn liên quan, 65 truy vấn có ít nhất một đoạn liên quan trong tập ứng viên và 22 truy vấn không có.
+- Hard Gold, Soft Gold và đánh giá đã chạy xong trên v2 có mã băm được ghim; lần chạy đó không truy hồi hoặc chia đoạn lại.
+- Hoàn tất ở đây nghĩa là ghép dữ liệu, kiểm tra khi chạy và thí nghiệm được ghi nhận đều thành công; không có nghĩa mọi trình kiểm tra độc lập đều đã đạt hoặc nghiên cứu đã được nghiệm thu cuối cùng.
+- Trình kiểm tra truy vấn độc lập đã chấp nhận tập con trường bắt buộc được gán nhãn rõ ràng: 87 truy vấn PASS, 0 cảnh báo. Đã bỏ quy tắc cũ buộc năm trường theo mã truy vấn; không đổi truy vấn, bộ so khớp hoặc xếp hạng (mục 23).
+- Đã xem chẩn đoán từng truy vấn và các trường hợp đại diện; có 10 hình RQ1a dạng PNG/PDF.
+- Đã hoàn tất kết quả Hard/Soft Extracted của RQ1b, đánh giá kết hợp và bản kê lần chạy. Cấu hình được ghi đè trong bộ nhớ, không sửa `config.py`.
+- Bộ kết quả phân tích lỗi RQ1b hậu nghiệm riêng gồm đối chiếu đoạn duy nhất, tác động lên cặp Gold, chuyển đổi kết quả truy vấn, trường hợp đại diện và kiểm định thống kê. Nó không được dùng để truy hồi hoặc xếp hạng. Bộ `rq1b_error_analysis_v2` đã chuẩn hóa diễn đạt/cấu trúc dữ liệu, kiểm tra và chốt ở cấp bộ kết quả (mục 18, 37, 38).
+- Sáu cặp hình PNG/PDF phân tích lỗi RQ1b được tạo từ bộ kết quả đã kiểm tra, không sửa đầu vào.
+- Yêu cầu RQ2 v1: 81/81 truy vấn đủ điều kiện HUMAN_APPROVED, 155 đơn vị bằng chứng, sáu HUMAN_APPROVED_EXCLUSION; toàn bộ 87 truy vấn RQ1 được giữ nguyên. Chốt yêu cầu không đồng nghĩa xác nhận số liệu OCR hoặc xác lập đoạn hỗ trợ.
+- Dữ liệu chuẩn: `data/gold/rq1/` và các tệp cấp đầu trong `data/gold/rq2/`. Bản nháp/lịch sử rà soát RQ2 nằm tại `data/gold/rq2/audit_trail/`, không phải dữ liệu chuẩn; `data/output/rq2/` hiện trống.
+- Tiếp theo: đặc tả, gán nhãn và chốt bằng chứng hỗ trợ đơn vị RQ2; chốt quy tắc độ đầy đủ/độ bao phủ và K trước khi đánh giá. Cần rà soát, đưa thay đổi vào vùng chuẩn bị và tạo bản ghi Git nhất quán, kiểm tra đẩy lên kho từ xa/tải bản mới, viết Kết quả/Thảo luận và giải quyết hạn chế môi trường thư viện. Việc gán nhãn yêu cầu không còn chờ thực hiện.
+
+---
+
+## 2. Hướng khóa luận hiện tại
 
 ```text
 PDF
-→ OCR / document parsing
-→ provenance extraction
-→ provenance normalization
-→ BM25 candidate generation
-→ provenance-aware ranking
-→ evidence sufficiency
+→ OCR / phân tích tài liệu
+→ trích xuất thông tin nguồn gốc
+→ chuẩn hóa thông tin nguồn gốc
+→ tạo ứng viên bằng BM25
+→ xếp hạng có xét thông tin nguồn gốc
+→ đánh giá độ đầy đủ của bằng chứng
 ```
 
-Active:
+Đang triển khai:
 
 ```text
 RQ1a
@@ -48,7 +49,7 @@ RQ1b
 RQ2
 ```
 
-RQ3:
+RQ3 là phần tùy chọn:
 
 ```text
 OPTIONAL
@@ -56,47 +57,43 @@ OPTIONAL
 
 ---
 
-## 3. Current Query Dataset
+## 3. Tập truy vấn hiện tại
 
-Current total:
+Tổng số: 87 truy vấn.
 
-```text
-87 queries
-```
-
-Current query source:
+Nguồn truy vấn:
 
 ```text
 data/queries/queries.jsonl
 ```
 
-Last known SHA256:
+SHA256 được ghi nhận gần nhất:
 
 ```text
 970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc
 ```
 
-Two queries changed relative to previous frozen version:
+Hai truy vấn thay đổi so với phiên bản đã chốt trước đó:
 
 ```text
 Q070
 Q084
 ```
 
-The other 85 queries were unchanged in the v1→v2 delta audit.
+85 truy vấn còn lại không thay đổi trong đối chiếu v1→v2.
 
 ---
 
-## 4. Q070 Current Version
+## 4. Phiên bản hiện tại của Q070
 
-Current text:
+Nội dung:
 
 ```text
 Theo thuyết minh BCTC riêng giữa niên độ Q1/2025 của VNM,
 chính sách ghi nhận và đo lường hàng tồn kho được mô tả như thế nào?
 ```
 
-Gold Query Provenance:
+Thông tin nguồn gốc chuẩn của truy vấn:
 
 ```text
 company = VNM
@@ -113,7 +110,7 @@ scope = SEPARATE
 statement_type = NOTES
 ```
 
-Current required_fields:
+Các trường bắt buộc hiện tại (`required_fields`):
 
 ```text
 company
@@ -122,25 +119,20 @@ scope
 statement_type
 ```
 
-Reason:
-
-```text
-Q1/2025 identifies the source report.
-The accounting-policy fact itself is not period-specific.
-```
+Lý do: Q1/2025 xác định báo cáo nguồn; bản thân thông tin về chính sách kế toán không gắn riêng với một kỳ.
 
 ---
 
-## 5. Q084 Current Version
+## 5. Phiên bản hiện tại của Q084
 
-Current text:
+Nội dung:
 
 ```text
 Theo thuyết minh BCTC hợp nhất giữa niên độ Q2/2026 của VNM,
 chính sách ghi nhận và đo lường hàng tồn kho được mô tả như thế nào?
 ```
 
-Gold Query Provenance:
+Thông tin nguồn gốc chuẩn của truy vấn:
 
 ```text
 company = VNM
@@ -157,7 +149,7 @@ scope = CONSOLIDATED
 statement_type = NOTES
 ```
 
-Current required_fields:
+Các trường bắt buộc hiện tại (`required_fields`):
 
 ```text
 company
@@ -166,111 +158,97 @@ scope
 statement_type
 ```
 
-Reason:
-
-```text
-Q2/2026 identifies the source report.
-The inventory-policy fact itself is not period-specific.
-```
+Lý do: Q2/2026 xác định báo cáo nguồn; bản thân thông tin về chính sách hàng tồn kho không gắn riêng với một kỳ.
 
 ---
 
-## 6. Candidate Pool v1 — Historical
+## 6. Tập ứng viên v1 — Lịch sử
 
-Historical pool:
+Tập lịch sử gồm 87 truy vấn, 30 ứng viên/truy vấn, 2610 cặp và 842 đoạn duy nhất.
 
-```text
-Queries: 87
-Candidates/query: 30
-Total pairs: 2610
-Unique chunks: 842
-```
-
-File:
+Tệp:
 
 ```text
 data/output/rq1/shared/v1/query_candidates.jsonl
 ```
 
-Historical SHA256:
+SHA256 lịch sử:
 
 ```text
 2b26508cbbdfc5510e82042c685a4b0d0bdfbfc1826ad004c9a5f13ce8cb8ca5
 ```
 
-Historical lock:
+Tệp khóa lịch sử:
 
 ```text
 data/output/rq1/shared/v1/query_candidates.lock.json
 ```
 
-Historical lock SHA256:
+SHA256 của tệp khóa:
 
 ```text
 d809c9cd7c9f60a21f3fbeacfed08d1146e634a823a6d395e95ba5217f938e5c
 ```
 
-This pool is no longer the final benchmark because Q070/Q084 query text changed.
+Tập này không còn là bộ dữ liệu đánh giá cuối cùng vì nội dung Q070/Q084 đã thay đổi.
 
 ---
 
-## 7. Candidate Pool v2 - Active Runtime Benchmark
+## 7. Tập ứng viên v2 — Bộ dữ liệu đánh giá đang sử dụng
 
-Version: `rq1a_pool_v2_q070_q084_semantic_fix`.
+Phiên bản: `rq1a_pool_v2_q070_q084_semantic_fix`.
 
-```text
-Queries: 87
-Candidates/query: 30
-Total query-candidate pairs: 2610
-Unique candidate chunks: 841
-Duplicate query/candidate pairs: 0
-```
+Có 87 truy vấn, 30 ứng viên/truy vấn, 2610 cặp truy vấn–ứng viên, 841 đoạn ứng viên duy nhất và 0 cặp trùng lặp.
 
-Pool: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`
+Tập ứng viên: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`
 
 SHA256:
+
 ```text
 52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f
 ```
 
-Lock: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`
+Tệp khóa: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`
 
 SHA256:
+
 ```text
 3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be
 ```
 
-Both hashes are pinned in current config. Pool/lock are frozen artifacts used by the completed v2 run. This is distinct from full validator/reproducibility sign-off.
+Hai mã băm được ghim trong cấu hình hiện tại. Tập ứng viên/tệp khóa đã chốt và được dùng trong lần chạy v2 hoàn tất; điều này khác với việc thông qua toàn bộ kiểm tra dữ liệu và khả năng tái lập.
 
-Historical initial-v2 hashes, BEFORE the user-approved embedded query metadata correction:
-- pool: `4a10993d03d2f943660a6c60a6e86ba805e8018231ff9d38745a9ae48124726b`
-- lock: `216c24dc779d78887f4a995b73507a9232e0f5f66e52f67ff34f4e93dce42d9e`
+Mã băm v2 ban đầu, trước khi sửa thông tin truy vấn nhúng được người dùng phê duyệt:
 
-Only Q070/Q084 were retrieved again; the other 85 query candidate lists were copied unchanged.
+- Tập ứng viên: `4a10993d03d2f943660a6c60a6e86ba805e8018231ff9d38745a9ae48124726b`.
+- Tệp khóa: `216c24dc779d78887f4a995b73507a9232e0f5f66e52f67ff34f4e93dce42d9e`.
 
-| Query | Retained pairs | Added pairs | Removed pairs |
+Chỉ truy hồi lại Q070/Q084; danh sách ứng viên của 85 truy vấn khác được sao chép nguyên trạng.
+
+| Truy vấn | Cặp giữ lại | Cặp thêm | Cặp bỏ |
 |---|---:|---:|---:|
 | Q070 | 19 | 11 | 11 |
 | Q084 | 20 | 10 | 10 |
 
-Global pair delta: 2589 retained, 21 added, 21 removed. Global chunk delta: 838 retained, 3 introduced, 4 removed. Rank changes of retained candidates are not new pairs.
+Toàn tập: giữ 2589 cặp, thêm 21, bỏ 21; giữ 838 đoạn, thêm 3, bỏ 4. Thay đổi thứ hạng của ứng viên giữ lại không tạo thành cặp mới.
 
-`migration_status=READY_FOR_DELTA_AUDIT`, `annotation_migrated=false` and `benchmark_ready_for_experiments=false` inside the migration lock are historical creation-time fields, not updated completion facts. Do not overwrite these artifacts during context maintenance; read current completion state and actual annotation files separately.
+Các trường `migration_status=READY_FOR_DELTA_AUDIT`, `annotation_migrated=false`, `benchmark_ready_for_experiments=false` trong tệp khóa chuyển đổi ghi trạng thái lúc tạo, không phải trạng thái hoàn tất hiện tại. Không ghi đè các tệp này khi cập nhật tài liệu; đọc trạng thái hoàn tất và tệp gán nhãn thực tế riêng.
 
 ---
 
-## 8. Candidate Gold Provenance Migration - Completed
+## 8. Chuyển đổi thông tin nguồn gốc chuẩn của ứng viên — Hoàn tất
 
-Canonical: `data/gold/rq1/candidate_provenance.jsonl`.
-Current SHA256:
+Tệp chuẩn: `data/gold/rq1/candidate_provenance.jsonl`.
+
+SHA256 hiện tại:
+
 ```text
 772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085
 ```
 
-Verified current state: **841 unique records, 841 ANNOTATED; 0 UNANNOTATED / NEEDS_REVIEW / NEED_FIX / NEEDS_PDF_CHECK status records.** Status completeness is not proof of a fresh exhaustive PDF audit.
+Đã kiểm tra: 841 bản ghi duy nhất, 841 ANNOTATED; không còn UNANNOTATED / NEEDS_REVIEW / NEED_FIX / NEEDS_PDF_CHECK. Đủ trạng thái gán nhãn không chứng minh đã có một lượt kiểm tra PDF mới toàn diện.
 
-Historical v1: 842 records, 842 ANNOTATED; hash `8378f5505cc0a3b747c0e0c156d99c0e27ba991381763d7b220f9992ab9aafae`.
-Migration reused 838 intrinsic provenance annotations after source checks and added three newly reviewed records:
+v1 lịch sử: 842 bản ghi, 842 ANNOTATED; mã băm `8378f5505cc0a3b747c0e0c156d99c0e27ba991381763d7b220f9992ab9aafae`. Đã tái sử dụng 838 nhãn nguồn gốc nội tại sau kiểm tra nguồn và thêm ba bản ghi mới được rà soát:
 
 ```text
 VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0019_text_003
@@ -278,13 +256,13 @@ VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0027_text_005
 VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0030_text_001
 ```
 
-Four obsolete active records were removed from active membership, not erased from backups. `appears_in_queries` was synchronized to v2. Canonical source fields and pool candidate machine provenance were preserved.
+Bốn bản ghi cũ bị loại khỏi tập đang dùng, không bị xóa khỏi bản sao lưu. `appears_in_queries` được đồng bộ với v2. Giữ nguyên các trường nguồn trong dữ liệu chuẩn và thông tin nguồn gốc máy trích xuất của ứng viên.
 
 ---
 
-## 9. Accepted Gold Provenance for the 3 New Chunks
+## 9. Thông tin nguồn gốc chuẩn được chấp nhận cho ba đoạn mới
 
-### Chunk 1
+### Đoạn 1
 
 ```text
 chunk_id:
@@ -297,11 +275,9 @@ scope = SEPARATE
 statement_type = NOTES
 ```
 
-Observed content is accounting-policy narrative related to investment accounting.
+Nội dung quan sát được là diễn giải chính sách kế toán liên quan đến đầu tư. Bản thân đoạn diễn giải không đòi hỏi kỳ bằng chứng.
 
-No evidence period is required from the narrative itself.
-
-### Chunk 2
+### Đoạn 2
 
 ```text
 chunk_id:
@@ -314,9 +290,9 @@ scope = CONSOLIDATED
 statement_type = NOTES
 ```
 
-Observed content is investment impairment/accounting-policy narrative.
+Nội dung quan sát được là diễn giải về suy giảm giá trị đầu tư/chính sách kế toán.
 
-### Chunk 3
+### Đoạn 3
 
 ```text
 chunk_id:
@@ -329,156 +305,121 @@ scope = CONSOLIDATED
 statement_type = NOTES
 ```
 
-Observed content concerns trademark accounting/amortization policy.
+Nội dung liên quan đến chính sách kế toán/phân bổ nhãn hiệu. “3 năm” là tham số thời gian sử dụng hữu ích, không phải kỳ bằng chứng.
 
-The “3 years” mentioned in the policy is a useful-life parameter, not an evidence period.
-
-These annotations were supplied/reviewed by the user, accepted against schema and chunk content, and merged into the canonical file. All three are ANNOTATED; no source text or machine context was changed.
+Các nhãn do người dùng cung cấp/rà soát, được kiểm tra theo cấu trúc dữ liệu và nội dung đoạn rồi ghép vào tệp chuẩn. Cả ba có trạng thái ANNOTATED; không sửa văn bản nguồn hoặc ngữ cảnh máy trích xuất.
 
 ---
 
-## 10. Relevance Migration - Completed
+## 10. Chuyển đổi nhãn mức độ liên quan — Hoàn tất
 
-Canonical: `data/gold/rq1/candidate_annotations.jsonl`.
-Current SHA256:
+Tệp chuẩn: `data/gold/rq1/candidate_annotations.jsonl`.
+
+SHA256 hiện tại:
+
 ```text
 d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c
 ```
 
-Verified: 2610 unique query-chunk pairs, all ANNOTATED, exact v2 membership; 97 positive pairs and 2513 negative pairs. 65 queries have at least one positive and 22 have none in the pool.
+Đã kiểm tra: 2610 cặp truy vấn–đoạn duy nhất, tất cả ANNOTATED, thành viên khớp chính xác v2; 97 cặp liên quan và 2513 cặp không liên quan. 65 truy vấn có ít nhất một cặp liên quan, 22 truy vấn không có trong tập ứng viên.
 
-- 2550 annotations retained for unchanged queries.
-- All 60 Q070/Q084 pairs were reviewed and imported: 2 positive, 58 negative.
-- Retained candidate IDs alone were not accepted as relevance reuse for changed queries.
+- Giữ 2550 nhãn cho các truy vấn không đổi.
+- Rà soát và nhập toàn bộ 60 cặp Q070/Q084: 2 liên quan, 58 không liên quan.
+- Với truy vấn đã đổi, chỉ giữ nguyên mã ứng viên không đủ để chấp nhận tái sử dụng nhãn liên quan.
 
-Historical v1: 2610 ANNOTATED, 97 positive pairs, 64 answerable queries / 23 misses. Old hash: `cec91f5087813eac6732dcc4585d8b9faa3714ad1092584f4c014393dc7cadcc`.
+v1 lịch sử: 2610 ANNOTATED, 97 cặp liên quan, 64 truy vấn có bằng chứng trong tập / 23 truy vấn không có. Mã băm cũ: `cec91f5087813eac6732dcc4585d8b9faa3714ad1092584f4c014393dc7cadcc`.
 
-All 60 temporary records were completed and canonical import verified. The temporary files were deleted during the 2026-09-16 cleanup after comparison with canonical records (section 35). This is not a claim that the changes have been committed to Git.
+Đã hoàn tất 60 bản ghi tạm và kiểm tra việc nhập vào dữ liệu chuẩn. Xóa tệp tạm trong đợt dọn dẹp 2026-09-16 sau đối chiếu với bản ghi chuẩn (mục 35); điều này không khẳng định thay đổi đã được ghi thành bản Git.
 
 ---
 
-## 11. Current Q070 Review Result
+## 11. Kết quả rà soát hiện tại của Q070
 
-Session review identified the direct answer candidate as:
+Ứng viên trả lời trực tiếp được xác định trong phiên rà soát:
 
 ```text
 VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001
 ```
 
-BM25 rank in v2:
+Thứ hạng BM25 trong v2:
 
 ```text
 3
 ```
 
-Content includes section:
+Nội dung có mục:
 
 ```text
 5. Hàng tồn kho
 ```
 
-and describes:
+Mô tả giá trị thấp hơn giữa giá gốc và giá trị thuần có thể thực hiện được; tính giá theo bình quân gia quyền; chi phí đưa hàng tồn kho đến vị trí/trạng thái hiện tại.
 
-```text
-lower of cost and net realizable value
-weighted-average cost
-costs to bring inventory to present location/condition
-```
+Kết luận: `relevance = 1` đã được xác nhận. Các ứng viên Top-30 còn lại không được coi là bằng chứng trả lời trực tiếp.
 
-Current review conclusion:
-
-```text
-confirmed relevance = 1
-```
-
-The other reviewed Top-30 candidates were considered non-direct-answer candidates.
-
-Canonical file import: VERIFIED. The other 29 candidates for this query are relevance=0; Git commit status is separate.
+Đã kiểm tra việc nhập vào tệp chuẩn; 29 ứng viên khác có `relevance=0`. Trạng thái ghi bản Git là vấn đề riêng.
 
 ---
 
-## 12. Current Q084 Review Result
+## 12. Kết quả rà soát hiện tại của Q084
 
-Session review identified the direct answer candidate as:
+Ứng viên trả lời trực tiếp được xác định trong phiên rà soát:
 
 ```text
 VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003
 ```
 
-BM25 rank in v2:
+Thứ hạng BM25 trong v2:
 
 ```text
 22
 ```
 
-Content includes section:
+Nội dung có mục:
 
 ```text
 6. Hàng tồn kho
 ```
 
-and describes:
+Mô tả giá trị thấp hơn giữa giá gốc và giá trị thuần có thể thực hiện được; tính giá theo bình quân gia quyền.
 
-```text
-lower of cost and net realizable value
-weighted-average cost
-```
+Kết luận: `relevance = 1` đã được xác nhận. Các ứng viên Top-30 còn lại không được coi là bằng chứng trả lời trực tiếp.
 
-Current review conclusion:
-
-```text
-confirmed relevance = 1
-```
-
-The other reviewed Top-30 candidates were considered non-direct-answer candidates.
-
-Canonical file import: VERIFIED. The other 29 candidates for this query are relevance=0; Git commit status is separate.
+Đã kiểm tra việc nhập vào tệp chuẩn; 29 ứng viên khác có `relevance=0`. Trạng thái ghi bản Git là vấn đề riêng.
 
 ---
 
-## 13. Current Annotation Rules
+## 13. Quy tắc gán nhãn hiện tại
 
-Active:
-
-1. Candidate Gold Provenance is intrinsic to `chunk_id`.
-2. Do not query-condition Candidate Gold Provenance.
-3. Relevance is pair-specific `(query_id, chunk_id)`.
-4. `appears_in_queries` is audit metadata only.
-5. Frozen pool is authoritative query ↔ candidate mapping.
-6. Provenance can be reused only when source/content identity is unchanged.
-7. Relevance can be reused only when query semantics and candidate content are unchanged.
-8. Machine-extracted provenance must not be repaired using Gold.
-9. PDF is requested only when text/layout is insufficient.
-10. `NOTES` does not imply `evidence_periods=[]`.
-11. `evidence_periods` is required only when temporal identity matters to the answer fact.
-12. report period may identify the source without becoming evidence period.
+1. Thông tin nguồn gốc chuẩn của ứng viên là thuộc tính nội tại của `chunk_id`.
+2. Không điều chỉnh thông tin nguồn gốc chuẩn của ứng viên theo truy vấn.
+3. Mức độ liên quan thuộc từng cặp `(query_id, chunk_id)`.
+4. `appears_in_queries` chỉ là thông tin phục vụ truy vết.
+5. Tập ứng viên đã chốt là nguồn xác định ánh xạ truy vấn ↔ ứng viên.
+6. Chỉ tái sử dụng nhãn nguồn gốc khi danh tính nguồn/nội dung không đổi.
+7. Chỉ tái sử dụng nhãn liên quan khi ngữ nghĩa truy vấn và nội dung ứng viên không đổi.
+8. Không sửa thông tin nguồn gốc máy trích xuất bằng dữ liệu chuẩn.
+9. Chỉ yêu cầu PDF khi văn bản/bố cục không đủ.
+10. `NOTES` không mặc nhiên có nghĩa `evidence_periods=[]`.
+11. Chỉ yêu cầu `evidence_periods` khi định danh thời gian quan trọng đối với thông tin trả lời.
+12. Kỳ báo cáo có thể xác định nguồn mà không trở thành kỳ bằng chứng.
 13. POINT_IN_TIME ≠ RANGE.
-14. Financial value requires row + column + value identity.
+14. Giá trị tài chính phải có định danh hàng + cột + giá trị.
 
 ---
 
-## 14. Current Retrieval Design
+## 14. Thiết kế truy hồi hiện tại
 
-Current first-stage retriever:
+Bộ truy hồi bước đầu: BM25. Số ứng viên Top-N: 30.
 
-```text
-BM25
-```
-
-Current Top-N:
-
-```text
-30
-```
-
-Last audited BM25 parameters:
+Tham số BM25 được kiểm tra gần nhất:
 
 ```text
 k1 = 1.5
 b = 0.75
 ```
 
-Searchable content includes:
+Nội dung có thể tìm kiếm:
 
 ```text
 text
@@ -487,77 +428,50 @@ table_title
 section
 ```
 
-Current controlled flow:
+Luồng thí nghiệm kiểm soát:
 
 ```text
 BM25 Top-30
-→ freeze
-→ baseline / Hard / Soft
+→ chốt cố định
+→ phương pháp cơ sở / Hard / Soft
 ```
 
-Dense/Hybrid:
-
-```text
-NOT ACTIVE in current RQ1 benchmark
-```
+Truy hồi biểu diễn đặc và truy hồi kết hợp chưa được sử dụng trong bộ đánh giá RQ1 hiện tại.
 
 ---
 
-## 15. Retrieval Invalidation Rule
+## 15. Quy tắc xác định khi nào phải truy hồi lại
 
-If changed:
+Phải truy hồi lại hoặc xây dựng tập ứng viên tương thích nếu thay đổi:
 
-```text
-query text
-corpus
-searchable content
-tokenizer
-BM25 configuration
-```
+- Nội dung truy vấn.
+- Kho ngữ liệu.
+- Nội dung được tìm kiếm.
+- Bộ tách từ.
+- Cấu hình BM25.
 
-then:
+Không cần truy hồi BM25 lại nếu chỉ thay đổi:
 
-```text
-reretrieve / build compatible candidate pool
-```
+- Thông tin nguồn gốc chuẩn của truy vấn.
+- `required_fields`.
+- Thông tin mô tả gán nhãn.
 
-If only changed:
-
-```text
-Gold Query Provenance
-required_fields
-annotation metadata
-```
-
-then:
-
-```text
-no BM25 reretrieval required
-```
-
-Metadata sync does not justify changing candidate IDs/ranks/scores.
+Đồng bộ thông tin mô tả không cho phép thay đổi mã ứng viên, thứ hạng hoặc điểm số.
 
 ---
 
-## 16. Current RQ1a Status - v2 Run Completed
+## 16. Trạng thái RQ1a — Đã hoàn tất lần chạy v2
 
-Systems: BM25 frozen baseline, Hard Gold, Soft Gold.
-Hard: all required matches equal 1, no fallback, preserves relative BM25 order.
-Soft: min-max BM25 plus weighted provenance score; lambda=0.5; five configured weights=1.0, averaging only required fields. Confidence is not used.
+Các phương pháp: BM25 cơ sở đã chốt, Hard Gold, Soft Gold.
 
-Verified run:
-```text
-queries: 87
-input pairs: 2610
-Hard kept: 413
-Soft ranked: 2610
-same-information check: PASS
-chunking/retrieval executed during this run: NO
-Gold provenance/relevance unchanged by run: YES
-historical v1 outputs preserved: YES
-```
+Hard yêu cầu mọi trường bắt buộc có điểm khớp bằng 1, không có cơ chế dùng thay thế, giữ thứ tự tương đối BM25.
 
-Output files:
+Soft dùng điểm BM25 chuẩn hóa min–max cộng điểm nguồn gốc có trọng số; lambda=0.5; năm trọng số cấu hình bằng 1.0, chỉ lấy trung bình các trường bắt buộc. Không sử dụng điểm độ tin cậy.
+
+Đã kiểm tra lần chạy: 87 truy vấn, 2610 cặp đầu vào; Hard giữ 413, Soft xếp hạng 2610; kiểm tra cùng thông tin PASS; không chạy chia đoạn/truy hồi; không đổi nhãn nguồn gốc/mức độ liên quan chuẩn; giữ kết quả v1 lịch sử.
+
+Tệp đầu ra:
+
 ```text
 data/output/rq1/rq1a/v2/hard_filtering_gold.jsonl
 data/output/rq1/rq1a/v2/soft_reranking_gold.jsonl
@@ -567,33 +481,33 @@ data/output/rq1/rq1a/v2/evaluation/hard_diagnostics.json
 data/output/rq1/rq1a/v2/evaluation/soft_diagnostics.json
 ```
 
-Observed filesystem mtimes (local Asia/Saigon): Hard 2026-09-15 21:58:38; Soft 21:58:38; evaluation 21:58:40. These are mtimes, not a full run manifest.
+Thời gian sửa tệp quan sát được theo giờ địa phương Asia/Saigon: Hard 2026-09-15 21:58:38; Soft 21:58:38; đánh giá 21:58:40. Đây là thời gian sửa tệp, không phải bản kê đầy đủ lần chạy.
 
-### All queries - 87
+### Toàn bộ 87 truy vấn
 
-| Method | MRR | nDCG@5 | Hit@1 | Hit@5 | Recall@5 |
+| Phương pháp | MRR | nDCG@5 | Hit@1 | Hit@5 | Recall@5 |
 |---|---:|---:|---:|---:|---:|
 | BM25 | 0.425990132727 | 0.369568321836 | 0.356321839080 | 0.528735632184 | 0.440613026820 |
 | Hard Gold | 0.674233716475 | 0.671566279879 | 0.632183908046 | 0.735632183908 | 0.724137931034 |
 | Soft Gold | 0.559966661691 | 0.550697746376 | 0.459770114943 | 0.712643678161 | 0.664750957854 |
 
-### Candidate-conditional - fixed subset of 65
+### Tập con cố định 65 truy vấn có bằng chứng trong tập ứng viên
 
-| Method | MRR | nDCG@5 | Hit@1 | Hit@5 | Recall@5 |
+| Phương pháp | MRR | nDCG@5 | Hit@1 | Hit@5 | Recall@5 |
 |---|---:|---:|---:|---:|---:|
 | BM25 | 0.570171408419 | 0.494652984612 | 0.476923076923 | 0.707692307692 | 0.589743589744 |
 | Hard Gold | 0.902435897436 | 0.898865636146 | 0.846153846154 | 0.984615384615 | 0.969230769231 |
 | Soft Gold | 0.749493839494 | 0.737087752842 | 0.615384615385 | 0.953846153846 | 0.889743589744 |
 
-Source: actual `data/output/rq1/rq1a/v2/evaluation/ranking_metrics.json`. These are observed Gold-mode results, not statistical superiority or extracted-mode robustness evidence. `metric_degradation={}` because extracted runs were not included. Comparing v1 and v2 is not a controlled matcher ablation: query/pool/annotation versions changed.
+Nguồn: `data/output/rq1/rq1a/v2/evaluation/ranking_metrics.json` thực tế. Đây là kết quả quan sát trong chế độ Gold, không phải bằng chứng ưu thế thống kê hoặc khả năng chống chịu lỗi của chế độ Extracted. `metric_degradation={}` vì chưa đưa các lần chạy Extracted vào tệp này. So sánh v1 và v2 không phải thí nghiệm loại bỏ thành phần có kiểm soát đối với bộ so khớp, vì phiên bản truy vấn/tập ứng viên/nhãn đã thay đổi.
 
 ---
 
-## 17. Historical RQ1a Metrics — STALE
+## 17. Chỉ số RQ1a lịch sử — Không còn dùng làm kết quả cuối
 
-The following results are historical and must not be used as final thesis results.
+Không sử dụng các kết quả lịch sử dưới đây làm kết quả cuối khóa luận.
 
-### All 87 — historical pre-v2
+### Toàn bộ 87 truy vấn — Trước v2
 
 ```text
 BM25
@@ -622,50 +536,17 @@ Hit@5     0.712643678161
 Recall@5  0.664750957854
 ```
 
-Historical candidate-conditional query count:
+Tập con có bằng chứng trong ứng viên ở v1 có 64 truy vấn; 23 truy vấn không có bằng chứng trong tập.
 
-```text
-64
-```
-
-Historical candidate misses:
-
-```text
-23
-```
-
-These are historical v1 counts only. Recomputed v2 counts are 65 answerable / 22 misses (section 16); do not mix the subsets.
+Đây chỉ là số lượng v1 lịch sử. v2 tính lại có 65 truy vấn có bằng chứng / 22 truy vấn không có (mục 16); không trộn các tập con.
 
 ---
 
-## 18. Current RQ1b Status
+## 18. Trạng thái RQ1b hiện tại
 
-RQ1b reuses:
+RQ1b tái sử dụng cùng truy vấn, Top-30 đã chốt, nhãn liên quan chuẩn, Gold Evidence, `required_fields`, bộ so khớp, lambda và trọng số.
 
-```text
-same queries
-same frozen Top-30
-same Gold relevance
-same Gold Evidence
-same required_fields
-same matcher
-same lambda / weights
-```
-
-Only difference:
-
-```text
-Candidate Provenance:
-Gold → Extracted
-```
-
-Extracted provenance construction:
-
-```text
-IMPLEMENTED
-```
-
-Current sources:
+Khác biệt duy nhất: thông tin nguồn gốc ứng viên chuyển từ Gold sang Extracted. Đã triển khai xây dựng thông tin trích xuất từ các nguồn:
 
 ```text
 company
@@ -684,32 +565,11 @@ statement_type
 ← context.statement_type
 ```
 
-Rules:
+Không dùng Gold khi thiếu dữ liệu, không sửa thủ công bằng Gold. Điểm độ tin cậy không được dùng trong cách tính điểm Soft hiện tại.
 
-```text
-no Gold fallback
-no manual repair using Gold
-```
+Đã hoàn tất lần chạy cuối Hard Extracted, Soft Extracted, đánh giá RQ1b kết hợp, bản kê lần chạy, bộ kết quả phân tích lỗi xác định v2 đã chuẩn hóa diễn đạt/cấu trúc dữ liệu, và kiểm định ghép cặp với nhãn báo cáo cuối đã kiểm tra. Chưa viết phần Kết quả/Thảo luận khóa luận.
 
-Confidence:
-
-```text
-NOT USED in current Soft scoring
-```
-
-Status:
-
-```text
-Final Hard Extracted run: COMPLETE
-Final Soft Extracted run: COMPLETE
-Combined RQ1b evaluation: COMPLETE
-RQ1b run manifest: COMPLETE
-Deterministic error-analysis artifact: COMPLETE; WORDING/SCHEMA-FINALIZED V2
-Paired statistical tests: COMPLETE; FINAL REPORTING LABELS VALIDATED
-Thesis Results/Discussion: NOT YET DRAFTED
-```
-
-Current RQ1b paths:
+Đường dẫn hiện tại:
 
 ```text
 data/output/rq1/rq1b/v2/hard_filtering_extracted.jsonl
@@ -719,436 +579,384 @@ data/output/rq1/rq1b/v2/rq1b_run_manifest.json
 data/output/rq1/rq1b/v2/error_analysis/
 ```
 
-Controlled-run validation:
+Kiểm tra lần chạy có kiểm soát: 87 truy vấn, 2610 cặp đã chốt, 841 đoạn duy nhất; 65 truy vấn có bằng chứng trong tập, 22 truy vấn không có; 97 cặp Gold trong tập; không chạy truy hồi hoặc tiền xử lý; đầu vào chuẩn không đổi.
 
-```text
-87 queries
-2610 frozen query-candidate pairs
-841 unique chunks
-65 candidate-answerable queries
-22 candidate-miss queries
-97 Gold pairs in the frozen pool
-retrieval executed: false
-preprocessing executed: false
-canonical inputs unchanged: true
-```
+Mức suy giảm tuyệt đối từ Gold sang Extracted trên tập con có bằng chứng trong ứng viên:
 
-Candidate-conditional Gold-to-Extracted absolute degradation:
-
-| Method | MRR | nDCG@5 | Hit@1 | Hit@5 | Recall@5 |
+| Phương pháp | MRR | nDCG@5 | Hit@1 | Hit@5 | Recall@5 |
 |---|---:|---:|---:|---:|---:|
 | Hard | 0.295512820513 | 0.396765734577 | 0.276923076923 | 0.307692307692 | 0.461538461538 |
 | Soft | 0.034853479853 | 0.053058537402 | 0.030769230769 | 0.030769230769 | 0.058974358974 |
 
-Error-analysis state:
+Phân tích lỗi:
 
-```text
-341/841 unique chunks have a semantic Gold-Extracted mismatch
-322 evidence_periods mismatches
-34 statement_type mismatches
-15 chunks overlap both fields
-48/97 Gold pairs filtered by Hard Extracted
-21 queries lose all Gold under Hard Extracted
-22 unique chunks form the priority all-Gold-lost review set
-22/22 priority chunks reviewed from existing Gold/source evidence and current-code trace
-historical generation-time cause fully established: false
-```
+- 341/841 đoạn duy nhất có khác biệt ngữ nghĩa Gold–Extracted.
+- 322 khác biệt ở `evidence_periods`, 34 ở `statement_type`; 15 đoạn khác biệt cả hai trường.
+- Hard Extracted loại 48/97 cặp Gold; 21 truy vấn mất toàn bộ Gold.
+- Tập rà soát ưu tiên mất toàn bộ Gold gồm 22 đoạn duy nhất; đã rà soát 22/22 bằng bằng chứng Gold/nguồn hiện có và dấu vết mã hiện tại.
+- Chưa xác lập đầy đủ nguyên nhân lịch sử tại thời điểm tạo dữ liệu.
 
-Statistical-testing policy/results:
+Chính sách và kết quả kiểm định:
 
-- View: the fixed 65-query candidate-conditional subset.
-- Hit@1/Hit@5: two-sided exact McNemar.
-- RR, nDCG@5 and Recall@5: two-sided Monte Carlo paired permutation, 20,000 resamples.
-- Unadjusted 95% paired bootstrap confidence intervals: 20,000 resamples. The canonical JSON key is `unadjusted_paired_bootstrap_95_ci_mean_difference`.
-- Primary and secondary comparison families were defined for this post-hoc analysis. Holm correction is applied separately within each family; significance claims use Holm-adjusted p-values.
-- Primary Hard Gold vs Hard Extracted: all five metrics remain significant after Holm correction.
-- Primary Soft Gold vs Soft Extracted: nDCG@5 remains significant after Holm correction; RR, Hit@1, Hit@5 and Recall@5 do not.
-- Secondary Hard Extracted vs Soft Extracted: nDCG@5, Hit@5 and Recall@5 remain significant after Holm; RR and Hit@1 do not.
-- Statistical significance does not establish practical importance, external generalizability or evidence sufficiency.
+- Sử dụng tập con cố định 65 truy vấn có bằng chứng trong ứng viên.
+- Hit@1/Hit@5: McNemar chính xác hai phía.
+- RR, nDCG@5, Recall@5: hoán vị ghép cặp Monte Carlo hai phía, 20,000 lần lấy mẫu.
+- Khoảng tin cậy bootstrap ghép cặp 95% chưa điều chỉnh: 20,000 lần lấy mẫu. Khóa JSON chuẩn: `unadjusted_paired_bootstrap_95_ci_mean_difference`.
+- Các nhóm so sánh chính/phụ được xác định cho phân tích hậu nghiệm này. Điều chỉnh Holm riêng từng nhóm; kết luận có ý nghĩa thống kê dựa trên giá trị p đã điều chỉnh Holm.
+- Nhóm chính Hard Gold so với Hard Extracted: cả năm chỉ số còn có ý nghĩa sau điều chỉnh Holm.
+- Nhóm chính Soft Gold so với Soft Extracted: nDCG@5 còn có ý nghĩa; RR, Hit@1, Hit@5, Recall@5 không còn có ý nghĩa.
+- Nhóm phụ Hard Extracted so với Soft Extracted: nDCG@5, Hit@5, Recall@5 còn có ý nghĩa; RR, Hit@1 không.
+- Ý nghĩa thống kê không xác lập mức quan trọng thực tế, khả năng khái quát ra bên ngoài hoặc độ đầy đủ của bằng chứng.
 
-Current reporting rule: distinguish an observed or current-implementation-reproduced failure mechanism from a historical generation-time cause. The finalized artifact uses `mechanism_status`, `mechanism_items`, `observed_or_reproduced_mechanism_label_counts_overlapping`, `historical_generation_cause_confirmed=false` and `historical_generation_cause_fully_established=false`. Do not claim that the original extraction failed through a specific historical code branch without a contemporaneous generation-time trace or log.
+Quy tắc báo cáo: phân biệt cơ chế lỗi quan sát được/tái hiện bằng triển khai hiện tại với nguyên nhân lịch sử tại thời điểm tạo dữ liệu. Bộ kết quả cuối dùng `mechanism_status`, `mechanism_items`, `observed_or_reproduced_mechanism_label_counts_overlapping`, `historical_generation_cause_confirmed=false`, `historical_generation_cause_fully_established=false`. Không khẳng định việc trích xuất ban đầu đã lỗi qua một nhánh mã lịch sử cụ thể khi không có dấu vết hoặc nhật ký đồng thời với lần tạo dữ liệu.
 
 ---
 
-## 19. Current RQ2 Status
+## 19. Trạng thái RQ2 hiện tại
 
-Stable goal:
+Mục tiêu ổn định: đánh giá tập bằng chứng truy hồi có đủ hỗ trợ toàn bộ truy vấn hay không. Phân biệt cốt lõi: mức độ liên quan ≠ độ đầy đủ.
 
-```text
-evaluate whether retrieved evidence set
-is sufficient to support the full query
-```
-
-Stable distinction:
+Biểu diễn yêu cầu đã chốt; hỗ trợ bằng chứng và đánh giá phía sau chưa chốt:
 
 ```text
-relevance ≠ sufficiency
+Truy vấn
+→ các đơn vị bằng chứng bắt buộc
+→ ánh xạ hỗ trợ từng đơn vị (chưa bắt đầu)
+→ độ bao phủ bằng chứng Top-k (chưa triển khai/chưa chạy)
+→ đầy đủ / chưa đầy đủ
 ```
 
-Requirements representation is now frozen; downstream support/evaluation is not:
-
-```text
-query
-→ required evidence units
-→ unit support mapping (NOT STARTED)
-→ Top-k evidence coverage (NOT IMPLEMENTED / NOT RUN)
-→ sufficient / insufficient
-```
-
-Potential metrics, not yet frozen with operational rules or K:
+Chỉ số dự kiến, chưa chốt quy tắc vận hành hoặc K:
 
 ```text
 Sufficiency@k
 Evidence-unit Coverage@k
 ```
 
-Status:
+Trạng thái:
 
-```text
-High-level RQ2 objective: STABLE
-Query requirements schema/data: COMPLETE / FROZEN v1
-Eligible requirements: 81 HUMAN_APPROVED / 155 units
-Semantic exclusions: 6 HUMAN_APPROVED_EXCLUSION
-Canonical RQ1 population: 87, unchanged
-Open escalation / unresolved requirements / canonical drafts: 0 / 0 / 0
-Unit-support Gold: NOT STARTED
-Full sufficiency annotation: NOT FINAL (support mapping absent)
-Exact coverage/sufficiency rules and K: NOT FINAL
-Set-level evaluator / RQ2 experiment: NOT STARTED
-Evaluation ready: false
-```
+- Mục tiêu tổng thể RQ2: ổn định.
+- Cấu trúc/dữ liệu yêu cầu truy vấn: hoàn tất, chốt v1.
+- Yêu cầu đủ điều kiện: 81 HUMAN_APPROVED, 155 đơn vị.
+- Loại trừ ngữ nghĩa: 6 HUMAN_APPROVED_EXCLUSION.
+- Tập truy vấn RQ1 chuẩn: 87, không đổi.
+- Trường hợp chờ phân xử / yêu cầu chưa giải quyết / bản nháp trong dữ liệu chuẩn: 0 / 0 / 0.
+- Dữ liệu chuẩn hỗ trợ đơn vị: chưa bắt đầu.
+- Gán nhãn độ đầy đủ tổng thể: chưa hoàn tất do thiếu ánh xạ hỗ trợ.
+- Quy tắc độ bao phủ/độ đầy đủ và K: chưa chốt.
+- Bộ đánh giá ở cấp tập bằng chứng / thí nghiệm RQ2: chưa bắt đầu.
+- Sẵn sàng đánh giá: false.
 
-Canonical files: `data/gold/rq2/query_requirements.jsonl`, `data/gold/rq2/rq2_exclusions.jsonl`, `data/gold/rq2/manifest.json`. Exclusions are Q031, Q050, Q051, Q058, Q062, Q085 and apply only to RQ2. `required_evidence_units=null` denotes an excluded query with ambiguous requirements, not a zero-unit eligible query.
+Tệp chuẩn: `data/gold/rq2/query_requirements.jsonl`, `data/gold/rq2/rq2_exclusions.jsonl`, `data/gold/rq2/manifest.json`. Loại Q031, Q050, Q051, Q058, Q062, Q085 chỉ trong RQ2. `required_evidence_units=null` biểu thị truy vấn bị loại vì yêu cầu mơ hồ, không phải truy vấn đủ điều kiện có không đơn vị.
 
-`unit_support.jsonl` does not exist. Requirements/source citations do not constitute candidate-to-unit support labels. Frozen requirements must not be revised based on future RQ2 outcomes; factual corrections require a documented new version. D023 records the requirements freeze; T003 remains tentative only for the remaining support/evaluation operationalization.
+Chưa có `unit_support.jsonl`. Yêu cầu và trích dẫn nguồn không phải nhãn ánh xạ ứng viên→đơn vị. Không sửa yêu cầu đã chốt dựa trên kết quả RQ2 tương lai; sửa lỗi thực tế phải có phiên bản mới được ghi nhận. D023 ghi quyết định chốt yêu cầu; T003 chỉ còn tạm thời đối với đặc tả hỗ trợ/đánh giá còn lại.
 
-Historical files may still say AI_ASSISTED_DRAFT or NEEDS_ESCALATION; current authority is canonical Gold, not old statuses. Use `data/gold/rq2/audit_trail/current_artifact_index.json` and relocation manifests to locate history (sections 40-41, D024). Archive files are not experimental Gold even though they reside beneath `data/gold/`.
+Tệp lịch sử có thể còn AI_ASSISTED_DRAFT hoặc NEEDS_ESCALATION; nguồn thẩm quyền hiện tại là Gold chuẩn, không phải trạng thái cũ. Dùng `data/gold/rq2/audit_trail/current_artifact_index.json` và bản kê di chuyển để tìm lịch sử (mục 40–41, D024). Tệp lưu trữ không phải Gold thí nghiệm dù nằm bên dưới `data/gold/`.
 
 ---
 
-## 20. P001 - Three New Gold Provenance Records - RESOLVED
+## 20. P001 — Ba bản ghi nguồn gốc chuẩn mới — Đã giải quyết
 
-All three user-reviewed annotations were validated against record content/schema and merged into canonical provenance. Evidence periods=[], statement_type=NOTES. Statement source is PARAGRAPH_TEXT for p0019_text_003 and p0027_text_005, SECTION_TITLE for p0030_text_001.
+Cả ba nhãn do người dùng rà soát đã được kiểm tra theo nội dung/cấu trúc bản ghi và ghép vào dữ liệu nguồn gốc chuẩn: `evidence_periods=[]`, `statement_type=NOTES`. Nguồn loại báo cáo là PARAGRAPH_TEXT cho p0019_text_003 và p0027_text_005; SECTION_TITLE cho p0030_text_001.
 
-Correction audit for each of the three full IDs in section 8:
-- `gold_provenance.evidence_periods`: null -> []; non-temporal accounting-policy narrative.
-- `gold_provenance.statement_type`: null -> NOTES; paragraph/notes heading supports source section.
-- matching provenance_source fields: null -> PARAGRAPH_TEXT / SECTION_TITLE as above.
-- annotation_status: NEEDS_REVIEW in temp (UNANNOTATED in canonical before merge) -> ANNOTATED.
-- company/reporting_period/scope: retained from document metadata.
-- PDF needed: NO for these supplied chunks; no claim of new PDF verification.
+Truy vết sửa từng mã đầy đủ ở mục 8:
 
-The correction was accepted by the user and completed; source text/context/document_metadata remain unchanged.
+- `gold_provenance.evidence_periods`: null → []; diễn giải chính sách kế toán không gắn riêng với kỳ.
+- `gold_provenance.statement_type`: null → NOTES; đoạn văn/tiêu đề thuyết minh hỗ trợ nhận diện mục nguồn.
+- Các trường tương ứng trong `provenance_source`: null → PARAGRAPH_TEXT / SECTION_TITLE như trên.
+- `annotation_status`: NEEDS_REVIEW trong tệp tạm (UNANNOTATED trong tệp chuẩn trước ghép) → ANNOTATED.
+- `company/reporting_period/scope`: giữ từ thông tin mô tả tài liệu.
+- Không cần PDF cho các đoạn được cung cấp; không khẳng định có lượt xác minh PDF mới.
 
----
-
-## 21. P002 - 60 Relevance Reviews - RESOLVED
-
-Q070 30/30 and Q084 30/30 are now ANNOTATED in canonical relevance. Each query has one confirmed positive. The 60 records were joined by `(query_id, chunk_id)` and checked against new Top-30 membership. No labels were inferred from provenance compatibility.
+Người dùng đã chấp nhận sửa đổi và việc sửa đã hoàn tất; giữ nguyên văn bản nguồn, `context` và `document_metadata`.
 
 ---
 
-## 22. P003 - Embedded Query Provenance - Corrected; Cause Clarified
+## 21. P002 — Rà soát 60 cặp liên quan — Đã giải quyết
 
-The initial v2 embedded RANGE values were NOT proven stale copies: fresh production extraction from the new Q070/Q084 texts produced the same ranges. The parser conflated report-identifying quarter with evidence period.
+Q070 30/30 và Q084 30/30 đều ANNOTATED trong dữ liệu liên quan chuẩn. Mỗi truy vấn có một cặp liên quan được xác nhận. Ghép 60 bản ghi theo `(query_id, chunk_id)` và kiểm tra với thành viên Top-30 mới. Không suy nhãn liên quan từ độ tương thích nguồn gốc.
 
-User-approved correction (PDF needed NO; based on explicit query semantics):
+---
+
+## 22. P003 — Thông tin truy vấn nhúng — Đã sửa và làm rõ cơ chế
+
+Các giá trị RANGE nhúng ban đầu trong v2 chưa được chứng minh là bản sao cũ: trích xuất mới bằng bộ xử lý thực tế từ nội dung Q070/Q084 mới cũng tạo các khoảng đó. Bộ phân tích đã nhầm quý dùng xác định báo cáo với kỳ bằng chứng.
+
+Sửa được người dùng phê duyệt, không cần PDF vì dựa trên ngữ nghĩa rõ trong truy vấn:
+
 ```text
 Q070 query_provenance.evidence_periods:
-RANGE 2025-Q1 -> []
+RANGE 2025-Q1 → []
 Q084 query_provenance.evidence_periods:
 RANGE 2026-Q2 -> []
 ```
 
-Only those embedded fields were edited, then the three v2 pool-hash fields in its lock were re-pinned. Candidate IDs, list order, ranks, scores and machine provenance were not changed. Current hashes are in section 7.
+Chỉ sửa các trường nhúng trên, sau đó ghim lại ba trường mã băm tập v2 trong tệp khóa. Không đổi mã ứng viên, thứ tự danh sách, thứ hạng, điểm hoặc thông tin máy trích xuất. Mã băm hiện tại ở mục 7.
 
-Hard/Soft runtime reads Gold Query Provenance and required_fields from `queries.jsonl`; pool v2 query records have no required_fields field. Both queries require company/reporting_period/scope/statement_type only.
+Khi chạy, Hard/Soft đọc thông tin nguồn gốc chuẩn của truy vấn và `required_fields` từ `queries.jsonl`; bản ghi truy vấn trong tập v2 không có trường `required_fields`. Hai truy vấn chỉ yêu cầu company/reporting_period/scope/statement_type.
 
-The query extractor itself was NOT fixed and still emits RANGE for these texts. Do not treat corrected embedded query metadata as original extraction output or apply this correction to candidate extracted provenance.
-
----
-
-## 23. P004 - Validator Conflict - RESOLVED
-
-Read-only execution of `src.rq1a.query_validation.validate_queries` against current queries returned FAIL on 2026-09-15:
-- Q070: Q025-Q089 must contain all five required fields in canonical order.
-- Q084: same error.
-- parse/schema/provenance errors: none in that validation result.
-
-Historical cause: `_validate_required_fields` hard-coded the five-field rule for Q025-Q089. Runtime already accepted explicit non-empty valid four-field requirements and did not invoke the full standalone validator in `main.py`.
-
-Completed correction in `src/rq1a/query_validation.py`: removed the fixed five-field/canonical-order rule and its unused constant. Validate a non-empty list of unique, allowed field names with valid corresponding provenance values; required evidence_periods cannot be empty. The existing full provenance schema/date checks remain. No query-ID exception, automatic field selection or semantic inference was introduced. Whether a temporal constraint is appropriate remains an annotation responsibility under D018, not something inferred by this validator.
-
-Latest read-only validation, confirmed 2026-09-17: **87 queries PASS, 0 warnings**. Regression probes accepted valid subsets and rejected empty lists, duplicates, unknown names, invalid containers/elements and empty/null required values. Input records were not mutated. Q070/Q084 remain unchanged with four required fields.
-
-This fixes an independent validation inconsistency, not the ranking algorithm. Frozen pool, queries, annotations, config, matcher, Hard/Soft and saved evaluation results were unchanged. No experiment rerun was needed or performed for this fix. PASS for these checks is not full reproducibility/research sign-off.
+Bản thân bộ trích xuất truy vấn chưa được sửa và vẫn tạo RANGE cho các nội dung này. Không coi thông tin nhúng đã sửa là kết quả trích xuất gốc; không áp dụng sửa đổi này cho thông tin nguồn gốc trích xuất của ứng viên.
 
 ---
 
-## 24. P005 - Gold Evidence v2 - RESOLVED
+## 23. P004 — Xung đột trình kiểm tra — Đã giải quyết
 
-Canonical: `data/gold/rq1/gold_evidence.jsonl`.
+Chạy chỉ đọc `src.rq1a.query_validation.validate_queries` trên truy vấn hiện tại trả FAIL ngày 2026-09-15:
+
+- Q070: quy tắc Q025–Q089 buộc đủ năm trường bắt buộc theo thứ tự chuẩn.
+- Q084: cùng lỗi.
+- Không có lỗi phân tích cú pháp/cấu trúc/nguồn gốc trong kết quả đó.
+
+Nguyên nhân trong mã trước đây: `_validate_required_fields` viết cố định quy tắc năm trường cho Q025–Q089. Luồng chạy đã chấp nhận yêu cầu bốn trường hợp lệ, không rỗng, khai báo rõ và không gọi toàn bộ trình kiểm tra độc lập trong `main.py`.
+
+Đã sửa `src/rq1a/query_validation.py`: bỏ quy tắc cố định năm trường/thứ tự chuẩn và hằng số không còn dùng. Kiểm tra danh sách không rỗng, tên trường duy nhất thuộc tập cho phép, giá trị nguồn gốc tương ứng hợp lệ; nếu bắt buộc `evidence_periods` thì không được rỗng. Giữ các kiểm tra đầy đủ về cấu trúc nguồn gốc/ngày. Không thêm ngoại lệ theo mã truy vấn, tự chọn trường hoặc suy ngữ nghĩa. Ràng buộc thời gian có phù hợp hay không vẫn thuộc trách nhiệm gán nhãn theo D018, không do trình kiểm tra suy ra.
+
+Kiểm tra chỉ đọc gần nhất, xác nhận 2026-09-17: 87 truy vấn PASS, 0 cảnh báo. Thử hồi quy chấp nhận tập con hợp lệ, từ chối danh sách rỗng, trùng lặp, tên lạ, kiểu bao/phần tử không hợp lệ, giá trị bắt buộc rỗng/null. Không sửa bản ghi đầu vào. Q070/Q084 giữ nguyên bốn trường bắt buộc.
+
+Đây là sửa bất nhất trong kiểm tra độc lập, không sửa thuật toán xếp hạng. Không đổi tập đã chốt, truy vấn, nhãn, cấu hình, bộ so khớp, Hard/Soft hoặc kết quả đánh giá đã lưu. Không cần và không chạy lại thí nghiệm. PASS không đồng nghĩa đã xác nhận toàn bộ khả năng tái lập/nghiên cứu.
+
+---
+
+## 24. P005 — Gold Evidence v2 — Đã giải quyết
+
+Tệp chuẩn: `data/gold/rq1/gold_evidence.jsonl`.
+
 SHA256:
+
 ```text
 15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc
 ```
 
-87 records with exactly `query_id` and `gold_evidence`. Derived/checked from completed v2 relevance, 97 positive pairs, 65 queries with non-empty Gold, 22 empty.
+Có 87 bản ghi chỉ gồm `query_id` và `gold_evidence`; được tạo/kiểm tra từ nhãn liên quan v2 đã hoàn tất: 97 cặp liên quan, 65 truy vấn có Gold không rỗng, 22 rỗng.
 
-During migration Q070/Q084 were temporarily absent from active Gold Evidence to force evaluator rejection while relevance was pending. After review both records were restored using confirmed positive IDs, not by copying empty temporary placeholders. All other 85 query records were retained.
+Trong chuyển đổi, Q070/Q084 tạm thời không nằm trong Gold Evidence đang dùng để buộc bộ đánh giá từ chối khi nhãn liên quan còn chờ xử lý. Sau rà soát, khôi phục hai bản ghi bằng mã đoạn liên quan đã xác nhận, không sao chép chỗ giữ tạm rỗng. Giữ nguyên 85 bản ghi còn lại.
 
-Historical pre-v2 hash: `02808313d3d34418c60d5fe486d0ced269f406e67103b2e3aa0d0946067fb90e`.
-
----
-
-## 25. Current Known Problem P006 — Pool-level Gold Evidence
-
-Current Gold Evidence methodology derives Gold from relevant candidates in frozen Top-30.
-
-Therefore:
-
-```text
-candidate miss
-```
-
-means:
-
-```text
-no annotated relevant evidence in the frozen Top-30
-```
-
-It must not automatically be interpreted as:
-
-```text
-corpus-level retrieval recall failure
-```
-
-without an independent exhaustive corpus-level Gold set.
+Mã băm trước v2: `02808313d3d34418c60d5fe486d0ced269f406e67103b2e3aa0d0946067fb90e`.
 
 ---
 
-## 26. P007 - Reproducibility Snapshot - OPEN
+## 25. Hạn chế đã biết P006 — Gold Evidence ở cấp tập ứng viên
 
-Current read-only Git check:
+Phương pháp hiện tại tạo Gold Evidence từ các ứng viên liên quan trong Top-30 đã chốt.
+
+Vì vậy, truy vấn không có bằng chứng trong tập ứng viên chỉ có nghĩa không có bằng chứng được gán nhãn liên quan trong Top-30 đã chốt. Không tự động diễn giải đây là lỗi độ thu hồi truy hồi ở cấp toàn kho ngữ liệu khi chưa có bộ Gold độc lập, toàn diện cho toàn kho.
+
+---
+
+## 26. P007 — Ghi nhận khả năng tái lập — Chưa đóng
+
+Kết quả kiểm tra Git chỉ đọc tại thời điểm ghi nhận này:
+
 ```text
 HEAD: 6ee91f41343c695b1941c77ca65b2b063895101c
 worktree: DIRTY
 ```
 
-The older `ed09609815ba69c70b93eb424f55e27a2115baad` belongs to a previous audit.
-On 2026-09-17, Git reports modified CURRENT_STATE, DECISION_LOG, config, canonical Gold, queries, requirements.txt and src/rq1a/query_validation.py; .gitattributes, .gitignore, v2 pool/lock/output, migration backup directories, audit output and plot_evaluation.py are untracked. Temporary annotation files and three one-shot migration scripts have been removed (section 35). This context update changes CURRENT_STATE only; the existing DECISION_LOG worktree change predates it. No changes are staged; current snapshot has not been committed/pushed by the assistant. Remote freshness/push access: NOT VERIFIED.
+Mã `ed09609815ba69c70b93eb424f55e27a2115baad` thuộc lần kiểm tra trước.
 
-No complete run manifest binding code/worktree, config, query/pool/annotation hashes and outputs was found for the completed v2 Gold experiment. Migration manifests are not experiment run manifests. Mtimes do not establish historical code identity.
+Ngày 2026-09-17, Git báo CURRENT_STATE, DECISION_LOG, cấu hình, Gold chuẩn, truy vấn, requirements.txt và src/rq1a/query_validation.py đã sửa; .gitattributes, .gitignore, tập/tệp khóa/kết quả v2, thư mục sao lưu chuyển đổi, đầu ra kiểm tra và plot_evaluation.py chưa được theo dõi. Tệp gán nhãn tạm và ba mã chuyển đổi dùng một lần đã xóa (mục 35). Lần cập nhật tài liệu được ghi nhận ở đây chỉ sửa CURRENT_STATE; thay đổi DECISION_LOG có trước. Chưa đưa thay đổi vào vùng chuẩn bị; trợ lý chưa tạo bản Git/đẩy lên kho từ xa cho trạng thái này. Chưa kiểm tra độ mới của kho từ xa/quyền đẩy.
 
-Required future run provenance: Git commit/worktree diff, query/pool/lock/Gold hashes, config, TOP_N, lambda/weights, timestamp, output hashes. Existing input hashes are recorded in section 32 but must not be presented as an automatically captured run-time manifest.
+Chưa tìm thấy bản kê đầy đủ liên kết mã/trạng thái thư mục làm việc, cấu hình, mã băm truy vấn/tập/nhãn và đầu ra cho thí nghiệm Gold v2 đã hoàn tất. Bản kê chuyển đổi không phải bản kê thí nghiệm. Thời gian sửa tệp không xác lập danh tính mã lịch sử.
 
-Parent v1 lock lacked retriever code hashes. Migration verified corpus hash, query retrieval fingerprint, BM25 settings and pinned the audited current implementation. Exact historical implementation identity remains unproven. OLD_QUERIES full-file hash differs from old lock's full query hash although query ID/text/order fingerprint matches; manifest records this limitation.
+Lần chạy tương lai cần ghi: bản Git/chênh lệch thư mục làm việc, mã băm truy vấn/tập/tệp khóa/Gold, cấu hình, TOP_N, lambda/trọng số, thời điểm, mã băm đầu ra. Mục 32 đã ghi mã băm đầu vào nhưng không được trình bày như bản kê tự động thu tại lúc chạy.
 
----
-
-## 27. Current Work Unit
-
-Completed: v2 migration/delta audit; 60 relevance reviews; 3 new Gold provenance annotations; canonical merge; embedded query correction/re-pin; v2 config selection; Hard Gold/Soft Gold/evaluation.
-
-Also completed: read-only implementation/output audit, per-query diagnostic analysis, RQ1a and RQ1b evaluation visualization, scoped cleanup, standalone validator repair, RQ1b wording/schema finalization and Git/dependency housekeeping. Current: preserve and review the coherent snapshot, commit/push it, verify a fresh clone and draft the final Results/Discussion narrative. Do not restart annotation, BM25, Hard/Soft or evaluation merely because older artifacts report them as pending.
-
-Also completed on 2026-10-11: RQ2 final human approval/requirements merge/freeze, archival relocation and RQ1 Gold path organization (sections 40-41).
-
-Next: specify and annotate RQ2 supporting chunk sets, freeze support/coverage rules and K, then implement set-level evaluation on existing frozen rankings. Review/commit/push and fresh-clone verification are still not claimed complete.
+Tệp khóa v1 cha không có mã băm mã truy hồi. Chuyển đổi đã kiểm tra mã băm kho ngữ liệu, dấu vân tay truy hồi truy vấn, tham số BM25 và ghim triển khai hiện tại đã kiểm tra. Chưa chứng minh danh tính chính xác của triển khai lịch sử. Mã băm toàn tệp OLD_QUERIES khác mã băm toàn truy vấn trong khóa cũ, dù dấu vân tay mã/nội dung/thứ tự truy vấn khớp; bản kê đã ghi hạn chế này.
 
 ---
 
-## 28. Validation / Freeze Acceptance Status
+## 27. Hạng mục công việc hiện tại
+
+Đã hoàn tất: chuyển đổi/đối chiếu thay đổi v2; rà soát 60 nhãn liên quan; ba nhãn nguồn gốc chuẩn mới; ghép dữ liệu chuẩn; sửa truy vấn nhúng/ghim lại; chọn cấu hình v2; Hard Gold, Soft Gold và đánh giá.
+
+Cũng đã hoàn tất: kiểm tra chỉ đọc triển khai/đầu ra, chẩn đoán từng truy vấn, trực quan hóa đánh giá RQ1a/RQ1b, dọn dẹp đúng phạm vi, sửa trình kiểm tra độc lập, chuẩn hóa diễn đạt/cấu trúc RQ1b và bảo trì Git/thư viện. Công việc còn lại: giữ/rà soát trạng thái nhất quán, ghi bản Git/đẩy, kiểm tra bản tải mới và viết Kết quả/Thảo luận. Không khởi động lại gán nhãn, BM25, Hard/Soft hoặc đánh giá chỉ vì tệp cũ vẫn ghi đang chờ.
+
+Ngày 2026-10-11 đã hoàn tất phê duyệt cuối/ghép/chốt yêu cầu RQ2, di chuyển lịch sử và tổ chức đường dẫn Gold RQ1 (mục 40–41).
+
+Tiếp theo: đặc tả/gán nhãn tập đoạn hỗ trợ RQ2, chốt quy tắc hỗ trợ/bao phủ và K, sau đó triển khai đánh giá cấp tập trên xếp hạng đã chốt. Chưa khẳng định hoàn tất rà soát/ghi bản Git/đẩy/kiểm tra bản tải mới.
+
+---
+
+## 28. Trạng thái kiểm tra và chấp nhận chốt dữ liệu
 
 ```text
-queries / candidates per query / pairs = 87 / 30 / 2610
-unique candidate chunks                = 841
-Gold provenance complete               = 841 ANNOTATED
-relevance complete                     = 2610 ANNOTATED
-Gold Evidence records                  = 87
-query IDs/text/order vs v2 pool         = MATCH
-candidate/annotation coverage          = MATCH
-duplicate pairs/chunk IDs              = 0
-Q070/Q084 embedded evidence_periods    = []
-Q070/Q084 required_fields               = 4
-pool/lock SHA pins                       = MATCH
-runtime matching/evaluation validation  = PASS
-same-information                        = PASS
-standalone query validator              = PASS, 87 queries / 0 warnings (section 23)
-RQ1b experiment run manifest            = COMPLETE
-final error-analysis manifest            = COMPLETE (`rq1b_error_analysis_v2`)
-full release/fresh-clone reproducibility = NOT YET VERIFIED
-RQ2 eligible requirements/exclusions    = FROZEN, 81 / 6
-RQ2 required evidence units             = 155
-RQ2 support mapping/evaluation          = NOT STARTED / NOT STARTED
+Truy vấn / ứng viên mỗi truy vấn / cặp = 87 / 30 / 2610
+Đoạn ứng viên duy nhất = 841
+Nguồn gốc Gold đầy đủ = 841 ANNOTATED
+Nhãn liên quan đầy đủ = 2610 ANNOTATED
+Bản ghi Gold Evidence = 87
+Mã/nội dung/thứ tự truy vấn so với tập v2 = khớp
+Độ bao phủ ứng viên/nhãn = khớp
+Cặp/mã đoạn trùng lặp = 0
+evidence_periods nhúng của Q070/Q084 = []
+required_fields của Q070/Q084 = 4
+Mã băm ghim tập/tệp khóa = khớp
+Kiểm tra so khớp/đánh giá khi chạy = PASS
+Kiểm tra cùng thông tin = PASS
+Trình kiểm tra truy vấn độc lập = PASS, 87 truy vấn / 0 cảnh báo (mục 23)
+Bản kê thí nghiệm RQ1b = hoàn tất
+Bản kê phân tích lỗi cuối = hoàn tất (rq1b_error_analysis_v2)
+Tái lập bản phát hành/bản tải mới = chưa kiểm tra
+Yêu cầu đủ điều kiện/loại trừ RQ2 = đã chốt, 81 / 6
+Đơn vị bằng chứng bắt buộc RQ2 = 155
+Ánh xạ hỗ trợ/đánh giá RQ2 = chưa bắt đầu / chưa bắt đầu
 ```
 
-Only Q070/Q084 embedded provenance was manually synchronized; do not claim every embedded machine query provenance equals Gold query provenance. Gold/Extracted distinctions remain intact at candidate level. Schema/coverage checks are not an exhaustive new temporal-semantic/PDF audit of all 841 chunks.
+Chỉ đồng bộ thủ công nguồn gốc truy vấn nhúng Q070/Q084; không khẳng định mọi thông tin truy vấn máy trích xuất nhúng đều bằng Gold. Giữ phân biệt Gold/Extracted ở cấp ứng viên. Kiểm tra cấu trúc/độ bao phủ không phải lượt kiểm tra PDF/ngữ nghĩa thời gian mới toàn diện cho cả 841 đoạn.
 
 ---
 
-## 29. Current TODO
+## 29. Việc còn phải làm
 
-### Validation / reproducibility
+### Kiểm tra và khả năng tái lập
 
-1. Standalone validator conflict with D018 is RESOLVED. Reconcile local OpenCV installation with requirements before claiming environment reproducibility; do not change dataset/matcher or rerun v2 evaluation for this validator-only fix.
-2. Preserve current code/worktree/config/input/output snapshot with a complete run manifest; verify commit/push rather than assume.
-3. Reconcile stale auxiliary metadata deliberately: initial delta audit, sync manifest, creation-time v2 lock flags and unique-candidate preparation file. Do not use those as current authoritative annotation state. Temporary Gold Evidence placeholders were deleted on 2026-09-16, not imported into canonical Gold.
-4. Complete/report any outstanding whole-dataset temporal audit separately; current ANNOTATED counts do not certify exhaustive semantic review.
+1. Đã giải quyết xung đột trình kiểm tra với D018. Cần đối chiếu OpenCV cục bộ với requirements trước khi khẳng định tái lập môi trường; không đổi dữ liệu/bộ so khớp hoặc chạy lại đánh giá v2 vì sửa trình kiểm tra.
+2. Giữ trạng thái mã/thư mục làm việc/cấu hình/đầu vào/đầu ra với bản kê đầy đủ; kiểm tra việc ghi bản Git/đẩy, không giả định.
+3. Đối chiếu có chủ đích thông tin phụ cũ: báo cáo thay đổi ban đầu, bản kê đồng bộ, cờ khóa v2 lúc tạo, tệp chuẩn bị ứng viên duy nhất. Không dùng chúng làm nguồn trạng thái gán nhãn hiện tại. Chỗ giữ Gold Evidence tạm đã xóa 2026-09-16, không nhập vào Gold chuẩn.
+4. Hoàn tất/báo cáo kiểm tra thời gian toàn dữ liệu còn thiếu riêng; số lượng ANNOTATED không chứng nhận rà soát ngữ nghĩa toàn diện.
 
 ### RQ1a
 
-5. Consolidate the completed v2 per-query/Hard/Soft audit and figures into the thesis. Gold run, both evaluation views and initial diagnostic analysis are complete (sections 33-34).
-6. Statistical significance tests have not been established by this run; do not claim significance.
-7. Do NOT rerun BM25: baseline is frozen v2 rank. Re-running main overwrites v2 ranking/evaluation outputs; snapshot first when needed.
+5. Tổng hợp kiểm tra từng truy vấn/Hard/Soft v2 và hình vào khóa luận. Lần chạy Gold, hai góc đánh giá và chẩn đoán ban đầu đã hoàn tất (mục 33–34).
+6. Lần chạy này chưa xác lập kiểm định ý nghĩa thống kê; không khẳng định có ý nghĩa thống kê từ riêng lần chạy đó.
+7. Không chạy lại BM25: cơ sở là thứ hạng v2 đã chốt. Chạy lại main sẽ ghi đè xếp hạng/đánh giá v2; cần lưu trạng thái trước nếu thật sự cần chạy.
 
 ### RQ1b
 
-8. Hard Extracted / Soft Extracted, combined evaluation, degradation analysis and paired tests are complete. Do not rerun them for presentation-only corrections.
-9. RQ1b wording/schema finalization is COMPLETE: post-hoc family wording, canonical unadjusted paired-bootstrap CI metadata and mechanism terminology are frozen in `rq1b_error_analysis_v2`.
-10. Scientific counts, metrics, CIs, p-values and Holm significance decisions were verified unchanged; no retrieval, ranking or combined evaluation was rerun.
-11. Commit/push the coherent RQ1b snapshot, perform fresh-clone verification and draft Results/Discussion.
+8. Hard Extracted, Soft Extracted, đánh giá kết hợp, phân tích suy giảm và kiểm định ghép cặp đã hoàn tất; không chạy lại để sửa trình bày.
+9. Chuẩn hóa diễn đạt/cấu trúc RQ1b đã hoàn tất: nhóm hậu nghiệm, thông tin khoảng tin cậy bootstrap ghép cặp chưa điều chỉnh và thuật ngữ cơ chế đã chốt trong `rq1b_error_analysis_v2`.
+10. Đã kiểm tra số lượng khoa học, chỉ số, khoảng tin cậy, giá trị p, kết luận Holm không đổi; không chạy lại truy hồi, xếp hạng hoặc đánh giá kết hợp.
+11. Ghi bản Git/đẩy trạng thái RQ1b nhất quán, kiểm tra bản tải mới, viết Kết quả/Thảo luận.
 
 ### RQ2
 
-13. Requirements/exclusions are COMPLETE / FROZEN. Finalize support-annotation guidelines, set-level coverage/sufficiency rules and primary/secondary K; do not re-annotate approved requirements based on results.
-14. Annotate supporting chunk sets for the frozen 81-query requirements, validate and human-freeze `unit_support.jsonl`; do not treat existing source locators or RQ1 relevance as support labels.
-15. Only after support Gold and the evaluation specification are ready, implement the set-level evaluator and run RQ2 downstream on frozen rankings. No retrieval/ranking rerun is implied.
+13. Yêu cầu/loại trừ đã hoàn tất và chốt. Chốt hướng dẫn gán nhãn hỗ trợ, quy tắc độ bao phủ/độ đầy đủ cấp tập và K chính/phụ; không gán nhãn lại yêu cầu đã duyệt theo kết quả.
+14. Gán nhãn tập đoạn hỗ trợ yêu cầu của 81 truy vấn đã chốt, kiểm tra và để người dùng phê duyệt/chốt `unit_support.jsonl`; không coi chỉ dẫn nguồn hiện có hoặc nhãn liên quan RQ1 là nhãn hỗ trợ.
+15. Chỉ khi Gold hỗ trợ và đặc tả đánh giá sẵn sàng mới triển khai bộ đánh giá cấp tập và chạy RQ2 phía sau xếp hạng đã chốt; không hàm ý truy hồi/xếp hạng lại.
 
 ---
 
-## 30. Last Session Delta
+## 30. Thay đổi trong các phiên trước
 
-### 2026-09-14 to 2026-09-15
+### Từ 2026-09-14 đến 2026-09-15
 
-- Clarified final RQ1 controlled design.
-- Confirmed BM25 Top-30 as current candidate pool.
-- Confirmed candidate provenance is intrinsic and relevance is pair-specific.
-- Confirmed RQ1b uses the same pool and changes only Candidate Provenance Gold → Extracted.
-- Confirmed Extracted Provenance must not be repaired using Gold.
-- Confirmed current Soft does not use provenance confidence.
-- Corrected Q070 temporal semantics.
-- Corrected Q084 temporal semantics.
-- Removed applicability wording from Q070/Q084.
-- Set Q070/Q084 `evidence_periods=[]`.
-- Set Q070/Q084 to four required provenance fields.
-- Generated/audited candidate pool v2.
-- Pool v2:
-  - 87 queries;
-  - 2610 pairs;
-  - 841 unique chunks;
-  - 838 provenance records safely reusable;
-  - 3 new provenance annotations required;
-  - 2550 relevance pairs safely reusable;
-  - 60 pairs require query-version review.
-- Reviewed Q070 Top-30 and identified `p0020_text_001` as the direct answer candidate.
-- Reviewed Q084 Top-30 and identified `p0028_text_003` as the direct answer candidate.
-- Initially described embedded Q070/Q084 query provenance as stale; later source inspection established fresh parser output with incorrect temporal semantics (section 22).
-- Confirmed stale metadata does not by itself require reretrieval.
-- Clarified RQ2 contribution as evidence-set sufficiency evaluation.
-- Kept exact evidence-unit operationalization tentative.
-- Revised contribution framing away from confidence-aware novelty claims.
+- Làm rõ thiết kế RQ1 có kiểm soát cuối cùng.
+- Xác nhận BM25 Top-30 là tập ứng viên hiện tại.
+- Xác nhận nguồn gốc ứng viên là nội tại, mức độ liên quan thuộc từng cặp.
+- Xác nhận RQ1b dùng cùng tập, chỉ đổi nguồn gốc ứng viên Gold → Extracted.
+- Xác nhận không sửa nguồn gốc Extracted bằng Gold.
+- Xác nhận Soft hiện tại không dùng độ tin cậy nguồn gốc.
+- Sửa ngữ nghĩa thời gian Q070 và Q084.
+- Bỏ diễn đạt về thời gian áp dụng khỏi Q070/Q084.
+- Đặt `evidence_periods=[]` và bốn trường nguồn gốc bắt buộc cho Q070/Q084.
+- Tạo/kiểm tra tập ứng viên v2: 87 truy vấn, 2610 cặp, 841 đoạn duy nhất; tái sử dụng an toàn 838 nhãn nguồn gốc, cần ba nhãn mới; tái sử dụng an toàn 2550 nhãn liên quan, cần rà soát 60 cặp theo phiên bản truy vấn.
+- Rà soát Top-30 Q070, xác định `p0020_text_001` là ứng viên trả lời trực tiếp.
+- Rà soát Top-30 Q084, xác định `p0028_text_003` là ứng viên trả lời trực tiếp.
+- Ban đầu mô tả thông tin nguồn gốc truy vấn nhúng Q070/Q084 là cũ; kiểm tra nguồn sau đó xác lập đây là kết quả phân tích mới nhưng sai ngữ nghĩa thời gian (mục 22).
+- Xác nhận thông tin mô tả cũ tự nó không yêu cầu truy hồi lại.
+- Làm rõ đóng góp RQ2 là đánh giá độ đầy đủ ở cấp tập bằng chứng.
+- Giữ đặc tả chính xác đơn vị bằng chứng ở trạng thái tạm thời tại thời điểm đó.
+- Điều chỉnh cách trình bày đóng góp, không khẳng định tính mới dựa trên độ tin cậy.
 
 ---
 
-### Completion delta - 2026-09-15
+### Hoàn tất thêm — 2026-09-15
 
-- Created three scoped temp files: 60 relevance pairs, 36 unique provenance records and 2 pending Gold Evidence placeholders.
-- Accepted the user's three new provenance annotations; all 36 temporary provenance records now ANNOTATED.
-- Imported all 60 user-completed relevance records (2 positive/58 negative); reused 2550 existing records.
-- Canonical provenance now 841/841 ANNOTATED; canonical relevance 2610/2610 ANNOTATED.
-- Rebuilt canonical Gold Evidence for 87 queries: 97 positive pairs, 65 answerable/22 misses.
-- Preserved pre-merge Gold files under `data/migrations/finalize_gold_q070_q084/`; earlier v1 snapshots remain under `data/migrations/sync_gold_to_pool_v2/`.
-- User explicitly corrected only embedded evidence_periods for Q070/Q084 to []; v2 lock hashes updated, candidate rankings and machine provenance preserved.
-- Switched config pool/lock/pins and output paths to v2. Gold-only frozen run completed with Hard keeping 413 and Soft ranking 2610; same-information PASS.
-- Verified protected input and historical output hashes unchanged by the run. No BM25/chunking or extracted-mode experiment executed.
-- Rechecked standalone validator: still two required-field errors. Current HEAD/worktree and exact hashes recorded; full run manifest is still missing.
-
----
-
-### Latest maintenance delta - verified 2026-09-17
-
-- Fixed standalone required_fields validation under the existing D018 rule; 87 queries PASS, 0 warnings.
-- Added .gitattributes and .gitignore, and declared matplotlib>=3.10,<4 in requirements.txt.
-- Rechecked 52 active Python files, dataset joins/ranks/hashes and saved evaluation/ranking consistency. No main.py run, retrieval, Gold overwrite or evaluation rewrite.
-- Identified local OpenCV dependency mismatch; environment unchanged. Commit/push and complete run manifest remain pending. See section 36 for scope and limitations.
+- Tạo ba tệp tạm đúng phạm vi: 60 cặp liên quan, 36 bản ghi nguồn gốc duy nhất, hai chỗ giữ Gold Evidence còn chờ.
+- Chấp nhận ba nhãn nguồn gốc mới của người dùng; toàn bộ 36 bản ghi nguồn gốc tạm thành ANNOTATED.
+- Nhập 60 nhãn liên quan do người dùng hoàn tất (2 liên quan/58 không liên quan); tái sử dụng 2550 bản ghi.
+- Nguồn gốc chuẩn: 841/841 ANNOTATED; liên quan chuẩn: 2610/2610 ANNOTATED.
+- Tạo lại Gold Evidence chuẩn cho 87 truy vấn: 97 cặp liên quan, 65 có bằng chứng/22 không có trong tập.
+- Giữ Gold trước ghép tại `data/migrations/finalize_gold_q070_q084/`; bản v1 cũ còn tại `data/migrations/sync_gold_to_pool_v2/`.
+- Người dùng chỉ sửa rõ `evidence_periods` nhúng Q070/Q084 thành []; cập nhật mã băm khóa v2, giữ xếp hạng và nguồn gốc máy.
+- Chuyển cấu hình tập/tệp khóa/mã băm ghim/đầu ra sang v2. Hoàn tất lần chạy Gold trên tập đã chốt: Hard giữ 413, Soft xếp hạng 2610; kiểm tra cùng thông tin PASS.
+- Kiểm tra mã băm đầu vào được bảo vệ và đầu ra lịch sử không đổi sau chạy. Không chạy BM25/chia đoạn hoặc thí nghiệm chế độ trích xuất.
+- Kiểm tra lại trình kiểm tra độc lập: còn hai lỗi trường bắt buộc. Ghi HEAD/thư mục làm việc/mã băm chính xác; lúc đó vẫn thiếu bản kê đầy đủ lần chạy.
 
 ---
 
-## 31. Update Checklist
+### Bảo trì gần nhất — Xác minh 2026-09-17
+
+- Sửa kiểm tra `required_fields` độc lập theo D018 hiện có: 87 truy vấn PASS, 0 cảnh báo.
+- Thêm .gitattributes, .gitignore và khai báo matplotlib>=3.10,<4 trong requirements.txt.
+- Kiểm tra lại 52 tệp Python đang dùng, phép ghép/thứ hạng/mã băm dữ liệu, tính nhất quán xếp hạng/đánh giá đã lưu. Không chạy main.py, truy hồi, ghi đè Gold hoặc viết lại đánh giá.
+- Phát hiện OpenCV cục bộ không khớp yêu cầu; môi trường không đổi. Việc ghi bản Git/đẩy và bản kê đầy đủ còn chờ tại thời điểm đó. Phạm vi/hạn chế ở mục 36.
+
+---
+
+## 31. Danh sách kiểm tra cập nhật
 
 ```text
-[x] 3 new provenance records merged into canonical file (not a Git commit claim)
-[x] Q070 30/30 relevance merged
-[x] Q084 30/30 relevance merged
-[x] embedded query_provenance corrected and v2 lock re-pinned
-[x] standalone validator fixed and current query set passes
-[x] Gold Evidence v2 rebuilt from completed relevance
-[x] runtime/coverage/evaluator checks passed
-[x] performed query/runtime/evaluator consistency checks passed
-[ ] full environment/reproducibility acceptance completed
-[x] current pool, lock and annotation hashes recorded
-[x] complete RQ1b experiment run manifest created
-[x] RQ1a v2 Gold execution/evaluation complete
-[x] read-only implementation/output consistency audit completed
-[x] evaluation plotting script and 10 PNG/PDF figure pairs created
-[x] scoped temporary-file/one-shot-script cleanup completed
-[ ] final reproducibility/research sign-off
-[x] RQ1b execution complete
-[x] RQ1b error-analysis artifact wording/schema final-frozen (`rq1b_error_analysis_v2`)
-[x] paired RQ1b statistical tests completed
-[x] six RQ1b error-analysis PNG/PDF figure pairs generated and visually checked
-[ ] RQ1b Results/Discussion drafted
-[x] RQ2 query requirements/exclusions frozen
-[ ] RQ2 support Gold, metric rules and K frozen
+[x] Ghép ba nhãn nguồn gốc mới vào tệp chuẩn (không khẳng định đã ghi bản Git)
+[x] Ghép nhãn liên quan Q070 30/30
+[x] Ghép nhãn liên quan Q084 30/30
+[x] Sửa query_provenance nhúng và ghim lại khóa v2
+[x] Sửa trình kiểm tra độc lập, tập truy vấn hiện tại đạt
+[x] Tạo lại Gold Evidence v2 từ nhãn liên quan hoàn tất
+[x] Đạt kiểm tra khi chạy/độ bao phủ/bộ đánh giá
+[x] Đạt kiểm tra nhất quán truy vấn/luồng chạy/bộ đánh giá
+[ ] Hoàn tất chấp nhận toàn bộ môi trường/khả năng tái lập
+[x] Ghi mã băm hiện tại của tập, khóa, nhãn
+[x] Tạo bản kê đầy đủ thí nghiệm RQ1b
+[x] Hoàn tất chạy/đánh giá Gold RQ1a v2
+[x] Hoàn tất kiểm tra chỉ đọc nhất quán triển khai/đầu ra
+[x] Tạo mã vẽ đánh giá và 10 cặp hình PNG/PDF
+[x] Dọn tệp tạm/mã dùng một lần đúng phạm vi
+[ ] Nghiệm thu cuối khả năng tái lập/nghiên cứu
+[x] Hoàn tất chạy RQ1b
+[x] Chốt diễn đạt/cấu trúc phân tích lỗi RQ1b (rq1b_error_analysis_v2)
+[x] Hoàn tất kiểm định thống kê ghép cặp RQ1b
+[x] Tạo và kiểm tra trực quan sáu cặp hình phân tích lỗi RQ1b PNG/PDF
+[ ] Viết Kết quả/Thảo luận RQ1b
+[x] Chốt yêu cầu truy vấn/loại trừ RQ2
+[ ] Chốt Gold hỗ trợ, quy tắc chỉ số, K của RQ2
 ```
 
-Do not infer completion from planned work or conflate annotation file updates with Git commits.
+Không suy hoàn tất từ công việc dự kiến; không nhầm cập nhật tệp nhãn với ghi bản Git.
 
 ---
 
-## 32. Current Files, Schema and Source-of-Truth Notes
+## 32. Tệp, cấu trúc dữ liệu và nguồn thẩm quyền hiện tại
 
-### Active paths and runtime
+### Đường dẫn đang dùng và luồng chạy
 
-- queries / Gold Query Provenance / required_fields: `data/queries/queries.jsonl`.
-- frozen pool and candidate machine snapshots: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`.
-- frozen lock: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`.
-- Gold Candidate Provenance: `data/gold/rq1/candidate_provenance.jsonl`.
-- query-specific relevance: `data/gold/rq1/candidate_annotations.jsonl`.
-- RQ1 evaluator Gold: `data/gold/rq1/gold_evidence.jsonl` (not query-file placeholders).
-- RQ2 authoritative requirements/exclusions: `data/gold/rq2/query_requirements.jsonl` and `data/gold/rq2/rq2_exclusions.jsonl`; release metadata: `data/gold/rq2/manifest.json`.
-- RQ2 non-canonical audit history: `data/gold/rq2/audit_trail/`. `data/output/rq2/` is currently empty; do not recursively load archive files as Gold.
-- Gold and Extracted outputs/evaluation: `data/output/rq1/` (sections 16 and 18).
-- RQ1b error analysis/statistics: `data/output/rq1/rq1b/v2/error_analysis/`.
+- Truy vấn / nguồn gốc chuẩn truy vấn / `required_fields`: `data/queries/queries.jsonl`.
+- Tập đã chốt và bản thông tin máy của ứng viên: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`.
+- Tệp khóa đã chốt: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`.
+- Nguồn gốc chuẩn ứng viên: `data/gold/rq1/candidate_provenance.jsonl`.
+- Nhãn liên quan theo truy vấn: `data/gold/rq1/candidate_annotations.jsonl`.
+- Gold cho bộ đánh giá RQ1: `data/gold/rq1/gold_evidence.jsonl`, không phải chỗ giữ trong tệp truy vấn.
+- Yêu cầu/loại trừ RQ2 có thẩm quyền: `data/gold/rq2/query_requirements.jsonl`, `data/gold/rq2/rq2_exclusions.jsonl`; thông tin bản phát hành: `data/gold/rq2/manifest.json`.
+- Lịch sử truy vết RQ2 không phải dữ liệu chuẩn: `data/gold/rq2/audit_trail/`. `data/output/rq2/` hiện trống; không đọc đệ quy tệp lưu trữ làm Gold.
+- Kết quả/đánh giá Gold và Extracted: `data/output/rq1/` (mục 16, 18).
+- Phân tích lỗi/thống kê RQ1b: `data/output/rq1/rq1b/v2/error_analysis/`.
 
-Current config: TOP_N=30; frozen-only=True; REBUILD_CHUNKS=False; CANDIDATE_POOL_BUILD_ONCE=True; FINAL_QUERY_SET_PENDING=False; PREPARE_CANDIDATE_PROVENANCE=False; PREPARE_CANDIDATE_PROVENANCE_BATCHES=False; BUILD_GOLD_EVIDENCE=False; RUN_HARD_FILTERING=True; RUN_SOFT_RERANKING=True; RUN_EVALUATION=True; RERANK_PROVENANCE_MODES=("gold",). RQ1b was run with a recorded in-memory override to Extracted mode; `config.py` remains Gold mode. Re-running `python -B main.py` therefore runs/writes Gold-mode v2 outputs and does not reproduce RQ1b unless the mode is deliberately changed or the manifest procedure is followed.
+Cấu hình hiện tại: TOP_N=30; frozen-only=True; REBUILD_CHUNKS=False; CANDIDATE_POOL_BUILD_ONCE=True; FINAL_QUERY_SET_PENDING=False; PREPARE_CANDIDATE_PROVENANCE=False; PREPARE_CANDIDATE_PROVENANCE_BATCHES=False; BUILD_GOLD_EVIDENCE=False; RUN_HARD_FILTERING=True; RUN_SOFT_RERANKING=True; RUN_EVALUATION=True; RERANK_PROVENANCE_MODES=("gold",). RQ1b chạy bằng ghi đè chế độ Extracted trong bộ nhớ và có ghi nhận; `config.py` vẫn là Gold. Do đó chạy lại `python -B main.py` sẽ chạy/ghi đầu ra Gold v2, không tái hiện RQ1b nếu không chủ động đổi chế độ hoặc theo quy trình bản kê.
 
-BM25 baseline evaluation observes candidate.rank. Hard/Soft use final_rank. Implementation detail: Soft's secondary tie-break uses stored normalized/rounded `base_score`, not an independently stored raw BM25 score; MASTER_CONTEXT's "raw BM25" shorthand should not be read literally.
+Đánh giá cơ sở BM25 dùng candidate.rank; Hard/Soft dùng final_rank. Chi tiết triển khai: tiêu chí phụ phá hòa của Soft dùng `base_score` đã chuẩn hóa/làm tròn được lưu, không phải điểm BM25 thô lưu riêng. Cách viết tắt “raw BM25” trong MASTER_CONTEXT không nên hiểu theo nghĩa đen.
 
-### Actual canonical schemas
+### Cấu trúc tệp chuẩn thực tế
 
-- candidate annotations: query_id, chunk_id, relevance, negative_type, annotation_status, annotation_note, annotator.
-- candidate provenance: chunk_id, document_id, source_file, source_location, chunk_type, text, context, document_metadata, appears_in_queries, gold_provenance, provenance_source, annotation_status, annotation_note, annotator.
+- Nhãn ứng viên: query_id, chunk_id, relevance, negative_type, annotation_status, annotation_note, annotator.
+- Nguồn gốc ứng viên: chunk_id, document_id, source_file, source_location, chunk_type, text, context, document_metadata, appears_in_queries, gold_provenance, provenance_source, annotation_status, annotation_note, annotator.
 - gold_provenance/provenance_source: company, reporting_period, evidence_periods, scope, statement_type.
-- Gold Evidence: query_id, gold_evidence only; no rank/status in canonical records.
-- Periods: reporting object; evidence list of POINT_IN_TIME or RANGE. Unknown fields were null while pending; verified policy chunks use [].
+- Gold Evidence chỉ có query_id, gold_evidence; không có thứ hạng/trạng thái trong bản ghi chuẩn.
+- Kỳ: kỳ báo cáo là đối tượng; kỳ bằng chứng là danh sách POINT_IN_TIME hoặc RANGE. Trường chưa biết là null khi chờ xử lý; đoạn chính sách đã xác minh dùng [].
 
-Historical temporary schema: `gold_evidence_q070_q084_temp.jsonl` had extra annotation_status/annotation_note and two NEEDS_REVIEW empty placeholders, NOT a new canonical schema. Temporary provenance had 36 ANNOTATED records and relevance had 60 ANNOTATED records. All three temporary files were deleted on 2026-09-16 after canonical verification; their placeholder statuses are not current annotation work remaining.
+Cấu trúc tạm lịch sử: `gold_evidence_q070_q084_temp.jsonl` có thêm annotation_status/annotation_note và hai chỗ giữ rỗng NEEDS_REVIEW, không phải cấu trúc chuẩn mới. Nguồn gốc tạm có 36 ANNOTATED, liên quan tạm có 60 ANNOTATED. Cả ba tệp tạm đã xóa 2026-09-16 sau kiểm tra dữ liệu chuẩn; trạng thái chỗ giữ không biểu thị công việc gán nhãn còn lại hiện nay.
 
-### Auxiliary artifacts / history
+### Tệp phụ và lịch sử
 
-- `audit_pool_delta.py`: DELETED on 2026-09-16; formerly a comparison helper requiring the corresponding v1 annotation snapshot.
-- `migrate_candidate_pool_v2.py`: DELETED on 2026-09-16; formerly the one-shot migration. Its original extracted query metadata differed from the later approved embedded correction.
-- `sync_gold_to_pool_v2.py`: DELETED on 2026-09-16; formerly one-shot preparation, not a finalization runner. Do not instruct future sessions to execute these absent scripts.
-- `data/output/rq1/shared/audit/pool_delta_report.*`: historical pre-annotation delta; hashes/status are not the latest completion state.
-- `data/migrations/sync_gold_to_pool_v2/manifest.json`: pending/pre-finalization snapshot, retains old pool hash. Do not interpret it as current run manifest.
-- `data/output/rq1/shared/unique_candidates_for_provenance.jsonl`: not refreshed in the v2 canonical sync; do not use it as active membership source. PREPARE flag is off.
-- `candidate_provenance.before_statement_taxonomy_migration.jsonl`: historical backup, not active provenance.
+- `audit_pool_delta.py`: đã xóa 2026-09-16; trước đây là mã hỗ trợ so sánh, cần bản nhãn v1 tương ứng.
+- `migrate_candidate_pool_v2.py`: đã xóa 2026-09-16; trước đây chuyển đổi một lần. Thông tin truy vấn trích xuất ban đầu khác sửa nhúng được duyệt sau đó.
+- `sync_gold_to_pool_v2.py`: đã xóa 2026-09-16; trước đây chuẩn bị một lần, không phải mã chốt cuối. Không hướng dẫn phiên sau chạy các mã không còn tồn tại.
+- `data/output/rq1/shared/audit/pool_delta_report.*`: thay đổi lịch sử trước gán nhãn; mã băm/trạng thái không phải trạng thái hoàn tất mới nhất.
+- `data/migrations/sync_gold_to_pool_v2/manifest.json`: bản chờ xử lý/trước chốt, giữ mã băm tập cũ; không coi là bản kê lần chạy hiện tại.
+- `data/output/rq1/shared/unique_candidates_for_provenance.jsonl`: không được cập nhật trong đồng bộ chuẩn v2; không dùng xác định thành viên đang dùng. Cờ PREPARE đang tắt.
+- `candidate_provenance.before_statement_taxonomy_migration.jsonl`: bản sao lịch sử, không phải nguồn gốc đang dùng.
 
-### Historical input hashes (audit snapshot, not retroactive run manifest)
+### Mã băm đầu vào lịch sử — Bản kiểm tra, không phải bản kê lần chạy được tạo hồi tố
 
-| Artifact | SHA256 |
+| Tệp | SHA256 |
 |---|---|
 | queries.jsonl | 970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc |
 | chunks.jsonl | 9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26 |
@@ -1159,354 +967,354 @@ Historical temporary schema: `gold_evidence_q070_q084_temp.jsonl` had extra anno
 | gold_evidence.jsonl | 15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc |
 | config.py | 31604bbd859a79e7103bc50c42c407d6ed6500d263841666b02dace35305db10 |
 
-The config hash in this historical table is not the current runtime hash. On 2026-10-11, `config.py` SHA-256 is `768b058c61cc82b12e3a36293102abaa2b3a9145ad8e41805080e593e175d495` after the Gold path-only update. RQ1 dataset/pool/lock hashes above remain unchanged. Resolve relocated Gold paths using `data/output/gold_relocation_manifest_20261011.json`; do not rewrite original run hashes.
+Mã băm cấu hình trong bảng lịch sử không phải mã băm hiện tại. Ngày 2026-10-11, SHA-256 của `config.py` là `768b058c61cc82b12e3a36293102abaa2b3a9145ad8e41805080e593e175d495` sau sửa riêng đường dẫn Gold. Mã băm dữ liệu/tập/tệp khóa RQ1 ở trên không đổi. Tra đường dẫn Gold đã chuyển qua `data/output/gold_relocation_manifest_20261011.json`; không viết lại mã băm lần chạy gốc.
 
-Corpus still has 2383 chunks; document-level freeze/migration is unchanged by this session. No new RQ, scoring formula, canonical schema, or confidence-aware method was adopted. MASTER_CONTEXT stays version 1.1/content unchanged; D022 records the active benchmark version choice.
+Kho ngữ liệu vẫn có 2383 đoạn; việc chốt/chuyển đổi cấp tài liệu không đổi trong phiên được ghi nhận. Không thông qua câu hỏi nghiên cứu, công thức điểm, cấu trúc chuẩn hoặc phương pháp dựa trên độ tin cậy mới. MASTER_CONTEXT giữ phiên bản 1.1/nội dung không đổi; D022 ghi quyết định chọn phiên bản bộ đánh giá đang dùng.
 
 ---
 
-## 33. Read-only Evaluation Audit and Diagnostic Findings - 2026-09-16
+## 33. Kiểm tra đánh giá chỉ đọc và phát hiện chẩn đoán — 2026-09-16
 
-Session audit read the implementations and call sites in main.py, config.py, provenance_matching.py, hard_filter.py, soft_reranker.py and ranking_metrics.py, together with current v2 inputs/outputs. It did not run retrieval, alter annotations or overwrite experiment outputs.
+Phiên kiểm tra đọc triển khai/vị trí gọi trong main.py, config.py, provenance_matching.py, hard_filter.py, soft_reranker.py, ranking_metrics.py cùng đầu vào/đầu ra v2. Không chạy truy hồi, sửa nhãn hoặc ghi đè đầu ra thí nghiệm.
 
-Checks completed during the session:
+Đã kiểm tra:
 
-- Structural loading/validation of BM25, Gold Evidence and method outputs passed.
-- In-memory evaluation reproduced the saved aggregate metrics and all 261 per-query records; Hard/Soft diagnostics also matched saved results.
-- In-memory Hard/Soft calls with no output path reproduced saved rankings under current inputs/config. This establishes current reproducibility, not historical proof of the code version used on September 15.
-- Both methods had the same required_fields and field_matches for all 2610 pairs.
-- Canonical relevance membership matched v2 pairs; relevance=1 membership matched the separate Gold Evidence file.
-- Pool/lock pins matched. Current input hashes in section 32 were rechecked unchanged on September 16.
+- Nạp/kiểm tra cấu trúc BM25, Gold Evidence và đầu ra phương pháp đều đạt.
+- Đánh giá trong bộ nhớ tái hiện chỉ số tổng hợp đã lưu và toàn bộ 261 bản ghi từng truy vấn; chẩn đoán Hard/Soft cũng khớp.
+- Gọi Hard/Soft trong bộ nhớ, không có đường dẫn đầu ra, tái hiện xếp hạng đã lưu với đầu vào/cấu hình hiện tại. Điều này xác lập tái lập hiện tại, không chứng minh phiên bản mã lịch sử dùng ngày 15 tháng 9.
+- Hai phương pháp có cùng required_fields và field_matches cho cả 2610 cặp.
+- Thành viên nhãn liên quan chuẩn khớp cặp v2; thành viên relevance=1 khớp tệp Gold Evidence riêng.
+- Mã băm ghim tập/tệp khóa khớp; kiểm tra lại mã băm đầu vào ở mục 32 không đổi ngày 16 tháng 9.
 
-### Diagnostics from current v2 files
+### Chẩn đoán từ tệp v2 hiện tại
 
-Hard filters 2197/2610 pairs and retains 413. All 97/97 relevant query-chunk pairs survive; filtered_gold_audit is empty. Failed-field counts are overlapping: company=1221, reporting_period=1459, evidence_periods=1884, scope=857, statement_type=997. They must not be summed as distinct filtered candidates.
+Hard loại 2197/2610 cặp, giữ 413. Cả 97/97 cặp liên quan đều còn; filtered_gold_audit rỗng. Số thất bại theo trường có chồng lấn: company=1221, reporting_period=1459, evidence_periods=1884, scope=857, statement_type=997; không cộng thành số ứng viên bị loại riêng biệt.
 
-Soft promotes 60 relevant pairs, leaves 37 unchanged and demotes 0. Rank change is BM25 rank minus Soft final rank; mean=4.79381443299, median=2. Relevant provenance score mean/median=1.0/1.0. For 2513 non-relevant pairs, mean=0.488818145643 and median=0.4; 316 non-relevant pairs still score 1.0. Provenance compatibility is not content relevance. No-demotion in this Gold run is not evidence of extracted-mode robustness.
+Soft nâng 60 cặp liên quan, giữ nguyên 37, hạ 0. Thay đổi thứ hạng = thứ hạng BM25 trừ thứ hạng cuối Soft; trung bình=4.79381443299, trung vị=2. Điểm nguồn gốc cặp liên quan có trung bình/trung vị=1.0/1.0. Với 2513 cặp không liên quan, trung bình=0.488818145643, trung vị=0.4; vẫn có 316 cặp không liên quan đạt 1.0. Tương thích nguồn gốc không đồng nghĩa liên quan nội dung. Không hạ cặp nào trong lần chạy Gold này không chứng minh khả năng chống chịu lỗi chế độ trích xuất.
 
-Candidate-conditional Hit@5 query counts: BM25=46/65, Hard=64/65, Soft=62/65. The subset is fixed from frozen pool + Gold Evidence, not selected separately by method. There are 29 queries with multiple Gold IDs and 31 queries with BM25 best Gold rank 1.
+Số truy vấn đạt Hit@5 trên tập con có bằng chứng: BM25=46/65, Hard=64/65, Soft=62/65. Tập con cố định theo tập ứng viên đã chốt + Gold Evidence, không chọn riêng cho từng phương pháp. Có 29 truy vấn nhiều mã Gold và 31 truy vấn có Gold tốt nhất ở hạng BM25 1.
 
-| Query | BM25 best Gold rank | Hard best Gold rank | Soft best Gold rank | Observation |
+| Truy vấn | Hạng Gold tốt nhất BM25 | Hạng Gold tốt nhất Hard | Hạng Gold tốt nhất Soft | Quan sát |
 |---|---:|---:|---:|---|
-| Q069 | 5 | 1 | 3 | Historical Hard-loss case no longer applies to current v2 |
-| Q070 | 3 | 1 | 1 | Revised policy query has four required fields |
-| Q080 | 10 | 1 | 2 | Current Hard retains the Gold evidence |
-| Q084 | 22 | 5 | 7 | Soft improves 15 positions but still misses Top-5 |
-| Q017 | 26 | 2 | 11 | Hard hits Top-5; Soft does not |
-| Q032 | 13 | 8 | 10 | Both methods miss Top-5 despite retaining Gold |
-| Q044 | 30 | 1 | 5 | Largest Soft per-pair promotion: 25 positions |
+| Q069 | 5 | 1 | 3 | Trường hợp Hard mất Gold trước đây không còn áp dụng cho v2 |
+| Q070 | 3 | 1 | 1 | Truy vấn chính sách đã sửa có bốn trường bắt buộc |
+| Q080 | 10 | 1 | 2 | Hard hiện tại giữ bằng chứng Gold |
+| Q084 | 22 | 5 | 7 | Soft nâng 15 vị trí nhưng vẫn không đạt Top-5 |
+| Q017 | 26 | 2 | 11 | Hard đạt Top-5; Soft không đạt |
+| Q032 | 13 | 8 | 10 | Cả hai không đạt Top-5 dù giữ Gold |
+| Q044 | 30 | 1 | 5 | Mức nâng lớn nhất từng cặp của Soft: 25 vị trí |
 
-Among answerable queries, Soft misses Top-5 for Q017/Q032/Q084; Hard misses only Q032. Historical v1 claims of four Gold losses at Q069/Q070/Q080 must not be mixed with these results. Changes across benchmark versions are not a controlled matcher ablation.
+Trong truy vấn có bằng chứng, Soft không đạt Top-5 ở Q017/Q032/Q084; Hard chỉ ở Q032. Không trộn nhận định lịch sử v1 về bốn lần mất Gold tại Q069/Q070/Q080 với kết quả này. Thay đổi giữa các phiên bản bộ đánh giá không phải thí nghiệm loại bỏ thành phần có kiểm soát của bộ so khớp.
 
-### Unresolved implementation/validation findings
+### Phát hiện triển khai/kiểm tra chưa giải quyết
 
-- Historical standalone query validator conflict: subsequently RESOLVED (section 23). Other findings below remain open.
-- Audit probes found missing finite-number validation for scores/weights and incomplete period interval validation (including start > end). These are validation gaps; they do not establish corrupted values in the current run. No fix was applied.
-- The evaluator alone is not an annotation-sync/hash gate. The session explicitly checked sync/pins; do not assume any future evaluator invocation does so automatically.
-- main.py can overwrite current v2 ranking/evaluation outputs. Failure/skip paths can leave existing files, so file existence alone is not evidence of a fresh successful run.
-- No complete historical experiment manifest was found. Exact historical code identity remains unproven even though current in-memory outputs match.
-- The original RQ1a-only audit had no statistical-significance or Gold-to-Extracted result. Those RQ1b results are now recorded in section 18 and section 37. RQ2 sufficiency is still not measured by these ranking metrics.
+- Xung đột trình kiểm tra truy vấn độc lập lịch sử đã giải quyết sau đó (mục 23); các vấn đề dưới vẫn mở.
+- Thử kiểm tra phát hiện thiếu xác minh số hữu hạn cho điểm/trọng số và chưa đầy đủ kiểm tra khoảng thời gian, kể cả start > end. Đây là khoảng trống kiểm tra, không xác lập dữ liệu hiện tại bị hỏng; chưa sửa.
+- Riêng bộ đánh giá không phải cổng kiểm tra đồng bộ nhãn/mã băm. Phiên này đã kiểm tra rõ đồng bộ/mã ghim; không giả định mọi lần gọi bộ đánh giá tương lai tự làm vậy.
+- main.py có thể ghi đè xếp hạng/đánh giá v2. Nhánh thất bại/bỏ qua có thể để lại tệp cũ; chỉ thấy tệp tồn tại không chứng minh một lần chạy mới thành công.
+- Không tìm thấy bản kê đầy đủ thí nghiệm lịch sử. Danh tính mã lịch sử chưa được chứng minh dù đầu ra hiện tại trong bộ nhớ khớp.
+- Kiểm tra chỉ RQ1a ban đầu không có ý nghĩa thống kê hoặc kết quả Gold→Extracted. Các kết quả RQ1b đó hiện ở mục 18, 37. Chỉ số xếp hạng vẫn chưa đo độ đầy đủ RQ2.
 
-Audit conclusion: current v2 descriptive Gold results are internally consistent, with open validation/reproducibility issues. No critical metric-calculation discrepancy was observed in the performed checks. This is not a new exhaustive PDF/temporal annotation audit.
+Kết luận: kết quả mô tả Gold v2 hiện tại nhất quán nội bộ, còn vấn đề kiểm tra/tái lập. Không quan sát sai lệch nghiêm trọng trong tính chỉ số qua kiểm tra đã làm. Đây không phải lượt kiểm tra mới toàn diện PDF/nhãn thời gian.
 
 ---
 
-## 34. Evaluation Visualization and Presentation Preparation
+## 34. Trực quan hóa đánh giá và chuẩn bị trình bày
 
-Implemented root script `plot_evaluation.py`. It supports two independent read-only modes:
+Đã triển khai `plot_evaluation.py` tại thư mục gốc, hỗ trợ hai chế độ chỉ đọc độc lập:
 
-- `--evaluation-dir`: reads ranking_metrics.json, per_query_metrics.jsonl, hard_diagnostics.json and soft_diagnostics.json; validates consistency and prints summaries/representative queries before plotting.
-- `--error-analysis-dir`: reads the seven frozen RQ1b error-analysis files, validates counts/joins/statistical fields and manifest output hashes, then plots error-analysis statistics.
+- `--evaluation-dir`: đọc ranking_metrics.json, per_query_metrics.jsonl, hard_diagnostics.json, soft_diagnostics.json; kiểm tra nhất quán, in tóm tắt/truy vấn đại diện trước khi vẽ.
+- `--error-analysis-dir`: đọc bảy tệp phân tích lỗi RQ1b đã chốt; kiểm tra số lượng/phép ghép/trường thống kê/mã băm đầu ra trong bản kê rồi vẽ thống kê lỗi.
 
-No Gold labels, ranking outputs or experimental metrics are generated by the plotter.
+Mã vẽ không tạo nhãn Gold, kết quả xếp hạng hoặc chỉ số thí nghiệm.
 
 ```powershell
 py plot_evaluation.py --evaluation-dir data/output/rq1/rq1a/v2/evaluation
 python plot_evaluation.py --error-analysis-dir data/output/rq1/rq1b/v2/error_analysis
 ```
 
-At least one of `--evaluation-dir` or `--error-analysis-dir` is required. Optional `--output-dir` changes the figure destination when plotting one input folder. Default destinations are the respective input folder's `figures/` directory. Re-running replaces figure files only; it does not run main.py. PNG uses 300 dpi; PDF is vector; no interactive plt.show() by default.
+Cần ít nhất một trong `--evaluation-dir`, `--error-analysis-dir`. Tùy chọn `--output-dir` đổi nơi lưu hình khi vẽ một thư mục đầu vào. Mặc định lưu tại `figures/` của thư mục đầu vào tương ứng. Chạy lại chỉ thay tệp hình, không chạy main.py. PNG 300 dpi, PDF dạng véc-tơ, mặc định không mở plt.show() tương tác.
 
-Verified output: 10 figures / 20 files, each stem below has .png and .pdf:
+Đã kiểm tra 10 hình / 20 tệp; mỗi tên dưới có .png và .pdf:
 
-1. `01_rq1a_candidate_conditional` - primary ranking comparison on the fixed 65-query subset.
-2. `02_improvement_over_bm25` - absolute metric gains, not percentage changes.
-3. `03_candidate_pool_coverage` - 65 answerable / 22 pool misses, not corpus-level recall.
-4. `04_hard_gold_filtering` - candidate filtering and Gold survival.
-5. `04b_hard_field_failures` - overlapping mismatch counts, not stacked exclusive categories.
-6. `05_soft_gold_rank_movement` - promoted/unchanged/demoted relevant pairs.
-7. `06_provenance_vs_relevance` - aggregate mean/median scores and non-relevant score=1 count; no invented raw distribution.
-8. `07_soft_rank_change_distribution` - actual per-Gold-pair rank changes.
-9. `08_q084_case_study` - ranks read from per-query output; no invented query text from that file.
-10. `09_all_vs_candidate_conditional` - two views of the same benchmark, not independent datasets.
+1. `01_rq1a_candidate_conditional`: so sánh xếp hạng chính trên tập con cố định 65 truy vấn.
+2. `02_improvement_over_bm25`: tăng chỉ số tuyệt đối, không phải phần trăm.
+3. `03_candidate_pool_coverage`: 65 có bằng chứng / 22 không có trong tập, không phải độ thu hồi toàn kho.
+4. `04_hard_gold_filtering`: lọc ứng viên và khả năng giữ Gold.
+5. `04b_hard_field_failures`: số khác biệt chồng lấn, không phải nhóm loại trừ nhau xếp chồng.
+6. `05_soft_gold_rank_movement`: cặp liên quan được nâng/giữ/hạ.
+7. `06_provenance_vs_relevance`: trung bình/trung vị điểm và số cặp không liên quan có điểm=1; không tạo phân bố thô giả định.
+8. `07_soft_rank_change_distribution`: thay đổi thứ hạng thực tế từng cặp Gold.
+9. `08_q084_case_study`: thứ hạng đọc từ đầu ra từng truy vấn; không tự tạo nội dung truy vấn từ tệp đó.
+10. `09_all_vs_candidate_conditional`: hai góc nhìn cùng bộ đánh giá, không phải hai dữ liệu độc lập.
 
-Plot validation passed; representative images were visually inspected. In-memory invalid-input probes covered duplicate per-query records, inconsistent aggregates and rank-change sign inconsistencies. No separate test script was created. The four source evaluation files were unchanged.
+Kiểm tra vẽ đạt; đã xem trực quan hình đại diện. Thử đầu vào sai trong bộ nhớ bao gồm bản ghi truy vấn trùng, tổng hợp bất nhất, dấu thay đổi hạng bất nhất. Không tạo mã kiểm thử riêng. Bốn tệp đánh giá nguồn không đổi.
 
-Recommended main-slide figures: 01, 04, 06 and optionally 08; others support the report/appendix. These are presentation suggestions, not a new research decision. Slide-ready provenance representation/matching content was supplied in chat; no actual presentation file was created in this session.
+Hình đề xuất cho trang trình bày chính: 01, 04, 06 và tùy chọn 08; còn lại hỗ trợ báo cáo/phụ lục. Đây là gợi ý trình bày, không phải quyết định nghiên cứu mới. Đã cung cấp nội dung biểu diễn/so khớp nguồn gốc cho trình bày trong hội thoại; không tạo tệp trình chiếu thực tế.
 
-Interpretation constraints for these RQ1a figures: they visualize Gold results only; their historical `metric_degradation={}` means no degradation result in that RQ1a file, not zero degradation. RQ1b degradation and statistical tests now live in separate artifacts described in sections 18 and 37. Neither experiment measures corpus-level miss rates or RQ2 evidence sufficiency.
+Giới hạn diễn giải hình RQ1a: chỉ trực quan hóa kết quả Gold; `metric_degradation={}` lịch sử nghĩa là không có kết quả suy giảm trong tệp RQ1a, không phải suy giảm bằng không. Suy giảm/kiểm định RQ1b nằm riêng ở mục 18, 37. Cả hai thí nghiệm không đo tỷ lệ không tìm thấy ở toàn kho hoặc độ đầy đủ RQ2.
 
-RQ1b error-analysis visualization validation passed and source hashes remained unchanged. Six additional stems (12 files, PNG/PDF) are present under `data/output/rq1/rq1b/v2/error_analysis/figures/`:
+Kiểm tra trực quan hóa phân tích lỗi RQ1b đạt; mã băm nguồn không đổi. Sáu tên bổ sung (12 tệp PNG/PDF) tại `data/output/rq1/rq1b/v2/error_analysis/figures/`:
 
-1. `10_rq1b_provenance_mismatch_overview` - 500 no-mismatch vs 341 mismatch chunks; field counts overlap.
-2. `11_rq1b_failure_mechanisms` - overlapping observed/current-implementation-reproduced mechanism labels, not proven historical causes.
-3. `12_rq1b_hard_extracted_impact` - 49/97 Gold pairs survive, 48/97 are filtered; 21/65 answerable queries lose all Gold.
-4. `13_rq1b_gold_to_extracted_degradation` - paired mean degradation with unadjusted 95% bootstrap CIs and Holm-based significance markers.
-5. `14_rq1b_filtered_gold_failed_fields` - all 48 filtered Gold pairs fail evidence_periods; 9 also fail statement_type; counts overlap.
-6. `15_rq1b_priority_mechanisms` - mechanism profile for the 22 priority unique chunks; not a corpus prevalence estimate.
+1. `10_rq1b_provenance_mismatch_overview`: 500 đoạn không khác biệt so với 341 có khác biệt; số theo trường chồng lấn.
+2. `11_rq1b_failure_mechanisms`: nhãn cơ chế quan sát/tái hiện bằng triển khai hiện tại có chồng lấn, không phải nguyên nhân lịch sử đã chứng minh.
+3. `12_rq1b_hard_extracted_impact`: giữ 49/97 cặp Gold, loại 48/97; 21/65 truy vấn có bằng chứng mất toàn bộ Gold.
+4. `13_rq1b_gold_to_extracted_degradation`: suy giảm trung bình ghép cặp, khoảng tin cậy bootstrap 95% chưa điều chỉnh và dấu ý nghĩa dựa trên Holm.
+5. `14_rq1b_filtered_gold_failed_fields`: cả 48 cặp Gold bị loại đều không khớp evidence_periods; 9 còn không khớp statement_type; số đếm chồng lấn.
+6. `15_rq1b_priority_mechanisms`: cơ cấu cơ chế của 22 đoạn ưu tiên duy nhất, không phải ước lượng tỷ lệ phổ biến toàn kho.
 
-The figures and finalized JSON/JSONL artifact use consistent captions/metadata for the current-vs-historical mechanism distinction and the unadjusted-CI/Holm-significance distinction. Figure 15 now explicitly states that its labels are not established historical generation-time causes.
-
----
-
-## 35. Cleanup and Latest Session Delta - 2026-09-16
-
-Removed from data/gold after checking against canonical files:
-
-- `candidate_annotations_q070_q084_temp.jsonl` - 60 reviewed pairs already imported.
-- `candidate_provenance_q070_q084_temp.jsonl` - 36 reviewed records already imported; temporary appears_in_queries was scoped to the two queries.
-- `gold_evidence_q070_q084_temp.jsonl` - two obsolete empty NEEDS_REVIEW placeholders, not authoritative Gold.
-
-Removed root one-shot scripts after checking runtime references:
-
-- `audit_pool_delta.py`
-- `migrate_candidate_pool_v2.py`
-- `sync_gold_to_pool_v2.py`
-
-These scripts were not part of the current main/src execution path. They were untracked at deletion; do not claim Git can restore their exact source. A recoverable source copy has NOT been verified. Migration data/manifests/backups remain, but those are not a substitute for the deleted implementation when reproducing the migration itself.
-
-Preserved: main.py, config.py, plot_evaluation.py, all src modules, historical config snapshots including config.before_hard_soft_run_20260911.py, both frozen pools/locks, canonical Gold, migration archives and experiment/figure outputs. Cleanup hash comparisons found only the intended deletions; active data/config/experiment files were not modified. Syntax checks of 52 active Python files and non-running imports of main/plot_evaluation passed. No retrieval, chunking or experiment was triggered by cleanup.
-
-Current annotation work remaining is NOT represented by the deleted placeholder files. The validator policy conflict was subsequently resolved (section 23). RQ1b execution and the scoped priority error analysis are now complete (sections 18 and 37). Still open: environment consistency, Git/release tracking, thesis Results/Discussion and exact RQ2 design. An exhaustive temporal-content audit cannot be inferred from ANNOTATED counts.
-
-The earlier v1.3 context refresh preserved MASTER_CONTEXT v1.1 and DECISION_LOG v1.2 byte-for-byte; the current snapshot advances CURRENT_STATE to v1.4. No new decision was adopted or deprecated. MASTER_CONTEXT's research sequence is a design roadmap, not a claim that already completed annotation/RQ1a steps are still pending; the operational state above takes precedence.
+Hình và bộ JSON/JSONL cuối dùng chú thích/thông tin mô tả nhất quán để phân biệt cơ chế hiện tại với lịch sử, khoảng tin cậy chưa điều chỉnh với ý nghĩa theo Holm. Hình 15 nói rõ các nhãn không phải nguyên nhân lịch sử tại thời điểm tạo dữ liệu đã xác lập.
 
 ---
 
-## 36. Pre-push Maintenance and Verification - Snapshot 2026-09-17
+## 35. Dọn dẹp và thay đổi phiên gần nhất — 2026-09-16
 
-### Completed changes outside experiment logic
+Đã xóa khỏi data/gold sau đối chiếu tệp chuẩn:
 
-- `src/rq1a/query_validation.py`: validates the explicit annotated required-field subset; no five-field rule tied to query IDs. This implements existing D018, not a new research design.
-- `.gitattributes`: `*.json -text` and `*.jsonl -text` disable Git text/newline conversion for hash-sensitive artifacts. Python/Markdown/text files use LF checkout. Git attribute checks confirmed text conversion disabled for active query/corpus/pool/lock files. No dataset renormalization, lock re-pin or Git index rewrite was performed. A fresh-clone round trip has not been tested.
-- `.gitignore`: ignores Python caches/local environments and .env credential files, while preserving benchmark data and experiment outputs. Ignore checks passed. This does not remove any already tracked secret or prove that all secrets are absent.
-- `requirements.txt`: added `matplotlib>=3.10,<4`; installed matplotlib is 3.10.9. No package was installed/uninstalled as part of this maintenance.
+- `candidate_annotations_q070_q084_temp.jsonl`: 60 cặp đã rà soát và nhập.
+- `candidate_provenance_q070_q084_temp.jsonl`: 36 bản ghi đã rà soát và nhập; appears_in_queries tạm chỉ giới hạn hai truy vấn.
+- `gold_evidence_q070_q084_temp.jsonl`: hai chỗ giữ rỗng NEEDS_REVIEW đã lỗi thời, không phải Gold có thẩm quyền.
 
-### Validation evidence
+Đã xóa mã dùng một lần tại thư mục gốc sau kiểm tra tham chiếu luồng chạy:
 
-- 52 active Python files passed syntax checks; main/plot_evaluation imports succeeded without executing their entry points.
-- Query validator: 87/87 PASS, zero warnings; invalid-input probes still reject malformed required_fields.
-- Pool: 87 queries, 30 candidates each, 2610 distinct query-chunk pairs; candidate IDs reference the 2383-chunk corpus.
-- Canonical provenance: 841 unique ANNOTATED records with exact pool chunk membership. Relevance: 2610 ANNOTATED pairs; Gold Evidence matches the 97 positives.
-- Current query/pool IDs, text and order match; candidate ranks are continuous; query/corpus/pool/lock SHA256 checks pass.
-- Evaluation validation passed for 261 per-query records. Saved Hard/Soft final ranks, ranking sizes and relevant ranks agree with per-query metrics. Counts remain 65 answerable / 22 pool misses; Hard retains 97/97 Gold; Soft promotes 60, leaves 37 unchanged, demotes 0.
-- Hash comparisons across the workspace confirmed the maintenance changed only the validator, requirements and the two new Git configuration files. The subsequent verification was read-only. This context update is separate; it does not change experimental artifacts.
-- Secret-pattern scan found no matches for the tested key/token formats; not an exhaustive security audit. No Git-visible file exceeded 50 MiB; largest observed file was about 10.17 MiB.
+- `audit_pool_delta.py`.
+- `migrate_candidate_pool_v2.py`.
+- `sync_gold_to_pool_v2.py`.
 
-### Remaining limitations / release readiness
+Các mã này không thuộc đường thực thi main/src hiện tại. Chúng chưa được Git theo dõi khi xóa; không khẳng định Git khôi phục được mã chính xác. Chưa xác minh có bản mã nguồn phục hồi được. Dữ liệu/bản kê/bản sao chuyển đổi còn, nhưng không thay thế triển khai đã xóa khi tái lập chính việc chuyển đổi.
 
-- Local interpreter has `opencv-python 5.0.0.93`; `opencv-python-headless` is not installed, whereas requirements declares `opencv-python-headless>=4.10,<5`. Do not claim environment parity. This did not change saved evaluation; preprocessing was not re-executed. Resolve in a controlled environment, not by silently adjusting requirements to the current machine.
-- Earlier repository-wide strict line-by-line JSONL screening flagged 22 historical/archive files using legacy formatting. These were not active v2 inputs and were not repaired; a JSONL-format warning is not proof of corrupted historical content.
-- Prior git diff --check reported Markdown trailing spaces in context files. These are formatting warnings, not ranking/data failures; unchanged DECISION_LOG may still carry its two pre-existing warnings. No blanket whitespace cleanup or version bump of unchanged context files is authorized here.
-- Git worktree is dirty and no files were staged at inspection. A local checkpoint commit/push is reasonable, but successful remote push, fresh-clone execution and full release reproducibility have NOT been established.
-- No complete experiment run manifest or dependency lock has been created. No new RQ1a/RQ1b/statistical/sufficiency experiment was run for these maintenance changes.
+Đã giữ: main.py, config.py, plot_evaluation.py, mọi mô-đun src, bản cấu hình lịch sử kể cả config.before_hard_soft_run_20260911.py, hai tập/tệp khóa đã chốt, Gold chuẩn, lưu trữ chuyển đổi, đầu ra thí nghiệm/hình. So sánh mã băm chỉ thấy các xóa có chủ đích; không sửa dữ liệu/cấu hình/tệp thí nghiệm đang dùng. Kiểm tra cú pháp 52 tệp Python đang dùng và nhập main/plot_evaluation không chạy đạt. Dọn dẹp không kích hoạt truy hồi, chia đoạn hoặc thí nghiệm.
 
-Next: review/stage the coherent v2 snapshot (including current queries and their dependent lock/pool/Gold files), preserve code/config/input/output provenance, verify remote status, and address environment consistency before the next experimental phase. Do not exclude current queries while committing a lock that pins their current hash.
+Công việc gán nhãn hiện còn không được biểu thị bởi các chỗ giữ đã xóa. Xung đột quy tắc kiểm tra được giải quyết sau đó (mục 23). RQ1b và phân tích lỗi ưu tiên đúng phạm vi hiện hoàn tất (mục 18, 37). Còn: nhất quán môi trường, theo dõi Git/bản phát hành, Kết quả/Thảo luận và thiết kế RQ2 chính xác. Không suy ra kiểm tra nội dung thời gian toàn diện từ số ANNOTATED.
+
+Lần cập nhật ngữ cảnh v1.3 trước đó giữ MASTER_CONTEXT v1.1, DECISION_LOG v1.2 nguyên từng byte; bản trạng thái được ghi nhận tại phiên này nâng CURRENT_STATE lên v1.4. Không thông qua/hủy quyết định mới. Trình tự nghiên cứu trong MASTER_CONTEXT là lộ trình thiết kế, không khẳng định các bước gán nhãn/RQ1a đã làm vẫn chờ; trạng thái thực hiện bên trên được ưu tiên.
 
 ---
 
-## 37. RQ1b Execution, Error Analysis and Statistical Testing - Snapshot 2026-09-21, finalization status updated 2026-10-06
+## 36. Bảo trì và kiểm tra trước khi đẩy kho — Trạng thái 2026-09-17
 
-### Experiment completion
+### Thay đổi đã hoàn tất ngoài logic thí nghiệm
 
-RQ1b was completed on the same pinned v2 benchmark as RQ1a. Only Candidate Provenance changed from Gold to Extracted. The run used `src.pipeline.run` with in-memory overrides `RERANK_PROVENANCE_MODES=("extracted",)` and `RUN_EVALUATION=False`, followed by the shared evaluator writing to a separate RQ1b evaluation directory. `config.py` was not modified. Retrieval, preprocessing and chunking were not executed.
+- `src/rq1a/query_validation.py`: kiểm tra tập con trường bắt buộc được gán nhãn rõ; không gắn quy tắc năm trường theo mã truy vấn. Đây là triển khai D018 hiện có, không phải thiết kế mới.
+- `.gitattributes`: `*.json -text`, `*.jsonl -text` tắt chuyển đổi văn bản/xuống dòng Git cho tệp nhạy mã băm. Python/Markdown/văn bản dùng xuống dòng LF khi lấy từ Git. Kiểm tra thuộc tính Git xác nhận tắt chuyển đổi ở truy vấn/kho/tập/tệp khóa đang dùng. Không chuẩn hóa lại dữ liệu, ghim lại khóa hoặc viết lại chỉ mục Git. Chưa thử vòng tải bản mới.
+- `.gitignore`: bỏ qua bộ nhớ đệm Python/môi trường cục bộ và tệp thông tin bí mật .env, giữ dữ liệu đánh giá/đầu ra thí nghiệm. Kiểm tra bỏ qua đạt; không xóa bí mật đã được theo dõi hoặc chứng minh không còn bí mật.
+- `requirements.txt`: thêm `matplotlib>=3.10,<4`; bản cài là 3.10.9. Không cài/gỡ thư viện trong đợt bảo trì.
 
-The run manifest records input/code/output hashes, the Git commit, Python version, the in-memory overrides, validation results and limitations:
+### Bằng chứng kiểm tra
+
+- 52 tệp Python đang dùng đạt cú pháp; nhập main/plot_evaluation thành công mà không chạy điểm vào.
+- Trình kiểm tra truy vấn: 87/87 PASS, không cảnh báo; thử đầu vào sai vẫn từ chối required_fields sai dạng.
+- Tập: 87 truy vấn, mỗi truy vấn 30 ứng viên, 2610 cặp riêng biệt; mã ứng viên tham chiếu kho 2383 đoạn.
+- Nguồn gốc chuẩn: 841 bản ghi ANNOTATED duy nhất khớp chính xác thành viên đoạn trong tập. Liên quan: 2610 ANNOTATED; Gold Evidence khớp 97 cặp liên quan.
+- Mã/nội dung/thứ tự truy vấn hiện tại khớp tập; thứ hạng liên tục; kiểm tra SHA256 truy vấn/kho/tập/tệp khóa đạt.
+- Kiểm tra đánh giá 261 bản ghi từng truy vấn đạt. Hạng cuối Hard/Soft, kích thước xếp hạng, hạng liên quan đã lưu khớp chỉ số từng truy vấn. Vẫn có 65 truy vấn có bằng chứng / 22 không có trong tập; Hard giữ 97/97 Gold; Soft nâng 60, giữ 37, hạ 0.
+- So sánh mã băm toàn thư mục làm việc xác nhận bảo trì chỉ sửa trình kiểm tra, requirements và hai tệp cấu hình Git mới. Kiểm tra tiếp theo chỉ đọc. Cập nhật tài liệu này là riêng, không đổi tệp thí nghiệm.
+- Quét mẫu bí mật không thấy dạng khóa/mã truy cập được thử; không phải kiểm tra bảo mật toàn diện. Không có tệp Git nhìn thấy lớn hơn 50 MiB; lớn nhất khoảng 10.17 MiB.
+
+### Hạn chế còn lại và khả năng phát hành
+
+- Trình Python cục bộ có `opencv-python 5.0.0.93`, chưa cài `opencv-python-headless`, trong khi requirements yêu cầu `opencv-python-headless>=4.10,<5`. Không khẳng định môi trường tương đương. Không đổi đánh giá đã lưu, không chạy lại tiền xử lý. Giải quyết trong môi trường có kiểm soát, không âm thầm sửa yêu cầu theo máy hiện tại.
+- Quét JSONL nghiêm ngặt từng dòng toàn kho trước đó báo 22 tệp lịch sử/lưu trữ dùng dạng cũ. Chúng không phải đầu vào v2 đang dùng và không được sửa; cảnh báo dạng JSONL không chứng minh nội dung lịch sử hỏng.
+- git diff --check trước đó báo khoảng trắng cuối dòng Markdown trong tài liệu ngữ cảnh. Đây là cảnh báo định dạng, không phải lỗi dữ liệu/xếp hạng; DECISION_LOG không đổi lúc đó có thể còn hai cảnh báo trước đó. Phiên bảo trì này không cho phép dọn khoảng trắng đồng loạt/nâng phiên bản tài liệu không đổi.
+- Thư mục làm việc Git có thay đổi chưa ghi; lúc kiểm tra chưa có tệp đưa vào vùng chuẩn bị. Có thể tạo bản Git/đẩy mốc cục bộ nhưng chưa xác lập đẩy từ xa thành công, chạy bản tải mới hoặc tái lập toàn bản phát hành.
+- Tại thời điểm này chưa tạo bản kê đầy đủ lần chạy hoặc tệp khóa thư viện. Không chạy thí nghiệm RQ1a/RQ1b/thống kê/độ đầy đủ mới vì thay đổi bảo trì.
+
+Tiếp theo: rà soát/đưa trạng thái v2 nhất quán vào vùng chuẩn bị, gồm truy vấn hiện tại và tập/tệp khóa/Gold phụ thuộc; giữ thông tin truy vết mã/cấu hình/đầu vào/đầu ra, kiểm tra kho từ xa và nhất quán môi trường trước giai đoạn thí nghiệm tiếp theo. Không bỏ truy vấn hiện tại khi ghi bản Git cho khóa ghim mã băm của chúng.
+
+---
+
+## 37. Chạy RQ1b, phân tích lỗi và kiểm định — Trạng thái 2026-09-21, cập nhật hoàn tất 2026-10-06
+
+### Hoàn tất thí nghiệm
+
+RQ1b hoàn tất trên cùng bộ v2 ghim mã băm với RQ1a; chỉ đổi nguồn gốc ứng viên Gold→Extracted. Dùng `src.pipeline.run` và ghi đè trong bộ nhớ `RERANK_PROVENANCE_MODES=("extracted",)`, `RUN_EVALUATION=False`, sau đó bộ đánh giá chung ghi vào thư mục RQ1b riêng. Không sửa `config.py`, không chạy truy hồi, tiền xử lý hoặc chia đoạn.
+
+Bản kê ghi mã băm đầu vào/mã/đầu ra, bản Git, phiên bản Python, ghi đè bộ nhớ, kết quả kiểm tra, hạn chế:
 
 ```text
 data/output/rq1/rq1b/v2/rq1b_run_manifest.json
 ```
 
-### Generated and validated error-analysis artifact
+### Bộ kết quả phân tích lỗi đã tạo và kiểm tra
 
-Generator:
+Mã tạo:
 
 ```text
 src/evaluation/rq1b_analysis.py
 ```
 
-Invocation:
+Lệnh gọi:
 
 ```powershell
 python -m src.evaluation.rq1b_analysis
 ```
 
-The generator refuses to overwrite an existing artifact. It hashes all canonical inputs before and after generation, writes through a temporary directory and publishes only after validation. The wording/schema-finalized instance passed those checks and is frozen as `rq1b_error_analysis_v2` at the artifact level.
+Mã tạo từ chối ghi đè bộ kết quả đã tồn tại; tính mã băm toàn bộ đầu vào chuẩn trước/sau, ghi qua thư mục tạm và chỉ công bố sau kiểm tra. Bản chuẩn hóa diễn đạt/cấu trúc đã đạt các kiểm tra, chốt ở cấp bộ kết quả với tên `rq1b_error_analysis_v2`.
 
-Output:
+Đầu ra:
 
 ```text
 data/output/rq1/rq1b/v2/error_analysis/
-├── chunk_provenance_comparison.jsonl  # 841 unique chunks
-├── gold_pair_error_audit.jsonl        # 97 Gold query-chunk pairs in pool
-├── per_query_transitions.jsonl        # 65 candidate-answerable queries
-├── representative_cases.jsonl         # 8 cases
+├── chunk_provenance_comparison.jsonl  # 841 đoạn duy nhất
+├── gold_pair_error_audit.jsonl        # 97 cặp truy vấn–đoạn Gold trong tập
+├── per_query_transitions.jsonl        # 65 truy vấn có bằng chứng trong tập ứng viên
+├── representative_cases.jsonl         # 8 trường hợp
 ├── statistical_tests.json
 ├── summary.json
 └── manifest.json
 ```
 
-Validation passed:
+Kiểm tra đạt:
 
-- all input hashes still match the RQ1b source artifacts;
-- all manifest output hashes match;
-- JSON/JSONL parsing and expected record counts pass;
-- all 22 priority unique chunks have `REVIEWED_EXISTING_EVIDENCE` based on existing human Gold/PDF notes, frozen source text/table context and current-code tracing;
-- no canonical Gold, Extracted snapshot, query, pool or ranking file was modified;
-- no retrieval, Hard/Soft rerun or evaluation rerun occurred during error-analysis generation.
+- Mã băm đầu vào vẫn khớp bộ nguồn RQ1b.
+- Mã băm đầu ra trong bản kê đều khớp.
+- Phân tích JSON/JSONL và số bản ghi dự kiến đạt.
+- 22 đoạn ưu tiên duy nhất có `REVIEWED_EXISTING_EVIDENCE`, dựa trên Gold/ghi chú PDF do người dùng cung cấp, văn bản/ngữ cảnh bảng nguồn đã chốt và truy vết mã hiện tại.
+- Không sửa Gold chuẩn, bản dữ liệu Extracted, truy vấn, tập hoặc xếp hạng.
+- Không chạy lại truy hồi, Hard/Soft hoặc đánh giá trong tạo phân tích lỗi.
 
-Failure-mechanism interpretation remains intentionally scoped. The current implementation reproduces several mechanisms, including date-role rejection, chunk-local header-context loss, multi-row-header flattening, statement-section carry-over and missing comparative-period propagation. Labels describe observed provenance differences or mechanisms reproduced with the current implementation; they do not establish the historical generation-time cause. Without a contemporaneous generation-time trace or log, that historical cause could not be fully established.
+Diễn giải cơ chế lỗi có giới hạn rõ. Triển khai hiện tại tái hiện một số cơ chế: từ chối vai trò ngày, thiếu ngữ cảnh tiêu đề tại đoạn, làm phẳng tiêu đề nhiều hàng, giữ loại báo cáo từ mục trước và thiếu truyền kỳ so sánh. Nhãn mô tả khác biệt nguồn gốc quan sát được hoặc cơ chế tái hiện bằng triển khai hiện tại, không xác lập nguyên nhân lịch sử tại thời điểm tạo dữ liệu. Khi thiếu dấu vết/nhật ký đồng thời với lần tạo, chưa thể xác lập đầy đủ nguyên nhân lịch sử.
 
-### Statistical tests
+### Kiểm định thống kê
 
-Tests use paired values from the same 65 candidate-answerable queries. The primary family contains Hard Gold vs Hard Extracted and Soft Gold vs Soft Extracted across five metrics. Secondary comparisons are Hard Extracted vs Soft Extracted and each Extracted method vs BM25. Exact McNemar is used for binary Hit metrics; Monte Carlo paired permutation and paired bootstrap use a fixed seed and 20,000 resamples. Bootstrap intervals are unadjusted 95% paired CIs; statistical significance is determined using Holm-adjusted p-values within each comparison family. The families were defined for this post-hoc analysis and must not be described as preregistered.
+Dùng giá trị ghép cặp trên cùng 65 truy vấn có bằng chứng trong tập. Nhóm chính gồm Hard Gold so với Hard Extracted và Soft Gold so với Soft Extracted qua năm chỉ số. Nhóm phụ gồm Hard Extracted so với Soft Extracted và từng phương pháp Extracted so với BM25. Dùng McNemar chính xác cho Hit nhị phân; hoán vị ghép cặp Monte Carlo và bootstrap ghép cặp dùng hạt giống cố định, 20,000 lần lấy mẫu. Khoảng tin cậy bootstrap ghép cặp 95% chưa điều chỉnh; ý nghĩa thống kê theo giá trị p điều chỉnh Holm riêng từng nhóm. Các nhóm được định nghĩa cho phân tích hậu nghiệm này, không được mô tả là đã đăng ký trước nghiên cứu.
 
-Primary corrected results:
+Kết quả chính sau điều chỉnh:
 
-- Hard Gold vs Hard Extracted: RR, nDCG@5, Hit@1, Hit@5 and Recall@5 are significant after Holm correction.
-- Soft Gold vs Soft Extracted: only nDCG@5 is significant after Holm correction; corrected evidence is insufficient for RR, Hit@1, Hit@5 and Recall@5 at alpha 0.05.
+- Hard Gold so với Hard Extracted: RR, nDCG@5, Hit@1, Hit@5, Recall@5 có ý nghĩa sau Holm.
+- Soft Gold so với Soft Extracted: chỉ nDCG@5 có ý nghĩa sau Holm; bằng chứng sau điều chỉnh chưa đủ cho RR, Hit@1, Hit@5, Recall@5 tại alpha 0.05.
 
-These results support only paired claims on this fixed benchmark/subset. They do not by themselves establish practical importance, external generalizability, universal method superiority or RQ2 sufficiency.
+Kết quả chỉ hỗ trợ kết luận ghép cặp trên bộ/tập con cố định này; tự nó không xác lập tầm quan trọng thực tế, khái quát bên ngoài, ưu thế phương pháp phổ quát hoặc độ đầy đủ RQ2.
 
-### Remaining work
+### Công việc còn lại ở thời điểm ghi nhận
 
 ```text
-[x] controlled RQ1b run
-[x] RQ1b run manifest
-[x] aggregate/per-query metrics and diagnostics
-[x] final-frozen wording/schema error-analysis artifact (`rq1b_error_analysis_v2`)
-[x] 22 priority unique chunks reviewed from available evidence
-[x] paired statistical tests and corrected p-values
-[x] six error-analysis figure pairs generated from validated files
-[ ] RQ1b outputs/code/context staged and committed
-[ ] remote push/fresh-clone reproducibility verified
-[ ] RQ1b Results and Discussion drafted
-[ ] environment dependency mismatch resolved
-[ ] RQ2 exact design frozen
+[x] Chạy RQ1b có kiểm soát
+[x] Bản kê lần chạy RQ1b
+[x] Chỉ số tổng hợp/từng truy vấn và chẩn đoán
+[x] Chốt diễn đạt/cấu trúc phân tích lỗi (rq1b_error_analysis_v2)
+[x] Rà soát 22 đoạn ưu tiên duy nhất từ bằng chứng hiện có
+[x] Kiểm định ghép cặp và giá trị p đã điều chỉnh
+[x] Tạo sáu cặp hình phân tích lỗi từ tệp đã kiểm tra
+[ ] Đưa đầu ra/mã/tài liệu RQ1b vào vùng chuẩn bị và ghi bản Git
+[ ] Kiểm tra đẩy từ xa/tái lập bản tải mới
+[ ] Viết Kết quả/Thảo luận RQ1b
+[ ] Giải quyết thư viện môi trường không khớp
+[ ] Chốt thiết kế RQ2 chính xác
 ```
 
-Git state at artifact generation remains dirty because the RQ1b outputs, analysis artifact and generator are not yet tracked. File creation is not a commit or push claim.
+Trạng thái Git lúc tạo bộ kết quả vẫn có thay đổi chưa ghi vì đầu ra RQ1b, bộ phân tích và mã tạo chưa được theo dõi. Tạo tệp không đồng nghĩa đã ghi bản Git/đẩy.
 
 ---
 
-## 38. Latest Session Delta - 2026-10-06
+## 38. Thay đổi phiên gần nhất — 2026-10-06
 
-### Changes completed
+### Thay đổi đã hoàn tất
 
-- Extended `plot_evaluation.py` with independent `--error-analysis-dir` support while preserving the existing `--evaluation-dir` mode.
-- Added read-only validation for the seven RQ1b error-analysis files: record counts, unique IDs/pairs, mismatch-field totals, Hard Gold-pair conservation, all-Gold-lost query membership, priority-chunk counts, statistical p-value/CI shape and manifest output hashes.
-- Generated and visually inspected six RQ1b error-analysis figures, each as PNG (300 dpi) and PDF vector, under `data/output/rq1/rq1b/v2/error_analysis/figures/`.
-- Re-ran plotting validation: 841 chunks, 341 mismatches, 97 Gold pairs, 49 Hard survivors, 48 Hard-filtered Gold pairs, 21 all-Gold-lost queries, 22 priority unique chunks and 65 paired statistical queries. Validation PASS; all seven source-file SHA256 values remained unchanged during plotting.
-- No query, frozen pool, Gold annotation, Extracted snapshot, ranking output or evaluation metric was modified. Retrieval, preprocessing, Hard, Soft and evaluation were not executed.
+- Mở rộng `plot_evaluation.py` với chế độ độc lập `--error-analysis-dir`, giữ `--evaluation-dir`.
+- Thêm kiểm tra chỉ đọc bảy tệp phân tích lỗi RQ1b: số bản ghi, mã/cặp duy nhất, tổng khác biệt theo trường, bảo toàn cặp Gold của Hard, thành viên truy vấn mất toàn bộ Gold, số đoạn ưu tiên, cấu trúc giá trị p/khoảng tin cậy và mã băm đầu ra trong bản kê.
+- Tạo và xem trực quan sáu hình phân tích lỗi RQ1b, mỗi hình PNG 300 dpi/PDF véc-tơ, tại `data/output/rq1/rq1b/v2/error_analysis/figures/`.
+- Chạy lại kiểm tra vẽ: 841 đoạn, 341 khác biệt, 97 cặp Gold, Hard giữ 49/loại 48, 21 truy vấn mất toàn bộ Gold, 22 đoạn ưu tiên duy nhất, 65 truy vấn kiểm định ghép cặp. PASS; SHA256 cả bảy tệp nguồn không đổi trong vẽ.
+- Không sửa truy vấn, tập đã chốt, nhãn Gold, bản dữ liệu Extracted, xếp hạng hoặc chỉ số đánh giá. Không chạy truy hồi, tiền xử lý, Hard, Soft, đánh giá.
 
-### Wording finalization completed
+### Đã hoàn tất chuẩn hóa diễn đạt
 
-- Unsupported preregistration wording was removed from scientific artifacts. Primary and secondary comparison families are explicitly described as being defined for this post-hoc analysis.
-- Bootstrap intervals are explicitly reported through `unadjusted_paired_bootstrap_95_ci_mean_difference` as unadjusted 95% paired bootstrap confidence intervals. Statistical significance remains based on Holm-adjusted p-values within each comparison family.
-- Canonical error-analysis keys now use `mechanism_status`, `mechanism_items` and `observed_or_reproduced_mechanism_label_counts_overlapping`; legacy readers remain explicit compatibility paths only.
-- Historical generation-time causes remain unestablished where contemporaneous traces are unavailable. Figure 15 now carries this disclaimer directly.
-- The generator, all seven error-analysis files, manifest and six figure pairs were regenerated/revalidated from frozen ranking/evaluation inputs.
+- Bỏ khẳng định đăng ký trước không có căn cứ khỏi bộ kết quả khoa học. Mô tả rõ nhóm so sánh chính/phụ được định nghĩa cho phân tích hậu nghiệm.
+- Báo cáo khoảng tin cậy qua `unadjusted_paired_bootstrap_95_ci_mean_difference`, nói rõ bootstrap ghép cặp 95% chưa điều chỉnh. Ý nghĩa vẫn dựa trên giá trị p điều chỉnh Holm riêng từng nhóm.
+- Khóa phân tích lỗi chuẩn dùng `mechanism_status`, `mechanism_items`, `observed_or_reproduced_mechanism_label_counts_overlapping`; mã đọc khóa cũ chỉ là nhánh tương thích rõ ràng.
+- Nguyên nhân lịch sử tại thời điểm tạo vẫn chưa xác lập khi thiếu dấu vết đồng thời. Hình 15 ghi trực tiếp giới hạn này.
+- Mã tạo, cả bảy tệp phân tích lỗi, bản kê và sáu cặp hình được tạo/kiểm tra lại từ đầu vào xếp hạng/đánh giá đã chốt.
 
-### Scientific invariants after finalization
+### Các đại lượng khoa học không đổi sau chuẩn hóa
 
-- Counts remain 841 unique chunks, 341 mismatches, 322 evidence-period mismatches, 97 Gold pairs, 49 Hard Extracted survivors, 48 filtered Gold pairs, 65 candidate-answerable queries and 21 all-Gold-lost queries.
-- Filtered-field combinations remain 39 `evidence_periods` only and 9 `evidence_periods+statement_type`.
-- Seed remains 20260921 and resamples remain 20,000.
-- Hard Gold to Extracted remains significant after Holm for 5/5 metrics. Soft Gold to Extracted remains significant only for nDCG@5; non-significance is not equivalence or proof of no effect.
-- Every mean, CI, raw p-value, Holm-adjusted p-value and significance decision matched the pre-wording artifact exactly.
-- No retrieval, candidate generation, Hard/Soft ranking or ranking evaluation was rerun. Canonical scientific inputs remained byte-identical by SHA256.
+- Vẫn có 841 đoạn duy nhất, 341 khác biệt, 322 khác biệt kỳ bằng chứng, 97 cặp Gold, Hard Extracted giữ 49/loại 48, 65 truy vấn có bằng chứng trong tập và 21 truy vấn mất toàn bộ Gold.
+- Tổ hợp trường bị loại vẫn là 39 chỉ `evidence_periods`, 9 `evidence_periods+statement_type`.
+- Hạt giống vẫn 20260921, số lần lấy mẫu vẫn 20,000.
+- Hard Gold→Extracted vẫn có ý nghĩa sau Holm ở 5/5 chỉ số. Soft chỉ ở nDCG@5; không có ý nghĩa không đồng nghĩa tương đương hoặc chứng minh không có tác động.
+- Mọi trung bình, khoảng tin cậy, giá trị p thô, p điều chỉnh Holm, quyết định ý nghĩa đều khớp chính xác bộ trước sửa diễn đạt.
+- Không chạy lại truy hồi, tạo ứng viên, xếp hạng Hard/Soft hoặc đánh giá xếp hạng. SHA256 xác nhận đầu vào khoa học chuẩn giữ nguyên từng byte.
 
-RQ1b wording finalization: **COMPLETE**. Git/release reproducibility remains incomplete until commit/push and fresh-clone verification.
+Chuẩn hóa diễn đạt RQ1b đã hoàn tất. Tái lập Git/bản phát hành chưa hoàn tất cho đến khi ghi bản Git/đẩy và kiểm tra bản tải mới.
 
-### Current repository state observed on 2026-10-06
+### Trạng thái kho mã quan sát ngày 2026-10-06
 
 ```text
 HEAD: 17f28c93b04b41636d66eb0168a4971dda8a1cc6
-RQ1b outputs/error-analysis/module and CURRENT_STATE: staged modifications/additions
-plot_evaluation.py: modified but unstaged
-error-analysis figures: untracked
-prompt.md: untracked; purpose/provenance not determined in this session
-commit/push/fresh-clone verification: NOT COMPLETED
+Đầu ra/phân tích lỗi/mô-đun RQ1b và CURRENT_STATE: sửa/thêm đã đưa vào vùng chuẩn bị
+plot_evaluation.py: đã sửa, chưa đưa vào vùng chuẩn bị
+Hình phân tích lỗi: chưa được theo dõi
+prompt.md: chưa được theo dõi; chưa xác định mục đích/nguồn gốc trong phiên này
+Ghi bản Git/đẩy/kiểm tra bản tải mới: chưa hoàn tất
 ```
 
-Do not delete or commit `prompt.md` based only on this context update; its role is UNKNOWN and requires user confirmation or an independent content audit.
+Không xóa hoặc ghi bản Git cho `prompt.md` chỉ theo cập nhật này; chưa biết vai trò, cần người dùng xác nhận hoặc kiểm tra nội dung độc lập.
 
 ---
 
-## 39. Output directory reorganization — 2026-10-09
+## 39. Tổ chức lại thư mục đầu ra — 2026-10-09
 
-RQ1 outputs now live under `data/output/rq1/`: Gold results in `rq1a/v1` and `rq1a/v2`, Extracted results and controlled comparison analyses in `rq1b/v2`, and common frozen pools/locks/audits in `shared`. RQ2 stays under `data/output/rq2/`.
+Đầu ra RQ1 tại `data/output/rq1/`: kết quả Gold ở `rq1a/v1`, `rq1a/v2`; kết quả Extracted và phân tích so sánh có kiểm soát ở `rq1b/v2`; tập/tệp khóa/kiểm tra chung ở `shared`. Tại thời điểm này, RQ2 vẫn ở `data/output/rq2/`.
 
-Historical layout as of 2026-10-09: the RQ2 storage sentence above was superseded by the explicit 2026-10-11 archival move in section 41; it does not describe the current location of RQ2 history.
+Đây là bố cục lịch sử ngày 2026-10-09. Câu về vị trí RQ2 phía trên được thay thế bởi di chuyển lưu trữ rõ ngày 2026-10-11 ở mục 41, không mô tả vị trí lịch sử RQ2 hiện tại.
 
-Method evidence is split into `rq1a/v2/method_evidence` (Gold) and `rq1b/v2/method_evidence` (Extracted). Its original four-method manifest/README remain under `shared/method_evidence`.
+Bằng chứng theo phương pháp chia vào `rq1a/v2/method_evidence` (Gold), `rq1b/v2/method_evidence` (Extracted). Bản kê/README gốc cho bốn phương pháp còn ở `shared/method_evidence`.
 
-The relocation changes paths only: 73 RQ1 files were moved with identical SHA-256, and all five RQ2 audit files retained their locations and hashes. No retrieval, Hard/Soft ranking, metric evaluation or figure generation was executed. Experiment parameters, query/Gold annotations and frozen pool/lock bytes remain unchanged.
+Di chuyển chỉ đổi đường dẫn: 73 tệp RQ1 có SHA-256 giữ nguyên; năm tệp kiểm tra RQ2 giữ vị trí/mã băm. Không chạy truy hồi, xếp hạng Hard/Soft, đánh giá chỉ số hoặc tạo hình. Tham số, truy vấn/nhãn Gold, byte của tập/tệp khóa đã chốt không đổi.
 
-Active paths in config.py and the analysis/evidence exporters were updated. Path references in this document now point to relocated artifacts. Historical run manifests, code/config hashes and lock path strings retain their original generation-time meaning; the file-by-file mapping is `data/output/relocation_manifest_20261009.json`. D022's original output paths are historical storage locations; its benchmark/scoring decision is unchanged by this storage migration.
+Đã cập nhật đường dẫn đang dùng trong config.py và mã phân tích/xuất bằng chứng. Tham chiếu đường dẫn trong tài liệu này trỏ đến nơi đã chuyển. Bản kê lần chạy lịch sử, mã băm mã/cấu hình, chuỗi đường dẫn trong khóa giữ ý nghĩa lúc tạo; ánh xạ từng tệp nằm tại `data/output/relocation_manifest_20261009.json`. Đường dẫn đầu ra gốc D022 là vị trí lịch sử; quyết định bộ đánh giá/tính điểm không đổi do di chuyển.
 
-See `data/output/README.md` for the current layout and read-only access guidance. No commit or push is claimed by this reorganization.
+Xem `data/output/README.md` để biết bố cục hiện tại và hướng dẫn chỉ đọc. Không khẳng định ghi bản Git/đẩy qua việc tổ chức này.
 
 ---
 
-## 40. RQ2 final human approval, merge and requirements freeze — 2026-10-11
+## 40. Phê duyệt cuối, ghép và chốt yêu cầu RQ2 — 2026-10-11
 
-The 87-query semantic audit identified 69 READY queries and 18 difficult queries. Difficult-query v3 froze 16 eligible requirements and two exclusions (Q051/Q058). READY annotation then produced 64 AI-assisted drafts and five escalations. Explicit human adjudication approved Q065 after PDF layout verification and excluded Q031/Q050/Q062/Q085; it did not auto-approve the 64 drafts. A separate final human instruction explicitly approved all remaining 64 before canonical merge.
+Kiểm tra ngữ nghĩa 87 truy vấn xác định 69 READY và 18 truy vấn khó. v3 nhóm khó chốt 16 yêu cầu đủ điều kiện, hai loại trừ Q051/Q058. Gán nhãn nhóm READY tạo 64 bản nháp có AI hỗ trợ và năm trường hợp chờ phân xử. Người dùng phân xử rõ, duyệt Q065 sau xác minh bố cục PDF, loại Q031/Q050/Q062/Q085; bước này không tự duyệt 64 bản nháp. Chỉ dẫn cuối riêng của người dùng duyệt rõ toàn bộ 64 còn lại trước ghép chuẩn.
 
-Final requirements release v1:
+Bản yêu cầu v1 cuối:
 
-| Population / annotation | Count |
+| Tập truy vấn / gán nhãn | Số lượng |
 |---|---:|
-| RQ1 canonical queries, unchanged | 87 |
-| RQ2 eligible queries, all HUMAN_APPROVED | 81 |
-| RQ2 semantic exclusions, all HUMAN_APPROVED_EXCLUSION | 6 |
-| Required evidence units, counted from canonical merge | 155 |
-| NUMERIC_FACT / NARRATIVE_ASSERTION units | 117 / 38 |
-| Unresolved / open escalation / draft among eligible canonical requirements | 0 / 0 / 0 |
+| Truy vấn RQ1 chuẩn, không đổi | 87 |
+| Truy vấn RQ2 đủ điều kiện, tất cả HUMAN_APPROVED | 81 |
+| Loại trừ ngữ nghĩa RQ2, tất cả HUMAN_APPROVED_EXCLUSION | 6 |
+| Đơn vị bằng chứng bắt buộc đếm từ bản ghép chuẩn | 155 |
+| Đơn vị NUMERIC_FACT / NARRATIVE_ASSERTION | 117 / 38 |
+| Chưa giải quyết / chờ phân xử / bản nháp trong yêu cầu chuẩn đủ điều kiện | 0 / 0 / 0 |
 
-The excluded IDs are Q031, Q050, Q051, Q058, Q062, Q085. Eligible/excluded IDs are disjoint and cover all 87 canonical IDs exactly once. Exclusions retain null requirements and do not alter RQ1 queries, Gold or candidate membership.
+Mã bị loại: Q031, Q050, Q051, Q058, Q062, Q085. Tập đủ điều kiện và tập loại không giao nhau, bao phủ cả 87 mã chuẩn đúng một lần. Loại trừ giữ yêu cầu null, không đổi truy vấn/Gold/thành viên ứng viên RQ1.
 
-Canonical paths/hashes:
+Đường dẫn/mã băm chuẩn:
 
-| Artifact | SHA-256 |
+| Tệp | SHA-256 |
 |---|---|
 | `data/queries/queries.jsonl` | `970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc` |
 | `data/gold/rq2/query_requirements.jsonl` | `688b69b4a74353f282fa6cad82858dfd483aab93999f1ea98008c691e26252e3` |
 | `data/gold/rq2/rq2_exclusions.jsonl` | `b7fff78e252058cf0f620af07e43e19976403e49a2f1e29c6571af074a90669d` |
 
-`data/gold/rq2/manifest.json` has status FROZEN, `query_requirements_final=true`, `support_mapping_final=false`, `evaluation_ready=false`. This is not a whole-RQ2 experiment or support-Gold completion claim.
+`data/gold/rq2/manifest.json` có trạng thái FROZEN, `query_requirements_final=true`, `support_mapping_final=false`, `evaluation_ready=false`. Không có nghĩa toàn thí nghiệm RQ2 hoặc Gold hỗ trợ đã hoàn tất.
 
-Q065 keeps exactly two NUMERIC_FACT operands (net sales code 10 and total PAT code 60, Quarter II/2026, HPG consolidated, VND), RATIO operation and page-6 PDF verification provenance. No ratio-result unit was created. All 16 previously frozen eligible requirement sets and their approved rules were preserved. Only authorized cleanup was applied: Q017/Q030 review notes retain OCR numerical-value warnings; Q073's separate-statement wording was clarified without changing its one-unit LOOKUP semantics. Human approval of requirements is not certification of OCR values.
+Q065 giữ đúng hai toán hạng NUMERIC_FACT: doanh thu thuần mã 10, tổng lợi nhuận sau thuế mã 60, quý II/2026, HPG hợp nhất, VND; phép toán RATIO và truy vết xác minh trang PDF 6. Không tạo đơn vị kết quả tỷ lệ. Giữ 16 tập yêu cầu đủ điều kiện đã chốt và quy tắc đã duyệt. Chỉ dọn diễn đạt được phép: ghi chú Q017/Q030 giữ cảnh báo số liệu OCR; Q073 làm rõ báo cáo riêng, không đổi ngữ nghĩa LOOKUP một đơn vị. Duyệt yêu cầu không chứng nhận số liệu OCR.
 
-Freeze/readback validation passed: IDs, approval counts, null exclusions, unit IDs/types/counts, canonical query text, source/operation preservation and output hashes. The finalization preserved 120 protected pre-existing files; only live README/index documentation was updated. Finalization evidence is now under `data/gold/rq2/audit_trail/requirement_merge/finalization_report.md` and `finalization_manifest.json`.
+Kiểm tra chốt/đọc lại đạt: mã, số phê duyệt, loại trừ null, mã/loại/số đơn vị, nội dung truy vấn chuẩn, giữ nguồn/phép toán, mã băm đầu ra. Chốt cuối giữ nguyên 120 tệp hiện có được bảo vệ; chỉ cập nhật README/chỉ mục hiện hành. Bằng chứng chốt tại `data/gold/rq2/audit_trail/requirement_merge/finalization_report.md` và `finalization_manifest.json`.
 
-Support mapping, pool sufficiency and RQ2 evaluation: NOT STARTED. `unit_support.jsonl` was not created. No retrieval, Hard/Soft ranking, metrics, statistical test or experiment was run during requirements finalization. The exact support/coverage policy and K still require a separate specification/freeze.
+Ánh xạ hỗ trợ, độ đầy đủ trong tập ứng viên, đánh giá RQ2 chưa bắt đầu. Chưa tạo `unit_support.jsonl`. Không chạy truy hồi, xếp hạng Hard/Soft, chỉ số, kiểm định hoặc thí nghiệm khi chốt yêu cầu. Chính sách hỗ trợ/bao phủ cụ thể và K vẫn cần đặc tả/chốt riêng.
 
 ---
 
-## 41. Gold storage and RQ2 audit archival — 2026-10-11
+## 41. Lưu dữ liệu chuẩn và lịch sử kiểm tra RQ2 — 2026-10-11
 
-At the user's explicit request, all 34 existing RQ2 output files and their directories were moved from `data/output/rq2/` to `data/gold/rq2/audit_trail/`. The output directory is retained and empty. All 34 hashes matched; 83 protected files, including the three canonical RQ2 data/manifest files, remained unchanged. No historical artifact was deleted or rewritten. A new archive README, current index and relocation manifest document the move.
+Theo yêu cầu rõ của người dùng, toàn bộ 34 tệp đầu ra RQ2 hiện có cùng thư mục chuyển từ `data/output/rq2/` sang `data/gold/rq2/audit_trail/`. Thư mục đầu ra giữ lại và trống. Cả 34 mã băm khớp; 83 tệp được bảo vệ, gồm ba tệp dữ liệu/bản kê chuẩn RQ2, không đổi. Không xóa/viết lại tệp lịch sử. README lưu trữ, chỉ mục hiện tại, bản kê di chuyển mới ghi nhận việc này.
 
-`audit_trail/` is non-canonical even though it is under `data/gold/rq2/`. Downstream code must use the explicitly named top-level canonical files, never recursive archive/draft discovery. Historical statuses and original source/code/path hashes remain audit snapshots, not current Gold state. Resolve old RQ2 output paths through `data/gold/rq2/audit_trail/relocation_manifest.json`; use `current_artifact_index.json` for current locations. Historical generators still contain their original RQ2 working paths; path relocation is not authorization to rerun them.
+`audit_trail/` không phải dữ liệu chuẩn dù dưới `data/gold/rq2/`. Mã phía sau phải đọc các tệp chuẩn cấp đầu được chỉ tên rõ, không tìm đệ quy trong lưu trữ/bản nháp. Trạng thái lịch sử, mã băm nguồn/mã/đường dẫn gốc là bản ghi truy vết, không phải Gold hiện tại. Tra đường dẫn đầu ra RQ2 cũ qua `data/gold/rq2/audit_trail/relocation_manifest.json`; dùng `current_artifact_index.json` cho vị trí hiện tại. Mã tạo lịch sử còn đường dẫn làm việc RQ2 gốc; chuyển đường dẫn không cho phép chạy lại.
 
-The four files formerly directly under `data/gold/` now reside under `data/gold/rq1/`:
+Bốn tệp trước trực tiếp dưới `data/gold/` hiện ở `data/gold/rq1/`:
 
-- `candidate_annotations.jsonl`
-- `candidate_provenance.jsonl`
-- `gold_evidence.jsonl`
-- `candidate_provenance.before_statement_taxonomy_migration.jsonl` (historical backup, not active Gold)
+- `candidate_annotations.jsonl`.
+- `candidate_provenance.jsonl`.
+- `gold_evidence.jsonl`.
+- `candidate_provenance.before_statement_taxonomy_migration.jsonl`: bản sao lịch sử, không phải Gold đang dùng.
 
-Their SHA-256 values are unchanged. Active path references were updated in `config.py`, `src/evaluation/rq1b_analysis.py`, `src/evaluation/export_method_evidence.py`, `scripts/rq2_b2a_resolution.py` and `scripts/annotate_ready_query_requirements.py`. Pipeline/Hard/Soft readers use the updated config paths. Syntax checks for those five Python files and existence checks for the three active Gold paths passed; TOP_N=30 and SOFT_LAMBDA=0.5 remain unchanged. RQ1/RQ2 artifacts and query/chunk data (116 protected files) retained their hashes.
+SHA-256 không đổi. Đã cập nhật đường dẫn đang dùng trong `config.py`, `src/evaluation/rq1b_analysis.py`, `src/evaluation/export_method_evidence.py`, `scripts/rq2_b2a_resolution.py`, `scripts/annotate_ready_query_requirements.py`. Luồng xử lý/Hard/Soft đọc qua cấu hình mới. Kiểm tra cú pháp năm tệp Python và tồn tại ba đường dẫn Gold đang dùng đạt; TOP_N=30, SOFT_LAMBDA=0.5 không đổi. Bộ kết quả RQ1/RQ2, dữ liệu truy vấn/đoạn (116 tệp bảo vệ) giữ mã băm.
 
-The file/code mapping is `data/output/gold_relocation_manifest_20261011.json`. Old backup configs and migration snapshots remain unchanged. Frozen manifests intentionally retain generation-time paths/code hashes; resolve the four Gold path changes through the relocation manifest instead of silently changing their provenance. No retrieval, ranking, evaluation or annotation was rerun, and no commit/push/fresh-clone claim is made.
+Ánh xạ tệp/mã tại `data/output/gold_relocation_manifest_20261011.json`. Cấu hình sao lưu cũ và bản chuyển đổi không đổi. Bản kê đã chốt cố ý giữ đường dẫn/mã băm mã tại lúc tạo; tra bốn thay đổi đường dẫn Gold bằng bản kê di chuyển, không âm thầm sửa thông tin truy vết. Không chạy lại truy hồi, xếp hạng, đánh giá hoặc gán nhãn; không khẳng định đã ghi bản Git/đẩy/kiểm tra bản tải mới.
