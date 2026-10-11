@@ -507,57 +507,37 @@ Frozen candidate pool là authoritative query ↔ candidate mapping.
 
 ---
 
-## 14. RQ2 — Evidence Sufficiency
+## 14. RQ2 — Evidence Sufficiency Evaluation
 
-RQ2 nằm downstream của RQ1.
-
-Phân biệt:
-
-- **Relevance:** chunk cung cấp thông tin liên quan/trực tiếp cho query.
-- **Sufficiency:** tập evidence đã chứa đủ mọi thông tin cần thiết để hỗ trợ toàn bộ câu trả lời.
-
-Ví dụ:
-
-```text
-Question:
-Khoản X thay đổi thế nào từ đầu kỳ đến cuối kỳ?
-
-Evidence set:
-chỉ có ending balance
-```
-
-Evidence có thể relevant nhưng chưa sufficient.
-
-RQ2 đánh giá evidence ở **set level**, không chỉ individual-chunk level.
-
-High-level contribution của RQ2:
-
-```text
-move from relevance-oriented ranking evaluation
-to evidence-set sufficiency evaluation
-```
-
-Exact annotation schema và metric chưa được freeze.
-
-Tentative hướng operationalization:
-
-```text
-query
-→ required evidence units
-→ evaluate Top-k coverage
-→ sufficient / insufficient
-```
-
-Possible metrics:
-
-```text
-Sufficiency@k
-Evidence-unit Coverage@k
-```
-
-Các phần trên vẫn tentative cho đến khi Decision Log freeze exact RQ2 methodology.
-
----
+RQ2 nằm downstream của RQ1 và trả lời câu hỏi: 
+**liệu một phương pháp ranking có đưa vào Top-k một tập evidence đủ để hỗ trợ toàn bộ thông tin cần thiết cho câu trả lời hay không**.
+Khác với RQ1 đánh giá relevance của từng chunk, RQ2 đánh giá **evidence ở set level**, vì một chunk relevant có thể chỉ chứa một phần thông tin cần thiết.
+Quy trình RQ2 được mô hình hóa thành: `query → required evidence units → unit support → ranked Top-k → Coverage@k → Sufficiency@k`.
+Trước tiên, mỗi canonical query được human phân tích để xác định **required_evidence_units**, tức các fact hoặc substantive assertions bắt buộc phải có để trả lời query đầy đủ.
+Các evidence units mô tả **query cần biết những gì**, không mô tả chunk nào cung cấp thông tin đó.
+Với calculation query như `DIFFERENCE`, `PERCENT_CHANGE` hoặc `RATIO`, các operands là evidence units; kết quả tính toán cuối cùng không phải evidence unit riêng.
+Với enumeration hoặc narrative query, units được tách theo substantive information dimensions chứ không theo số câu hoặc số clause.
+Nếu semantics của query không đủ để xác định duy nhất required information ngay cả sau khi kiểm tra source/PDF, query được exclude khỏi RQ2 nhưng vẫn được giữ trong RQ1.
+Current frozen population gồm **87 RQ1 queries, 81 RQ2-eligible queries, 6 exclusions và 155 required evidence units**, trong đó có 117 `NUMERIC_FACT` và 38 `NARRATIVE_ASSERTION`.
+Sau khi query requirements được freeze, bước tiếp theo là annotate `unit_support` để xác định candidate chunk nào thực sự cung cấp evidence cho từng `(query_id, unit_id)`.
+Support annotation chỉ sử dụng **frozen BM25 Top-30 candidate pool** của từng query; không reretrieve, không thêm passage ngoài pool và không dùng PDF như một evidence candidate mới.
+PDF hoặc page image chỉ được dùng để hiểu layout, kiểm tra OCR hoặc adjudicate ambiguity; nếu thông tin chỉ tồn tại trong PDF nhưng không được candidate representation giữ lại thì candidate đó không được coi là support.
+Canonical support được biểu diễn dưới dạng `support_sets`, ví dụ `[["A"], ["B","C"]]`, trong đó các alternative sets là **OR** và các chunks trong cùng một set là **AND**.
+Mỗi support set phải là **minimal**: nếu chunk `A` một mình đã đủ thì không lưu `[A,B]`; nếu chỉ `B+C` cùng nhau mới đủ thì `[B,C]` là một valid joint support set.
+Đối với `NUMERIC_FACT`, support phải đủ để xác định metric/row identity, numerical value, relevant date hoặc period, value-to-column association và unit/scale khi cần; entity, scope hoặc financial role cũng phải đúng nếu chúng cần thiết để phân biệt fact.
+Đối với `NARRATIVE_ASSERTION`, candidate không cần giống nguyên văn nhưng phải truyền đạt đầy đủ substantive meaning của required assertion.
+RQ1 relevance không được tự động chuyển thành RQ2 support; `resolution_basis`, BM25 rank, provenance score và Hard/Soft result cũng không được dùng để quyết định support.
+Support annotation nên được thực hiện theo blinded worklist gồm query, frozen required units và candidate content, đồng thời ẩn rank, score, method outcome và RQ1 relevance để tránh leakage.
+Nếu một required unit đã được xác định rõ nhưng không có candidate nào hoặc tổ hợp candidate nào trong Top-30 đủ support thì `support_sets = []`.
+Sau khi toàn bộ **155 unit-support records** được annotate, human-review và freeze, RQ2 mới xác định query nào là `POOL_SUFFICIENT`, tức mọi required unit của query đều có ít nhất một valid support set trong frozen pool.
+Một evidence unit được xem là covered tại cutoff `k` nếu tồn tại ít nhất một support set của unit nằm hoàn toàn trong `TopK` của ranking method.
+`Coverage@k(q)` là tỷ lệ required evidence units của query được Top-k cover, còn `Sufficiency@k(q) = 1` chỉ khi tất cả required units đều được cover.
+RQ2 dự kiến sử dụng `k=5` làm cutoff chính và `k=10` làm sensitivity analysis, nhưng cấu hình evaluation phải được freeze trước khi xem kết quả.
+Kết quả nên được báo cáo trên cả **81 RQ2-eligible queries** để phản ánh end-to-end behavior và trên **POOL_SUFFICIENT subset** để tách candidate-generation failure khỏi ranking failure.
+Primary comparison của RQ2 là **BM25 vs Soft Extracted**; secondary comparison là **Soft Extracted vs Hard Extracted**, còn Soft Gold chỉ đóng vai trò optional diagnostic/upper-bound.
+Nếu Hard Filtering trả về ít hơn `k` candidates thì không backfill các candidate đã bị loại, nhằm giữ RQ2 nhất quán với actual Hard ranking behavior.
+Toàn bộ required units và support Gold phải được freeze trước khi chạy Coverage/Sufficiency; không được sửa Gold dựa trên method winner, metric value hoặc statistical significance.
+Current state của RQ2 là: **query requirements và exclusions đã frozen; unit-support mapping chưa hoàn tất; pool sufficiency chưa được tính; RQ2 evaluation chưa được chạy**.
 
 ## 15. Financial PDF / OCR / Table Rules
 

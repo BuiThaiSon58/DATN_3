@@ -1,8 +1,8 @@
 # CURRENT_STATE.md
 
 **Project:** Đồ án tốt nghiệp  
-**Snapshot date:** 2026-10-06
-**State version:** 1.7
+**Snapshot date:** 2026-10-11
+**State version:** 1.8
 
 > File này phản ánh operational state hiện tại.
 > Không dùng để thay thế MASTER_CONTEXT hoặc DECISION_LOG.
@@ -11,7 +11,7 @@
 
 ## 1. Current Research Phase
 
-Current phase: **RQ1a and controlled RQ1b execution/evaluation completed; RQ1b wording finalization and error-analysis artifact freeze completed; repository commit/push verification and thesis writing remain.**
+Current phase: **RQ1a/RQ1b execution and analysis completed; RQ2 query requirements and semantic exclusions human-approved and frozen. RQ2 support mapping, metric/K specification and evaluation remain pending; repository release verification and thesis writing remain.**
 
 - 841/841 candidate provenance and 2610/2610 relevance records are ANNOTATED.
 - Gold Evidence has 87 records, 97 positive query-chunk pairs, 65 candidate-answerable queries and 22 misses.
@@ -22,7 +22,9 @@ Current phase: **RQ1a and controlled RQ1b execution/evaluation completed; RQ1b w
 - Controlled RQ1b Hard/Soft Extracted outputs, combined evaluation and run manifest are complete. The run used in-memory configuration overrides and did not modify `config.py`.
 - A separate post-hoc RQ1b error-analysis artifact contains unique-chunk comparison, Gold-pair impact, query transitions, representative cases and statistical tests. It was not used by retrieval or ranking. The wording/schema-finalized `rq1b_error_analysis_v2` artifact is validated and frozen at the artifact level (sections 18, 37 and 38).
 - Six RQ1b error-analysis figures (PNG/PDF pairs) were generated from the validated artifact without modifying its inputs.
-- Next: review/stage and commit the coherent RQ1b snapshot, perform push/fresh-clone verification, draft Results/Discussion, and resolve the local dependency-environment limitation. Exact RQ2 design remains tentative.
+- RQ2 requirements v1: 81/81 eligible queries HUMAN_APPROVED, 155 evidence units, six HUMAN_APPROVED_EXCLUSION; all 87 RQ1 queries are retained unchanged. Requirements freeze does not certify OCR numerical values or establish supporting chunks.
+- Canonical Gold: `data/gold/rq1/` and top-level files in `data/gold/rq2/`. RQ2 historical drafts/reviews are archived under `data/gold/rq2/audit_trail/`, which is non-canonical; `data/output/rq2/` is currently empty.
+- Next: specify/annotate and freeze RQ2 unit support, finalize sufficiency/coverage rules and K before evaluation. Also review/stage and commit the coherent snapshot, perform push/fresh-clone verification, draft Results/Discussion and resolve the local dependency-environment limitation. Requirements annotation itself is no longer pending.
 
 ---
 
@@ -259,7 +261,7 @@ Global pair delta: 2589 retained, 21 added, 21 removed. Global chunk delta: 838 
 
 ## 8. Candidate Gold Provenance Migration - Completed
 
-Canonical: `data/gold/candidate_provenance.jsonl`.
+Canonical: `data/gold/rq1/candidate_provenance.jsonl`.
 Current SHA256:
 ```text
 772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085
@@ -337,7 +339,7 @@ These annotations were supplied/reviewed by the user, accepted against schema an
 
 ## 10. Relevance Migration - Completed
 
-Canonical: `data/gold/candidate_annotations.jsonl`.
+Canonical: `data/gold/rq1/candidate_annotations.jsonl`.
 Current SHA256:
 ```text
 d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c
@@ -783,16 +785,17 @@ Stable distinction:
 relevance ≠ sufficiency
 ```
 
-Tentative design:
+Requirements representation is now frozen; downstream support/evaluation is not:
 
 ```text
 query
 → required evidence units
-→ Top-k evidence coverage
+→ unit support mapping (NOT STARTED)
+→ Top-k evidence coverage (NOT IMPLEMENTED / NOT RUN)
 → sufficient / insufficient
 ```
 
-Potential metrics:
+Potential metrics, not yet frozen with operational rules or K:
 
 ```text
 Sufficiency@k
@@ -803,12 +806,23 @@ Status:
 
 ```text
 High-level RQ2 objective: STABLE
-Exact evidence-unit schema: NOT FINAL
-Gold sufficiency annotation: NOT FINAL
-Exact metrics: NOT FINAL
-Implementation: NOT VERIFIED / NOT STARTED
-Experiment: NOT STARTED
+Query requirements schema/data: COMPLETE / FROZEN v1
+Eligible requirements: 81 HUMAN_APPROVED / 155 units
+Semantic exclusions: 6 HUMAN_APPROVED_EXCLUSION
+Canonical RQ1 population: 87, unchanged
+Open escalation / unresolved requirements / canonical drafts: 0 / 0 / 0
+Unit-support Gold: NOT STARTED
+Full sufficiency annotation: NOT FINAL (support mapping absent)
+Exact coverage/sufficiency rules and K: NOT FINAL
+Set-level evaluator / RQ2 experiment: NOT STARTED
+Evaluation ready: false
 ```
+
+Canonical files: `data/gold/rq2/query_requirements.jsonl`, `data/gold/rq2/rq2_exclusions.jsonl`, `data/gold/rq2/manifest.json`. Exclusions are Q031, Q050, Q051, Q058, Q062, Q085 and apply only to RQ2. `required_evidence_units=null` denotes an excluded query with ambiguous requirements, not a zero-unit eligible query.
+
+`unit_support.jsonl` does not exist. Requirements/source citations do not constitute candidate-to-unit support labels. Frozen requirements must not be revised based on future RQ2 outcomes; factual corrections require a documented new version. D023 records the requirements freeze; T003 remains tentative only for the remaining support/evaluation operationalization.
+
+Historical files may still say AI_ASSISTED_DRAFT or NEEDS_ESCALATION; current authority is canonical Gold, not old statuses. Use `data/gold/rq2/audit_trail/current_artifact_index.json` and relocation manifests to locate history (sections 40-41, D024). Archive files are not experimental Gold even though they reside beneath `data/gold/`.
 
 ---
 
@@ -873,7 +887,7 @@ This fixes an independent validation inconsistency, not the ranking algorithm. F
 
 ## 24. P005 - Gold Evidence v2 - RESOLVED
 
-Canonical: `data/gold/gold_evidence.jsonl`.
+Canonical: `data/gold/rq1/gold_evidence.jsonl`.
 SHA256:
 ```text
 15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc
@@ -938,7 +952,9 @@ Completed: v2 migration/delta audit; 60 relevance reviews; 3 new Gold provenance
 
 Also completed: read-only implementation/output audit, per-query diagnostic analysis, RQ1a and RQ1b evaluation visualization, scoped cleanup, standalone validator repair, RQ1b wording/schema finalization and Git/dependency housekeeping. Current: preserve and review the coherent snapshot, commit/push it, verify a fresh clone and draft the final Results/Discussion narrative. Do not restart annotation, BM25, Hard/Soft or evaluation merely because older artifacts report them as pending.
 
-Next: review and commit/push the finalized RQ1b post-hoc artifact, verify reproducibility from a fresh clone, then finalize exact RQ2 methodology.
+Also completed on 2026-10-11: RQ2 final human approval/requirements merge/freeze, archival relocation and RQ1 Gold path organization (sections 40-41).
+
+Next: specify and annotate RQ2 supporting chunk sets, freeze support/coverage rules and K, then implement set-level evaluation on existing frozen rankings. Review/commit/push and fresh-clone verification are still not claimed complete.
 
 ---
 
@@ -962,6 +978,9 @@ standalone query validator              = PASS, 87 queries / 0 warnings (section
 RQ1b experiment run manifest            = COMPLETE
 final error-analysis manifest            = COMPLETE (`rq1b_error_analysis_v2`)
 full release/fresh-clone reproducibility = NOT YET VERIFIED
+RQ2 eligible requirements/exclusions    = FROZEN, 81 / 6
+RQ2 required evidence units             = 155
+RQ2 support mapping/evaluation          = NOT STARTED / NOT STARTED
 ```
 
 Only Q070/Q084 embedded provenance was manually synchronized; do not claim every embedded machine query provenance equals Gold query provenance. Gold/Extracted distinctions remain intact at candidate level. Schema/coverage checks are not an exhaustive new temporal-semantic/PDF audit of all 841 chunks.
@@ -992,8 +1011,9 @@ Only Q070/Q084 embedded provenance was manually synchronized; do not claim every
 
 ### RQ2
 
-13. Freeze exact sufficiency annotation schema and metrics after methodology review.
-14. Annotate requirements, implement set-level evaluation and run RQ2 on frozen rankings. These remain pending.
+13. Requirements/exclusions are COMPLETE / FROZEN. Finalize support-annotation guidelines, set-level coverage/sufficiency rules and primary/secondary K; do not re-annotate approved requirements based on results.
+14. Annotate supporting chunk sets for the frozen 81-query requirements, validate and human-freeze `unit_support.jsonl`; do not treat existing source locators or RQ1 relevance as support labels.
+15. Only after support Gold and the evaluation specification are ready, implement the set-level evaluator and run RQ2 downstream on frozen rankings. No retrieval/ranking rerun is implied.
 
 ---
 
@@ -1079,7 +1099,8 @@ Only Q070/Q084 embedded provenance was manually synchronized; do not claim every
 [x] paired RQ1b statistical tests completed
 [x] six RQ1b error-analysis PNG/PDF figure pairs generated and visually checked
 [ ] RQ1b Results/Discussion drafted
-[ ] RQ2 exact design frozen
+[x] RQ2 query requirements/exclusions frozen
+[ ] RQ2 support Gold, metric rules and K frozen
 ```
 
 Do not infer completion from planned work or conflate annotation file updates with Git commits.
@@ -1093,9 +1114,11 @@ Do not infer completion from planned work or conflate annotation file updates wi
 - queries / Gold Query Provenance / required_fields: `data/queries/queries.jsonl`.
 - frozen pool and candidate machine snapshots: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`.
 - frozen lock: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`.
-- Gold Candidate Provenance: `data/gold/candidate_provenance.jsonl`.
-- query-specific relevance: `data/gold/candidate_annotations.jsonl`.
-- evaluator Gold: `data/gold/gold_evidence.jsonl` (not query-file placeholders).
+- Gold Candidate Provenance: `data/gold/rq1/candidate_provenance.jsonl`.
+- query-specific relevance: `data/gold/rq1/candidate_annotations.jsonl`.
+- RQ1 evaluator Gold: `data/gold/rq1/gold_evidence.jsonl` (not query-file placeholders).
+- RQ2 authoritative requirements/exclusions: `data/gold/rq2/query_requirements.jsonl` and `data/gold/rq2/rq2_exclusions.jsonl`; release metadata: `data/gold/rq2/manifest.json`.
+- RQ2 non-canonical audit history: `data/gold/rq2/audit_trail/`. `data/output/rq2/` is currently empty; do not recursively load archive files as Gold.
 - Gold and Extracted outputs/evaluation: `data/output/rq1/` (sections 16 and 18).
 - RQ1b error analysis/statistics: `data/output/rq1/rq1b/v2/error_analysis/`.
 
@@ -1123,7 +1146,7 @@ Historical temporary schema: `gold_evidence_q070_q084_temp.jsonl` had extra anno
 - `data/output/rq1/shared/unique_candidates_for_provenance.jsonl`: not refreshed in the v2 canonical sync; do not use it as active membership source. PREPARE flag is off.
 - `candidate_provenance.before_statement_taxonomy_migration.jsonl`: historical backup, not active provenance.
 
-### Current input hashes (audit snapshot, not retroactive run manifest)
+### Historical input hashes (audit snapshot, not retroactive run manifest)
 
 | Artifact | SHA256 |
 |---|---|
@@ -1135,6 +1158,8 @@ Historical temporary schema: `gold_evidence_q070_q084_temp.jsonl` had extra anno
 | candidate_annotations.jsonl | d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c |
 | gold_evidence.jsonl | 15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc |
 | config.py | 31604bbd859a79e7103bc50c42c407d6ed6500d263841666b02dace35305db10 |
+
+The config hash in this historical table is not the current runtime hash. On 2026-10-11, `config.py` SHA-256 is `768b058c61cc82b12e3a36293102abaa2b3a9145ad8e41805080e593e175d495` after the Gold path-only update. RQ1 dataset/pool/lock hashes above remain unchanged. Resolve relocated Gold paths using `data/output/gold_relocation_manifest_20261011.json`; do not rewrite original run hashes.
 
 Corpus still has 2383 chunks; document-level freeze/migration is unchanged by this session. No new RQ, scoring formula, canonical schema, or confidence-aware method was adopted. MASTER_CONTEXT stays version 1.1/content unchanged; D022 records the active benchmark version choice.
 
@@ -1422,6 +1447,8 @@ Do not delete or commit `prompt.md` based only on this context update; its role 
 
 RQ1 outputs now live under `data/output/rq1/`: Gold results in `rq1a/v1` and `rq1a/v2`, Extracted results and controlled comparison analyses in `rq1b/v2`, and common frozen pools/locks/audits in `shared`. RQ2 stays under `data/output/rq2/`.
 
+Historical layout as of 2026-10-09: the RQ2 storage sentence above was superseded by the explicit 2026-10-11 archival move in section 41; it does not describe the current location of RQ2 history.
+
 Method evidence is split into `rq1a/v2/method_evidence` (Gold) and `rq1b/v2/method_evidence` (Extracted). Its original four-method manifest/README remain under `shared/method_evidence`.
 
 The relocation changes paths only: 73 RQ1 files were moved with identical SHA-256, and all five RQ2 audit files retained their locations and hashes. No retrieval, Hard/Soft ranking, metric evaluation or figure generation was executed. Experiment parameters, query/Gold annotations and frozen pool/lock bytes remain unchanged.
@@ -1429,3 +1456,57 @@ The relocation changes paths only: 73 RQ1 files were moved with identical SHA-25
 Active paths in config.py and the analysis/evidence exporters were updated. Path references in this document now point to relocated artifacts. Historical run manifests, code/config hashes and lock path strings retain their original generation-time meaning; the file-by-file mapping is `data/output/relocation_manifest_20261009.json`. D022's original output paths are historical storage locations; its benchmark/scoring decision is unchanged by this storage migration.
 
 See `data/output/README.md` for the current layout and read-only access guidance. No commit or push is claimed by this reorganization.
+
+---
+
+## 40. RQ2 final human approval, merge and requirements freeze — 2026-10-11
+
+The 87-query semantic audit identified 69 READY queries and 18 difficult queries. Difficult-query v3 froze 16 eligible requirements and two exclusions (Q051/Q058). READY annotation then produced 64 AI-assisted drafts and five escalations. Explicit human adjudication approved Q065 after PDF layout verification and excluded Q031/Q050/Q062/Q085; it did not auto-approve the 64 drafts. A separate final human instruction explicitly approved all remaining 64 before canonical merge.
+
+Final requirements release v1:
+
+| Population / annotation | Count |
+|---|---:|
+| RQ1 canonical queries, unchanged | 87 |
+| RQ2 eligible queries, all HUMAN_APPROVED | 81 |
+| RQ2 semantic exclusions, all HUMAN_APPROVED_EXCLUSION | 6 |
+| Required evidence units, counted from canonical merge | 155 |
+| NUMERIC_FACT / NARRATIVE_ASSERTION units | 117 / 38 |
+| Unresolved / open escalation / draft among eligible canonical requirements | 0 / 0 / 0 |
+
+The excluded IDs are Q031, Q050, Q051, Q058, Q062, Q085. Eligible/excluded IDs are disjoint and cover all 87 canonical IDs exactly once. Exclusions retain null requirements and do not alter RQ1 queries, Gold or candidate membership.
+
+Canonical paths/hashes:
+
+| Artifact | SHA-256 |
+|---|---|
+| `data/queries/queries.jsonl` | `970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc` |
+| `data/gold/rq2/query_requirements.jsonl` | `688b69b4a74353f282fa6cad82858dfd483aab93999f1ea98008c691e26252e3` |
+| `data/gold/rq2/rq2_exclusions.jsonl` | `b7fff78e252058cf0f620af07e43e19976403e49a2f1e29c6571af074a90669d` |
+
+`data/gold/rq2/manifest.json` has status FROZEN, `query_requirements_final=true`, `support_mapping_final=false`, `evaluation_ready=false`. This is not a whole-RQ2 experiment or support-Gold completion claim.
+
+Q065 keeps exactly two NUMERIC_FACT operands (net sales code 10 and total PAT code 60, Quarter II/2026, HPG consolidated, VND), RATIO operation and page-6 PDF verification provenance. No ratio-result unit was created. All 16 previously frozen eligible requirement sets and their approved rules were preserved. Only authorized cleanup was applied: Q017/Q030 review notes retain OCR numerical-value warnings; Q073's separate-statement wording was clarified without changing its one-unit LOOKUP semantics. Human approval of requirements is not certification of OCR values.
+
+Freeze/readback validation passed: IDs, approval counts, null exclusions, unit IDs/types/counts, canonical query text, source/operation preservation and output hashes. The finalization preserved 120 protected pre-existing files; only live README/index documentation was updated. Finalization evidence is now under `data/gold/rq2/audit_trail/requirement_merge/finalization_report.md` and `finalization_manifest.json`.
+
+Support mapping, pool sufficiency and RQ2 evaluation: NOT STARTED. `unit_support.jsonl` was not created. No retrieval, Hard/Soft ranking, metrics, statistical test or experiment was run during requirements finalization. The exact support/coverage policy and K still require a separate specification/freeze.
+
+---
+
+## 41. Gold storage and RQ2 audit archival — 2026-10-11
+
+At the user's explicit request, all 34 existing RQ2 output files and their directories were moved from `data/output/rq2/` to `data/gold/rq2/audit_trail/`. The output directory is retained and empty. All 34 hashes matched; 83 protected files, including the three canonical RQ2 data/manifest files, remained unchanged. No historical artifact was deleted or rewritten. A new archive README, current index and relocation manifest document the move.
+
+`audit_trail/` is non-canonical even though it is under `data/gold/rq2/`. Downstream code must use the explicitly named top-level canonical files, never recursive archive/draft discovery. Historical statuses and original source/code/path hashes remain audit snapshots, not current Gold state. Resolve old RQ2 output paths through `data/gold/rq2/audit_trail/relocation_manifest.json`; use `current_artifact_index.json` for current locations. Historical generators still contain their original RQ2 working paths; path relocation is not authorization to rerun them.
+
+The four files formerly directly under `data/gold/` now reside under `data/gold/rq1/`:
+
+- `candidate_annotations.jsonl`
+- `candidate_provenance.jsonl`
+- `gold_evidence.jsonl`
+- `candidate_provenance.before_statement_taxonomy_migration.jsonl` (historical backup, not active Gold)
+
+Their SHA-256 values are unchanged. Active path references were updated in `config.py`, `src/evaluation/rq1b_analysis.py`, `src/evaluation/export_method_evidence.py`, `scripts/rq2_b2a_resolution.py` and `scripts/annotate_ready_query_requirements.py`. Pipeline/Hard/Soft readers use the updated config paths. Syntax checks for those five Python files and existence checks for the three active Gold paths passed; TOP_N=30 and SOFT_LAMBDA=0.5 remain unchanged. RQ1/RQ2 artifacts and query/chunk data (116 protected files) retained their hashes.
+
+The file/code mapping is `data/output/gold_relocation_manifest_20261011.json`. Old backup configs and migration snapshots remain unchanged. Frozen manifests intentionally retain generation-time paths/code hashes; resolve the four Gold path changes through the relocation manifest instead of silently changing their provenance. No retrieval, ranking, evaluation or annotation was rerun, and no commit/push/fresh-clone claim is made.
