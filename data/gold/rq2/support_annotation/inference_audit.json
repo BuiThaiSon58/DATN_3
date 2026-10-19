@@ -1,0 +1,340 @@
+[
+
+{
+  "query_id": "Q001",
+  "unit_id": "U1",
+  "application_id": "Q001_U1_APPLICATION_01",
+  "support_type": "DERIVED_SUPPORT",
+  "rule_id": "INVENTORY_NET_FROM_GROSS_AND_ALLOWANCE",
+  "rule_version": "1.0",
+  "instantiated_expression": "1163844658543 + (-69273198384) = 1094571460159",
+  "inference_result": 1094571460159,
+  "inference_unit": "VND",
+  "limitations": [
+    "Việc áp dụng quy tắc INVENTORY_NET_FROM_GROSS_AND_ALLOWANCE v1.0 dựa trên hồ sơ quy tắc và căn cứ chế độ kế toán đã cung cấp; các tài liệu quy phạm làm căn cứ chưa được kiểm chứng độc lập trong lượt annotation này.",
+    "Tính đầy đủ và tối thiểu của nhóm hỗ trợ được đánh giá trong phạm vi 30 ứng viên cố định của Q001/U1."
+  ],
+  "operands": [
+    {
+      "code": "141",
+      "date": "2026-03-31",
+      "raw_value": "1.163.844.658.543",
+      "signed_value": 1163844658543,
+      "unit": "VND",
+      "scale": 1,
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_013"
+    },
+    {
+      "code": "142",
+      "date": "2026-03-31",
+      "raw_value": "(69.273.198.384)",
+      "signed_value": -69273198384,
+      "unit": "VND",
+      "scale": 1,
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_014"
+    }
+  ],
+  "chunk_ids": [
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_013",
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_014"
+  ],
+  "proposed_joint_set": [
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_013",
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_014"
+  ],
+  "included_in_draft_support_sets": true
+}
+,
+
+  {
+    "query_id": "Q005",
+    "unit_id": "U1",
+    "application_id": "Q005_U1_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Header QUÝ II/Năm 2025,Năm 2024 của cùng bảng/trang đặt cặp năm đầu; row 60 giữ cùng thứ tự cột và VND. Đề xuất tái dựng cột quý II, chờ reviewer xác nhận alignment, không dựa số làm tròn giải trình.",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_text_002",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019"
+    ],
+    "proposed_joint_set": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_text_002",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019"
+    ],
+    "included_in_draft_support_sets": true
+  },
+
+  {
+    "query_id": "Q017",
+    "unit_id": "U1",
+    "application_id": "Q017_U1_APPLICATION_01",
+    "support_type": "DERIVED_SUPPORT",
+    "rule_id": "SUM_COMPONENTS_TO_UNIT_TOTAL",
+    "rule_version": "1.1",
+    "instantiated_expression": "55226578630280 + 241858826959 + 88808716607 = 55557246173846",
+    "inference_result": 55557246173846,
+    "inference_unit": "VND",
+    "operands": [
+      {
+        "period": {
+          "type": "RANGE",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "raw_value": "55.226.578.630.280",
+        "signed_value": 55226578630280,
+        "unit": "VND",
+        "scale": 1,
+        "row_quote": "Bán hàng 55.226.578.630.280 36.006.045.133.767",
+        "column_quote": "Quy II năm 2026",
+        "unit_quote": "VND",
+        "sign_basis": "55.226.578.630.280",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "raw_value": "241.858.826.959",
+        "signed_value": 241858826959,
+        "unit": "VND",
+        "scale": 1,
+        "row_quote": "Cung cap dịch vụ. 241.858.826.959 159.798.371.922",
+        "column_quote": "Quy II năm 2026",
+        "unit_quote": "VND",
+        "sign_basis": "241.858.826.959",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001"
+      },
+      {
+        "period": {
+          "type": "RANGE",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "raw_value": "88.808.716.607",
+        "signed_value": 88808716607,
+        "unit": "VND",
+        "scale": 1,
+        "row_quote": "Bán và cho thuê bat động san 88.808.716.607 120.342.340.720",
+        "column_quote": "Quy II năm 2026",
+        "unit_quote": "VND",
+        "sign_basis": "88.808.716.607",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001"
+      }
+    ],
+    "composition_basis": {
+      "relation_type": "SOURCE_TABLE_COMPONENTS"
+    },
+    "conflict": {
+      "raw_total": "55.857.246.173.846",
+      "operands_independently_verified": false,
+      "source_conflict_scope": "DIRECT_TOTAL_ONLY"
+    },
+    "chunk_ids": [
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001"
+    ],
+    "proposed_joint_set": [
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001"
+    ],
+    "included_in_draft_support_sets": false
+  },
+
+  {
+    "query_id": "Q041",
+    "unit_id": "U1",
+    "application_id": "Q041_U1_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Cùng trang 26: text mở mục 8 Phải thu khác, a. Ngắn hạn, hai ngày và VND; hàng bảng kế tiếp nêu lãi dự thu tiền gửi/tiền cho vay với hai cột tương ứng. Đề xuất nối header với hàng, không lấy dữ kiện ngoài pool; cần người duyệt continuity.",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_text_001",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_table_001"
+    ],
+    "proposed_joint_set": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_text_001",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_table_001"
+    ],
+    "included_in_draft_support_sets": true
+  },
+  {
+    "query_id": "Q041",
+    "unit_id": "U2",
+    "application_id": "Q041_U2_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Cùng trang và mục: đoạn header Phải thu khác/a. Ngắn hạn/30/6/2025/VND bổ sung vai trò cho hàng lãi dự thu 343.970.374.947. Đề xuất tái dựng cần duyệt continuity, không suy ra bằng phép tính.",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_text_001",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_table_001"
+    ],
+    "proposed_joint_set": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_text_001",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_table_001"
+    ],
+    "included_in_draft_support_sets": true
+  },
+
+  {
+    "query_id": "Q069",
+    "unit_id": "U1",
+    "application_id": "Q069_U1_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Hai fragment cùng trang12 CASH_FLOW: text có hàng61 ngay trước70; bảng hàng61 giữ cùng hai giá trị với header ngày/VND. Đề xuất dùng association cùng hàng61 để nối header cho hàng70 tiếp theo, ra cột31/3/2025:1.560.888.490.605; continuity cần human review.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006"
+    ],
+    "included_in_draft_support_sets": true
+  },
+  {
+    "query_id": "Q069",
+    "unit_id": "U2",
+    "application_id": "Q069_U2_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Cùng trang và cùng hàng61 cho phép đề xuất nối thứ tự hai cột vào hàng70:text512.650.903.177 gắn cột31/3/2024 từ table61. Không dùng beginning cash1.114.767.562.295 thay ending cash. Cần duyệt continuity.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006"
+    ],
+    "included_in_draft_support_sets": true
+  },
+
+  {
+    "query_id": "Q079",
+    "unit_id": "U1",
+    "application_id": "Q079_U1_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Cùng trang13 báo cáo CF tiếp theo, text001 cung cấp header hai cột sáu tháng vàVND, text003 kết thúc trang ghi tài chính thuần hai số âm. Đề xuất nối header và row theo thứ tự cột; không thêm số từPDF hay report khác.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003"
+    ],
+    "included_in_draft_support_sets": true
+  },
+
+  {
+    "query_id": "Q080",
+    "unit_id": "U1",
+    "application_id": "Q080_U1_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Hai fragment kế tiếp cùng trang14: headerCF/date/VND ởtext001, mã70 ởtext002; số đầu2.498.443.286.245 gắn30/6/2025. Giữ POINT endpoint của tiền cuối kỳ, không đổi thành flowH1.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"
+    ],
+    "included_in_draft_support_sets": true
+  },
+  {
+    "query_id": "Q080",
+    "unit_id": "U1",
+    "application_id": "Q080_U1_APPLICATION_02",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Alternative đề xuất: metadata table hàng61 cùng trang14 cung cấp rawheader ngày/VND cho hàng70 ởtext002 của cùng bảng. Không lấy số hàng61 làm tiền; người duyệt phải xác nhận continuity/cột.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_table_002",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_table_002",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"
+    ],
+    "included_in_draft_support_sets": true
+  },
+  {
+    "query_id": "Q080",
+    "unit_id": "U2",
+    "application_id": "Q080_U2_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Header và targetrow ở hai fragment kế tiếp trang14, cột thứhai30/6/2024 gắn1.198.562.887.528 VND của mã70, không gắn beginningcash2.912.027.359.925.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"
+    ],
+    "included_in_draft_support_sets": true
+  },
+  {
+    "query_id": "Q080",
+    "unit_id": "U2",
+    "application_id": "Q080_U2_APPLICATION_02",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Alternative nối rawheader table61 cùng bảng trang14 với target70 ởtext002, cột so sánh30/6/2024. Phải duyệt association và continuity; không biến datePOINT thành flow.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_table_002",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_table_002",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"
+    ],
+    "included_in_draft_support_sets": true
+  },
+
+  {
+    "query_id": "Q082",
+    "unit_id": "U3",
+    "application_id": "Q082_U3_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Ghép đúng câu đứt giữa hợp/nhất của đoạn Chúng tôi đã soát xét trên trang5. Câu nối bao quát CF hợp nhất cho sáu tháng kết thúc cùng ngày30/6/2025; không ghép đoạn trách nhiệmBanDH.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_002"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_002"
+    ],
+    "included_in_draft_support_sets": true
+  },
+  {
+    "query_id": "Q082",
+    "unit_id": "U4",
+    "application_id": "Q082_U4_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Câu danh sách soát xét ởtext001 tiếp nối nguyên văntext002 với và các thuyết minh kèm theo, trước heading Trách nhiệmBanDH; cùng trang và subject reviewer.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_002"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_002"
+    ],
+    "included_in_draft_support_sets": true
+  },
+
+  {
+    "query_id": "Q089",
+    "unit_id": "U3",
+    "application_id": "Q089_U3_APPLICATION_01",
+    "support_type": "RECONSTRUCTED_SUPPORT",
+    "relation_basis": "Hai đoạn tiếp nối cùng tài liệu/trang 5: và báo cáo nối lưu chuyển tiền tệ ... cùng ngày; không thêm fact ngoài pool.",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001",
+      "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_002"
+    ],
+    "proposed_joint_set": [
+      "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001",
+      "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_002"
+    ],
+    "included_in_draft_support_sets": true
+  }
+]

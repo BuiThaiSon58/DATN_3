@@ -507,7 +507,168 @@ Frozen candidate pool là authoritative query ↔ candidate mapping.
 
 ---
 
-## 14. RQ2 — Evidence Sufficiency Evaluation
+## 14. RQ1c — Source-Grounded Selective Temporal Provenance Reconciliation
+
+**Trạng thái:** Proposed / Planning — Chưa triển khai và chưa có kết quả thực nghiệm.
+
+**Vai trò:** Đóng góp phương pháp dự kiến của đồ án, phát triển từ những hạn chế được phát hiện trong RQ1b.
+
+### 14.1. Bối cảnh và động cơ
+
+RQ1a và RQ1b đã đánh giá tác động của provenance đến chất lượng xếp hạng bằng chứng từ báo cáo tài chính PDF tiếng Việt.
+
+Kết quả RQ1b cho thấy việc sử dụng Extracted provenance có thể gây mất bằng chứng liên quan, đặc biệt đối với Hard Provenance Filtering. Trong 48 Gold query–chunk pairs bị Hard Extracted loại, toàn bộ đều có mismatch ở `evidence_periods`, trong đó:
+
+- 34 pairs có thông tin kỳ bị thiếu hoặc không đầy đủ.
+- 14 pairs có biểu diễn kỳ không tương thích với Gold.
+- 9 pairs đồng thời mismatch ở `statement_type`.
+
+Các sai khác temporal provenance không nhất thiết xuất phát từ OCR đọc sai ngày tháng. Chúng có thể liên quan đến việc phân loại vai trò thời gian, mất header nhiều tầng, thiếu ngữ cảnh hoặc chuẩn hóa sai kiểu thời gian.
+
+Hiện tại, candidate/chunk gốc vẫn lưu một phần thông tin cấu trúc bảng mà đối tượng Extracted provenance chưa biểu diễn đầy đủ. Đây là cơ sở để nghiên cứu một cơ chế đối chiếu và hiệu chỉnh provenance dựa trên thông tin nguồn còn lưu.
+
+### 14.2. Câu hỏi nghiên cứu
+
+> **RQ1c:** Liệu một cơ chế đối chiếu và hiệu chỉnh temporal provenance dựa trên ngữ cảnh nguồn, có khả năng phân biệt thông tin được xác minh, không đầy đủ và xung đột, có thể hạn chế việc loại bỏ hoặc xếp hạng không phù hợp các bằng chứng liên quan so với việc sử dụng trực tiếp Extracted provenance hay không?
+
+### 14.3. Mục tiêu
+
+Nghiên cứu và đề xuất một phương pháp xử lý temporal provenance không hoàn chỉnh ở cấp bằng chứng tài chính nhằm:
+
+1. Phát hiện các trường hợp `evidence_periods` thiếu, không đầy đủ hoặc có dấu hiệu không nhất quán.
+2. Khai thác ngữ cảnh cấu trúc còn lưu trong candidate/chunk để đối chiếu thông tin kỳ số liệu.
+3. Xác minh hoặc hiệu chỉnh provenance khi có đủ căn cứ nguồn.
+4. Giữ trạng thái chưa xác định khi thông tin không đủ, tránh tự động suy diễn kỳ không có bằng chứng hỗ trợ.
+5. Đánh giá tác động của phương pháp đến chất lượng provenance và evidence ranking.
+
+### 14.4. Phương pháp dự kiến
+
+**Tên làm việc:** Source-Grounded Selective Temporal Reconciliation (SG-STR).
+
+Phương pháp dự kiến được đặt giữa bước trích xuất provenance và bước Hard/Soft ranking.
+
+#### 14.4.1. Đầu vào
+
+- Original Extracted Candidate Provenance.
+- Frozen BM25 candidate pool.
+- Ngữ cảnh còn lưu trong candidate/chunk:
+  - `context.table_title`
+  - `context.column_headers`
+  - `context.row_label`
+  - `context.values[*].period`
+  - `context.values[*].period_label`
+  - `header_groups` và `composite_headers` khi có.
+  - `source_file`, `source_location` và vị trí nguồn.
+
+Việc sử dụng thêm chunk liên quan hoặc PDF gốc là hướng mở rộng có điều kiện, phải được khai báo và đánh giá riêng.
+
+#### 14.4.2. Quy trình dự kiến
+
+##### Bước 1 — Temporal Context Inspection
+
+Kiểm tra tính đầy đủ và nhất quán của thông tin kỳ trong Extracted provenance và candidate context.
+
+##### Bước 2 — Source-Grounded Reconciliation
+
+Đối chiếu các quan hệ giữa giá trị, nhãn cột, header phân cấp và kiểu thời gian (POINT/RANGE, YEAR/QUARTER/HALF-YEAR).
+
+Chỉ xác minh hoặc hiệu chỉnh kỳ khi có căn cứ cấu trúc đủ rõ.
+
+##### Bước 3 — Selective Decision
+
+Phân biệt các trạng thái dự kiến:
+
+| Trạng thái | Ý nghĩa |
+|---|---|
+| `VERIFIED` | Kỳ hiện tại được xác minh. |
+| `RECONCILED` | Kỳ được hiệu chỉnh hoặc bổ sung có căn cứ. |
+| `AMBIGUOUS` | Tồn tại nhiều diễn giải chưa thể phân giải. |
+| `CONFLICT` | Các tín hiệu nguồn không nhất quán. |
+| `UNKNOWN` | Không đủ thông tin để xác định kỳ. |
+
+Phương pháp không bắt buộc hiệu chỉnh mọi candidate. Những trường hợp không đủ căn cứ phải được giữ nguyên hoặc đánh dấu chưa xác định.
+
+##### Bước 4 — Ranking Evaluation
+
+Tạo Reconciled Candidate Provenance và sử dụng làm đầu vào cho Hard Filtering và Soft Reranking.
+
+Trong thí nghiệm chính, giữ nguyên matcher hiện tại để cô lập ảnh hưởng của reconciliation. Nếu bổ sung quy tắc ranking riêng cho các trạng thái bất định, cần đánh giá thành một biến thể độc lập.
+
+#### 14.4.3. Đầu ra
+
+- Reconciled provenance theo `chunk_id`.
+- Trạng thái reconciliation.
+- Thông tin nguồn hỗ trợ quyết định.
+- Nhật ký các trường hợp được hiệu chỉnh, giữ nguyên hoặc chưa thể xác định.
+- Kết quả Hard Reconciled và Soft Reconciled.
+
+### 14.5. Nguyên tắc kiểm soát thực nghiệm
+
+RQ1c kế thừa thiết kế benchmark của RQ1a/RQ1b:
+
+- Không thay đổi frozen BM25 Top-30.
+- Không thay đổi nội dung chunk, `chunk_id` hoặc BM25 score.
+- Không sửa Gold relevance hay Gold candidate provenance.
+- Không sử dụng Gold provenance để tạo giá trị hiệu chỉnh trong quá trình suy luận.
+- Không sử dụng kỳ mà câu hỏi yêu cầu để tự động gán kỳ cho candidate.
+- Lưu Reconciled provenance thành artifact riêng có version.
+- Phân biệt dữ liệu phát triển phương pháp và dữ liệu kiểm chứng.
+
+Phương pháp tập trung cải thiện chất lượng provenance của những candidate đã được truy hồi, không giải quyết vấn đề Gold evidence nằm ngoài Top-30.
+
+### 14.6. Thiết kế đánh giá dự kiến
+
+#### 14.6.1. Đánh giá cấp provenance
+
+- Tỷ lệ hiệu chỉnh đúng và sai.
+- Tỷ lệ candidate được hiệu chỉnh hoặc giữ trạng thái chưa xác định.
+- Khả năng bảo toàn các provenance vốn chính xác.
+- Phân tích theo loại mismatch và khả năng khôi phục từ ngữ cảnh.
+
+#### 14.6.2. Đánh giá cấp ranking
+
+So sánh các phương pháp:
+
+- BM25.
+- Hard Extracted / Soft Extracted.
+- Hard Reconciled / Soft Reconciled.
+- Baseline đơn giản như No-Temporal và header propagation.
+
+Sử dụng MRR, nDCG@5, Hit@k, Recall@k, Gold evidence survival và phân tích các trường hợp xếp hạng sai.
+
+Cần thực hiện ablation để xác định giá trị của các thành phần reconciliation.
+
+### 14.7. Mối liên hệ với RQ2
+
+RQ1c nghiên cứu việc xử lý temporal provenance không hoàn chỉnh và tác động đến evidence ranking.
+
+RQ2 tiếp tục đánh giá liệu các tập bằng chứng Top-k từ BM25, Hard/Soft Extracted và Hard/Soft Reconciled có đủ hỗ trợ toàn bộ required evidence units của câu hỏi hay không.
+
+RQ2 sử dụng cùng Gold support sets để so sánh khách quan, không giả định phương pháp đề xuất sẽ có Sufficiency@k cao hơn.
+
+### 14.8. Đóng góp khoa học dự kiến
+
+RQ1c hướng đến một đóng góp phương pháp trong việc đối chiếu temporal provenance ở cấp bằng chứng tài chính dựa trên ngữ cảnh có thể truy vết, kết hợp cơ chế ra quyết định có chọn lọc khi thông tin không đầy đủ hoặc không nhất quán.
+
+Giá trị khoa học cần được chứng minh thông qua:
+
+1. Sự khác biệt có ý nghĩa với các phương pháp xử lý temporal provenance đã công bố và parser hiện tại.
+2. Khả năng hiệu chỉnh provenance có căn cứ mà không làm tăng quá mức các quyết định sai.
+3. Tác động thực nghiệm đối với ranking và evidence sufficiency.
+
+**Lưu ý:** SG-STR hiện chỉ là phương pháp dự kiến. Tính mới, quy tắc thuật toán chi tiết và hiệu quả chưa được xác nhận.
+
+### 14.9. Công việc tiếp theo
+
+1. Audit các chunk bị temporal mismatch để xác định thông tin còn có thể khôi phục.
+2. Kiểm tra logic parser và provenance extraction hiện tại nhằm tránh trùng lặp chức năng.
+3. Đặc tả thuật toán reconciliation và các điều kiện từ chối hiệu chỉnh.
+4. Triển khai prototype, đánh giá chất lượng hiệu chỉnh và tác động đến RQ1.
+5. Đưa ranking mới vào đánh giá RQ2 khi Gold support annotations hoàn thành.
+
+---
+
+## 15. RQ2 — Evidence Sufficiency Evaluation
 
 RQ2 nằm downstream của RQ1 và trả lời câu hỏi: 
 **liệu một phương pháp ranking có đưa vào Top-k một tập evidence đủ để hỗ trợ toàn bộ thông tin cần thiết cho câu trả lời hay không**.
@@ -539,7 +700,7 @@ Nếu Hard Filtering trả về ít hơn `k` candidates thì không backfill cá
 Toàn bộ required units và support Gold phải được freeze trước khi chạy Coverage/Sufficiency; không được sửa Gold dựa trên method winner, metric value hoặc statistical significance.
 Current state của RQ2 là: **query requirements và exclusions đã frozen; unit-support mapping chưa hoàn tất; pool sufficiency chưa được tính; RQ2 evaluation chưa được chạy**.
 
-## 15. Financial PDF / OCR / Table Rules
+## 16. Financial PDF / OCR / Table Rules
 
 Có thể gặp:
 
@@ -579,7 +740,7 @@ Với scan ngang:
 
 ---
 
-## 16. Query Dataset Rules
+## 17. Query Dataset Rules
 
 Query cần:
 
@@ -621,7 +782,7 @@ Không query-condition Candidate Gold Provenance.
 
 ---
 
-## 17. Evidence Annotation Workflow
+## 18. Evidence Annotation Workflow
 
 Workflow:
 
@@ -647,7 +808,7 @@ Batch review khoảng 40 records/lần khi phù hợp.
 
 ---
 
-## 18. Khi nào cần PDF/page image?
+## 19. Khi nào cần PDF/page image?
 
 Chỉ yêu cầu khi:
 
@@ -673,7 +834,7 @@ Không dùng PDF để repair Extracted Provenance cho RQ1b.
 
 ---
 
-## 19. Evaluation
+## 20. Evaluation
 
 Current RQ1 metrics:
 
@@ -712,7 +873,7 @@ Nếu Gold Evidence chỉ được annotate trong frozen Top-30 thì không gọ
 
 ---
 
-## 20. Error Analysis
+## 21. Error Analysis
 
 Quan tâm:
 
@@ -738,7 +899,7 @@ và liên kết loại extraction error với thay đổi ranking.
 
 ---
 
-## 21. Contribution Framing
+## 22. Contribution Framing
 
 Không trình bày contribution là:
 
@@ -809,7 +970,7 @@ Phải tách research contribution khỏi engineering implementation.
 
 ---
 
-## 22. Research Gap Rules
+## 23. Research Gap Rules
 
 Literature review/research gap phải:
 
@@ -833,7 +994,7 @@ financial PDF complexity
 
 ---
 
-## 23. Quy tắc làm việc với file
+## 24. Quy tắc làm việc với file
 
 Khi có file mới:
 
@@ -855,7 +1016,7 @@ Không sử dụng decision DEPRECATED.
 
 ---
 
-## 24. Quy tắc khi check dataset
+## 25. Quy tắc khi check dataset
 
 Kiểm tra tối thiểu:
 
@@ -883,7 +1044,7 @@ Không yêu cầu annotate lại toàn bộ nếu old annotation có thể reuse
 
 ---
 
-## 25. Thứ tự ưu tiên nghiên cứu
+## 26. Thứ tự ưu tiên nghiên cứu
 
 1. Hoàn tất benchmark v2 annotation.
 2. Resolve metadata/validator consistency.
@@ -899,7 +1060,7 @@ Không yêu cầu annotate lại toàn bộ nếu old annotation có thể reuse
 
 ---
 
-## 26. Rule for future sessions
+## 27. Rule for future sessions
 
 Khi bắt đầu session mới:
 

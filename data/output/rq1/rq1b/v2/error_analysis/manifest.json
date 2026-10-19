@@ -45,10 +45,10 @@
     "rq1b_manifest": "735a1a45213be091a0983cd838c2b9bc27d754669ee463bfca20260434a00971"
   },
   "output_sha256": {
-    "chunk_provenance_comparison.jsonl": "e414ea5cc9a01c548a841f97fc0f7a0763dad11bca7f660c9004a8e8e810d57b",
-    "gold_pair_error_audit.jsonl": "98d50ba3727e0aaa767b9c97097b8c19262a83b65202895df75f8484b701c0c7",
+    "chunk_provenance_comparison.jsonl": "011792adba7b3860b36dfba948e4b4b90cb038d755142c72014562006341afb0",
+    "gold_pair_error_audit.jsonl": "b1d96f99ca1d01db34a9f69a0a00b5f3c5b816c901c1a8b0788b2db59a98fdea",
     "per_query_transitions.jsonl": "dac3437ca7f4ab5aca984d594ce4e451287081c4fd333801c1f7518a1189e87c",
-    "representative_cases.jsonl": "dcfe82bdb65566f7a7b2da5e9dcb635fbe2c637d7521b41901451e3b37ec7b0c",
+    "representative_cases.jsonl": "558886cb30ff2b93fcc08a5f06f952050a14cbbf905efe182aa6404f8a4a5f58",
     "statistical_tests.json": "c78376641720024e4e71d4be8997487c012ce0611b41a0c8498e2414e858f30f",
     "summary.json": "a4c035a166c7db40e211f15191a55bbfa0a65cc718f6925c90d202195fa7c392"
   },

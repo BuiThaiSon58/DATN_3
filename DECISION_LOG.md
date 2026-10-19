@@ -1,12 +1,12 @@
 # DECISION_LOG.md
 
 **Dự án:** Đồ án tốt nghiệp
-**Phiên bản nhật ký:** 1.4
-**Cập nhật lần cuối:** 2026-10-11
+**Phiên bản nhật ký:** 1.5
+**Cập nhật lần cuối:** 2026-10-19
 
 > Không xóa quyết định cũ.
 > Nếu quyết định không còn áp dụng, đổi trạng thái thành DEPRECATED và ghi rõ quyết định thay thế.
-> Đây là bản chuyển ngữ; không bổ sung hoặc thay đổi quyết định nghiên cứu.
+> Bản 1.5 ghi nhận quy trình gán nhãn RQ2 đã được người dùng lựa chọn; không thay đổi dữ liệu, nhãn hoặc kết quả nghiên cứu.
 
 ## Quy ước thuật ngữ và trạng thái
 
@@ -604,6 +604,8 @@ Không thay yêu cầu hay danh sách loại trừ dựa trên kết quả RQ2. 
 **Trạng thái:** ACTIVE
 **Thay thế:** chỉ quy ước lưu lịch sử làm việc RQ2 trước đây theo yêu cầu rõ của người dùng; không đổi quyết định khoa học RQ1/RQ2.
 
+**Cập nhật 2026-10-19:** phần bố trí/lưu giữ `audit_trail/` bên dưới là lịch sử tại ngày 2026-10-11, đã được thay bằng quy trình giản lược theo D025. Quy ước Gold RQ1 và phân biệt tệp yêu cầu chính thức với tệp hỗ trợ đang làm việc vẫn áp dụng.
+
 ### Quyết định
 
 Dữ liệu chuẩn RQ1 nằm trong `data/gold/rq1/`: `candidate_annotations.jsonl`, `candidate_provenance.jsonl`, `gold_evidence.jsonl` và bản sao lịch sử `candidate_provenance.before_statement_taxonomy_migration.jsonl`. Bản sao này không phải dữ liệu chuẩn đang dùng. Bốn tệp được chuyển nguyên byte và các chương trình Python đọc chúng đã cập nhật đường dẫn; tham số, nhãn và kết quả không đổi.
@@ -625,6 +627,36 @@ Giữ nguyên bản sao cấu hình và bản chụp các đợt chuyển dữ l
 - **Cấu trúc dữ liệu:** phân biệt rõ nơi lưu lịch sử với dữ liệu chính thức, dù cùng dưới `data/gold/`.
 - **Chương trình:** cập nhật đường dẫn trong cấu hình, phân tích/xuất bằng chứng RQ1b và hai chương trình gán nhãn; kiểm tra cú pháp/đường dẫn/mã băm đạt yêu cầu; không chạy lại truy xuất/xếp hạng/đánh giá.
 - **Trình bày:** giữ nguồn gốc tại thời điểm tạo, tra đường dẫn qua tệp kê khai và không đánh đồng dọn thư mục với hoàn thành thực nghiệm hay kiểm chứng phát hành Git.
+
+---
+
+## D025 — Gán nhãn hỗ trợ RQ2 bằng bộ tệp nội dung giản lược
+
+**Ngày ghi nhận:** 2026-10-19
+**Trạng thái:** ACTIVE
+**Thay thế:** phần lưu truy vết và thao tác duyệt riêng của quy trình RQ2 cũ; không thay D011, yêu cầu/loại trừ D023 hoặc bố trí Gold RQ1 của D024.
+
+### Quyết định đã được người dùng lựa chọn
+
+Giữ quy tắc gán nhãn ở `data/gold/rq2/rules/` và nội dung đang gán nhãn ở `data/gold/rq2/support_annotation/`. Không yêu cầu khôi phục `audit_trail/`, nhật ký, người/ngày duyệt hay hệ thống trạng thái riêng đã bỏ. `data/output/rq2/` tiếp tục để trống trong giai đoạn gán nhãn. Vị trí dưới Gold không tự biến bản làm việc thành Gold hỗ trợ cuối.
+
+1. Dùng `blinded_worklist.jsonl` để đọc nguồn; nhập nhãn cặp ở `pair_support_review.jsonl` với tám trường query_id, unit_id, display_id, chunk_id, proposed_label, support_type, support_reason, review_note.
+2. Giữ nhóm gợi ý ở `support_sets`; nhập lựa chọn nhóm của người gán nhãn ở `human_support_sets` và căn cứ tại `review_note` của đơn vị trong `unit_support_draft.jsonl`. Các nhóm là HOẶC, các đoạn trong nhóm là VÀ; `null` là chưa kết luận, `[]` là lựa chọn không có nhóm đủ, không phải bỏ qua đơn vị.
+3. Không dùng `human_decision` trong `needs_review.jsonl` hoặc `inference_audit.json`. Giữ nghi vấn thực sự cần kiểm tra, phép tính, toán hạng và điều kiện áp dụng; chỉ bỏ nghi vấn sau khi kết luận liên quan đã rõ ở unit. Không tự đóng nghi vấn do điền trường, tính ra số khớp hoặc xác minh riêng lỗi OCR.
+4. Dùng hướng dẫn tại `rules/annotation_guideline.md` và sáu quy tắc trong `rules/inference_rules.json`; các bản trong thư mục gán nhãn phục vụ đối chiếu đồng bộ. Hai quy tắc suy ra đơn vị là INVENTORY_NET_FROM_GROSS_AND_ALLOWANCE 1.0 và SUM_COMPONENTS_TO_UNIT_TOTAL 1.1; không tự chấp nhận nhóm chỉ vì quy tắc đã có. SUM suy ra chỉ áp dụng cho NUMERIC_FACT có mục tiêu là tổng xác định và đủ điều kiện nguồn/toán hạng.
+5. Không thay query requirements, ứng viên cố định, dữ liệu OCR, tham số hoặc kết quả RQ1 trong quá trình gán nhãn. PDF dùng xác minh nguồn, không đưa toán hạng ngoài tập ứng viên vào bằng chứng để tính độ đầy đủ. Chốt Gold hỗ trợ và đánh giá RQ2 phải là bước riêng, không tự thực hiện khi cập nhật tài liệu.
+
+### Tiến độ kiểm tra tại thời điểm ghi nhận
+
+4.470/4.650 cặp đã có nhãn, thuộc 78 query đã điền đủ cặp; Q067–Q069 còn 180 cặp trống. Có sáu nhãn NEEDS_REVIEW. `human_support_sets` đã được điền ở 147/155 đơn vị: 79 có nhóm, 68 là danh sách rỗng; tám đơn vị còn null. Đây là tiến độ nhập nội dung, không phải xác nhận ngữ nghĩa hoặc phê duyệt cuối. Chi tiết ở CURRENT_STATE mục 42.
+
+Khi ghi nhận ban đầu, bộ kiểm tra dừng ở lỗi worklist khác nguồn đối chiếu: 180 bản ghi Q067–Q069 mang cấu trúc phiếu nhãn thay vì nội dung worklist. Cập nhật tiếp cùng ngày theo yêu cầu người dùng: đã khôi phục riêng 180 bản ghi này từ nguồn dựng còn giữ, giữ nguyên định danh/thứ tự, toàn bộ nhãn và lựa chọn nhóm. Kiểm tra cấu trúc hiện PASS, 15 bài kiểm thử PASS; 173 tệp dữ liệu khác và phần worklist ngoài ba query giữ nguyên byte. Đây là sửa cấu trúc, không phải phê duyệt annotation hoặc thay đổi quyết định nghiên cứu. Danh sách 122 mục needs_review chưa được đối chiếu lại đầy đủ với nhãn mới; không suy ra các mục cũ vẫn mở/đã đóng và không tự sửa nhãn để làm kiểm tra đạt.
+
+### Giới hạn và ảnh hưởng
+
+- Yêu cầu vẫn chốt ở 81 query, 155 đơn vị, sáu loại trừ. Chưa có `unit_support.jsonl`; `support_mapping_final=false`, `evaluation_ready=false` vẫn đúng.
+- Chưa chốt K/chỉ số vận hành và chưa chạy thí nghiệm RQ2. Số nhãn FULL, nhóm được chọn hoặc danh sách rỗng không phải kết quả Coverage/Sufficiency.
+- Quyết định ghi nhận cách thao tác đã thống nhất, không tạo thêm cơ chế phê duyệt/truy vết, không tự duyệt dữ liệu nháp và không chạy lại retrieval/ranking/evaluation.
 
 ---
 
@@ -663,6 +695,8 @@ Việc mở rộng sang các giá trị K khác chưa được chốt.
 
 **Cập nhật 2026-10-11:** biểu diễn yêu cầu, yêu cầu/danh sách loại trừ được con người duyệt và bản chuẩn chính thức đã được áp dụng/chốt theo D023. Phần chưa chốt nay chỉ là quy tắc hỗ trợ đơn vị, độ bao phủ/mức đầy đủ ở cấp tập và K; không được hiểu rằng yêu cầu câu hỏi vẫn là bản nháp.
 
+**Cập nhật 2026-10-19:** quy trình gán nhãn hỗ trợ và bộ quy tắc đang dùng được ghi nhận tại D025; annotation đã bắt đầu nhưng chưa chốt Gold hỗ trợ. T003 tiếp tục tạm thời ở phần đặc tả độ bao phủ/mức đầy đủ và K; không còn mô tả hỗ trợ đơn vị là chưa bắt đầu.
+
 ### Quyết định đang xem xét
 
 Biểu diễn mỗi câu hỏi bằng `required_evidence_units`; xác định tập bằng chứng là đủ khi bao phủ toàn bộ đơn vị bắt buộc.
@@ -685,7 +719,7 @@ Từng đoạn có liên quan vẫn có thể không đủ cho câu hỏi cần 
 - **Thực nghiệm:** đánh giá k bằng chứng đầu của BM25/Hard/Soft.
 - **Trình bày:** RQ2 đánh giá rõ ở cấp tập bằng chứng.
 
-Yêu cầu câu hỏi đã chốt theo D023. Toàn bộ cách triển khai, gồm ánh xạ hỗ trợ và quy tắc chỉ số/K, chưa hoàn tất; chưa chạy thực nghiệm RQ2.
+Yêu cầu câu hỏi đã chốt theo D023. Ánh xạ hỗ trợ đang được gán nhãn theo D025, chưa hoàn tất/chốt; quy tắc chỉ số/K chưa hoàn tất, chưa chạy thực nghiệm RQ2.
 
 ---
 

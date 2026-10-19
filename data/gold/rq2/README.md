@@ -1,89 +1,58 @@
-# RQ2 Gold Data
+# Dữ liệu RQ2
 
-Canonical RQ2 Gold artifacts live in this directory. The long-term layout is:
+## Dữ liệu chuẩn đã chốt
+
+- `query_requirements.jsonl`: 81 query, 155 đơn vị thông tin, giữ nguyên nội dung đã phê duyệt.
+- `rq2_exclusions.jsonl`: 6 query bị loại, không thay đổi tập 87 query RQ1.
+- `manifest.json`: bản kê của yêu cầu và loại trừ đã chốt, không phải bản kê annotation hỗ trợ.
+
+Chưa có `unit_support.jsonl` chuẩn và chưa chạy thí nghiệm RQ2. Không dùng bản nháp hoặc tự đọc đệ quy dữ liệu làm Gold cuối.
+
+## Bộ quy tắc và annotation đang dùng
 
 ```text
-query_requirements.jsonl
-rq2_exclusions.jsonl
-unit_support.jsonl
-manifest.json
-README.md
+rules/
+├── annotation_guideline.md
+└── inference_rules.json
+
+support_annotation/
+├── blinded_worklist.jsonl
+├── pair_support_review.jsonl
+├── unit_support_draft.jsonl
+├── needs_review.jsonl
+├── inference_audit.json
+├── inference_rules.jsonl
+├── annotation_guideline.md
+├── annotate.json                  # nguồn nội dung trước khi dựng lại, không nhập song song
+└── evidence.json                  # nguồn ứng viên trước khi dựng lại
 ```
 
-Canonical release v1 was frozen on 2026-10-11 after explicit final human approval. Published files:
+`rules/` là bộ quy tắc đã chốt, gồm hướng dẫn và sáu quy tắc hiện hành. Chấp nhận định nghĩa quy tắc không tự chấp nhận bất kỳ nhóm bằng chứng cụ thể nào. Nguồn trích dẫn và trang cần thiết vẫn giữ trong bộ quy tắc; không lưu bản quy tắc cũ hoặc nhật ký phê duyệt.
 
-- `query_requirements.jsonl`: human-approved required evidence units for each RQ2-eligible query.
-- `rq2_exclusions.jsonl`: excluded queries and human-approved reasons. Excluded queries remain unchanged in RQ1.
-- `manifest.json`: version, hashes, population counts, annotation status, provenance and PASS validation.
+Bộ bảy tệp theo chức năng đã được dựng lại từ nội dung còn giữ được, không phải khôi phục nguyên trạng bản cũ:
 
-`unit_support.jsonl` is a future Gold mapping from required units to supporting source chunks. It does not exist yet and must only be published after support annotation is approved/frozen.
+- Đọc yêu cầu và nguồn trong `blinded_worklist.jsonl` (4.650 bản ghi, 155 đơn vị × 30 ứng viên).
+- Nhập nhãn và căn cứ tại `pair_support_review.jsonl`. Nhãn pair cũ đã mất nên để `null`, không tự xem là NONE. Các căn cứ và gợi ý singleton còn giữ được vẫn có để đối chiếu.
+- Kiểm tra nhóm nháp `support_sets`, nhập lựa chọn vào `human_support_sets` và nhận xét vào `review_note` của `unit_support_draft.jsonl` (155 đơn vị). Dùng `chunk_id` thật, không nhập trực tiếp Cxx vào tệp nhóm.
+- `needs_review.jsonl` chỉ giữ những vấn đề chưa giải quyết. Kết luận và căn cứ giải quyết ghi ở `review_note` của unit, không ghi quyết định riêng tại đây. Chỉ bỏ mục thực sự đã được giải quyết, không tự đóng nghi vấn vì đã có một nhóm được chọn.
+- Kiểm tra 15 nhóm tái dựng/suy ra tại `inference_audit.json`; tệp chỉ giữ quy tắc, dữ kiện, phép tính và giới hạn, không có trường quyết định riêng. Kết luận lựa chọn nhóm nằm ở `human_support_sets` và `review_note` của unit. Q017/C21 không được tự thêm vào nhóm chỉ từ xác minh OCR.
+- `inference_rules.jsonl` và `annotation_guideline.md` là bản đồng bộ từ `rules/`, không phải hai bộ quy tắc khác nhau hoặc bản v1.3 cũ được khôi phục.
 
-At the user's request on 2026-10-11, all existing working drafts, reports, reviews and intermediate versions were relocated into the non-canonical [audit_trail/](audit_trail/README.md) subdirectory. `data/output/rq2/` is now empty. Do not use archived working artifacts directly as experimental Gold or recursively load this directory as a Gold dataset. Only the named canonical files at this directory's top level are authoritative. See the [current artifact index](audit_trail/current_artifact_index.json) and [relocation manifest](audit_trail/relocation_manifest.json) for current paths and preserved historical hashes.
+`annotate.json` và `evidence.json` giữ nguyên nội dung làm nguồn của lần dựng lại, không nhập kết quả song song vào đó. Không tạo nhật ký, bản kê, trạng thái hoặc lịch sử. Mã vấn đề/nhóm chỉ để đối chiếu nội dung giữa các tệp, không phải chứng nhận phê duyệt. Không tự chấp nhận nhóm hoặc tạo Gold cuối.
 
-## Current status
+Ghi chú từng nằm trong `human_decision` được bảo toàn tại `review_note` của unit. Hai tệp needs_review và inference_audit không dùng trường này nữa. Đặc biệt, kết quả kiểm tra OCR Q017 chỉ xác minh số trên PDF, không tự chấp nhận phép SUM.
 
-- RQ1 canonical benchmark remains unchanged: 87 queries.
-- Query requirements: COMPLETE / FROZEN, with 81 human-approved eligible queries and 155 required evidence units counted from the merged canonical file.
-- Exclusions: COMPLETE / FROZEN, with six human-approved semantic exclusions: Q031, Q050, Q051, Q058, Q062, Q085.
-- The eligible and excluded sets are disjoint and account for all 87 canonical query IDs.
-- No draft, open escalation or unresolved query semantics remains in canonical requirements. Old working files intentionally retain their historical statuses.
-- Candidate-to-unit support annotation has not started.
-- `unit_support.jsonl` does not yet exist; pool sufficiency has not been computed.
-- RQ2 evaluation has not started.
+- `human_support_sets = null`: chưa quyết định hoặc còn nghi vấn.
+- `human_support_sets = []`: đã kiểm tra đủ, không có nhóm hỗ trợ đầy đủ.
+- Các nhóm là HOẶC, các đoạn trong một nhóm là VÀ. Nhóm nháp rỗng không phải kết luận thiếu bằng chứng.
 
-Only query-to-requirements Gold and exclusions are frozen, not the complete RQ2 experiment. `query_requirements_final=true`, `support_mapping_final=false`, `evaluation_ready=false`. Requirement approval does not certify numerical OCR values; Q017/Q030 retain warnings for later value/support verification.
+Mỗi nhóm phải tối thiểu, đúng nguồn/kỳ/phạm vi và đủ thông tin của đơn vị. Các nhóm suy ra phải đáp ứng đúng quy tắc; PDF chỉ kiểm tra, không bổ sung dữ kiện thiếu vào ứng viên.
 
-See the [finalization report](audit_trail/requirement_merge/finalization_report.md) and [finalization manifest](audit_trail/requirement_merge/finalization_manifest.json) for source hashes, authorized cleanup and validation. Their historical source paths are resolved through the relocation manifest without rewriting frozen content. Preserve this release: never change requirements based on RQ2 results. A factual annotation correction requires a documented new version, never a silent edit.
+## Kiểm tra kỹ thuật
 
-## Canonical schemas
-
-`query_requirements.jsonl` contains only eligible queries, never excluded queries with null units. Each line follows this shape:
-
-```json
-{
-  "query_id": "Qxxx",
-  "query_text": "...",
-  "query_type": "...",
-  "answer_operation": "...",
-  "required_evidence_units": [
-    {
-      "unit_id": "U1",
-      "unit_type": "NUMERIC_FACT",
-      "description": "..."
-    }
-  ]
-}
+```powershell
+python -X utf8 scripts/rebuild_rq2_annotation_files.py --check
+python -X utf8 -m unittest discover -s scripts -p test_rebuild_rq2_annotation_files.py
 ```
 
-`unit_type` is `NUMERIC_FACT` or `NARRATIVE_ASSERTION`. Every eligible record additionally has consistent approval metadata, operation/source notes, source basis, source verification (nullable) and approval provenance. `annotation_status` and `human_review_status` are both `HUMAN_APPROVED`. Source citations document requirement identity; they are not unit-support mappings.
-
-`rq2_exclusions.jsonl` stores exclusions separately:
-
-```json
-{
-  "query_id": "Qxxx",
-  "reason_code": "...",
-  "reason": "...",
-  "decision_basis": "...",
-  "human_review_status": "HUMAN_APPROVED_EXCLUSION",
-  "rq2_eligibility": "EXCLUDED",
-  "required_evidence_units": null
-}
-```
-
-An RQ2 exclusion must not remove or modify the RQ1 query, candidate pool or Gold. Null means requirements cannot be uniquely defined, not a zero-unit query. Historical exclusion files and their semantic reasons remain unchanged.
-
-Future `unit_support.jsonl`:
-
-```json
-{
-  "query_id": "Qxxx",
-  "unit_id": "U1",
-  "support_sets": [
-    ["chunk_id_1"],
-    ["chunk_id_2", "chunk_id_3"]
-  ]
-}
-```
-
-Alternative support sets are OR; chunks within a support set are AND. This future schema is documented only; no support annotation was created during the requirements freeze. Coverage/Sufficiency metrics and K must also be specified/frozen before evaluation.
+Kiểm tra không sửa dữ liệu, không tự chấp nhận gợi ý, không chốt Gold và không chạy truy hồi, xếp hạng hoặc chỉ số. Các script của quy trình annotation cũ không áp dụng cho cấu trúc này. `data/output/rq2/` tiếp tục được giữ trống.

@@ -620,7 +620,9 @@ def build_analysis(output_dir: Path) -> dict[str, Any]:
         same_page = pages.get((str(candidate.get("document_id")), location.get("page")), [])
         note = str(provenance_row.get("annotation_note") or "")
         mechanism_items = _diagnose_failure_mechanisms(candidate, gold, extracted, differences, same_page, note)
-        pdf_verified = "verified against pdf" in note.casefold()
+        # A missing legacy verification note means unknown, not unverified.
+        # Keep this audit-only field out of provenance matching and scoring.
+        pdf_verified = True if "verified against pdf" in note.casefold() else None
         verification_sources = ["FROZEN_CHUNK", "CURRENT_CODE_TRACE"] if mechanism_items else ["FROZEN_CHUNK"]
         if pdf_verified:
             verification_sources.append("EXISTING_PDF_VERIFICATION_NOTE")
