@@ -1,0 +1,505 @@
+{
+  "milestone": "RQ1C_MILESTONE_5_GOLD_AND_RANKING_EVALUATION",
+  "phase_marker": "GOLD_EVALUATION_STARTED_ONLY_AFTER_M4_V2_PREFLIGHT_PASS",
+  "authoritative_inference_version": "M4_FULL_V2",
+  "frozen_implementation_commit": "8044580d2e004f670601d755497fbefe7b83f6b7",
+  "evaluation_git_head": "bd1098d93f38d663c7b7dae70529ef7f385406aa",
+  "evaluation_script": "data\\output\\rq1\\rq1c\\milestone5\\run_milestone5_evaluation.py",
+  "evaluation_script_sha256": "971087d38301ad90a65e2bbef7742c1410e6a0114cf3ba27bca7761b55a08fcb",
+  "evaluation_script_committed": false,
+  "commit_policy_note": "NO_COMMIT_OR_PUSH_PER_USER_INSTRUCTION; USER_COMMITS_MANUALLY",
+  "post_evaluation_consolidation": {
+    "performed_at": "2026-10-25",
+    "reason": "Three human-readable Milestone 5 reports were consolidated into the final RQ1c report; machine-readable evaluation outputs remain unchanged.",
+    "frozen_inputs_modified": false,
+    "removed_human_reports": {
+      "data\\output\\rq1\\rq1c\\milestone5\\RQ1C_BASELINE_GOLD_EVALUATION.md": {
+        "sha256": "175e1467d99876037dcde45ea50eefea1a97b44823e05faa2e65b3bd926b0bbc",
+        "bytes": 3717
+      },
+      "data\\output\\rq1\\rq1c\\milestone5\\RQ1C_BASELINE_RANKING_EVALUATION.md": {
+        "sha256": "b60903420148c9b77cbe116d7135ac312af9e57e78e5a359fca279f74b756401",
+        "bytes": 4698
+      },
+      "data\\output\\rq1\\rq1c\\milestone5\\RQ1C_METHOD_COMPARISON_AND_ERROR_ANALYSIS.md": {
+        "sha256": "c603d1fc95d04f67190e2188ea5692f55c6801ed740602067406c2c1aa717a75",
+        "bytes": 3981
+      }
+    },
+    "replacement_report": "data\\output\\rq1\\rq1c\\RQ1C_FINAL_REPORT.md"
+  },
+  "preflight": {
+    "artifact_hashes": {
+      "data\\output\\rq1\\rq1c\\baselines\\b1_full_inference.jsonl": {
+        "expected": "c9322b0f52817bebaa7d6bf6290bab34badd33c42a77df3d039b575cd264a675",
+        "actual": "c9322b0f52817bebaa7d6bf6290bab34badd33c42a77df3d039b575cd264a675",
+        "passed": true
+      },
+      "data\\output\\rq1\\rq1c\\baselines\\b2_full_inference.jsonl": {
+        "expected": "358b2983990ccd8c1c5fd231ca00094cf94d75985053346b56290ef3b2cb733c",
+        "actual": "358b2983990ccd8c1c5fd231ca00094cf94d75985053346b56290ef3b2cb733c",
+        "passed": true
+      },
+      "data\\output\\rq1\\rq1c\\baselines\\b2_full_intermediates.jsonl": {
+        "expected": "152054025240136d51045bd4806f0f539598bc654f1b6a0e788a151d37d87ff3",
+        "actual": "152054025240136d51045bd4806f0f539598bc654f1b6a0e788a151d37d87ff3",
+        "passed": true
+      },
+      "data\\output\\rq1\\rq1c\\baselines\\baseline_full_inference_manifest.json": {
+        "expected": "3f98dda13d4e91771928ee8c4e502ce5c00cc28532d620c3860a83cd78db3fb6",
+        "actual": "3f98dda13d4e91771928ee8c4e502ce5c00cc28532d620c3860a83cd78db3fb6",
+        "passed": true
+      },
+      "data\\output\\rq1\\shared\\v2\\query_candidates_v2.jsonl": {
+        "expected": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+        "actual": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+        "passed": true
+      },
+      "data\\output\\rq1\\shared\\v2\\query_candidates_v2.lock.json": {
+        "expected": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+        "actual": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+        "passed": true
+      }
+    },
+    "manifest_identity": {
+      "run_version": "M4_FULL_V2",
+      "git_head": "8044580d2e004f670601d755497fbefe7b83f6b7",
+      "phase_marker": "INFERENCE_COMPLETE_BEFORE_GOLD_ACCESS",
+      "query_or_gold_used": false,
+      "ranking_evaluation_run": false,
+      "passed": true
+    },
+    "implementation": {
+      "commit": "8044580d2e004f670601d755497fbefe7b83f6b7",
+      "commit_object_type": "commit",
+      "source_and_config_hashes": {
+        "baseline_common.py": {
+          "expected": "dd15d3032f6dc442f69a9cd11393dd9368103a405aebdae69413b72a5753e299",
+          "working_tree": "dd15d3032f6dc442f69a9cd11393dd9368103a405aebdae69413b72a5753e299",
+          "frozen_commit": "dd15d3032f6dc442f69a9cd11393dd9368103a405aebdae69413b72a5753e299",
+          "passed": true
+        },
+        "shared_e1.py": {
+          "expected": "19140042755c889ef0eecd78e9f269414480e12ac8545b8655d74e34ea44c4a9",
+          "working_tree": "19140042755c889ef0eecd78e9f269414480e12ac8545b8655d74e34ea44c4a9",
+          "frozen_commit": "19140042755c889ef0eecd78e9f269414480e12ac8545b8655d74e34ea44c4a9",
+          "passed": true
+        },
+        "temporal_rules.py": {
+          "expected": "a908390752ba1967329d838ccd04dee3cb041577f6e89d0e3919ea8acef10a25",
+          "working_tree": "a908390752ba1967329d838ccd04dee3cb041577f6e89d0e3919ea8acef10a25",
+          "frozen_commit": "a908390752ba1967329d838ccd04dee3cb041577f6e89d0e3919ea8acef10a25",
+          "passed": true
+        },
+        "b1_ocr_temporal_rules.py": {
+          "expected": "6a75c8eee71e3fc92e8be0827a62b0e87d4f388e240fb9af8134d19a81cc1890",
+          "working_tree": "6a75c8eee71e3fc92e8be0827a62b0e87d4f388e240fb9af8134d19a81cc1890",
+          "frozen_commit": "6a75c8eee71e3fc92e8be0827a62b0e87d4f388e240fb9af8134d19a81cc1890",
+          "passed": true
+        },
+        "b2_table_structure_reparse.py": {
+          "expected": "afb3063824edb7d4abb9f48535c1d787eadc73de9a7b5e3e0659774499e73bd0",
+          "working_tree": "afb3063824edb7d4abb9f48535c1d787eadc73de9a7b5e3e0659774499e73bd0",
+          "frozen_commit": "afb3063824edb7d4abb9f48535c1d787eadc73de9a7b5e3e0659774499e73bd0",
+          "passed": true
+        },
+        "run_full_baseline_inference.py": {
+          "expected": "40809042bdde0ca9595fb41f22ce2de49bd9e1fbbf91e6bb9b97c0dcfba8c143",
+          "working_tree": "40809042bdde0ca9595fb41f22ce2de49bd9e1fbbf91e6bb9b97c0dcfba8c143",
+          "frozen_commit": "40809042bdde0ca9595fb41f22ce2de49bd9e1fbbf91e6bb9b97c0dcfba8c143",
+          "passed": true
+        },
+        "baseline_config.json": {
+          "expected": "4ec02fd9b50b273ed16dce211e1464b5b5dbb700a20ccde4e40179bdd19d0a9e",
+          "working_tree": "4ec02fd9b50b273ed16dce211e1464b5b5dbb700a20ccde4e40179bdd19d0a9e",
+          "frozen_commit": "4ec02fd9b50b273ed16dce211e1464b5b5dbb700a20ccde4e40179bdd19d0a9e",
+          "passed": true
+        },
+        "b2_config.json": {
+          "expected": "ccb45b4542993b08b6274783e00a2a2edea0a42841224e17014770282515257a",
+          "working_tree": "ccb45b4542993b08b6274783e00a2a2edea0a42841224e17014770282515257a",
+          "frozen_commit": "ccb45b4542993b08b6274783e00a2a2edea0a42841224e17014770282515257a",
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "pool_dimensions": {
+      "query_count": 87,
+      "pair_count": 2610,
+      "unique_candidate_count": 841,
+      "chunk_type_counts": {
+        "table_row": 345,
+        "text": 496
+      },
+      "passed": true
+    },
+    "inference_outputs": {
+      "b1": {
+        "record_count": 841,
+        "unique_chunk_id_count": 841,
+        "duplicate_count": 0,
+        "decision_counts": {
+          "ABSTAIN": 186,
+          "KEEP_VERIFIED": 158,
+          "RECONCILE": 1,
+          "SKIP": 496
+        },
+        "table_decision_count": 345,
+        "universe_missing": [],
+        "universe_extra": [],
+        "wrong_skip_type": [],
+        "extracted_period_disagreement": [],
+        "unchanged_period_violations": [],
+        "reconcile_missing_periods": [],
+        "reconcile_effective_period_violations": []
+      },
+      "b2": {
+        "record_count": 841,
+        "unique_chunk_id_count": 841,
+        "duplicate_count": 0,
+        "decision_counts": {
+          "ABSTAIN": 156,
+          "KEEP_VERIFIED": 170,
+          "RECONCILE": 19,
+          "SKIP": 496
+        },
+        "table_decision_count": 345,
+        "universe_missing": [],
+        "universe_extra": [],
+        "wrong_skip_type": [],
+        "extracted_period_disagreement": [],
+        "unchanged_period_violations": [],
+        "reconcile_missing_periods": [],
+        "reconcile_effective_period_violations": []
+      },
+      "b2_intermediates": {
+        "record_count": 841,
+        "unique_chunk_id_count": 841,
+        "duplicate_count": 0
+      },
+      "passed": true
+    },
+    "v1_artifacts": {
+      "named_files": [],
+      "semantic_comparison": "NOT_APPLICABLE_NO_SEPARATE_V1_ARTIFACTS",
+      "passed": true
+    },
+    "overall_status": "PASS"
+  },
+  "postflight": {
+    "artifact_hashes": {
+      "data\\output\\rq1\\rq1c\\baselines\\b1_full_inference.jsonl": {
+        "expected": "c9322b0f52817bebaa7d6bf6290bab34badd33c42a77df3d039b575cd264a675",
+        "actual": "c9322b0f52817bebaa7d6bf6290bab34badd33c42a77df3d039b575cd264a675",
+        "passed": true
+      },
+      "data\\output\\rq1\\rq1c\\baselines\\b2_full_inference.jsonl": {
+        "expected": "358b2983990ccd8c1c5fd231ca00094cf94d75985053346b56290ef3b2cb733c",
+        "actual": "358b2983990ccd8c1c5fd231ca00094cf94d75985053346b56290ef3b2cb733c",
+        "passed": true
+      },
+      "data\\output\\rq1\\rq1c\\baselines\\b2_full_intermediates.jsonl": {
+        "expected": "152054025240136d51045bd4806f0f539598bc654f1b6a0e788a151d37d87ff3",
+        "actual": "152054025240136d51045bd4806f0f539598bc654f1b6a0e788a151d37d87ff3",
+        "passed": true
+      },
+      "data\\output\\rq1\\rq1c\\baselines\\baseline_full_inference_manifest.json": {
+        "expected": "3f98dda13d4e91771928ee8c4e502ce5c00cc28532d620c3860a83cd78db3fb6",
+        "actual": "3f98dda13d4e91771928ee8c4e502ce5c00cc28532d620c3860a83cd78db3fb6",
+        "passed": true
+      },
+      "data\\output\\rq1\\shared\\v2\\query_candidates_v2.jsonl": {
+        "expected": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+        "actual": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+        "passed": true
+      },
+      "data\\output\\rq1\\shared\\v2\\query_candidates_v2.lock.json": {
+        "expected": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+        "actual": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+        "passed": true
+      }
+    },
+    "manifest_identity": {
+      "run_version": "M4_FULL_V2",
+      "git_head": "8044580d2e004f670601d755497fbefe7b83f6b7",
+      "phase_marker": "INFERENCE_COMPLETE_BEFORE_GOLD_ACCESS",
+      "query_or_gold_used": false,
+      "ranking_evaluation_run": false,
+      "passed": true
+    },
+    "implementation": {
+      "commit": "8044580d2e004f670601d755497fbefe7b83f6b7",
+      "commit_object_type": "commit",
+      "source_and_config_hashes": {
+        "baseline_common.py": {
+          "expected": "dd15d3032f6dc442f69a9cd11393dd9368103a405aebdae69413b72a5753e299",
+          "working_tree": "dd15d3032f6dc442f69a9cd11393dd9368103a405aebdae69413b72a5753e299",
+          "frozen_commit": "dd15d3032f6dc442f69a9cd11393dd9368103a405aebdae69413b72a5753e299",
+          "passed": true
+        },
+        "shared_e1.py": {
+          "expected": "19140042755c889ef0eecd78e9f269414480e12ac8545b8655d74e34ea44c4a9",
+          "working_tree": "19140042755c889ef0eecd78e9f269414480e12ac8545b8655d74e34ea44c4a9",
+          "frozen_commit": "19140042755c889ef0eecd78e9f269414480e12ac8545b8655d74e34ea44c4a9",
+          "passed": true
+        },
+        "temporal_rules.py": {
+          "expected": "a908390752ba1967329d838ccd04dee3cb041577f6e89d0e3919ea8acef10a25",
+          "working_tree": "a908390752ba1967329d838ccd04dee3cb041577f6e89d0e3919ea8acef10a25",
+          "frozen_commit": "a908390752ba1967329d838ccd04dee3cb041577f6e89d0e3919ea8acef10a25",
+          "passed": true
+        },
+        "b1_ocr_temporal_rules.py": {
+          "expected": "6a75c8eee71e3fc92e8be0827a62b0e87d4f388e240fb9af8134d19a81cc1890",
+          "working_tree": "6a75c8eee71e3fc92e8be0827a62b0e87d4f388e240fb9af8134d19a81cc1890",
+          "frozen_commit": "6a75c8eee71e3fc92e8be0827a62b0e87d4f388e240fb9af8134d19a81cc1890",
+          "passed": true
+        },
+        "b2_table_structure_reparse.py": {
+          "expected": "afb3063824edb7d4abb9f48535c1d787eadc73de9a7b5e3e0659774499e73bd0",
+          "working_tree": "afb3063824edb7d4abb9f48535c1d787eadc73de9a7b5e3e0659774499e73bd0",
+          "frozen_commit": "afb3063824edb7d4abb9f48535c1d787eadc73de9a7b5e3e0659774499e73bd0",
+          "passed": true
+        },
+        "run_full_baseline_inference.py": {
+          "expected": "40809042bdde0ca9595fb41f22ce2de49bd9e1fbbf91e6bb9b97c0dcfba8c143",
+          "working_tree": "40809042bdde0ca9595fb41f22ce2de49bd9e1fbbf91e6bb9b97c0dcfba8c143",
+          "frozen_commit": "40809042bdde0ca9595fb41f22ce2de49bd9e1fbbf91e6bb9b97c0dcfba8c143",
+          "passed": true
+        },
+        "baseline_config.json": {
+          "expected": "4ec02fd9b50b273ed16dce211e1464b5b5dbb700a20ccde4e40179bdd19d0a9e",
+          "working_tree": "4ec02fd9b50b273ed16dce211e1464b5b5dbb700a20ccde4e40179bdd19d0a9e",
+          "frozen_commit": "4ec02fd9b50b273ed16dce211e1464b5b5dbb700a20ccde4e40179bdd19d0a9e",
+          "passed": true
+        },
+        "b2_config.json": {
+          "expected": "ccb45b4542993b08b6274783e00a2a2edea0a42841224e17014770282515257a",
+          "working_tree": "ccb45b4542993b08b6274783e00a2a2edea0a42841224e17014770282515257a",
+          "frozen_commit": "ccb45b4542993b08b6274783e00a2a2edea0a42841224e17014770282515257a",
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "pool_dimensions": {
+      "query_count": 87,
+      "pair_count": 2610,
+      "unique_candidate_count": 841,
+      "chunk_type_counts": {
+        "table_row": 345,
+        "text": 496
+      },
+      "passed": true
+    },
+    "inference_outputs": {
+      "b1": {
+        "record_count": 841,
+        "unique_chunk_id_count": 841,
+        "duplicate_count": 0,
+        "decision_counts": {
+          "ABSTAIN": 186,
+          "KEEP_VERIFIED": 158,
+          "RECONCILE": 1,
+          "SKIP": 496
+        },
+        "table_decision_count": 345,
+        "universe_missing": [],
+        "universe_extra": [],
+        "wrong_skip_type": [],
+        "extracted_period_disagreement": [],
+        "unchanged_period_violations": [],
+        "reconcile_missing_periods": [],
+        "reconcile_effective_period_violations": []
+      },
+      "b2": {
+        "record_count": 841,
+        "unique_chunk_id_count": 841,
+        "duplicate_count": 0,
+        "decision_counts": {
+          "ABSTAIN": 156,
+          "KEEP_VERIFIED": 170,
+          "RECONCILE": 19,
+          "SKIP": 496
+        },
+        "table_decision_count": 345,
+        "universe_missing": [],
+        "universe_extra": [],
+        "wrong_skip_type": [],
+        "extracted_period_disagreement": [],
+        "unchanged_period_violations": [],
+        "reconcile_missing_periods": [],
+        "reconcile_effective_period_violations": []
+      },
+      "b2_intermediates": {
+        "record_count": 841,
+        "unique_chunk_id_count": 841,
+        "duplicate_count": 0
+      },
+      "passed": true
+    },
+    "v1_artifacts": {
+      "named_files": [],
+      "semantic_comparison": "NOT_APPLICABLE_NO_SEPARATE_V1_ARTIFACTS",
+      "passed": true
+    },
+    "overall_status": "PASS"
+  },
+  "sgstr_validation": {
+    "manifest_path": "data\\gold\\rq1\\rq1c_audit\\experiment\\rq1c_final_manifest.json",
+    "method_version": "SG_STR_C1_C8_FINAL_V1",
+    "phase": "INFERENCE_COMPLETE_BEFORE_GOLD_ACCESS",
+    "query_or_gold_used": false,
+    "decision_count": 841,
+    "unique_chunk_id_count": 841,
+    "decision_counts": {
+      "ABSTAIN": 148,
+      "KEEP_VERIFIED": 160,
+      "RECONCILE": 37,
+      "SKIP": 496
+    },
+    "decision_sha256": "85a332ae13844a1067f10ac3538dd394df5f98f26d064486d0f323141a41fb7a",
+    "decision_expected_sha256": "85a332ae13844a1067f10ac3538dd394df5f98f26d064486d0f323141a41fb7a",
+    "evidence_sha256": "3ef21efae3066ff0de944469ac400dada376c3c4a3a8c7828c638fbc3d60d9f0",
+    "evidence_expected_sha256": "3ef21efae3066ff0de944469ac400dada376c3c4a3a8c7828c638fbc3d60d9f0",
+    "original_preservation_violations": [],
+    "passed": true
+  },
+  "no_ocr_or_prediction_inference_rerun": true,
+  "gold_used_only_for_evaluation_and_gold_oracle_ranking": true,
+  "input_hashes_pre": {
+    "data\\output\\rq1\\rq1c\\baselines\\b1_full_inference.jsonl": "c9322b0f52817bebaa7d6bf6290bab34badd33c42a77df3d039b575cd264a675",
+    "data\\output\\rq1\\rq1c\\baselines\\b2_full_inference.jsonl": "358b2983990ccd8c1c5fd231ca00094cf94d75985053346b56290ef3b2cb733c",
+    "data\\output\\rq1\\rq1c\\baselines\\b2_full_intermediates.jsonl": "152054025240136d51045bd4806f0f539598bc654f1b6a0e788a151d37d87ff3",
+    "data\\output\\rq1\\rq1c\\baselines\\baseline_full_inference_manifest.json": "3f98dda13d4e91771928ee8c4e502ce5c00cc28532d620c3860a83cd78db3fb6",
+    "data\\output\\rq1\\shared\\v2\\query_candidates_v2.jsonl": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "data\\output\\rq1\\shared\\v2\\query_candidates_v2.lock.json": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "data\\gold\\rq1\\rq1c_audit\\experiment\\rq1c_final_decisions.jsonl": "85a332ae13844a1067f10ac3538dd394df5f98f26d064486d0f323141a41fb7a",
+    "data\\gold\\rq1\\rq1c_audit\\experiment\\rq1c_source_evidence.jsonl": "3ef21efae3066ff0de944469ac400dada376c3c4a3a8c7828c638fbc3d60d9f0",
+    "data\\gold\\rq1\\rq1c_audit\\experiment\\rq1c_final_manifest.json": "d58410e54402794bec5886ec30e6588a6aff5151f777dd6b03e3036f507142de",
+    "data\\gold\\rq1\\candidate_provenance.jsonl": "772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085",
+    "data\\gold\\rq1\\gold_evidence.jsonl": "15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc",
+    "data\\queries\\queries.jsonl": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
+    "src\\utils\\provenance_matching.py": "abdbe33b16b6d6ef4ac9e06fcfeef24731233911363fc31d7f9738b06e3fadb3",
+    "src\\hard_filtering\\hard_filter.py": "d83b237422f7da83ef29889b9ed6fe8a05b8e104e08683a6d229a47a49a5afd5",
+    "src\\soft_reranking\\soft_reranker.py": "601acefd630493eecb6cd213b0a4d7227f8c84f1547940aac3a93374750acbc8",
+    "src\\evaluation\\ranking_metrics.py": "df1ae2df187bc7be7091794e009cf3445ffc28356fd407a9ee96202e1ce6f5ea",
+    "config.py": "768b058c61cc82b12e3a36293102abaa2b3a9145ad8e41805080e593e175d495"
+  },
+  "input_hashes_post": {
+    "data\\output\\rq1\\rq1c\\baselines\\b1_full_inference.jsonl": "c9322b0f52817bebaa7d6bf6290bab34badd33c42a77df3d039b575cd264a675",
+    "data\\output\\rq1\\rq1c\\baselines\\b2_full_inference.jsonl": "358b2983990ccd8c1c5fd231ca00094cf94d75985053346b56290ef3b2cb733c",
+    "data\\output\\rq1\\rq1c\\baselines\\b2_full_intermediates.jsonl": "152054025240136d51045bd4806f0f539598bc654f1b6a0e788a151d37d87ff3",
+    "data\\output\\rq1\\rq1c\\baselines\\baseline_full_inference_manifest.json": "3f98dda13d4e91771928ee8c4e502ce5c00cc28532d620c3860a83cd78db3fb6",
+    "data\\output\\rq1\\shared\\v2\\query_candidates_v2.jsonl": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "data\\output\\rq1\\shared\\v2\\query_candidates_v2.lock.json": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "data\\gold\\rq1\\rq1c_audit\\experiment\\rq1c_final_decisions.jsonl": "85a332ae13844a1067f10ac3538dd394df5f98f26d064486d0f323141a41fb7a",
+    "data\\gold\\rq1\\rq1c_audit\\experiment\\rq1c_source_evidence.jsonl": "3ef21efae3066ff0de944469ac400dada376c3c4a3a8c7828c638fbc3d60d9f0",
+    "data\\gold\\rq1\\rq1c_audit\\experiment\\rq1c_final_manifest.json": "d58410e54402794bec5886ec30e6588a6aff5151f777dd6b03e3036f507142de",
+    "data\\gold\\rq1\\candidate_provenance.jsonl": "772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085",
+    "data\\gold\\rq1\\gold_evidence.jsonl": "15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc",
+    "data\\queries\\queries.jsonl": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
+    "src\\utils\\provenance_matching.py": "abdbe33b16b6d6ef4ac9e06fcfeef24731233911363fc31d7f9738b06e3fadb3",
+    "src\\hard_filtering\\hard_filter.py": "d83b237422f7da83ef29889b9ed6fe8a05b8e104e08683a6d229a47a49a5afd5",
+    "src\\soft_reranking\\soft_reranker.py": "601acefd630493eecb6cd213b0a4d7227f8c84f1547940aac3a93374750acbc8",
+    "src\\evaluation\\ranking_metrics.py": "df1ae2df187bc7be7091794e009cf3445ffc28356fd407a9ee96202e1ce6f5ea",
+    "config.py": "768b058c61cc82b12e3a36293102abaa2b3a9145ad8e41805080e593e175d495"
+  },
+  "input_changes": {},
+  "outputs": {
+    "data\\output\\rq1\\rq1c\\milestone5\\candidate_level_outcomes.jsonl": {
+      "sha256": "c0dab78368f9a49906d760af95e240ebdfc767916fe2406c2a71aa6e2a4dfa04",
+      "bytes": 1014550
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\candidate_level_outcomes.csv": {
+      "sha256": "9a9e604773ca77b1d21bbdac87e614d8efad1783ceb6bda78d4bc15856337130",
+      "bytes": 1186275
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\candidate_period_disagreements.jsonl": {
+      "sha256": "9d10dce1a79509f8eb536caab8c8989cdc1f399ebe67f95aff137b2ee28f8ed3",
+      "bytes": 16656
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\overlap_analysis.json": {
+      "sha256": "57a00c300ce89ff0a6bd70c40b69c382007ea71e090c8c8234f8026410ca1ba3",
+      "bytes": 71748
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\hard_pair_transitions.jsonl": {
+      "sha256": "fe40139c1dc16e2e57d48630f97c56860d18d4ec7031a8ef4657929eb33c123e",
+      "bytes": 2507983
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\per_query_ranking_comparisons.jsonl": {
+      "sha256": "4a0bf5d05f93e9db2dc8eb7875f8fb1bae2a0b1ae5824a2d95fe81870c17f88f",
+      "bytes": 142469
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\source_review_queue.jsonl": {
+      "sha256": "294ce0d1957df7b11ad8caa8db5009189c629661f7c4736ea843889c42b9ee8f",
+      "bytes": 10799
+    },
+    "data\\output\\rq1\\rq1c\\RQ1C_FINAL_REPORT.md": {
+      "sha256": "427135bd7074a9e1269df02f2ed8873b00f3bf59595e8120019f3222c2ffdad5",
+      "bytes": 31495
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\evaluation_summary.json": {
+      "sha256": "2d0072897cbadbea91e5872ccc7954c2871e2008b8a3b9ea76fae2c3af262ee8",
+      "bytes": 163994
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\hard_b1.jsonl": {
+      "sha256": "9e747c86abe808d6d655d1eac54489dc31a20869d521188b01fe8f666634f1e5",
+      "bytes": 944807
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\hard_b2.jsonl": {
+      "sha256": "0250bea9e1e66f79c8dffd9ab0256962f9780ab1fa72fa9b2acd62f0038093aa",
+      "bytes": 944716
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\hard_extracted.jsonl": {
+      "sha256": "ecee2866cc804b7d5e1fda0769c3526292d010c83413b4dbad643fc930e8c574",
+      "bytes": 944827
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\hard_gold.jsonl": {
+      "sha256": "160ef91dea19a4eb05cb52c71bd6fba23eb0501ab9f9f43a9c908d1fcfdff674",
+      "bytes": 936197
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\hard_sgstr.jsonl": {
+      "sha256": "cb5867b2c2da4b2afaef50199ec2e3824cf2115d67513dd561e6a8f465c10c5e",
+      "bytes": 943785
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\soft_b1.jsonl": {
+      "sha256": "d7bee0c032b8ebd0942d3e479aeca8395f937d514b0c15f354f9e6673fed46e0",
+      "bytes": 917951
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\soft_b2.jsonl": {
+      "sha256": "1ec9edb02026e594500dc9c5e4afe04e58aec39bfdf6f891204e798a2e7b8a8f",
+      "bytes": 917951
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\soft_extracted.jsonl": {
+      "sha256": "1b0f7d53aba7afa228cedfa121e4f12c90aeb07d405e03a650968f6a3923c07b",
+      "bytes": 917951
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\soft_gold.jsonl": {
+      "sha256": "111755f5139377e3ff440a1aab08448bdcdf181489155b5b3e76ee5078011804",
+      "bytes": 917516
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\rankings\\soft_sgstr.jsonl": {
+      "sha256": "b491799545f0a1f568173a53eaa2576521b921933b5fd0c398b992e66bed735f",
+      "bytes": 917951
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\ranking_evaluation\\hard_diagnostics.json": {
+      "sha256": "0576b6a20f39995cdca3962e1434783975efd60e27405d07eb9430cc1430f65f",
+      "bytes": 42280
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\ranking_evaluation\\ranking_metrics.json": {
+      "sha256": "515a287d7d51c97c9633a070e5b7b46b0f346c2aa661e4ebb7e318c6ca7249fc",
+      "bytes": 7980
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\ranking_evaluation\\soft_diagnostics.json": {
+      "sha256": "6bb1d8713a27562a62fcc50b303fc234a3a60ffeaf9a27f1d0c49d2f1b01b3c2",
+      "bytes": 97719
+    },
+    "data\\output\\rq1\\rq1c\\milestone5\\ranking_evaluation\\per_query_metrics.jsonl": {
+      "sha256": "8215b1976d8809c8d891900302863d350d911036a636520e4f35dd7a9fb65523",
+      "bytes": 411159
+    }
+  },
+  "runtime_ms": 13219.357
+}

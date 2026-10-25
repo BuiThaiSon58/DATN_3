@@ -1,0 +1,69 @@
+{
+  "classification": "RQ1C_FINAL_POSTHOC_EVALUATION",
+  "method_version": "SG_STR_C1_C8_FINAL_V1",
+  "candidate_count": 841,
+  "decision_counts": {
+    "SKIP": 496,
+    "KEEP_VERIFIED": 160,
+    "RECONCILE": 37,
+    "ABSTAIN": 148
+  },
+  "table_candidate_count": 345,
+  "table_temporally_correct_before": 253,
+  "table_temporal_mismatch_count": 92,
+  "table_mismatches_corrected": 37,
+  "table_mismatches_reconciled_wrong": 0,
+  "table_mismatches_abstained": 55,
+  "table_mismatches_kept_unresolved": 0,
+  "correct_table_candidates_reconciled": 0,
+  "false_corrections_of_correct_tables": 0,
+  "wrong_period_emissions_all_tables": 0,
+  "abstain_breakdown": [
+    {
+      "stage": "E2",
+      "reason": "TEMPORAL_HYPOTHESIS_INCOMPLETE",
+      "count": 136
+    },
+    {
+      "stage": "E1",
+      "reason": "NO_UNIQUE_ROW_MATCH",
+      "count": 8
+    },
+    {
+      "stage": "CONSTRAINT",
+      "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
+      "count": 4
+    }
+  ],
+  "abstain_diagnostic_breakdown": [
+    {
+      "reason": "NO_DURATION_PARENT_FOR_POINT_ENDPOINTS",
+      "count": 105
+    },
+    {
+      "reason": "NO_DURATION_PARENT_FOR_YEAR_HEADERS",
+      "count": 21
+    },
+    {
+      "reason": "YTD_PARENT_WITHOUT_QUARTER",
+      "count": 10
+    },
+    {
+      "reason": "NO_UNIQUE_ROW_MATCH",
+      "count": 8
+    },
+    {
+      "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
+      "count": 4
+    }
+  ],
+  "reference_accessed_only_after_inference_hash_gate": true,
+  "gold_path": "data\\gold\\rq1\\candidate_provenance.jsonl",
+  "gold_sha256": "772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085",
+  "inference_output_hashes": {
+    "rq1c_source_evidence.jsonl": "3ef21efae3066ff0de944469ac400dada376c3c4a3a8c7828c638fbc3d60d9f0",
+    "rq1c_final_decisions.jsonl": "85a332ae13844a1067f10ac3538dd394df5f98f26d064486d0f323141a41fb7a"
+  },
+  "evaluation_output": "rq1c_final_evaluation.csv",
+  "evaluation_sha256": "07f2d1b606aa1a421b8d0aa48e4542a3f6952d34681a6a571279ca50e961a893"
+}

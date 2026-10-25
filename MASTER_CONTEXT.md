@@ -1,9 +1,9 @@
 # MASTER_CONTEXT.md
 
 **Project:** Đồ án tốt nghiệp  
-**Current priority version:** Nghiên cứu xử lý OCR / provenance cho báo cáo tài chính  
-**Version:** 1.1  
-**Last updated:** 2026-09-15
+**Current priority version:** Nâng cao độ tin cậy và độ đầy đủ của bằng chứng trong hỏi–đáp báo cáo tài chính PDF tiếng Việt
+**Version:** 1.2
+**Last updated:** 2026-10-25
 
 ---
 
@@ -11,11 +11,11 @@
 
 ### Tiếng Việt
 
-**Trích xuất và chuẩn hóa thông tin nguồn từ báo cáo tài chính PDF để hỗ trợ xếp hạng bằng chứng và đánh giá độ đầy đủ trong hỏi–đáp.**
+**Nghiên cứu nâng cao độ tin cậy và độ đầy đủ của bằng chứng trong hỏi–đáp báo cáo tài chính PDF tiếng Việt.**
 
 ### Tiếng Anh
 
-**OCR-Based Provenance Extraction and Normalization from Financial Report PDFs for Evidence Ranking and Sufficiency Evaluation in Question Answering.**
+**A Study on Improving Evidence Reliability and Sufficiency in Vietnamese Financial Report PDF Question Answering.**
 
 > Multi-Agent/LangGraph không phải contribution chính. Nếu có sử dụng agent thì chỉ xem như implementation/orchestration.
 
@@ -31,6 +31,8 @@ OCR / Document Parsing
 Provenance Extraction
         ↓
 Provenance Normalization
+        ↓
+Source-Grounded Selective Temporal Reconciliation
         ↓
 Provenance Metadata
         ↓
@@ -60,11 +62,12 @@ Báo cáo tài chính có nhiều đoạn hoặc bảng tương tự nhau về m
 
 Do đó content retrieval có thể tìm được chunk đúng chủ đề nhưng sai provenance.
 
-Khóa luận nghiên cứu ba vấn đề liên tiếp:
+Khóa luận nghiên cứu bốn vấn đề liên tiếp:
 
 1. provenance chính xác có giúp ranking evidence tốt hơn hay không;
 2. hiệu quả đó thay đổi thế nào khi candidate provenance được tự động trích xuất và có lỗi;
-3. ranking tốt hơn có dẫn đến một tập evidence đủ để hỗ trợ toàn bộ câu trả lời hay không.
+3. temporal provenance sai có thể được hiệu chỉnh có chọn lọc từ PDF nguồn mà không làm tăng sửa sai hay không;
+4. ranking tốt hơn có dẫn đến một tập evidence đủ để hỗ trợ toàn bộ câu trả lời hay không.
 
 Provenance là tín hiệu bổ sung cho content retrieval/ranking, không thay thế content relevance.
 
@@ -120,6 +123,14 @@ Không reretrieve candidate pool giữa RQ1a và RQ1b.
 RQ1b hiện tại **không phải confidence-aware reranking experiment**.
 
 Confidence chưa tham gia current Soft scoring.
+
+### RQ1c — Source-Grounded Selective Temporal Reconciliation
+
+**Câu hỏi nghiên cứu:**
+
+Liệu một cơ chế đối chiếu temporal provenance dựa trên PDF nguồn, chỉ hiệu chỉnh khi ánh xạ giá trị–cột–tiêu đề–kỳ đầy đủ và vượt qua các kiểm tra an toàn, có thể khôi phục bằng chứng bị loại hoặc xếp hạng chưa phù hợp so với việc dùng trực tiếp Extracted provenance hay không?
+
+RQ1c giữ nguyên frozen BM25 Top-30, Gold relevance, matcher và công thức Hard/Soft. Chỉ provenance của candidate được thay bằng kết quả SG-STR ở bước đánh giá downstream; Gold không được dùng để suy kỳ trong inference.
 
 ---
 
@@ -509,98 +520,75 @@ Frozen candidate pool là authoritative query ↔ candidate mapping.
 
 ## 14. RQ1c — Source-Grounded Selective Temporal Provenance Reconciliation
 
-**Trạng thái:** Proposed / Planning — Chưa triển khai và chưa có kết quả thực nghiệm.
+**Trạng thái:** Đã triển khai và đánh giá trên frozen benchmark hiện tại; chưa kiểm chứng trên tập PDF độc lập.
 
-**Vai trò:** Đóng góp phương pháp dự kiến của đồ án, phát triển từ những hạn chế được phát hiện trong RQ1b.
+**Vai trò:** Đóng góp phương pháp phát triển từ các lỗi temporal provenance quan sát trong RQ1b.
 
 ### 14.1. Bối cảnh và động cơ
 
-RQ1a và RQ1b đã đánh giá tác động của provenance đến chất lượng xếp hạng bằng chứng từ báo cáo tài chính PDF tiếng Việt.
+RQ1a và RQ1b cho thấy provenance ảnh hưởng trực tiếp đến lọc và xếp hạng bằng chứng. Trên frozen benchmark, Hard Extracted loại 48/97 Gold query–candidate pairs; toàn bộ 48 pairs có mismatch ở `evidence_periods`, và 9 pairs đồng thời mismatch ở `statement_type`.
 
-Kết quả RQ1b cho thấy việc sử dụng Extracted provenance có thể gây mất bằng chứng liên quan, đặc biệt đối với Hard Provenance Filtering. Trong 48 Gold query–chunk pairs bị Hard Extracted loại, toàn bộ đều có mismatch ở `evidence_periods`, trong đó:
-
-- 34 pairs có thông tin kỳ bị thiếu hoặc không đầy đủ.
-- 14 pairs có biểu diễn kỳ không tương thích với Gold.
-- 9 pairs đồng thời mismatch ở `statement_type`.
-
-Các sai khác temporal provenance không nhất thiết xuất phát từ OCR đọc sai ngày tháng. Chúng có thể liên quan đến việc phân loại vai trò thời gian, mất header nhiều tầng, thiếu ngữ cảnh hoặc chuẩn hóa sai kiểu thời gian.
-
-Hiện tại, candidate/chunk gốc vẫn lưu một phần thông tin cấu trúc bảng mà đối tượng Extracted provenance chưa biểu diễn đầy đủ. Đây là cơ sở để nghiên cứu một cơ chế đối chiếu và hiệu chỉnh provenance dựa trên thông tin nguồn còn lưu.
+Các sai khác temporal provenance có thể đến từ mất tiêu đề nhiều tầng, gán sai vai trò POINT/RANGE, thiếu duration semantics hoặc mở rộng sai phạm vi của tiêu đề cha. Vì vậy RQ1c đối chiếu candidate với dòng và cấu trúc bảng trong PDF nguồn trước khi quyết định có hiệu chỉnh hay không.
 
 ### 14.2. Câu hỏi nghiên cứu
 
 > **RQ1c:** Liệu một cơ chế đối chiếu và hiệu chỉnh temporal provenance dựa trên ngữ cảnh nguồn, có khả năng phân biệt thông tin được xác minh, không đầy đủ và xung đột, có thể hạn chế việc loại bỏ hoặc xếp hạng không phù hợp các bằng chứng liên quan so với việc sử dụng trực tiếp Extracted provenance hay không?
 
-### 14.3. Mục tiêu
+### 14.3. Mục tiêu và phạm vi
 
-Nghiên cứu và đề xuất một phương pháp xử lý temporal provenance không hoàn chỉnh ở cấp bằng chứng tài chính nhằm:
+SG-STR xử lý temporal provenance của `table_row` candidates nhằm:
 
 1. Phát hiện các trường hợp `evidence_periods` thiếu, không đầy đủ hoặc có dấu hiệu không nhất quán.
 2. Khai thác ngữ cảnh cấu trúc còn lưu trong candidate/chunk để đối chiếu thông tin kỳ số liệu.
 3. Xác minh hoặc hiệu chỉnh provenance khi có đủ căn cứ nguồn.
 4. Giữ trạng thái chưa xác định khi thông tin không đủ, tránh tự động suy diễn kỳ không có bằng chứng hỗ trợ.
-5. Đánh giá tác động của phương pháp đến chất lượng provenance và evidence ranking.
+5. Đánh giá tác động ở cấp candidate, query–candidate pair và evidence ranking.
 
-### 14.4. Phương pháp dự kiến
+Các `text` candidates nằm ngoài phạm vi hiệu chỉnh của prototype và nhận `SKIP`.
 
-**Tên làm việc:** Source-Grounded Selective Temporal Reconciliation (SG-STR).
+### 14.4. Phương pháp đã triển khai
 
-Phương pháp dự kiến được đặt giữa bước trích xuất provenance và bước Hard/Soft ranking.
+**Tên:** Source-Grounded Selective Temporal Reconciliation (SG-STR).
+
+SG-STR được đặt giữa bước trích xuất provenance và bước Hard/Soft ranking.
 
 #### 14.4.1. Đầu vào
 
-- Original Extracted Candidate Provenance.
-- Frozen BM25 candidate pool.
-- Ngữ cảnh còn lưu trong candidate/chunk:
+- Original Extracted Candidate Provenance tại bước quyết định cuối.
+- Các trường candidate được phép từ frozen BM25 pool.
+- Ngữ cảnh cấu trúc và vị trí nguồn:
   - `context.table_title`
   - `context.column_headers`
   - `context.row_label`
   - `context.values[*].period`
   - `context.values[*].period_label`
-  - `header_groups` và `composite_headers` khi có.
-  - `source_file`, `source_location` và vị trí nguồn.
+  - `header_groups` và `composite_headers` khi có;
+  - `source_file`, `source_location` và PDF gốc.
 
-Việc sử dụng thêm chunk liên quan hoặc PDF gốc là hướng mở rộng có điều kiện, phải được khai báo và đánh giá riêng.
+Inference không dùng query text, query periods, Gold provenance hoặc Gold relevance để suy kỳ.
 
-#### 14.4.2. Quy trình dự kiến
+#### 14.4.2. Quy trình
 
-##### Bước 1 — Temporal Context Inspection
+1. **Định vị dòng số liệu gốc:** so candidate với các dòng OCR bằng bbox, nhãn dòng, dãy giá trị có thứ tự và tiêu đề bảng; chỉ nhận khi score, các ngưỡng thành phần và margin đủ mạnh.
+2. **Khôi phục kỳ từ cấu trúc bảng:** liên kết từng giá trị với cột số, tiêu đề con và tiêu đề cha để tạo ánh xạ `value_index → source value → numeric column → raw temporal header → canonical period`.
+3. **Kiểm tra phạm vi tiêu đề cha:** không mở rộng parent header sang các cột ngoài vùng hình học/cấu trúc được xác minh; thiếu bao phủ đầy đủ thì `ABSTAIN(INCOMPLETE_PARENT_GROUP_COVERAGE)`.
+4. **Kiểm tra xung đột kỳ thời gian:** không cho một parent thiếu bằng chứng ghi đè temporal semantics rõ của child; xung đột không phân giải được thì `ABSTAIN`.
+5. **Quyết định có chọn lọc:** so source-derived periods với Extracted periods ở bước cuối và phát hành `SKIP`, `KEEP_VERIFIED`, `RECONCILE` hoặc `ABSTAIN`.
 
-Kiểm tra tính đầy đủ và nhất quán của thông tin kỳ trong Extracted provenance và candidate context.
+`SKIP` và `ABSTAIN` giữ nguyên Extracted periods. `RECONCILE` chỉ được phát hành khi ánh xạ nguồn đầy đủ, duy nhất và vượt qua các kiểm tra an toàn.
 
-##### Bước 2 — Source-Grounded Reconciliation
+Hai baseline dùng cùng khâu định vị nguồn đã làm sạch, nên so sánh B1/B2 là conditional comparison:
 
-Đối chiếu các quan hệ giữa giá trị, nhãn cột, header phân cấp và kiểu thời gian (POINT/RANGE, YEAR/QUARTER/HALF-YEAR).
-
-Chỉ xác minh hoặc hiệu chỉnh kỳ khi có căn cứ cấu trúc đủ rõ.
-
-##### Bước 3 — Selective Decision
-
-Phân biệt các trạng thái dự kiến:
-
-| Trạng thái | Ý nghĩa |
-|---|---|
-| `VERIFIED` | Kỳ hiện tại được xác minh. |
-| `RECONCILED` | Kỳ được hiệu chỉnh hoặc bổ sung có căn cứ. |
-| `AMBIGUOUS` | Tồn tại nhiều diễn giải chưa thể phân giải. |
-| `CONFLICT` | Các tín hiệu nguồn không nhất quán. |
-| `UNKNOWN` | Không đủ thông tin để xác định kỳ. |
-
-Phương pháp không bắt buộc hiệu chỉnh mọi candidate. Những trường hợp không đủ căn cứ phải được giữ nguyên hoặc đánh dấu chưa xác định.
-
-##### Bước 4 — Ranking Evaluation
-
-Tạo Reconciled Candidate Provenance và sử dụng làm đầu vào cho Hard Filtering và Soft Reranking.
-
-Trong thí nghiệm chính, giữ nguyên matcher hiện tại để cô lập ảnh hưởng của reconciliation. Nếu bổ sung quy tắc ranking riêng cho các trạng thái bất định, cần đánh giá thành một biến thể độc lập.
+- **OCR và quy tắc thời gian:** nhận biểu thức thời gian trực tiếp từ OCR gần từng cột.
+- **Tái dựng cấu trúc bảng:** tái dựng column clusters và đường tiêu đề cha–con từ hình học OCR.
 
 #### 14.4.3. Đầu ra
 
 - Reconciled provenance theo `chunk_id`.
-- Trạng thái reconciliation.
-- Thông tin nguồn hỗ trợ quyết định.
-- Nhật ký các trường hợp được hiệu chỉnh, giữ nguyên hoặc chưa thể xác định.
-- Kết quả Hard Reconciled và Soft Reconciled.
+- Quyết định và reason code.
+- Ánh xạ cấp giá trị cùng bbox/cột/header evidence có thể truy vết.
+- Kết quả Hard/Soft dùng SG-STR provenance.
+- Manifest, hashes và báo cáo tổng hợp tại `data/output/rq1/rq1c/`.
 
 ### 14.5. Nguyên tắc kiểm soát thực nghiệm
 
@@ -612,31 +600,32 @@ RQ1c kế thừa thiết kế benchmark của RQ1a/RQ1b:
 - Không sử dụng Gold provenance để tạo giá trị hiệu chỉnh trong quá trình suy luận.
 - Không sử dụng kỳ mà câu hỏi yêu cầu để tự động gán kỳ cho candidate.
 - Lưu Reconciled provenance thành artifact riêng có version.
+- Gold chỉ được mở sau khi inference đã ghi, hash và vượt qua integrity gate.
 - Phân biệt dữ liệu phát triển phương pháp và dữ liệu kiểm chứng.
 
 Phương pháp tập trung cải thiện chất lượng provenance của những candidate đã được truy hồi, không giải quyết vấn đề Gold evidence nằm ngoài Top-30.
 
-### 14.6. Thiết kế đánh giá dự kiến
+### 14.6. Kết quả đã xác minh trên frozen benchmark
 
 #### 14.6.1. Đánh giá cấp provenance
 
-- Tỷ lệ hiệu chỉnh đúng và sai.
-- Tỷ lệ candidate được hiệu chỉnh hoặc giữ trạng thái chưa xác định.
-- Khả năng bảo toàn các provenance vốn chính xác.
-- Phân tích theo loại mismatch và khả năng khôi phục từ ngữ cảnh.
+Benchmark có 841 unique candidates, gồm 345 `table_row` và 496 `text`; 92/345 table rows có Extracted period set sai theo Gold.
+
+| Phương pháp | Sửa đúng / 92 | Sửa sai candidate vốn đúng | Correct sau xử lý / 345 |
+|---|---:|---:|---:|
+| OCR và quy tắc thời gian | 1 | 0 | 254 |
+| Tái dựng cấu trúc bảng | 19 | 0 | 272 |
+| SG-STR | 37 | 0 | 290 |
+
+SG-STR final phát hành 496 `SKIP`, 160 `KEEP_VERIFIED`, 37 `RECONCILE` và 148 `ABSTAIN`. Phiên bản trước hai kiểm tra an toàn có 41 reconciliations, gồm 37 sửa đúng và 4 sửa sai; hai kiểm tra chuyển bốn ca sai sang `ABSTAIN` mà không mất ca sửa đúng.
 
 #### 14.6.2. Đánh giá cấp ranking
 
-So sánh các phương pháp:
+Trên 65 candidate-answerable queries, Hard MRR tăng từ 0,606923 với Extracted provenance lên 0,706923 với SG-STR; Soft MRR tăng từ 0,714640 lên 0,719256. Hard Gold-pair survival tăng từ 49/97 lên 59/97.
 
-- BM25.
-- Hard Extracted / Soft Extracted.
-- Hard Reconciled / Soft Reconciled.
-- Baseline đơn giản như No-Temporal và header propagation.
+Ba mươi bảy corrected chunks xuất hiện trong 80 query–candidate pairs thuộc 30 queries; 37 pairs đổi temporal compatibility, 19 chuyển `FILTERED_TO_KEPT`, gồm 10 Gold pairs và 9 non-Gold pairs. Không có `KEPT_TO_FILTERED`.
 
-Sử dụng MRR, nDCG@5, Hit@k, Recall@k, Gold evidence survival và phân tích các trường hợp xếp hạng sai.
-
-Cần thực hiện ablation để xác định giá trị của các thành phần reconciliation.
+Các kết quả này là `OBSERVED` trên benchmark hiện tại, không phải bằng chứng về khả năng khái quát trên PDF mới.
 
 ### 14.7. Mối liên hệ với RQ2
 
@@ -646,25 +635,24 @@ RQ2 tiếp tục đánh giá liệu các tập bằng chứng Top-k từ BM25, H
 
 RQ2 sử dụng cùng Gold support sets để so sánh khách quan, không giả định phương pháp đề xuất sẽ có Sufficiency@k cao hơn.
 
-### 14.8. Đóng góp khoa học dự kiến
+### 14.8. Đóng góp và giới hạn khẳng định
 
-RQ1c hướng đến một đóng góp phương pháp trong việc đối chiếu temporal provenance ở cấp bằng chứng tài chính dựa trên ngữ cảnh có thể truy vết, kết hợp cơ chế ra quyết định có chọn lọc khi thông tin không đầy đủ hoặc không nhất quán.
+RQ1c đóng góp một phương pháp đối chiếu temporal provenance ở cấp bằng chứng tài chính dựa trên nguồn có thể truy vết, kết hợp cơ chế ra quyết định có chọn lọc khi thông tin không đầy đủ hoặc không nhất quán.
 
 Giá trị khoa học cần được chứng minh thông qua:
 
-1. Sự khác biệt có ý nghĩa với các phương pháp xử lý temporal provenance đã công bố và parser hiện tại.
-2. Khả năng hiệu chỉnh provenance có căn cứ mà không làm tăng quá mức các quyết định sai.
-3. Tác động thực nghiệm đối với ranking và evidence sufficiency.
+1. Khả năng hiệu chỉnh provenance có căn cứ và bảo toàn candidate vốn đúng trên benchmark hiện tại.
+2. Tác động cấp candidate, pair và ranking được đo trên cùng frozen candidate pool.
+3. Quyền `ABSTAIN` và hai kiểm tra an toàn tách safety khỏi riêng metric ranking.
 
-**Lưu ý:** SG-STR hiện chỉ là phương pháp dự kiến. Tính mới, quy tắc thuật toán chi tiết và hiệu quả chưa được xác nhận.
+**Giới hạn:** chưa có PDF/query holdout độc lập; Gold chưa có nhãn `value_index → column → period`. Vì vậy chưa thể khẳng định precision, coverage, ranking gain hoặc tính mới so với toàn bộ công trình liên quan trên nguồn mới.
 
 ### 14.9. Công việc tiếp theo
 
-1. Audit các chunk bị temporal mismatch để xác định thông tin còn có thể khôi phục.
-2. Kiểm tra logic parser và provenance extraction hiện tại nhằm tránh trùng lặp chức năng.
-3. Đặc tả thuật toán reconciliation và các điều kiện từ chối hiệu chỉnh.
-4. Triển khai prototype, đánh giá chất lượng hiệu chỉnh và tác động đến RQ1.
-5. Đưa ranking mới vào đánh giá RQ2 khi Gold support annotations hoàn thành.
+1. Xây dựng tập PDF độc lập có doanh nghiệp, kỳ và layout mới; chia theo tài liệu, không chia ngẫu nhiên theo chunk.
+2. Chỉ tối ưu trọng số định vị, Soft lambda/trọng số trường và decision thresholds trên development/validation; khóa trước khi mở test độc lập.
+3. Bổ sung Gold alignment cấp giá trị nếu cần đánh giá correctness của từng ánh xạ.
+4. Đưa các ranking đã chốt vào RQ2 khi Gold support annotations hoàn thành.
 
 ---
 
@@ -949,7 +937,11 @@ Extracted Candidate Provenance
 
 Đo mức degradation khi provenance tự động không hoàn hảo và phân tích loại lỗi gây ảnh hưởng cho Hard/Soft.
 
-### C4 — Evidence-set sufficiency evaluation
+### C4 — Source-grounded selective temporal reconciliation
+
+Định vị bằng chứng bảng trong PDF, khôi phục ánh xạ giá trị–cột–tiêu đề–kỳ và chỉ hiệu chỉnh temporal provenance khi có đủ căn cứ nguồn cùng các kiểm tra an toàn.
+
+### C5 — Evidence-set sufficiency evaluation
 
 Đánh giá liệu retrieved/reranked evidence set có đủ hỗ trợ toàn bộ information requirement của query hay không.
 
@@ -989,7 +981,8 @@ financial PDF complexity
 + brittleness of hard provenance constraints
 + relevance not equal to sufficiency
 → need for controlled provenance-aware ranking
-  and evidence-set sufficiency evaluation
+  + selective source-grounded temporal reconciliation
+  + evidence-set sufficiency evaluation
 ```
 
 ---
@@ -1046,17 +1039,13 @@ Không yêu cầu annotate lại toàn bộ nếu old annotation có thể reuse
 
 ## 26. Thứ tự ưu tiên nghiên cứu
 
-1. Hoàn tất benchmark v2 annotation.
-2. Resolve metadata/validator consistency.
-3. Rebuild Gold Evidence.
-4. Full validation.
-5. Freeze final benchmark hashes/config.
-6. Run final RQ1a.
-7. Run RQ1b trên cùng frozen benchmark.
-8. Error/robustness analysis.
-9. Finalize exact RQ2 annotation/evaluation methodology.
-10. Run RQ2.
-11. Optional downstream QA nếu còn thời gian.
+1. Giữ nguyên benchmark RQ1 v2, frozen hashes và các kết quả RQ1a/RQ1b đã chốt.
+2. Giữ nguyên implementation/artifact RQ1c hiện tại; xây dựng holdout độc lập trước khi đưa ra tuyên bố khái quát.
+3. Đặc tả và thực hiện tối ưu trọng số/threshold chỉ trên development/validation, rồi khóa trước test độc lập.
+4. Hoàn tất annotation hỗ trợ RQ2 và chốt Gold support mapping.
+5. Chốt Coverage/Sufficiency và K, sau đó chạy RQ2 trên các ranking đã chốt.
+6. Hoàn thiện backend/database, tích hợp demo và kiểm thử hệ thống.
+7. Viết luận văn, tài liệu và slide; downstream QA nâng cao vẫn là tùy chọn nếu đủ thời gian.
 
 ---
 

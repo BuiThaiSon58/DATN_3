@@ -1,0 +1,2877 @@
+{
+  "corrected_sets": {
+    "B1": [
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_005"
+    ],
+    "B2": [
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_005",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_007",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_010",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_012",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_013",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_015",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_016",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_004",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_007",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_001",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_005",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_005",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_006",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_010",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0048_table_006",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_002",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_005"
+    ],
+    "SG_STR": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_001",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_003",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_006",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_008",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_010",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_012",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_015",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_018",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_001",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_002",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_004",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_007",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_008",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_009",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_010",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_014",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_008",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_009",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_006",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_007",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_013",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_015",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_016",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_002",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0058_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0059_table_004",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0059_table_007",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0061_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0061_table_003",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0061_table_004"
+    ]
+  },
+  "partition_counts": {
+    "B1+B2": 1,
+    "B2": 18,
+    "NONE": 36,
+    "SG_STR": 37
+  },
+  "partitions": {
+    "B1+B2": [
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_005"
+    ],
+    "B2": [
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_007",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_010",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_012",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_013",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_015",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_016",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_004",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_007",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_001",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_005",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_005",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_006",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_010",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0048_table_006",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_002",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_005"
+    ],
+    "NONE": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_001",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_002",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_005",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_006",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_008",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_011",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_012",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_014",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_015",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0010_table_001",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0010_table_002",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0010_table_004",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0010_table_005",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_001",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_003",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_005",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_008",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_011",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_012",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_016",
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0028_table_002",
+      "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_004",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_006",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_001",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_002",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_003",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_004",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_006",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_008",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_009",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_012",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_table_013",
+      "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_009"
+    ],
+    "SG_STR": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_001",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_003",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_006",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_008",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_010",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_012",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_015",
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_018",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_001",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_002",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_004",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_007",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_008",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_009",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_010",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_014",
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_008",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_009",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_006",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_007",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_013",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_015",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_016",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_002",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0058_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0059_table_004",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0059_table_007",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0061_table_001",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0061_table_003",
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0061_table_004"
+    ]
+  },
+  "reconciliation_audit": {
+    "B1": [
+      {
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_005",
+        "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      }
+    ],
+    "B2": [
+      {
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_005",
+        "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_007",
+        "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_010",
+        "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_012",
+        "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_013",
+        "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_015",
+        "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_016",
+        "document_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 10,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_004",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 10,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_007",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 10,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_001",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 12,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_005",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 12,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 12,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_005",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 47,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_006",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 47,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_010",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 47,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0048_table_006",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 48,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_002",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 49,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_005",
+        "document_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+        "source_page": 49,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-03-31"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-03-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-03-31"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      }
+    ],
+    "SG_STR": [
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_001",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_003",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_006",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_008",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_010",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_012",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_015",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_018",
+        "document_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_page": 7,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-03-31"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-03-31"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_001",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_002",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_004",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_007",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_008",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_009",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_010",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_014",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+        "document_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme",
+        "source_page": 6,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "YEAR",
+            "2025-01-01",
+            "2025-12-31"
+          ],
+          [
+            "YEAR",
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-01-01",
+            "2026-06-30"
+          ],
+          [
+            "RANGE",
+            "2026-04-01",
+            "2026-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_001",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 10,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2024-04-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2024-04-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_008",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 10,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2024-04-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2024-04-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_009",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 10,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2024-04-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2024-04-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-04-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_001",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 12,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_006",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 12,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_007",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 12,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_013",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 12,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_015",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 12,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_016",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 12,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 13,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_002",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 13,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0058_table_001",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 58,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0059_table_004",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 59,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0059_table_007",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 59,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0061_table_001",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 61,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0061_table_003",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 61,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      },
+      {
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0061_table_004",
+        "document_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat",
+        "source_page": 61,
+        "outcome": "CORRECT_CORRECTION",
+        "original_extracted_keys": [
+          [
+            "POINT_IN_TIME",
+            "2024-06-30"
+          ],
+          [
+            "POINT_IN_TIME",
+            "2025-06-30"
+          ]
+        ],
+        "predicted_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_keys": [
+          [
+            "RANGE",
+            "2024-01-01",
+            "2024-06-30"
+          ],
+          [
+            "RANGE",
+            "2025-01-01",
+            "2025-06-30"
+          ]
+        ],
+        "gold_value_alignment_status": "NOT_ANNOTATED"
+      }
+    ]
+  },
+  "b2_special_analysis": {
+    "HPG_Q2_2026": {
+      "count": 7,
+      "outcome_counts": {
+        "CORRECT_CORRECTION": 7
+      },
+      "gold_period_set_assessment": "ALL_MATCH_GOLD",
+      "value_column_alignment_assessment": "NOT_ANNOTATED",
+      "chunk_ids": [
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_005",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_007",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_010",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_012",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_013",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_015",
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_016"
+      ]
+    },
+    "VNM_Q1_2025": {
+      "count": 12,
+      "outcome_counts": {
+        "CORRECT_CORRECTION": 12
+      },
+      "gold_period_set_assessment": "ALL_MATCH_GOLD",
+      "value_column_alignment_assessment": "NOT_ANNOTATED",
+      "chunk_ids": [
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_004",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_007",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_001",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_005",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_005",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_006",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0047_table_010",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0048_table_006",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_002",
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0049_table_005"
+      ]
+    }
+  }
+}

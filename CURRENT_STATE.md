@@ -1,18 +1,18 @@
 # CURRENT_STATE.md
 
 **Dự án:** Đồ án tốt nghiệp
-**Ngày ghi nhận trạng thái:** 2026-10-19
-**Phiên bản trạng thái:** 2.0
+**Ngày ghi nhận trạng thái:** 2026-10-25
+**Phiên bản trạng thái:** 2.1
 
 > Tệp này phản ánh trạng thái thực hiện hiện tại, không thay thế MASTER_CONTEXT hoặc DECISION_LOG.
-> Phiên bản 2.0 cập nhật tiến độ gán nhãn hỗ trợ RQ2 từ các tệp hiện có; không thay đổi nhãn, dữ liệu hay kết quả thí nghiệm.
+> Phiên bản 2.1 bổ sung trạng thái hoàn tất RQ1c, kết quả đánh giá và việc hợp nhất artifact; đồng thời cập nhật tiến độ nhập annotation RQ2 từ kiểm tra trực tiếp ngày 2026-10-25. Không thay đổi frozen benchmark, Gold labels hoặc tự chốt Gold hỗ trợ RQ2.
 > “Dữ liệu chuẩn” chỉ dữ liệu Gold đã được kiểm tra; “dữ liệu trích xuất” chỉ dữ liệu Extracted từ hệ thống tự động; “thông tin nguồn gốc” tương ứng với provenance. Các tên trường, mã trạng thái, tên phương pháp và đường dẫn được giữ nguyên để đối chiếu với mã nguồn.
 
 ---
 
 ## 1. Giai đoạn nghiên cứu hiện tại
 
-RQ1a/RQ1b đã hoàn tất chạy và phân tích. Yêu cầu thông tin của truy vấn và các trường hợp loại trừ ngữ nghĩa trong RQ2 đã được người dùng phê duyệt và chốt cố định. Ánh xạ hỗ trợ RQ2 đang được gán nhãn: 4.470/4.650 cặp đã có nhãn, 147/155 đơn vị đã nhập lựa chọn nhóm hỗ trợ (kể cả lựa chọn rỗng). Đây chưa phải Gold hỗ trợ cuối cùng; đặc tả chỉ số/K, đánh giá RQ2, kiểm tra bản phát hành và viết khóa luận chưa hoàn tất.
+RQ1a/RQ1b đã hoàn tất chạy và phân tích. RQ1c đã hoàn tất chuỗi khảo sát, triển khai SG-STR và hai baseline, full inference Gold-blind, Gold evaluation, pair-impact/ranking evaluation và ablation an toàn trên frozen benchmark hiện tại. Chưa có holdout PDF độc lập nên chưa thể khẳng định khả năng khái quát. Yêu cầu thông tin của truy vấn và các trường hợp loại trừ ngữ nghĩa trong RQ2 đã được người dùng phê duyệt và chốt cố định. Kiểm tra trực tiếp ngày 2026-10-25 cho thấy 4.650/4.650 cặp RQ2 đã có nhãn; 147/155 đơn vị đã nhập lựa chọn nhóm hỗ trợ, còn tám đơn vị `null`. Đây mới là tiến độ nhập annotation, chưa phải Gold hỗ trợ cuối cùng; đặc tả chỉ số/K, đánh giá RQ2, kiểm tra bản phát hành và viết khóa luận chưa hoàn tất.
 
 - 841/841 bản ghi thông tin nguồn gốc ứng viên và 2610/2610 bản ghi mức độ liên quan có trạng thái ANNOTATED.
 - Gold Evidence có 87 bản ghi, 97 cặp truy vấn–đoạn liên quan, 65 truy vấn có ít nhất một đoạn liên quan trong tập ứng viên và 22 truy vấn không có.
@@ -23,9 +23,10 @@ RQ1a/RQ1b đã hoàn tất chạy và phân tích. Yêu cầu thông tin của t
 - Đã hoàn tất kết quả Hard/Soft Extracted của RQ1b, đánh giá kết hợp và bản kê lần chạy. Cấu hình được ghi đè trong bộ nhớ, không sửa `config.py`.
 - Bộ kết quả phân tích lỗi RQ1b hậu nghiệm riêng gồm đối chiếu đoạn duy nhất, tác động lên cặp Gold, chuyển đổi kết quả truy vấn, trường hợp đại diện và kiểm định thống kê. Nó không được dùng để truy hồi hoặc xếp hạng. Bộ `rq1b_error_analysis_v2` đã chuẩn hóa diễn đạt/cấu trúc dữ liệu, kiểm tra và chốt ở cấp bộ kết quả (mục 18, 37, 38).
 - Sáu cặp hình PNG/PDF phân tích lỗi RQ1b được tạo từ bộ kết quả đã kiểm tra, không sửa đầu vào.
+- RQ1c chạy trên cùng 841 candidates: 345 `table_row`, 496 `text`. SG-STR sửa đúng 37/92 table temporal mismatches, không ghi nhận false correction sau hai kiểm tra an toàn; Hard MRR trên 65 candidate-answerable queries tăng từ 0,606923 lên 0,706923. Chi tiết và giới hạn ở mục 43.
 - Yêu cầu RQ2 v1: 81/81 truy vấn đủ điều kiện HUMAN_APPROVED, 155 đơn vị bằng chứng, sáu HUMAN_APPROVED_EXCLUSION; toàn bộ 87 truy vấn RQ1 được giữ nguyên. Chốt yêu cầu không đồng nghĩa xác nhận số liệu OCR hoặc xác lập đoạn hỗ trợ.
 - Dữ liệu chuẩn: `data/gold/rq1/` và các tệp cấp đầu trong `data/gold/rq2/`. Quy tắc RQ2 ở `data/gold/rq2/rules/`, tệp đang gán nhãn ở `data/gold/rq2/support_annotation/`; không tự coi các tệp làm việc là Gold cuối. Phần `audit_trail/` đã được dọn theo yêu cầu người dùng; `data/output/rq2/` hiện trống.
-- Tiếp theo: nhập nhãn 180 cặp còn trống của Q067–Q069, xử lý sáu cặp NEEDS_REVIEW, hoàn tất lựa chọn nhóm hỗ trợ và kiểm tra đồng bộ trước khi chốt. Worklist đã khôi phục và kiểm tra cấu trúc đạt. Chốt quy tắc độ đầy đủ/độ bao phủ và K trước khi đánh giá. Cần rà soát Git/bản phát hành và viết Kết quả/Thảo luận; việc gán nhãn yêu cầu không còn chờ thực hiện. Chi tiết tiến độ và giới hạn kiểm tra ở mục 42.
+- Tiếp theo: xây dựng tập PDF độc lập và quy trình tối ưu trọng số/threshold không rò rỉ Gold cho RQ1c; đồng thời xử lý bảy cặp `NEEDS_REVIEW`, tám đơn vị có `human_support_sets=null`, rà soát nhóm hỗ trợ và kiểm tra đồng bộ trước khi chốt RQ2. Chốt quy tắc độ đầy đủ/độ bao phủ và K trước khi đánh giá. Cần rà soát bản phát hành và viết Kết quả/Thảo luận; người dùng tự commit/push thủ công. Chi tiết ở mục 42–43.
 
 ---
 
@@ -37,6 +38,7 @@ PDF
 → trích xuất thông tin nguồn gốc
 → chuẩn hóa thông tin nguồn gốc
 → tạo ứng viên bằng BM25
+→ hiệu chỉnh kỳ có chọn lọc dựa trên PDF nguồn
 → xếp hạng có xét thông tin nguồn gốc
 → đánh giá độ đầy đủ của bằng chứng
 ```
@@ -46,6 +48,7 @@ PDF
 ```text
 RQ1a
 RQ1b
+RQ1c
 RQ2
 ```
 
@@ -641,7 +644,7 @@ Trạng thái:
 - Loại trừ ngữ nghĩa: 6 HUMAN_APPROVED_EXCLUSION.
 - Tập truy vấn RQ1 chuẩn: 87, không đổi.
 - Trường hợp chờ phân xử / yêu cầu chưa giải quyết / bản nháp trong dữ liệu chuẩn: 0 / 0 / 0.
-- Ánh xạ hỗ trợ đơn vị: đang gán nhãn; 4.470/4.650 cặp có nhãn, chưa tạo Gold hỗ trợ cuối.
+- Ánh xạ hỗ trợ đơn vị: 4.650/4.650 cặp đã có nhãn trong tệp làm việc; còn bảy `NEEDS_REVIEW`, tám đơn vị chưa chốt `human_support_sets`, chưa tạo Gold hỗ trợ cuối.
 - Gán nhãn độ đầy đủ tổng thể: chưa hoàn tất do thiếu ánh xạ hỗ trợ.
 - Quy tắc độ bao phủ/độ đầy đủ và K: chưa chốt.
 - Bộ đánh giá ở cấp tập bằng chứng / thí nghiệm RQ2: chưa bắt đầu.
@@ -768,11 +771,13 @@ Tệp khóa v1 cha không có mã băm mã truy hồi. Chuyển đổi đã ki�
 
 Đã hoàn tất: chuyển đổi/đối chiếu thay đổi v2; rà soát 60 nhãn liên quan; ba nhãn nguồn gốc chuẩn mới; ghép dữ liệu chuẩn; sửa truy vấn nhúng/ghim lại; chọn cấu hình v2; Hard Gold, Soft Gold và đánh giá.
 
-Cũng đã hoàn tất: kiểm tra chỉ đọc triển khai/đầu ra, chẩn đoán từng truy vấn, trực quan hóa đánh giá RQ1a/RQ1b, dọn dẹp đúng phạm vi, sửa trình kiểm tra độc lập, chuẩn hóa diễn đạt/cấu trúc RQ1b và bảo trì Git/thư viện. Công việc còn lại: giữ/rà soát trạng thái nhất quán, ghi bản Git/đẩy, kiểm tra bản tải mới và viết Kết quả/Thảo luận. Không khởi động lại gán nhãn, BM25, Hard/Soft hoặc đánh giá chỉ vì tệp cũ vẫn ghi đang chờ.
+Cũng đã hoàn tất: kiểm tra chỉ đọc triển khai/đầu ra, chẩn đoán từng truy vấn, trực quan hóa đánh giá RQ1a/RQ1b, dọn dẹp đúng phạm vi, sửa trình kiểm tra độc lập, chuẩn hóa diễn đạt/cấu trúc RQ1b và bảo trì Git/thư viện. Công việc còn lại: giữ/rà soát trạng thái nhất quán, để người dùng commit/push thủ công, kiểm tra bản tải mới và viết Kết quả/Thảo luận. Không khởi động lại gán nhãn, BM25, Hard/Soft hoặc đánh giá chỉ vì tệp cũ vẫn ghi đang chờ.
 
 Ngày 2026-10-11 đã hoàn tất phê duyệt cuối/ghép/chốt yêu cầu RQ2, di chuyển lịch sử và tổ chức đường dẫn Gold RQ1 (mục 40–41).
 
-Tiếp theo: hoàn tất gán nhãn hỗ trợ RQ2 và kiểm tra đồng bộ (mục 42), chốt quy tắc bao phủ và K, sau đó triển khai đánh giá cấp tập trên xếp hạng đã chốt. Chưa khẳng định hoàn tất rà soát/ghi bản Git/đẩy/kiểm tra bản tải mới.
+Đến 2026-10-25 đã hoàn tất RQ1c trên frozen benchmark: khảo sát nguồn, SG-STR, hai baseline, full inference, Gold/ranking evaluation, pair impact, ablation an toàn, hình minh họa và hợp nhất báo cáo/artifact (mục 43).
+
+Tiếp theo: xây dựng/khóa tập kiểm thử độc lập cho SG-STR, đặc tả tối ưu trọng số trên development/validation; hoàn tất gán nhãn hỗ trợ RQ2 và kiểm tra đồng bộ (mục 42), chốt quy tắc bao phủ và K, sau đó triển khai đánh giá cấp tập trên xếp hạng đã chốt. Chưa khẳng định hoàn tất kiểm tra bản tải mới. Người dùng giữ quyền commit/push thủ công; trợ lý không thực hiện hai thao tác này.
 
 ---
 
@@ -795,6 +800,9 @@ Kiểm tra cùng thông tin = PASS
 Trình kiểm tra truy vấn độc lập = PASS, 87 truy vấn / 0 cảnh báo (mục 23)
 Bản kê thí nghiệm RQ1b = hoàn tất
 Bản kê phân tích lỗi cuối = hoàn tất (rq1b_error_analysis_v2)
+RQ1c full inference/evaluation/report = hoàn tất trên frozen benchmark hiện tại
+RQ1c frozen pool/lock SHA-256 = khớp trước/sau
+RQ1c holdout PDF độc lập = chưa có
 Tái lập bản phát hành/bản tải mới = chưa kiểm tra
 Yêu cầu đủ điều kiện/loại trừ RQ2 = đã chốt, 81 / 6
 Đơn vị bằng chứng bắt buộc RQ2 = 155
@@ -810,7 +818,7 @@ Chỉ đồng bộ thủ công nguồn gốc truy vấn nhúng Q070/Q084; không
 ### Kiểm tra và khả năng tái lập
 
 1. Đã giải quyết xung đột trình kiểm tra với D018. Cần đối chiếu OpenCV cục bộ với requirements trước khi khẳng định tái lập môi trường; không đổi dữ liệu/bộ so khớp hoặc chạy lại đánh giá v2 vì sửa trình kiểm tra.
-2. Giữ trạng thái mã/thư mục làm việc/cấu hình/đầu vào/đầu ra với bản kê đầy đủ; kiểm tra việc ghi bản Git/đẩy, không giả định.
+2. Giữ trạng thái mã/thư mục làm việc/cấu hình/đầu vào/đầu ra với bản kê đầy đủ; người dùng tự kiểm tra và thực hiện commit/push, không giả định đã hoàn tất.
 3. Đối chiếu có chủ đích thông tin phụ cũ: báo cáo thay đổi ban đầu, bản kê đồng bộ, cờ khóa v2 lúc tạo, tệp chuẩn bị ứng viên duy nhất. Không dùng chúng làm nguồn trạng thái gán nhãn hiện tại. Chỗ giữ Gold Evidence tạm đã xóa 2026-09-16, không nhập vào Gold chuẩn.
 4. Hoàn tất/báo cáo kiểm tra thời gian toàn dữ liệu còn thiếu riêng; số lượng ANNOTATED không chứng nhận rà soát ngữ nghĩa toàn diện.
 
@@ -825,13 +833,20 @@ Chỉ đồng bộ thủ công nguồn gốc truy vấn nhúng Q070/Q084; không
 8. Hard Extracted, Soft Extracted, đánh giá kết hợp, phân tích suy giảm và kiểm định ghép cặp đã hoàn tất; không chạy lại để sửa trình bày.
 9. Chuẩn hóa diễn đạt/cấu trúc RQ1b đã hoàn tất: nhóm hậu nghiệm, thông tin khoảng tin cậy bootstrap ghép cặp chưa điều chỉnh và thuật ngữ cơ chế đã chốt trong `rq1b_error_analysis_v2`.
 10. Đã kiểm tra số lượng khoa học, chỉ số, khoảng tin cậy, giá trị p, kết luận Holm không đổi; không chạy lại truy hồi, xếp hạng hoặc đánh giá kết hợp.
-11. Ghi bản Git/đẩy trạng thái RQ1b nhất quán, kiểm tra bản tải mới, viết Kết quả/Thảo luận.
+11. Người dùng tự ghi bản Git/đẩy trạng thái nhất quán; còn cần kiểm tra bản tải mới và viết Kết quả/Thảo luận.
+
+### RQ1c
+
+12. Giữ nguyên frozen benchmark và các artifact RQ1c đã khóa; không điều chỉnh phương pháp theo Gold hiện tại để tăng metric.
+13. Xây dựng tập PDF độc lập theo tài liệu/doanh nghiệp/kỳ/layout mới, gồm cả bảng xác định được và nguồn thật sự mơ hồ; không chia ngẫu nhiên theo chunk.
+14. Chốt protocol development/validation/test. Chỉ tối ưu trọng số định vị, Soft lambda/trọng số trường và decision thresholds trên development/validation; khóa code/config/hash trước test độc lập.
+15. Nếu đánh giá correctness cấp giá trị, bổ sung Gold `value_index → source bbox → column → header path → period`; hiện nhãn này chưa có.
 
 ### RQ2
 
-13. Yêu cầu/loại trừ đã hoàn tất và chốt. Bộ quy tắc gán nhãn đang dùng ở `data/gold/rq2/rules/`; còn cần chốt quy tắc độ bao phủ/độ đầy đủ cấp tập và K chính/phụ. Không gán nhãn lại yêu cầu đã duyệt theo kết quả.
-14. Hoàn tất nhãn hỗ trợ còn thiếu, rà soát nhóm hỗ trợ và đồng bộ các tệp làm việc theo mục 42, sau đó mới chốt `unit_support.jsonl` theo yêu cầu riêng. Không coi nhãn liên quan RQ1 hoặc việc đã điền trường là xác nhận hỗ trợ đúng ngữ nghĩa.
-15. Chỉ khi Gold hỗ trợ và đặc tả đánh giá sẵn sàng mới triển khai bộ đánh giá cấp tập và chạy RQ2 phía sau xếp hạng đã chốt; không hàm ý truy hồi/xếp hạng lại.
+16. Yêu cầu/loại trừ đã hoàn tất và chốt. Bộ quy tắc gán nhãn đang dùng ở `data/gold/rq2/rules/`; còn cần chốt quy tắc độ bao phủ/độ đầy đủ cấp tập và K chính/phụ. Không gán nhãn lại yêu cầu đã duyệt theo kết quả.
+17. Hoàn tất nhãn hỗ trợ còn thiếu, rà soát nhóm hỗ trợ và đồng bộ các tệp làm việc theo mục 42, sau đó mới chốt `unit_support.jsonl` theo yêu cầu riêng. Không coi nhãn liên quan RQ1 hoặc việc đã điền trường là xác nhận hỗ trợ đúng ngữ nghĩa.
+18. Chỉ khi Gold hỗ trợ và đặc tả đánh giá sẵn sàng mới triển khai bộ đánh giá cấp tập và chạy RQ2 phía sau xếp hạng đã chốt; không hàm ý truy hồi/xếp hạng lại.
 
 ---
 
@@ -1325,9 +1340,9 @@ SHA-256 không đổi. Đã cập nhật đường dẫn đang dùng trong `conf
 
 ---
 
-## 42. Tiến độ gán nhãn hỗ trợ RQ2 — 2026-10-19
+## 42. Tiến độ gán nhãn hỗ trợ RQ2 — ghi nhận 2026-10-19, kiểm tra lại 2026-10-25
 
-Đếm trực tiếp từ các tệp đang làm việc, không suy ra hoàn tất từ tên tệp hoặc vị trí dưới `data/gold/`. Chỉ cập nhật tài liệu; không sửa annotation hoặc chạy thực nghiệm.
+Đếm trực tiếp lại từ các tệp đang làm việc ngày 2026-10-25, không suy ra hoàn tất từ tên tệp hoặc vị trí dưới `data/gold/`. Chỉ cập nhật tài liệu; không sửa annotation hoặc chạy thực nghiệm.
 
 ### Phạm vi và số lượng
 
@@ -1335,16 +1350,16 @@ Yêu cầu đã chốt vẫn là 81 truy vấn, 155 đơn vị; sáu query loạ
 
 | Nội dung | Số lượng |
 |---|---:|
-| Cặp đã có `proposed_label` | 4.470 / 4.650 |
-| Query đã điền nhãn cho toàn bộ cặp, kể cả nhãn cần rà soát | 78 / 81 |
-| Cặp chưa nhập nhãn | 180, thuộc Q067–Q069, mỗi query 60 |
-| Nhãn FULL / PARTIAL / NONE / NEEDS_REVIEW | 79 / 135 / 4.250 / 6 |
+| Cặp đã có `proposed_label` | 4.650 / 4.650 |
+| Query đã điền nhãn cho toàn bộ cặp, kể cả nhãn cần rà soát | 81 / 81 |
+| Cặp chưa nhập nhãn | 0 |
+| Nhãn FULL / PARTIAL / NONE / NEEDS_REVIEW | 80 / 141 / 4.422 / 7 |
 | Đơn vị đã nhập `human_support_sets`, chưa đồng nghĩa đã kiểm chứng xong | 147 / 155 |
 | Lựa chọn có nhóm / lựa chọn rỗng `[]` / chưa kết luận `null` | 79 / 68 / 8 |
 
-Cả 4.470 cặp có nhãn đều có đúng tám trường đã thống nhất và lý do không rỗng. Trong 180 cặp trống nhãn, 176 bản ghi còn cấu trúc mười trường, bốn bản ghi còn mười ba trường; chưa chuẩn hóa chúng trong lần kiểm tra này. Tám đơn vị chưa nhập lựa chọn nhóm là Q011/U1, Q017/U1, Q026/U1–U2, Q056/U2, Q068/U2, Q077/U1 và Q083/U1.
+Cả 4.650 cặp có cùng tám trường đã thống nhất; `proposed_label`, `support_type` và `support_reason` đều không rỗng. Tệp có 4.650 khóa query–unit–chunk duy nhất. Tám đơn vị chưa nhập lựa chọn nhóm là Q011/U1, Q017/U1, Q026/U1–U2, Q056/U2, Q068/U2, Q077/U1 và Q083/U1.
 
-Sáu cặp còn nhãn NEEDS_REVIEW: Q017/U1/C21, Q026/U1/C27, Q026/U2/C27, Q056/U2/C02, Q077/U1/C23 và Q083/U1/C26. Nhãn đã điền không đồng nghĩa đã giải quyết các nghi vấn này hoặc đã kiểm tra đúng ngữ nghĩa.
+Bảy cặp còn nhãn `NEEDS_REVIEW`: Q017/U1/C21, Q026/U1/C27, Q026/U2/C27, Q056/U2/C02, Q068/U2/C29, Q077/U1/C23 và Q083/U1/C26. Nhãn đã điền không đồng nghĩa đã giải quyết các nghi vấn này hoặc đã kiểm tra đúng ngữ nghĩa.
 
 ### Tệp làm việc và quy tắc hiện hành
 
@@ -1360,8 +1375,58 @@ Quy trình giản lược không yêu cầu nhật ký/phê duyệt riêng hoặ
 
 ### Điểm cần xử lý trước khi chốt
 
-Lỗi `Worklist differs from surviving evidence/requirements` đã được sửa theo yêu cầu người dùng: khôi phục riêng 180 bản ghi Q067–Q069 từ bộ dựng nguồn còn giữ, bổ sung đúng câu hỏi/đơn vị/chunk/ngữ cảnh. Định danh query/unit/display/chunk và thứ tự được giữ nguyên; 4.470 dòng còn lại cùng các dòng trống phân cách giữ nguyên byte. Lệnh chỉ đọc `python -B -X utf8 scripts/rebuild_rq2_annotation_files.py --check` hiện PASS; cả 15 bài kiểm thử trong `scripts/test_rebuild_rq2_annotation_files.py` PASS. Mã băm 173 tệp dữ liệu khác không đổi. Không chạy lệnh dựng lại toàn bộ, không sửa nhãn, lựa chọn nhóm hoặc nội dung nguồn cố định.
+Lỗi `Worklist differs from surviving evidence/requirements` đã được sửa theo yêu cầu người dùng: khôi phục riêng 180 bản ghi Q067–Q069 từ bộ dựng nguồn còn giữ, bổ sung đúng câu hỏi/đơn vị/chunk/ngữ cảnh. Định danh query/unit/display/chunk và thứ tự được giữ nguyên; 4.470 dòng còn lại cùng các dòng trống phân cách giữ nguyên byte ở thời điểm sửa cấu trúc. Lệnh chỉ đọc `python -B -X utf8 scripts/rebuild_rq2_annotation_files.py --check` được chạy lại ngày 2026-10-25 và PASS với 4.650 pair rows, 155 unit rows, 0 blank pair labels. Lần kiểm tra này không chạy lệnh dựng lại, không sửa nhãn, lựa chọn nhóm hoặc nội dung nguồn cố định.
 
-Q067–Q069 trống nhãn cặp nhưng đã có lựa chọn nhóm ở năm trong sáu đơn vị; cần đối chiếu đồng bộ chứ không kết luận các query này chưa được làm gì. Worklist đã sửa; còn cần hoàn tất nhãn còn trống, rà soát tám lựa chọn null và sáu cặp cần kiểm tra, đối chiếu singleton FULL/nhóm kết hợp/nhóm thay thế và cập nhật needs_review theo kết luận thực tế. Không tự xem 122 mục cũ đều còn mở hoặc đều đã đóng. Kiểm tra kỹ thuật đạt không chứng nhận các lựa chọn đúng ngữ nghĩa hoặc Gold hỗ trợ đã hoàn tất.
+Q067–Q069 hiện không còn nhãn cặp trống. Phân bố ba query này là: Q067 có 60 `NONE`; Q068 có 1 `FULL`, 1 `NEEDS_REVIEW`, 58 `NONE`; Q069 có 6 `PARTIAL`, 54 `NONE`. Còn cần rà soát tám lựa chọn `null` và bảy cặp cần kiểm tra, đối chiếu singleton FULL/nhóm kết hợp/nhóm thay thế và cập nhật needs_review theo kết luận thực tế. Không tự xem 122 mục cũ đều còn mở hoặc đều đã đóng. Kiểm tra kỹ thuật đạt không chứng nhận các lựa chọn đúng ngữ nghĩa hoặc Gold hỗ trợ đã hoàn tất.
 
 Chưa tạo `data/gold/rq2/unit_support.jsonl`. Bản kê chuẩn vẫn ghi `support_mapping_final=false`, `evaluation_ready=false`; chưa chạy đánh giá cấp tập hoặc thí nghiệm RQ2. Không đồng nhất số lựa chọn rỗng với tỷ lệ thiếu bằng chứng hay bất kỳ metric nào. D025 ghi nhận quy trình làm việc giản lược và vị trí hiện tại, thay phần quy ước lưu truy vết cũ của D024; không thay yêu cầu đã chốt theo D023.
+
+---
+
+## 43. Trạng thái RQ1c và hợp nhất artifact — 2026-10-25
+
+### Phạm vi và tính toàn vẹn
+
+RQ1c dùng frozen BM25 Top-30 pool gồm 87 queries, 2.610 query–candidate pairs và 841 unique candidates: 345 `table_row`, 496 `text`. Không chạy lại chunking hoặc BM25; không sửa PDF, pool, lock, Gold labels, matcher hoặc kết quả RQ1 cũ.
+
+| Artifact | SHA-256 | Trạng thái |
+|---|---|---|
+| Frozen candidate pool | `52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f` | không đổi trước/sau |
+| Frozen candidate lock | `3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be` | không đổi trước/sau |
+
+Trong 841 candidates có 322 temporal mismatches: 188 `EMPTY`, 41 `PARTIAL`, 93 `REPRESENTATION`. Phạm vi hiệu chỉnh hiện tại là 92 `table_row` temporal mismatches; `text` candidates nhận `SKIP`.
+
+### Implementation và kết quả
+
+Hai baseline và SG-STR dùng cùng khâu định vị dòng số liệu gốc đã làm sạch; vì vậy B1/B2 là conditional comparison, không phải hai pipeline PDF độc lập hoàn toàn. Inference không dùng query text, query periods, Gold provenance hoặc Gold relevance để suy period. Gold chỉ được mở sau khi inference hoàn tất, được ghi/hash và vượt qua integrity gate.
+
+| Phương pháp | Sửa đúng / 92 | Sửa sai candidate vốn đúng | Correct sau / 345 | Hard MRR / 65 | Soft MRR / 65 |
+|---|---:|---:|---:|---:|---:|
+| Original Extracted | 0 | 0 | 253 | 0,606923 | 0,714640 |
+| OCR và quy tắc thời gian | 1 | 0 | 254 | 0,606923 | 0,714640 |
+| Tái dựng cấu trúc bảng | 19 | 0 | 272 | 0,622308 | 0,715922 |
+| SG-STR | 37 | 0 | 290 | 0,706923 | 0,719256 |
+
+SG-STR final có 496 `SKIP`, 160 `KEEP_VERIFIED`, 37 `RECONCILE`, 148 `ABSTAIN`. Phiên bản trước hai kiểm tra an toàn có 41 reconciliations, gồm 37 sửa đúng và 4 false corrections. Kiểm tra phạm vi tiêu đề cha và kiểm tra xung đột kỳ thời gian chuyển bốn ca sai sang `ABSTAIN` mà không làm mất ca sửa đúng.
+
+Ba mươi bảy corrected chunks ảnh hưởng 80 query–candidate pairs thuộc 30 queries; 37 pairs đổi temporal compatibility, 19 chuyển `FILTERED_TO_KEPT`, 0 chuyển ngược lại. Trong 19 pairs được giữ mới có 10 Gold và 9 non-Gold. Hard Gold-pair survival tăng từ 49/97 lên 59/97.
+
+Unit/integrity suite cuối của hai baseline đạt 30/30. Mỗi baseline tạo đúng 841 records, 841 unique IDs và 496 `SKIP`; 84/84 source pages được xử lý. B1 complete reconstruction 159/345, B2 189/345.
+
+### Artifact đang giữ
+
+- Khảo sát và implementation SG-STR: `data/gold/rq1/rq1c_audit/`.
+- Mã nguồn, cấu hình, cache OCR, full inference, evaluation data, manifests, figures và báo cáo cuối: `data/output/rq1/rq1c/`.
+- Báo cáo tổng hợp duy nhất ở cấp thư mục RQ1c: `data/output/rq1/rq1c/RQ1C_FINAL_REPORT.md`.
+- Các báo cáo milestone/development/downstream riêng và output trùng hoặc đã bị full run thay thế đã được hợp nhất rồi loại bỏ. Manifest hiện hành chỉ tham chiếu file còn tồn tại và giữ hash lịch sử của artifact đã loại trong metadata consolidation.
+
+### Giới hạn và việc tiếp theo
+
+- `UNKNOWN`: chưa có PDF/query holdout độc lập; tám PDF hiện tại đều đã tham gia khảo sát hoặc phát triển.
+- `UNKNOWN`: Gold chỉ có period set cấp candidate, chưa có `value_index → column → period` để xác minh mọi alignment cấp giá trị.
+- `UNKNOWN`: precision, coverage, ranking gain, trọng số và threshold có giữ được trên doanh nghiệp/kỳ/layout mới hay không.
+- Tập độc lập và protocol tối ưu trọng số/threshold mới là kế hoạch; quy mô, thành phần và cấu hình cuối chưa được xác định.
+
+### Trạng thái repository và quyền xuất bản
+
+Nhánh hiện tại là `main`, HEAD quan sát là `bd1098d`. Working tree có `.gitignore` đã sửa, hai tệp Word tracked hiện hiển thị deleted vì người dùng chủ động chuyển chúng ra nơi lưu trữ, cùng hai thư mục RQ1c chưa được theo dõi. `.gitignore` đã thêm `~$*.docx` để bỏ qua Office lock files. Người dùng sẽ tự commit và push thủ công; trợ lý không commit hoặc push kể cả khi có yêu cầu nhắc lại, mà chỉ ghi chú để người dùng thực hiện.

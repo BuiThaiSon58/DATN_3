@@ -1,0 +1,41 @@
+{
+  "method_version": "SG_STR_C1_C8_FINAL_V1",
+  "phase": "INFERENCE_COMPLETE_BEFORE_GOLD_ACCESS",
+  "input_policy": "FROZEN_CANDIDATE_PLUS_SOURCE_PDF",
+  "query_or_gold_used": false,
+  "constraint_order": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C8",
+    "C7",
+    "C6"
+  ],
+  "candidate_count": 841,
+  "table_candidate_count": 345,
+  "duplicate_candidate_content_conflicts": 0,
+  "page_errors": [],
+  "decision_counts_pre_gold": {
+    "SKIP": 496,
+    "KEEP_VERIFIED": 160,
+    "RECONCILE": 37,
+    "ABSTAIN": 148
+  },
+  "pool": {
+    "path": "data\\output\\rq1\\shared\\v2\\query_candidates_v2.jsonl",
+    "sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f"
+  },
+  "lock": {
+    "path": "data\\output\\rq1\\shared\\v2\\query_candidates_v2.lock.json",
+    "sha256": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be"
+  },
+  "outputs": {
+    "rq1c_source_evidence.jsonl": "3ef21efae3066ff0de944469ac400dada376c3c4a3a8c7828c638fbc3d60d9f0",
+    "rq1c_final_decisions.jsonl": "85a332ae13844a1067f10ac3538dd394df5f98f26d064486d0f323141a41fb7a"
+  },
+  "script_sha256": "bbf9c98d3827b5d1cfa70a4e926bbfbe72aab2bf4f2368d9f358b9c9cbf28072",
+  "git_head": "bd1098d93f38d663c7b7dae70529ef7f385406aa",
+  "elapsed_ms": 425803.877
+}

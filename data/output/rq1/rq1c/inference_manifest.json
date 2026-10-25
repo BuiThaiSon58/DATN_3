@@ -1,0 +1,14 @@
+{
+  "method_version": "RQ1C_DOWNSTREAM_P1_P2_P3_V1",
+  "phase": "VARIANT_INFERENCE_COMPLETE_BEFORE_CANDIDATE_GOLD_ACCESS",
+  "query_or_candidate_gold_used_to_generate_periods": false,
+  "script_sha256": "e8c8ed80a74a84e811777bc30549bb8d62d0395fb0979eb94f80e63f63e86bbd",
+  "pool_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+  "lock_sha256": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+  "rq1c_decisions_sha256": "85a332ae13844a1067f10ac3538dd394df5f98f26d064486d0f323141a41fb7a",
+  "source_evidence_sha256": "3ef21efae3066ff0de944469ac400dada376c3c4a3a8c7828c638fbc3d60d9f0",
+  "outputs": {
+    "sgstr_provenance_view.jsonl": "8a70dd305bb08e5b9e634229cf677cd2e6ef8e5027b4e9c7e53327b1fb834148",
+    "ablation_decisions.jsonl": "20d94867653800cbde01aa0672131fd6f4050417a327d70f4cfe309e7ae9b619"
+  }
+}

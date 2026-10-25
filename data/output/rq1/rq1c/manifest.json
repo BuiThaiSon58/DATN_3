@@ -1,0 +1,51 @@
+{
+  "phase": "RQ1C_P1_P2_P3_CONSOLIDATED",
+  "frozen_integrity_pre": {
+    "pool": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "lock": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be"
+  },
+  "frozen_integrity_post": {
+    "pool": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "lock": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be"
+  },
+  "frozen_artifacts_unchanged": true,
+  "input_hashes": {
+    "queries": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
+    "gold_evidence": "15776e8fc4d771f2551b5ce215a39ae682c8619daef18bf0743f277d6af4b9bc",
+    "candidate_gold": "772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085",
+    "rq1c_final_decisions": "85a332ae13844a1067f10ac3538dd394df5f98f26d064486d0f323141a41fb7a",
+    "rq1c_source_evidence": "3ef21efae3066ff0de944469ac400dada376c3c4a3a8c7828c638fbc3d60d9f0"
+  },
+  "script_sha256": "e8c8ed80a74a84e811777bc30549bb8d62d0395fb0979eb94f80e63f63e86bbd",
+  "output_hashes": {
+    "sgstr_provenance_view.jsonl": "8a70dd305bb08e5b9e634229cf677cd2e6ef8e5027b4e9c7e53327b1fb834148",
+    "ablation_decisions.jsonl": "20d94867653800cbde01aa0672131fd6f4050417a327d70f4cfe309e7ae9b619",
+    "inference_manifest.json": "7c37e8bebc0a589d4df681fb6640e689f008c1efff1e3d38117088b7ba9ebb5e",
+    "pair_impact.jsonl": "e2374366ceff36dca44237bd3f5768a044e62178e0630014d2bd8b3b19053362",
+    "ablation_summary.json": "517a6fc36a42f476e5724592f2b962d503e0d4f3a7179bc1726cc554aa82a4f5",
+    "downstream_summary.json": "11909fc39bfb72398aced31eab4a07e3ff4a1ce45b4109e9f6999d816c3136e2",
+    "RQ1C_FINAL_REPORT.md": "427135bd7074a9e1269df02f2ed8873b00f3bf59595e8120019f3222c2ffdad5"
+  },
+  "post_run_consolidation": {
+    "performed_at": "2026-10-25",
+    "reason": "Human-readable stage reports and superseded derived outputs were consolidated into RQ1C_FINAL_REPORT.md.",
+    "frozen_inputs_modified": false,
+    "removed_output_hashes": {
+      "hard_filtering_sgstr.jsonl": "cb5867b2c2da4b2afaef50199ec2e3824cf2115d67513dd561e6a8f465c10c5e",
+      "soft_reranking_sgstr.jsonl": "b491799545f0a1f568173a53eaa2576521b921933b5fd0c398b992e66bed735f",
+      "evaluation/ranking_metrics.json": "ed7335e7ce438d5e8f759052e41b8275163f14e95fad65092f6222d9bb15df8a",
+      "evaluation/per_query_metrics.jsonl": "5683d4aef1e26deef63affc2083b038784370d3949567b05ddcf2dd4ac4a6bbc",
+      "evaluation/hard_diagnostics.json": "103a969b2521b1cb95a308cb112f5943bd4ef326264cd5105a14b0a40aa48bb2",
+      "evaluation/soft_diagnostics.json": "356a9972a62e49b2af13845033ad7502f06d48298afdaf39510fe78b800a3593",
+      "RQ1c_PAIR_IMPACT_REPORT.md": "0c5bf47a9a47d127ff45331a5b8f2853a49a77ce75b36aee305657669a6bcc46",
+      "RQ1c_RANKING_EVALUATION.md": "e5d022aa374d43dff358b8b2dbb330b6118fa0f9b3d6f16c1b8c1cad29f08fd4",
+      "RQ1c_METHOD_VALIDATION.md": "018b110a18370d90437a39e6018b5dc0e0aff2b0cb670208587c5e97e90575b1"
+    },
+    "retained_replacements": {
+      "hard_filtering_sgstr.jsonl": "milestone5/rankings/hard_sgstr.jsonl",
+      "soft_reranking_sgstr.jsonl": "milestone5/rankings/soft_sgstr.jsonl",
+      "evaluation/": "milestone5/ranking_evaluation/",
+      "stage_reports": "RQ1C_FINAL_REPORT.md"
+    }
+  }
+}

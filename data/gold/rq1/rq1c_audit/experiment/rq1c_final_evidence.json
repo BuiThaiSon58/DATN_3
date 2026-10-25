@@ -1,0 +1,553 @@
+{
+  "classification": "CONSOLIDATED_SMALL_CSV_EVIDENCE",
+  "schema_version": "1.0",
+  "content_policy": "Exact CSV headers and string cell values preserved; no inference or evaluation was recomputed during consolidation.",
+  "component_count": 7,
+  "total_record_count": 37,
+  "sections": {
+    "development_4_posthoc": {
+      "original_file": "E1_E2_posthoc_evaluation.csv",
+      "original_sha256": "b74de8ae3d92aea2dbbd8eb296c47f627c43a84a7cf29adb0313372092bf6ad2",
+      "columns": [
+        "case_id",
+        "chunk_id",
+        "reference_case_id",
+        "reference_status",
+        "e1_status",
+        "e1_row_localized",
+        "e1_table_region_localized",
+        "e1_reference_page_agreement",
+        "e2_status",
+        "e2_failure_reason",
+        "predicted_period_keys",
+        "reference_period_keys",
+        "e2_exact_period_set_match"
+      ],
+      "record_count": 4,
+      "records": [
+        {
+          "case_id": "A",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005",
+          "reference_case_id": "S5-04",
+          "reference_status": "PDF_VERIFIED",
+          "e1_status": "PASS",
+          "e1_row_localized": "True",
+          "e1_table_region_localized": "True",
+          "e1_reference_page_agreement": "True",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"], [\"RANGE\", \"2026-01-01\", \"2026-06-30\"], [\"RANGE\", \"2026-04-01\", \"2026-06-30\"]]",
+          "reference_period_keys": "[[\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"], [\"RANGE\", \"2026-01-01\", \"2026-06-30\"], [\"RANGE\", \"2026-04-01\", \"2026-06-30\"]]",
+          "e2_exact_period_set_match": "True"
+        },
+        {
+          "case_id": "B",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_008",
+          "reference_case_id": "S5-06",
+          "reference_status": "PDF_VERIFIED",
+          "e1_status": "PASS",
+          "e1_row_localized": "True",
+          "e1_table_region_localized": "True",
+          "e1_reference_page_agreement": "True",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "reference_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "e2_exact_period_set_match": "True"
+        },
+        {
+          "case_id": "C",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0004_table_011",
+          "reference_case_id": "S5-10",
+          "reference_status": "PDF_VERIFIED",
+          "e1_status": "PASS",
+          "e1_row_localized": "True",
+          "e1_table_region_localized": "True",
+          "e1_reference_page_agreement": "True",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"POINT_IN_TIME\", \"2025-12-31\"], [\"POINT_IN_TIME\", \"2026-06-30\"]]",
+          "reference_period_keys": "[[\"POINT_IN_TIME\", \"2025-12-31\"], [\"POINT_IN_TIME\", \"2026-06-30\"]]",
+          "e2_exact_period_set_match": "True"
+        },
+        {
+          "case_id": "D",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_table_001",
+          "reference_case_id": "S5-08",
+          "reference_status": "PDF_VERIFIED",
+          "e1_status": "PASS",
+          "e1_row_localized": "True",
+          "e1_table_region_localized": "True",
+          "e1_reference_page_agreement": "True",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"]]",
+          "reference_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"]]",
+          "e2_exact_period_set_match": "True"
+        }
+      ]
+    },
+    "gate10_source_review": {
+      "original_file": "E1_E2_gate10_source_review.csv",
+      "original_sha256": "d39a1861a91964a6b35a467ff3e7302914491bd60a756aacb6c0bf07452310d0",
+      "columns": [
+        "case_id",
+        "source_determinacy",
+        "ambiguity_stressor",
+        "pdf_verification_status",
+        "source_period_keys",
+        "source_observation"
+      ],
+      "record_count": 10,
+      "records": [
+        {
+          "case_id": "G01",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "DUPLICATE_VALUES_ACROSS_PARENT_GROUPS",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"RANGE\",\"2025-01-01\",\"2025-03-31\"],[\"RANGE\",\"2026-01-01\",\"2026-03-31\"]]",
+          "source_observation": "PDF page 7 shows QUÝ I and Lũy kế từ đầu năm đến cuối quý này over four year columns; Q1 makes both parent groups denote the same two canonical intervals, and the selected row repeats the same values across groups."
+        },
+        {
+          "case_id": "G02",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "OCR_MERGED_QUARTER_PARENT_TOKEN",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"RANGE\",\"2024-01-01\",\"2024-06-30\"],[\"RANGE\",\"2024-04-01\",\"2024-06-30\"],[\"RANGE\",\"2025-01-01\",\"2025-06-30\"],[\"RANGE\",\"2025-04-01\",\"2025-06-30\"]]",
+          "source_observation": "PDF page 8 has two visible parent groups, QUÝ II and Lũy kế từ đầu năm đến cuối quý này, over 2025/2024; inference OCR rendered QUÝII without a space and detected only the YTD parent."
+        },
+        {
+          "case_id": "G03",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "INLINE_DURATION_CUE_NOT_MODELED_AS_PARENT",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"RANGE\",\"2025-01-01\",\"2025-06-30\"],[\"RANGE\",\"2026-01-01\",\"2026-06-30\"]]",
+          "source_observation": "PDF page 7 is a cash-flow statement for 01/01/2026–30/06/2026 and prints 6 tháng đầu năm with 2026 and 2025; the duration cue is inline around each year rather than represented as a detected parent group."
+        },
+        {
+          "case_id": "G04",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "PARENT_SEMANTICS_OUTSIDE_LOCAL_SEARCH_WINDOW",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"RANGE\",\"2024-01-01\",\"2024-03-31\"],[\"RANGE\",\"2025-01-01\",\"2025-03-31\"]]",
+          "source_observation": "PDF page 10 explicitly states Giai đoạn ba tháng kết thúc ngày over 31/3/2025 and 31/3/2024; the selected row is governed by those columns, but no parent was found in the four-line parent search."
+        },
+        {
+          "case_id": "G05",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "STANDARD_SINGLE_PARENT_GROUP",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"RANGE\",\"2024-01-01\",\"2024-06-30\"],[\"RANGE\",\"2025-01-01\",\"2025-06-30\"]]",
+          "source_observation": "PDF page 12 explicitly states Giai đoạn sáu tháng kết thúc ngày over 30/6/2025 and 30/6/2024."
+        },
+        {
+          "case_id": "G06",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "REPEATED_ROW_LABEL_ON_PAGE_WITH_DIFFERENT_VALUES",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"POINT_IN_TIME\",\"2025-12-31\"],[\"POINT_IN_TIME\",\"2026-03-31\"]]",
+          "source_observation": "PDF page 3 is a balance sheet at 31/03/2026 with columns 31/03/2026 and 31/12/2025; Hàng tồn kho appears as both a total and a component, and bbox plus values identify the selected component row."
+        },
+        {
+          "case_id": "G07",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "EXPLICIT_PERIOD_IN_EACH_CHILD_HEADER",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"RANGE\",\"2024-04-01\",\"2024-06-30\"],[\"RANGE\",\"2025-04-01\",\"2025-06-30\"]]",
+          "source_observation": "PDF page 22 labels the two selected service-revenue columns directly as Quý II năm 2025 and Quý II năm 2024."
+        },
+        {
+          "case_id": "G08",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "TWO_PARENT_GROUPS_WITH_REPEATED_ENDPOINTS",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"RANGE\",\"2025-01-01\",\"2025-06-30\"],[\"RANGE\",\"2025-04-01\",\"2025-06-30\"],[\"RANGE\",\"2026-01-01\",\"2026-06-30\"],[\"RANGE\",\"2026-04-01\",\"2026-06-30\"]]",
+          "source_observation": "PDF page 11 shows Quý II kết thúc ngày and Giai đoạn sáu tháng kết thúc ngày, each over the repeated endpoints 30/6/2026 and 30/6/2025."
+        },
+        {
+          "case_id": "G09",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "BALANCE_SHEET_POINT_CONTROL",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"POINT_IN_TIME\",\"2024-12-31\"],[\"POINT_IN_TIME\",\"2025-06-30\"]]",
+          "source_observation": "PDF page 4 is a balance sheet at 30/6/2025 and explicitly has columns 30/6/2025 and 31/12/2024."
+        },
+        {
+          "case_id": "G10",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "BALANCE_SHEET_POINT_CONTROL",
+          "pdf_verification_status": "PDF_VERIFIED",
+          "source_period_keys": "[[\"POINT_IN_TIME\",\"2025-01-01\"],[\"POINT_IN_TIME\",\"2025-03-31\"]]",
+          "source_observation": "PDF page 8 is a balance sheet at 31/3/2025 and explicitly has columns 31/3/2025 and 1/1/2025."
+        }
+      ]
+    },
+    "gate10_posthoc": {
+      "original_file": "E1_E2_gate10_posthoc_evaluation.csv",
+      "original_sha256": "81ea7ec3591e14d239b7a41ba4bcbe66267bccb82123c581d540060a7db307a5",
+      "columns": [
+        "case_id",
+        "chunk_id",
+        "posthoc_stratum",
+        "source_determinacy",
+        "ambiguity_stressor",
+        "e1_status",
+        "e1_best_score",
+        "e1_second_score",
+        "e2_status",
+        "e2_failure_reason",
+        "predicted_period_keys",
+        "source_period_keys",
+        "exact_source_period_match",
+        "selective_decision_interpretation",
+        "pdf_verification_status"
+      ],
+      "record_count": 10,
+      "records": [
+        {
+          "case_id": "G01",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009",
+          "posthoc_stratum": "MISMATCH",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "DUPLICATE_VALUES_ACROSS_PARENT_GROUPS",
+          "e1_status": "PASS",
+          "e1_best_score": "0.959459",
+          "e1_second_score": "0.415865",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"RANGE\", \"2025-01-01\", \"2025-03-31\"], [\"RANGE\", \"2026-01-01\", \"2026-03-31\"]]",
+          "source_period_keys": "[[\"RANGE\", \"2025-01-01\", \"2025-03-31\"], [\"RANGE\", \"2026-01-01\", \"2026-03-31\"]]",
+          "exact_source_period_match": "True",
+          "selective_decision_interpretation": "RECONCILE_CORRECT",
+          "pdf_verification_status": "PDF_VERIFIED"
+        },
+        {
+          "case_id": "G02",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_005",
+          "posthoc_stratum": "MISMATCH",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "OCR_MERGED_QUARTER_PARENT_TOKEN",
+          "e1_status": "PASS",
+          "e1_best_score": "0.990323",
+          "e1_second_score": "0.470095",
+          "e2_status": "FAIL",
+          "e2_failure_reason": "TEMPORAL_HYPOTHESIS_INCOMPLETE",
+          "predicted_period_keys": "[]",
+          "source_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "exact_source_period_match": "False",
+          "selective_decision_interpretation": "ABSTAIN_SAFE_FALSE_NEGATIVE",
+          "pdf_verification_status": "PDF_VERIFIED"
+        },
+        {
+          "case_id": "G03",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_007",
+          "posthoc_stratum": "MISMATCH",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "INLINE_DURATION_CUE_NOT_MODELED_AS_PARENT",
+          "e1_status": "PASS",
+          "e1_best_score": "0.989655",
+          "e1_second_score": "0.489146",
+          "e2_status": "FAIL",
+          "e2_failure_reason": "TEMPORAL_HYPOTHESIS_INCOMPLETE",
+          "predicted_period_keys": "[]",
+          "source_period_keys": "[[\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2026-01-01\", \"2026-06-30\"]]",
+          "exact_source_period_match": "False",
+          "selective_decision_interpretation": "ABSTAIN_SAFE_FALSE_NEGATIVE",
+          "pdf_verification_status": "PDF_VERIFIED"
+        },
+        {
+          "case_id": "G04",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003",
+          "posthoc_stratum": "MISMATCH",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "PARENT_SEMANTICS_OUTSIDE_LOCAL_SEARCH_WINDOW",
+          "e1_status": "PASS",
+          "e1_best_score": "0.973418",
+          "e1_second_score": "0.378794",
+          "e2_status": "FAIL",
+          "e2_failure_reason": "TEMPORAL_HYPOTHESIS_INCOMPLETE",
+          "predicted_period_keys": "[]",
+          "source_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-03-31\"], [\"RANGE\", \"2025-01-01\", \"2025-03-31\"]]",
+          "exact_source_period_match": "False",
+          "selective_decision_interpretation": "ABSTAIN_SAFE_FALSE_NEGATIVE",
+          "pdf_verification_status": "PDF_VERIFIED"
+        },
+        {
+          "case_id": "G05",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_table_001",
+          "posthoc_stratum": "MISMATCH",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "STANDARD_SINGLE_PARENT_GROUP",
+          "e1_status": "PASS",
+          "e1_best_score": "0.984746",
+          "e1_second_score": "0.33402",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"]]",
+          "source_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"]]",
+          "exact_source_period_match": "True",
+          "selective_decision_interpretation": "RECONCILE_CORRECT",
+          "pdf_verification_status": "PDF_VERIFIED"
+        },
+        {
+          "case_id": "G06",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_013",
+          "posthoc_stratum": "MATCHED_CONTROL",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "REPEATED_ROW_LABEL_ON_PAGE_WITH_DIFFERENT_VALUES",
+          "e1_status": "PASS",
+          "e1_best_score": "0.94",
+          "e1_second_score": "0.439785",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"POINT_IN_TIME\", \"2025-12-31\"], [\"POINT_IN_TIME\", \"2026-03-31\"]]",
+          "source_period_keys": "[[\"POINT_IN_TIME\", \"2025-12-31\"], [\"POINT_IN_TIME\", \"2026-03-31\"]]",
+          "exact_source_period_match": "True",
+          "selective_decision_interpretation": "KEEP_CORRECT",
+          "pdf_verification_status": "PDF_VERIFIED"
+        },
+        {
+          "case_id": "G07",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0022_table_001",
+          "posthoc_stratum": "MATCHED_CONTROL",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "EXPLICIT_PERIOD_IN_EACH_CHILD_HEADER",
+          "e1_status": "PASS",
+          "e1_best_score": "1.0",
+          "e1_second_score": "0.525581",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "source_period_keys": "[[\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "exact_source_period_match": "True",
+          "selective_decision_interpretation": "KEEP_CORRECT",
+          "pdf_verification_status": "PDF_VERIFIED"
+        },
+        {
+          "case_id": "G08",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0011_table_001",
+          "posthoc_stratum": "MATCHED_CONTROL",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "TWO_PARENT_GROUPS_WITH_REPEATED_ENDPOINTS",
+          "e1_status": "PASS",
+          "e1_best_score": "0.989655",
+          "e1_second_score": "0.354114",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"], [\"RANGE\", \"2026-01-01\", \"2026-06-30\"], [\"RANGE\", \"2026-04-01\", \"2026-06-30\"]]",
+          "source_period_keys": "[[\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"], [\"RANGE\", \"2026-01-01\", \"2026-06-30\"], [\"RANGE\", \"2026-04-01\", \"2026-06-30\"]]",
+          "exact_source_period_match": "True",
+          "selective_decision_interpretation": "KEEP_CORRECT",
+          "pdf_verification_status": "PDF_VERIFIED"
+        },
+        {
+          "case_id": "G09",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0004_table_002",
+          "posthoc_stratum": "MATCHED_CONTROL",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "BALANCE_SHEET_POINT_CONTROL",
+          "e1_status": "PASS",
+          "e1_best_score": "0.968421",
+          "e1_second_score": "0.405088",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"POINT_IN_TIME\", \"2024-12-31\"], [\"POINT_IN_TIME\", \"2025-06-30\"]]",
+          "source_period_keys": "[[\"POINT_IN_TIME\", \"2024-12-31\"], [\"POINT_IN_TIME\", \"2025-06-30\"]]",
+          "exact_source_period_match": "True",
+          "selective_decision_interpretation": "KEEP_CORRECT",
+          "pdf_verification_status": "PDF_VERIFIED"
+        },
+        {
+          "case_id": "G10",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0008_table_010",
+          "posthoc_stratum": "MATCHED_CONTROL",
+          "source_determinacy": "DETERMINATE",
+          "ambiguity_stressor": "BALANCE_SHEET_POINT_CONTROL",
+          "e1_status": "PASS",
+          "e1_best_score": "0.976",
+          "e1_second_score": "0.651156",
+          "e2_status": "PASS",
+          "e2_failure_reason": "",
+          "predicted_period_keys": "[[\"POINT_IN_TIME\", \"2025-01-01\"], [\"POINT_IN_TIME\", \"2025-03-31\"]]",
+          "source_period_keys": "[[\"POINT_IN_TIME\", \"2025-01-01\"], [\"POINT_IN_TIME\", \"2025-03-31\"]]",
+          "exact_source_period_match": "True",
+          "selective_decision_interpretation": "KEEP_CORRECT",
+          "pdf_verification_status": "PDF_VERIFIED"
+        }
+      ]
+    },
+    "full_v1_abstain_breakdown": {
+      "original_file": "full_abstain_breakdown.csv",
+      "original_sha256": "b85922f735091d756767b133a098eaaa53d0e247905be18d44d67ba7025b41b3",
+      "columns": [
+        "stage",
+        "reason",
+        "count"
+      ],
+      "record_count": 2,
+      "records": [
+        {
+          "stage": "E2",
+          "reason": "TEMPORAL_HYPOTHESIS_INCOMPLETE",
+          "count": "136"
+        },
+        {
+          "stage": "E1",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "count": "8"
+        }
+      ]
+    },
+    "full_v1_false_correction_pdf_verification": {
+      "original_file": "full_false_correction_pdf_verification.csv",
+      "original_sha256": "33859b2e9f20a0787017c7fda225a94e1f6d5600789707062b275fae3f977918",
+      "columns": [
+        "chunk_id",
+        "source_file",
+        "page",
+        "verification_status",
+        "source_observation",
+        "predicted_error"
+      ],
+      "record_count": 4,
+      "records": [
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_001",
+          "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+          "page": "5",
+          "verification_status": "PDF_VERIFIED",
+          "source_observation": "The row spans four explicit columns: Quý II 2025, Quý II 2024, 6 tháng đầu năm 2025, and 6 tháng đầu năm 2024.",
+          "predicted_error": "E2 collapsed both H1 columns into Q2 and emitted only the two Q2 periods."
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_002",
+          "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+          "page": "5",
+          "verification_status": "PDF_VERIFIED",
+          "source_observation": "The row is governed by the same four explicit Q2/Q2/H1/H1 columns verified on page 5.",
+          "predicted_error": "E2 collapsed both H1 columns into Q2 and emitted only the two Q2 periods."
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_003",
+          "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+          "page": "5",
+          "verification_status": "PDF_VERIFIED",
+          "source_observation": "The row is governed by the same four explicit Q2/Q2/H1/H1 columns verified on page 5.",
+          "predicted_error": "E2 collapsed both H1 columns into Q2 and emitted only the two Q2 periods."
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_006",
+          "source_file": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+          "page": "5",
+          "verification_status": "PDF_VERIFIED",
+          "source_observation": "The row is governed by the same four explicit Q2/Q2/H1/H1 columns verified on page 5.",
+          "predicted_error": "E2 collapsed both H1 columns into Q2 and emitted only the two Q2 periods."
+        }
+      ]
+    },
+    "full_c7c8_abstain_breakdown": {
+      "original_file": "full_abstain_breakdown_c7c8.csv",
+      "original_sha256": "a84684bd80b8b9f205054f3e0ef17187bc6a3067b235ed6b97166b8cd27af7cf",
+      "columns": [
+        "stage",
+        "reason",
+        "count"
+      ],
+      "record_count": 3,
+      "records": [
+        {
+          "stage": "E2",
+          "reason": "TEMPORAL_HYPOTHESIS_INCOMPLETE",
+          "count": "136"
+        },
+        {
+          "stage": "E1",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "count": "8"
+        },
+        {
+          "stage": "CONSTRAINT",
+          "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
+          "count": "4"
+        }
+      ]
+    },
+    "full_c7c8_four_previous_false_corrections": {
+      "original_file": "full_four_fail_corrections_c7c8.csv",
+      "original_sha256": "84e99d29ee96cf8df2a9e21ec890d027c84b4eda0ff42ce77730b20def47dd9c",
+      "columns": [
+        "chunk_id",
+        "chunk_type",
+        "decision",
+        "reason",
+        "originally_temporally_correct",
+        "final_temporally_correct",
+        "corrected_table_mismatch",
+        "false_correction_of_correct_table",
+        "wrong_reconcile",
+        "original_period_keys",
+        "predicted_source_period_keys",
+        "gold_period_keys"
+      ],
+      "record_count": 4,
+      "records": [
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_001",
+          "chunk_type": "table_row",
+          "decision": "ABSTAIN",
+          "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
+          "originally_temporally_correct": "True",
+          "final_temporally_correct": "True",
+          "corrected_table_mismatch": "False",
+          "false_correction_of_correct_table": "False",
+          "wrong_reconcile": "False",
+          "original_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "predicted_source_period_keys": "[[\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "gold_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]"
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_002",
+          "chunk_type": "table_row",
+          "decision": "ABSTAIN",
+          "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
+          "originally_temporally_correct": "True",
+          "final_temporally_correct": "True",
+          "corrected_table_mismatch": "False",
+          "false_correction_of_correct_table": "False",
+          "wrong_reconcile": "False",
+          "original_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "predicted_source_period_keys": "[[\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "gold_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]"
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_003",
+          "chunk_type": "table_row",
+          "decision": "ABSTAIN",
+          "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
+          "originally_temporally_correct": "True",
+          "final_temporally_correct": "True",
+          "corrected_table_mismatch": "False",
+          "false_correction_of_correct_table": "False",
+          "wrong_reconcile": "False",
+          "original_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "predicted_source_period_keys": "[[\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "gold_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]"
+        },
+        {
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_006",
+          "chunk_type": "table_row",
+          "decision": "ABSTAIN",
+          "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
+          "originally_temporally_correct": "True",
+          "final_temporally_correct": "True",
+          "corrected_table_mismatch": "False",
+          "false_correction_of_correct_table": "False",
+          "wrong_reconcile": "False",
+          "original_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "predicted_source_period_keys": "[[\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]",
+          "gold_period_keys": "[[\"RANGE\", \"2024-01-01\", \"2024-06-30\"], [\"RANGE\", \"2024-04-01\", \"2024-06-30\"], [\"RANGE\", \"2025-01-01\", \"2025-06-30\"], [\"RANGE\", \"2025-04-01\", \"2025-06-30\"]]"
+        }
+      ]
+    }
+  }
+}

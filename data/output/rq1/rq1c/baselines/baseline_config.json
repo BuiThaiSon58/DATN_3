@@ -1,0 +1,47 @@
+{
+  "method": "b1_ocr_temporal_rules",
+  "protocol": "conditional_shared_E1_localization",
+  "frozen_pool": "data/output/rq1/shared/v2/query_candidates_v2.jsonl",
+  "frozen_lock": "data/output/rq1/shared/v2/query_candidates_v2.lock.json",
+  "expected_pool_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+  "expected_lock_sha256": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+  "expected_unique_candidates": 841,
+  "expected_table_candidates": 345,
+  "expected_text_candidates": 496,
+  "pdf_dir": "data/pdf",
+  "ocr": {
+    "dpi": 250,
+    "languages": ["vie", "eng"],
+    "tesseract_cmd": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "tessdata_dir": "data/tessdata",
+    "psm": 6,
+    "oem": 3,
+    "grayscale": true,
+    "autorotate": true,
+    "deskew": false,
+    "thresholding": false,
+    "min_word_confidence": 20.0
+  },
+  "shared_e1": {
+    "bbox_weight": 0.25,
+    "label_weight": 0.30,
+    "value_weight": 0.40,
+    "title_weight": 0.05,
+    "minimum_total_score": 0.80,
+    "minimum_value_score": 0.75,
+    "minimum_label_score": 0.70,
+    "minimum_bbox_score": 0.60,
+    "minimum_runner_up_margin": 0.10,
+    "region_row_overlap": 0.60
+  },
+  "b1": {
+    "minimum_value_similarity": 0.75,
+    "value_window_ambiguity_margin": 0.02,
+    "header_gap_ratio": 3.5,
+    "column_outer_padding_ratio": 0.02
+  },
+  "development_selection": {
+    "rule": "all_table_candidates_on_minimum_table_page_per_source_file",
+    "uses_gold": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "classification": "OBSERVED",
+  "label": "RQ1C_FINAL_POST",
+  "pool": {
+    "path": "data\\output\\rq1\\shared\\v2\\query_candidates_v2.jsonl",
+    "sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "expected_lock_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "matches_lock": true
+  },
+  "lock": {
+    "path": "data\\output\\rq1\\shared\\v2\\query_candidates_v2.lock.json",
+    "sha256": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "state": "LOCKED",
+    "status": "FROZEN"
+  },
+  "integrity_ok": true,
+  "pool_unchanged_from_pre": true,
+  "lock_unchanged_from_pre": true
+}

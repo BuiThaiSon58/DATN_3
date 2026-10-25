@@ -1,12 +1,12 @@
 # DECISION_LOG.md
 
 **Dự án:** Đồ án tốt nghiệp
-**Phiên bản nhật ký:** 1.5
-**Cập nhật lần cuối:** 2026-10-19
+**Phiên bản nhật ký:** 1.6
+**Cập nhật lần cuối:** 2026-10-25
 
 > Không xóa quyết định cũ.
 > Nếu quyết định không còn áp dụng, đổi trạng thái thành DEPRECATED và ghi rõ quyết định thay thế.
-> Bản 1.5 ghi nhận quy trình gán nhãn RQ2 đã được người dùng lựa chọn; không thay đổi dữ liệu, nhãn hoặc kết quả nghiên cứu.
+> Bản 1.6 ghi nhận tên đề tài hiện tại, việc mở rộng RQ1 với RQ1c, thiết kế SG-STR đã triển khai và quyền commit/push thuộc người dùng; không thay đổi frozen benchmark, Gold labels hoặc kết quả thí nghiệm.
 
 ## Quy ước thuật ngữ và trạng thái
 
@@ -45,32 +45,6 @@ Trọng tâm là thông tin nguồn gốc của báo cáo tài chính, mức đ�
 - **Cấu trúc dữ liệu:** quản lý rõ các trường thông tin nguồn gốc.
 - **Thực nghiệm:** RQ1 và RQ2.
 - **Trình bày:** không coi việc điều phối tác tử là điểm mới chính.
-
----
-
-## D002 — Phân chia RQ1
-
-**Ngày:** 2026-08 / 2026-09
-**Trạng thái:** ACTIVE
-**Thay thế:** không có
-
-### Quyết định
-
-RQ1 gồm hai phần:
-
-- RQ1a: sử dụng thông tin nguồn gốc chuẩn của đoạn ứng viên.
-- RQ1b: sử dụng thông tin nguồn gốc tự động trích xuất, có thể không chính xác; đánh giá độ vững trước lỗi.
-
-### Lý do
-
-Cần tách hiệu quả trong điều kiện thông tin nguồn gốc chính xác, dùng làm mốc giới hạn trên, khỏi hiệu quả khi thông tin tự động có lỗi.
-
-### Ảnh hưởng
-
-- **Dữ liệu:** tách hai loại thông tin nguồn gốc.
-- **Cấu trúc dữ liệu:** sử dụng cùng tập trường ngữ nghĩa.
-- **Thực nghiệm:** so sánh có kiểm soát giữa dữ liệu chuẩn và dữ liệu trích xuất.
-- **Trình bày:** báo cáo riêng RQ1a và RQ1b.
 
 ---
 
@@ -490,8 +464,9 @@ Cách trình bày đóng góp hiện tại:
 1. Biểu diễn thông tin nguồn gốc tài chính theo quy tắc có thể áp dụng.
 2. Đánh giá có kiểm soát việc xếp hạng sử dụng thông tin nguồn gốc.
 3. Phân tích lỗi và độ vững khi chuyển từ nguồn gốc chuẩn sang trích xuất.
-4. Đánh giá mức độ đầy đủ của tập bằng chứng.
-5. Phương pháp xây dựng bộ kiểm thử có thể tái lập.
+4. Hiệu chỉnh temporal provenance có chọn lọc dựa trên PDF nguồn với quyền từ chối và kiểm tra an toàn.
+5. Đánh giá mức độ đầy đủ của tập bằng chứng.
+6. Phương pháp xây dựng bộ kiểm thử có thể tái lập.
 
 ### Lý do
 
@@ -531,7 +506,7 @@ Xếp hạng BM25 phụ thuộc đầu vào văn bản truy xuất, không phụ
 
 ---
 
-### D022 — Bộ kiểm thử v2 đang áp dụng và đầu ra thực nghiệm tách biệt
+## D022 — Bộ kiểm thử v2 đang áp dụng và đầu ra thực nghiệm tách biệt
 
 **Ngày:** 2026-09-15
 **Trạng thái:** ACTIVE
@@ -650,6 +625,8 @@ Giữ quy tắc gán nhãn ở `data/gold/rq2/rules/` và nội dung đang gán 
 
 4.470/4.650 cặp đã có nhãn, thuộc 78 query đã điền đủ cặp; Q067–Q069 còn 180 cặp trống. Có sáu nhãn NEEDS_REVIEW. `human_support_sets` đã được điền ở 147/155 đơn vị: 79 có nhóm, 68 là danh sách rỗng; tám đơn vị còn null. Đây là tiến độ nhập nội dung, không phải xác nhận ngữ nghĩa hoặc phê duyệt cuối. Chi tiết ở CURRENT_STATE mục 42.
 
+**Cập nhật trạng thái 2026-10-25:** kiểm tra trực tiếp hiện có 4.650/4.650 cặp mang nhãn, 81/81 query đã điền đủ; phân bố FULL/PARTIAL/NONE/NEEDS_REVIEW là 80/141/4.422/7. `human_support_sets` vẫn được điền ở 147/155 đơn vị, còn tám `null`. Đây vẫn là tiến độ nhập annotation, không phải thay đổi quyết định D025 hay chốt Gold hỗ trợ; trạng thái đầy đủ nằm ở CURRENT_STATE mục 42.
+
 Khi ghi nhận ban đầu, bộ kiểm tra dừng ở lỗi worklist khác nguồn đối chiếu: 180 bản ghi Q067–Q069 mang cấu trúc phiếu nhãn thay vì nội dung worklist. Cập nhật tiếp cùng ngày theo yêu cầu người dùng: đã khôi phục riêng 180 bản ghi này từ nguồn dựng còn giữ, giữ nguyên định danh/thứ tự, toàn bộ nhãn và lựa chọn nhóm. Kiểm tra cấu trúc hiện PASS, 15 bài kiểm thử PASS; 173 tệp dữ liệu khác và phần worklist ngoài ba query giữ nguyên byte. Đây là sửa cấu trúc, không phải phê duyệt annotation hoặc thay đổi quyết định nghiên cứu. Danh sách 122 mục needs_review chưa được đối chiếu lại đầy đủ với nhãn mới; không suy ra các mục cũ vẫn mở/đã đóng và không tự sửa nhãn để làm kiểm tra đạt.
 
 ### Giới hạn và ảnh hưởng
@@ -657,6 +634,117 @@ Khi ghi nhận ban đầu, bộ kiểm tra dừng ở lỗi worklist khác ngu�
 - Yêu cầu vẫn chốt ở 81 query, 155 đơn vị, sáu loại trừ. Chưa có `unit_support.jsonl`; `support_mapping_final=false`, `evaluation_ready=false` vẫn đúng.
 - Chưa chốt K/chỉ số vận hành và chưa chạy thí nghiệm RQ2. Số nhãn FULL, nhóm được chọn hoặc danh sách rỗng không phải kết quả Coverage/Sufficiency.
 - Quyết định ghi nhận cách thao tác đã thống nhất, không tạo thêm cơ chế phê duyệt/truy vết, không tự duyệt dữ liệu nháp và không chạy lại retrieval/ranking/evaluation.
+
+---
+
+## D026 — Tên đề tài hiện tại
+
+**Ngày:** 2026-10-25
+**Trạng thái:** ACTIVE
+**Thay thế:** cách diễn đạt tên đề tài trong D001; phạm vi nghiên cứu cốt lõi của D001 vẫn áp dụng.
+
+### Quyết định
+
+Tên tiếng Việt hiện tại là **“Nghiên cứu nâng cao độ tin cậy và độ đầy đủ của bằng chứng trong hỏi–đáp báo cáo tài chính PDF tiếng Việt”**.
+
+Tên tiếng Anh hiện tại là **“A Study on Improving Evidence Reliability and Sufficiency in Vietnamese Financial Report PDF Question Answering”**.
+
+Hệ thống nhiều tác tử/LangGraph, nếu được dùng trong sản phẩm, vẫn là implementation/orchestration chứ không phải đóng góp nghiên cứu chính.
+
+### Lý do
+
+Tên mới bao quát hai trục đã được triển khai hoặc đang xây dựng: độ tin cậy của bằng chứng qua RQ1a–RQ1c và độ đầy đủ của tập bằng chứng qua RQ2. Cách diễn đạt không thu hẹp đóng góp vào riêng OCR hoặc một thành phần triển khai.
+
+### Ảnh hưởng
+
+- **Dữ liệu:** không thay đổi benchmark hoặc nhãn.
+- **Cấu trúc dữ liệu:** không thay đổi schema.
+- **Thực nghiệm:** RQ1 và RQ2 tiếp tục là hai trục đánh giá chính.
+- **Trình bày:** dùng tên mới trong báo cáo, biểu mẫu và slide; không mô tả multi-agent là điểm mới chính.
+
+---
+
+## D027 — RQ1 gồm RQ1a, RQ1b và RQ1c
+
+**Ngày:** 2026-10-25
+**Trạng thái:** ACTIVE
+**Thay thế:** D002.
+
+### Quyết định
+
+RQ1 gồm ba phần trên cùng frozen BM25 Top-30 benchmark:
+
+- RQ1a: đo tác động của Gold Candidate Provenance lên Hard/Soft ranking.
+- RQ1b: đo suy giảm khi dùng Extracted Candidate Provenance và phân tích lỗi.
+- RQ1c: đối chiếu temporal provenance với PDF nguồn bằng SG-STR, đánh giá correction safety và tác động downstream lên Hard/Soft ranking.
+
+RQ1c không thay đổi candidate pool, Gold relevance, matcher hoặc công thức Hard/Soft; chỉ thay candidate provenance bằng source-derived result đã qua decision policy.
+
+### Lý do
+
+RQ1b xác định temporal provenance là nguyên nhân chính làm mất Gold evidence trong Hard filtering. RQ1c kiểm tra một phương pháp khắc phục có căn cứ nguồn thay vì chỉ mô tả suy giảm.
+
+### Ảnh hưởng
+
+- **Dữ liệu:** dùng lại 841 unique candidates và 2.610 pairs đã chốt; lưu RQ1c artifact riêng.
+- **Cấu trúc dữ liệu:** giữ năm trường provenance; bổ sung inference trace và decision metadata riêng, không sửa Gold schema.
+- **Thực nghiệm:** câu chuyện RQ1 đi từ oracle → extracted degradation → selective source-grounded reconciliation.
+- **Trình bày:** D002 không còn áp dụng; báo cáo RQ1 phải trình bày đủ ba phần.
+
+---
+
+## D028 — SG-STR dùng hiệu chỉnh có chọn lọc và hai kiểm tra an toàn
+
+**Ngày:** 2026-10-25
+**Trạng thái:** ACTIVE
+**Thay thế:** không có.
+
+### Quyết định
+
+SG-STR chỉ xử lý `table_row`; non-table nhận `SKIP`. Phương pháp định vị dòng nguồn, liên kết từng giá trị với cột số và đường tiêu đề, rồi suy canonical period từ PDF/OCR evidence. Chỉ phát hành `RECONCILE` khi source-derived mapping đầy đủ, duy nhất và vượt qua:
+
+1. **Kiểm tra phạm vi tiêu đề cha:** parent chỉ chi phối các child columns được geometry/cấu trúc hỗ trợ; thiếu bao phủ đầy đủ phải `ABSTAIN(INCOMPLETE_PARENT_GROUP_COVERAGE)`.
+2. **Kiểm tra xung đột kỳ thời gian:** parent thiếu bằng chứng không được ghi đè child period có semantics rõ; xung đột không phân giải được phải `ABSTAIN`.
+
+Bốn quyết định đầu ra là `SKIP`, `KEEP_VERIFIED`, `RECONCILE`, `ABSTAIN`. `SKIP`/`ABSTAIN` giữ Extracted periods. Inference không dùng query text, query periods, Gold provenance hoặc Gold relevance để suy period; Gold chỉ dùng sau inference để đánh giá.
+
+Hai baseline OCR/quy tắc thời gian và tái dựng cấu trúc bảng dùng chung khâu định vị nguồn đã làm sạch. Vì vậy đây là conditional comparison, không phải so sánh các pipeline localization độc lập.
+
+### Lý do
+
+Phiên bản SG-STR chưa có hai kiểm tra an toàn sửa đúng 37 mismatches nhưng sửa sai bốn candidates vốn đúng do parent header bị phát hiện không đầy đủ và mở rộng quá phạm vi. Hai kiểm tra chuyển bốn ca này sang `ABSTAIN` mà không làm mất 37 ca sửa đúng trên benchmark hiện tại.
+
+### Ảnh hưởng
+
+- **Dữ liệu:** không sửa PDF, frozen pool/lock, Gold labels hoặc kết quả RQ1 cũ; artifact nằm riêng dưới `data/gold/rq1/rq1c_audit/` và `data/output/rq1/rq1c/`.
+- **Cấu trúc dữ liệu:** lưu value-level mapping, source bbox, column/header evidence, decision và reason code để truy vết.
+- **Thực nghiệm:** đánh giá correction, false correction, abstention, pair impact, Gold-pair survival và Hard/Soft ranking; không dùng MRR thay thế safety audit.
+- **Trình bày:** kết quả hiện tại chỉ là quan sát trên frozen benchmark; chưa tuyên bố khái quát vì chưa có holdout độc lập và Gold chưa có alignment cấp giá trị.
+
+---
+
+## D029 — Người dùng kiểm soát commit và push
+
+**Ngày:** 2026-10-25
+**Trạng thái:** ACTIVE
+**Thay thế:** không có.
+
+### Quyết định
+
+Người dùng tự thực hiện mọi thao tác Git `commit` và `push`. Trợ lý không commit hoặc push; nếu có yêu cầu nhắc tới commit, trợ lý chỉ chuẩn bị/kiểm tra thay đổi và ghi chú để người dùng thực hiện thủ công.
+
+Các file Word có thể được lưu trữ ngoài repository theo lựa chọn của người dùng. Office lock files `~$*.docx` được bỏ qua; không tự khôi phục các tài liệu đã được người dùng chủ động di chuyển.
+
+### Lý do
+
+Người dùng muốn trực tiếp kiểm soát lịch sử Git và việc công bố repository, đồng thời tách tài liệu Word dùng để lưu trữ khỏi mã/dữ liệu nghiên cứu.
+
+### Ảnh hưởng
+
+- **Dữ liệu:** không thay đổi nội dung benchmark.
+- **Cấu trúc dữ liệu:** không thay đổi schema; trạng thái file Word trong Git cần được người dùng xác nhận khi commit.
+- **Thực nghiệm:** không ảnh hưởng kết quả; manifest/hash vẫn phải được kiểm tra trước khi bàn giao.
+- **Trình bày:** báo cáo trạng thái phải nói rõ “chưa commit/push” khi working tree còn thay đổi.
 
 ---
 
@@ -723,7 +811,50 @@ Yêu cầu câu hỏi đã chốt theo D023. Ánh xạ hỗ trợ đang được
 
 ---
 
+## T004 — Tập kiểm thử độc lập và tối ưu trọng số/threshold
+
+**Ngày:** 2026-10-25
+**Trạng thái:** TENTATIVE
+
+### Quyết định đang xem xét
+
+Xây dựng thêm tập PDF độc lập gồm doanh nghiệp, kỳ báo cáo và layout mới, có cả bảng xác định được và nguồn thật sự mơ hồ. Chia theo tài liệu thành development, validation và test; không chia ngẫu nhiên theo chunk.
+
+Chỉ tối ưu trọng số định vị SG-STR, decision thresholds, Soft lambda và field weights trên development/validation. Khóa code, config và hashes trước khi mở test độc lập.
+
+### Lý do
+
+Tám PDF hiện tại đều đã tham gia khảo sát hoặc phát triển. Kết quả hiện có chưa đủ chứng minh generalization hoặc biện minh các trọng số/threshold trên nguồn mới.
+
+### Ảnh hưởng nếu áp dụng
+
+- **Dữ liệu:** cần PDF/query/Gold độc lập; quy mô và thành phần chính xác hiện `UNKNOWN`.
+- **Cấu trúc dữ liệu:** có thể cần Gold alignment cấp `value_index → source bbox → column → header path → period`.
+- **Thực nghiệm:** tách tuning khỏi test; báo cáo correction, false correction, abstention, ranking và RQ2 sufficiency mà không điều chỉnh sau khi mở test.
+- **Trình bày:** chỉ đưa ra tuyên bố khái quát sau external validation; trước đó dùng nhãn `OBSERVED`/`UNKNOWN` phù hợp.
+
+---
+
 # Các quyết định không còn áp dụng
+
+## D002 — Phân chia RQ1 trước khi có RQ1c
+
+**Ngày:** 2026-08 / 2026-09
+**Trạng thái:** DEPRECATED
+**Được thay bởi:** D027.
+
+### Quyết định cũ
+
+RQ1 gồm hai phần:
+
+- RQ1a: sử dụng thông tin nguồn gốc chuẩn của đoạn ứng viên.
+- RQ1b: sử dụng thông tin nguồn gốc tự động trích xuất, có thể không chính xác; đánh giá độ vững trước lỗi.
+
+### Lý do không còn áp dụng
+
+Thiết kế hiện tại đã bổ sung RQ1c để đánh giá hiệu chỉnh temporal provenance có chọn lọc dựa trên PDF nguồn. Phân biệt Gold và Extracted provenance trong quyết định cũ vẫn được kế thừa trong D027.
+
+---
 
 ## D013 — Cách trình bày đóng góp trước đây có xét độ tin cậy
 

@@ -11,3 +11,9 @@ venv/
 .env
 .env.*
 !.env.example
+
+# Microsoft Office temporary lock files.
+~$*.docx
+
+# Microsoft Office temporary lock files.
+~$*.docx

@@ -1,0 +1,1537 @@
+{
+  "pair_impact": {
+    "reconciled_chunk_count": 37,
+    "pair_count": 80,
+    "query_count": 30,
+    "gold_pair_count": 10,
+    "non_gold_pair_count": 70,
+    "evidence_required_pairs": 80,
+    "evidence_match_changed": 37,
+    "hard_filtered_to_kept": 19,
+    "hard_kept_to_filtered": 0,
+    "hard_unchanged": 61,
+    "soft_promoted": 24,
+    "soft_unchanged": 48,
+    "soft_demoted": 8,
+    "mean_soft_rank_delta": 0.6875,
+    "gold_hard_recovered": 10,
+    "gold_hard_lost": 0,
+    "non_gold_hard_newly_kept": 9
+  },
+  "ranking": {
+    "rq1b_reproduction": {
+      "hard_equal": true,
+      "soft_equal": true
+    },
+    "metrics": {
+      "bm25": {
+        "all_queries": {
+          "method": "bm25",
+          "evaluation_view": "all_queries",
+          "num_queries": 87,
+          "mrr": 0.425990132727,
+          "ndcg_at_5": 0.369568321836,
+          "hit_at_1": 0.35632183908,
+          "hit_at_5": 0.528735632184,
+          "recall_at_5": 0.44061302682
+        },
+        "candidate_conditional": {
+          "method": "bm25",
+          "evaluation_view": "candidate_conditional",
+          "num_queries": 65,
+          "mrr": 0.570171408419,
+          "ndcg_at_5": 0.494652984612,
+          "hit_at_1": 0.476923076923,
+          "hit_at_5": 0.707692307692,
+          "recall_at_5": 0.589743589744
+        }
+      },
+      "hard_gold": {
+        "all_queries": {
+          "method": "hard_gold",
+          "evaluation_view": "all_queries",
+          "num_queries": 87,
+          "mrr": 0.674233716475,
+          "ndcg_at_5": 0.671566279879,
+          "hit_at_1": 0.632183908046,
+          "hit_at_5": 0.735632183908,
+          "recall_at_5": 0.724137931034
+        },
+        "candidate_conditional": {
+          "method": "hard_gold",
+          "evaluation_view": "candidate_conditional",
+          "num_queries": 65,
+          "mrr": 0.902435897436,
+          "ndcg_at_5": 0.898865636146,
+          "hit_at_1": 0.846153846154,
+          "hit_at_5": 0.984615384615,
+          "recall_at_5": 0.969230769231
+        }
+      },
+      "hard_extracted": {
+        "all_queries": {
+          "method": "hard_extracted",
+          "evaluation_view": "all_queries",
+          "num_queries": 87,
+          "mrr": 0.453448275862,
+          "ndcg_at_5": 0.375132110367,
+          "hit_at_1": 0.425287356322,
+          "hit_at_5": 0.505747126437,
+          "recall_at_5": 0.379310344828
+        },
+        "candidate_conditional": {
+          "method": "hard_extracted",
+          "evaluation_view": "candidate_conditional",
+          "num_queries": 65,
+          "mrr": 0.606923076923,
+          "ndcg_at_5": 0.502099901569,
+          "hit_at_1": 0.569230769231,
+          "hit_at_5": 0.676923076923,
+          "recall_at_5": 0.507692307692
+        }
+      },
+      "hard_sgstr": {
+        "all_queries": {
+          "method": "hard_sgstr",
+          "evaluation_view": "all_queries",
+          "num_queries": 87,
+          "mrr": 0.52816091954,
+          "ndcg_at_5": 0.453540023636,
+          "hit_at_1": 0.494252873563,
+          "hit_at_5": 0.586206896552,
+          "recall_at_5": 0.465517241379
+        },
+        "candidate_conditional": {
+          "method": "hard_sgstr",
+          "evaluation_view": "candidate_conditional",
+          "num_queries": 65,
+          "mrr": 0.706923076923,
+          "ndcg_at_5": 0.60704587779,
+          "hit_at_1": 0.661538461538,
+          "hit_at_5": 0.784615384615,
+          "recall_at_5": 0.623076923077
+        }
+      },
+      "soft_gold": {
+        "all_queries": {
+          "method": "soft_gold",
+          "evaluation_view": "all_queries",
+          "num_queries": 87,
+          "mrr": 0.559966661691,
+          "ndcg_at_5": 0.550697746376,
+          "hit_at_1": 0.459770114943,
+          "hit_at_5": 0.712643678161,
+          "recall_at_5": 0.664750957854
+        },
+        "candidate_conditional": {
+          "method": "soft_gold",
+          "evaluation_view": "candidate_conditional",
+          "num_queries": 65,
+          "mrr": 0.749493839494,
+          "ndcg_at_5": 0.737087752842,
+          "hit_at_1": 0.615384615385,
+          "hit_at_5": 0.953846153846,
+          "recall_at_5": 0.889743589744
+        }
+      },
+      "soft_extracted": {
+        "all_queries": {
+          "method": "soft_extracted",
+          "evaluation_view": "all_queries",
+          "num_queries": 87,
+          "mrr": 0.533926705478,
+          "ndcg_at_5": 0.511056310386,
+          "hit_at_1": 0.436781609195,
+          "hit_at_5": 0.689655172414,
+          "recall_at_5": 0.620689655172
+        },
+        "candidate_conditional": {
+          "method": "soft_extracted",
+          "evaluation_view": "candidate_conditional",
+          "num_queries": 65,
+          "mrr": 0.71464035964,
+          "ndcg_at_5": 0.684029215439,
+          "hit_at_1": 0.584615384615,
+          "hit_at_5": 0.923076923077,
+          "recall_at_5": 0.830769230769
+        }
+      },
+      "soft_sgstr": {
+        "all_queries": {
+          "method": "soft_sgstr",
+          "evaluation_view": "all_queries",
+          "num_queries": 87,
+          "mrr": 0.53737498134,
+          "ndcg_at_5": 0.515948479798,
+          "hit_at_1": 0.436781609195,
+          "hit_at_5": 0.689655172414,
+          "recall_at_5": 0.624521072797
+        },
+        "candidate_conditional": {
+          "method": "soft_sgstr",
+          "evaluation_view": "candidate_conditional",
+          "num_queries": 65,
+          "mrr": 0.719255744256,
+          "ndcg_at_5": 0.690577196037,
+          "hit_at_1": 0.584615384615,
+          "hit_at_5": 0.923076923077,
+          "recall_at_5": 0.835897435897
+        }
+      }
+    },
+    "query_counts": {
+      "total_queries": 87,
+      "candidate_answerable_queries": 65,
+      "candidate_miss_queries": 22
+    },
+    "delta_rows": [
+      "| Hard | `mrr` | 0.606923 | 0.706923 | +0.100000 |",
+      "| Hard | `ndcg_at_5` | 0.502100 | 0.607046 | +0.104946 |",
+      "| Hard | `hit_at_1` | 0.569231 | 0.661538 | +0.092308 |",
+      "| Hard | `hit_at_5` | 0.676923 | 0.784615 | +0.107692 |",
+      "| Hard | `recall_at_5` | 0.507692 | 0.623077 | +0.115385 |",
+      "| Soft | `mrr` | 0.714640 | 0.719256 | +0.004615 |",
+      "| Soft | `ndcg_at_5` | 0.684029 | 0.690577 | +0.006548 |",
+      "| Soft | `hit_at_1` | 0.584615 | 0.584615 | +0.000000 |",
+      "| Soft | `hit_at_5` | 0.923077 | 0.923077 | +0.000000 |",
+      "| Soft | `recall_at_5` | 0.830769 | 0.835897 | +0.005128 |"
+    ],
+    "hard_gold_survival_before": 49,
+    "hard_gold_survival_after": 59,
+    "soft_sgstr_diagnostics": {
+      "method": "soft_sgstr",
+      "gold_in_frozen_pool": 97,
+      "gold_promoted": 59,
+      "gold_unchanged": 36,
+      "gold_demoted": 2,
+      "mean_gold_rank_change": 4.19587628866,
+      "median_gold_rank_change": 1.0,
+      "gold_rank_change_audit": [
+        {
+          "query_id": "Q001",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_012",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q002",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q005",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q005",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0009_text_001",
+          "bm25_rank": 7,
+          "soft_rank": 2,
+          "rank_change": 5
+        },
+        {
+          "query_id": "Q008",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0018_text_004",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q009",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q009",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001",
+          "bm25_rank": 14,
+          "soft_rank": 2,
+          "rank_change": 12
+        },
+        {
+          "query_id": "Q009",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002",
+          "bm25_rank": 25,
+          "soft_rank": 8,
+          "rank_change": 17
+        },
+        {
+          "query_id": "Q010",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_014",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q011",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005",
+          "bm25_rank": 16,
+          "soft_rank": 2,
+          "rank_change": 14
+        },
+        {
+          "query_id": "Q012",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_009",
+          "bm25_rank": 2,
+          "soft_rank": 1,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q013",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0003_table_013",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q014",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0022_table_001",
+          "bm25_rank": 3,
+          "soft_rank": 1,
+          "rank_change": 2
+        },
+        {
+          "query_id": "Q014",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0022_text_001",
+          "bm25_rank": 8,
+          "soft_rank": 4,
+          "rank_change": 4
+        },
+        {
+          "query_id": "Q015",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0003_table_017",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q016",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_text_001",
+          "bm25_rank": 9,
+          "soft_rank": 4,
+          "rank_change": 5
+        },
+        {
+          "query_id": "Q017",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001",
+          "bm25_rank": 26,
+          "soft_rank": 11,
+          "rank_change": 15
+        },
+        {
+          "query_id": "Q018",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0037_text_001",
+          "bm25_rank": 9,
+          "soft_rank": 1,
+          "rank_change": 8
+        },
+        {
+          "query_id": "Q019",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q019",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001",
+          "bm25_rank": 4,
+          "soft_rank": 2,
+          "rank_change": 2
+        },
+        {
+          "query_id": "Q020",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_text_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q020",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_table_002",
+          "bm25_rank": 7,
+          "soft_rank": 3,
+          "rank_change": 4
+        },
+        {
+          "query_id": "Q021",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0063_table_010",
+          "bm25_rank": 12,
+          "soft_rank": 3,
+          "rank_change": 9
+        },
+        {
+          "query_id": "Q022",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q022",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_text_001",
+          "bm25_rank": 14,
+          "soft_rank": 7,
+          "rank_change": 7
+        },
+        {
+          "query_id": "Q025",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_007",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q027",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009",
+          "bm25_rank": 3,
+          "soft_rank": 2,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q029",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0008_text_004",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q029",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_018",
+          "bm25_rank": 11,
+          "soft_rank": 4,
+          "rank_change": 7
+        },
+        {
+          "query_id": "Q029",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0008_text_001",
+          "bm25_rank": 16,
+          "soft_rank": 6,
+          "rank_change": 10
+        },
+        {
+          "query_id": "Q031",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0025_text_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q031",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_001",
+          "bm25_rank": 4,
+          "soft_rank": 4,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q032",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_table_004",
+          "bm25_rank": 13,
+          "soft_rank": 10,
+          "rank_change": 3
+        },
+        {
+          "query_id": "Q033",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_table_005",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q033",
+          "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_text_002",
+          "bm25_rank": 4,
+          "soft_rank": 10,
+          "rank_change": -6
+        },
+        {
+          "query_id": "Q034",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0004_table_002",
+          "bm25_rank": 23,
+          "soft_rank": 4,
+          "rank_change": 19
+        },
+        {
+          "query_id": "Q036",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010",
+          "bm25_rank": 3,
+          "soft_rank": 2,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q037",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004",
+          "bm25_rank": 14,
+          "soft_rank": 5,
+          "rank_change": 9
+        },
+        {
+          "query_id": "Q039",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q039",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_text_003",
+          "bm25_rank": 9,
+          "soft_rank": 6,
+          "rank_change": 3
+        },
+        {
+          "query_id": "Q040",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q040",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_text_001",
+          "bm25_rank": 3,
+          "soft_rank": 3,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q041",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q042",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0004_table_011",
+          "bm25_rank": 10,
+          "soft_rank": 3,
+          "rank_change": 7
+        },
+        {
+          "query_id": "Q044",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002",
+          "bm25_rank": 30,
+          "soft_rank": 8,
+          "rank_change": 22
+        },
+        {
+          "query_id": "Q045",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q045",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002",
+          "bm25_rank": 5,
+          "soft_rank": 2,
+          "rank_change": 3
+        },
+        {
+          "query_id": "Q045",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+          "bm25_rank": 22,
+          "soft_rank": 5,
+          "rank_change": 17
+        },
+        {
+          "query_id": "Q047",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q047",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+          "bm25_rank": 13,
+          "soft_rank": 25,
+          "rank_change": -12
+        },
+        {
+          "query_id": "Q048",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0021_table_001",
+          "bm25_rank": 5,
+          "soft_rank": 2,
+          "rank_change": 3
+        },
+        {
+          "query_id": "Q049",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q049",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_text_001",
+          "bm25_rank": 2,
+          "soft_rank": 2,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q050",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_table_002",
+          "bm25_rank": 9,
+          "soft_rank": 5,
+          "rank_change": 4
+        },
+        {
+          "query_id": "Q051",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_table_001",
+          "bm25_rank": 15,
+          "soft_rank": 4,
+          "rank_change": 11
+        },
+        {
+          "query_id": "Q051",
+          "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+          "bm25_rank": 23,
+          "soft_rank": 12,
+          "rank_change": 11
+        },
+        {
+          "query_id": "Q052",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_table_002",
+          "bm25_rank": 16,
+          "soft_rank": 1,
+          "rank_change": 15
+        },
+        {
+          "query_id": "Q052",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_text_001",
+          "bm25_rank": 25,
+          "soft_rank": 7,
+          "rank_change": 18
+        },
+        {
+          "query_id": "Q053",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_003",
+          "bm25_rank": 23,
+          "soft_rank": 3,
+          "rank_change": 20
+        },
+        {
+          "query_id": "Q055",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_table_002",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q055",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_text_002",
+          "bm25_rank": 21,
+          "soft_rank": 4,
+          "rank_change": 17
+        },
+        {
+          "query_id": "Q056",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_table_003",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q057",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q057",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+          "bm25_rank": 3,
+          "soft_rank": 2,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q058",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+          "bm25_rank": 2,
+          "soft_rank": 1,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q058",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_table_001",
+          "bm25_rank": 4,
+          "soft_rank": 2,
+          "rank_change": 2
+        },
+        {
+          "query_id": "Q059",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_table_004",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q059",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_text_002",
+          "bm25_rank": 26,
+          "soft_rank": 14,
+          "rank_change": 12
+        },
+        {
+          "query_id": "Q060",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q060",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+          "bm25_rank": 5,
+          "soft_rank": 4,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q061",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q061",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_text_002",
+          "bm25_rank": 2,
+          "soft_rank": 2,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q062",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0027_table_001",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q062",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0027_text_001",
+          "bm25_rank": 3,
+          "soft_rank": 3,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q063",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_002",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q063",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+          "bm25_rank": 3,
+          "soft_rank": 2,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q064",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_003",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q064",
+          "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+          "bm25_rank": 15,
+          "soft_rank": 7,
+          "rank_change": 8
+        },
+        {
+          "query_id": "Q068",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003",
+          "bm25_rank": 15,
+          "soft_rank": 4,
+          "rank_change": 11
+        },
+        {
+          "query_id": "Q069",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+          "bm25_rank": 5,
+          "soft_rank": 4,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q070",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001",
+          "bm25_rank": 3,
+          "soft_rank": 1,
+          "rank_change": 2
+        },
+        {
+          "query_id": "Q071",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_table_017",
+          "bm25_rank": 1,
+          "soft_rank": 1,
+          "rank_change": 0
+        },
+        {
+          "query_id": "Q071",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_text_003",
+          "bm25_rank": 3,
+          "soft_rank": 2,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q073",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+          "bm25_rank": 4,
+          "soft_rank": 2,
+          "rank_change": 2
+        },
+        {
+          "query_id": "Q074",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+          "bm25_rank": 4,
+          "soft_rank": 2,
+          "rank_change": 2
+        },
+        {
+          "query_id": "Q074",
+          "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001",
+          "bm25_rank": 10,
+          "soft_rank": 5,
+          "rank_change": 5
+        },
+        {
+          "query_id": "Q077",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_008",
+          "bm25_rank": 21,
+          "soft_rank": 2,
+          "rank_change": 19
+        },
+        {
+          "query_id": "Q079",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003",
+          "bm25_rank": 19,
+          "soft_rank": 7,
+          "rank_change": 12
+        },
+        {
+          "query_id": "Q080",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002",
+          "bm25_rank": 10,
+          "soft_rank": 3,
+          "rank_change": 7
+        },
+        {
+          "query_id": "Q081",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+          "bm25_rank": 4,
+          "soft_rank": 3,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q082",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+          "bm25_rank": 4,
+          "soft_rank": 2,
+          "rank_change": 2
+        },
+        {
+          "query_id": "Q082",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001",
+          "bm25_rank": 12,
+          "soft_rank": 7,
+          "rank_change": 5
+        },
+        {
+          "query_id": "Q084",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003",
+          "bm25_rank": 22,
+          "soft_rank": 7,
+          "rank_change": 15
+        },
+        {
+          "query_id": "Q085",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0048_table_012",
+          "bm25_rank": 2,
+          "soft_rank": 1,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q088",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+          "bm25_rank": 4,
+          "soft_rank": 3,
+          "rank_change": 1
+        },
+        {
+          "query_id": "Q089",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+          "bm25_rank": 4,
+          "soft_rank": 2,
+          "rank_change": 2
+        },
+        {
+          "query_id": "Q089",
+          "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001",
+          "bm25_rank": 10,
+          "soft_rank": 6,
+          "rank_change": 4
+        }
+      ],
+      "provenance_score_diagnostic": {
+        "relevant_candidate_count": 97,
+        "non_relevant_candidate_count": 2513,
+        "mean_relevant_provenance_score": 0.913402061856,
+        "median_relevant_provenance_score": 1.0,
+        "mean_non_relevant_provenance_score": 0.468901711102,
+        "median_non_relevant_provenance_score": 0.4,
+        "non_relevant_with_provenance_score_1": 256
+      }
+    },
+    "bootstrap": {
+      "seed": 20261020,
+      "samples": 10000,
+      "hard": {
+        "seed": 20261020,
+        "samples": 10000,
+        "query_count": 65,
+        "metrics": {
+          "rr": {
+            "mean_delta": 0.1,
+            "bootstrap_95_ci": [
+              0.03076923076923077,
+              0.17692307692307693
+            ],
+            "queries_improved": 7,
+            "queries_unchanged": 58,
+            "queries_worsened": 0
+          },
+          "ndcg_at_5": {
+            "mean_delta": 0.10494597622143077,
+            "bootstrap_95_ci": [
+              0.04236633832786154,
+              0.1787104221491692
+            ],
+            "queries_improved": 10,
+            "queries_unchanged": 55,
+            "queries_worsened": 0
+          },
+          "hit_at_1": {
+            "mean_delta": 0.09230769230769231,
+            "bootstrap_95_ci": [
+              0.03076923076923077,
+              0.16923076923076924
+            ],
+            "queries_improved": 6,
+            "queries_unchanged": 59,
+            "queries_worsened": 0
+          },
+          "hit_at_5": {
+            "mean_delta": 0.1076923076923077,
+            "bootstrap_95_ci": [
+              0.03076923076923077,
+              0.18461538461538463
+            ],
+            "queries_improved": 7,
+            "queries_unchanged": 58,
+            "queries_worsened": 0
+          },
+          "recall_at_5": {
+            "mean_delta": 0.1153846153846,
+            "bootstrap_95_ci": [
+              0.04871794871793846,
+              0.18974358974358463
+            ],
+            "queries_improved": 10,
+            "queries_unchanged": 55,
+            "queries_worsened": 0
+          }
+        }
+      },
+      "soft": {
+        "seed": 20261020,
+        "samples": 10000,
+        "query_count": 65,
+        "metrics": {
+          "rr": {
+            "mean_delta": 0.004615384615384615,
+            "bootstrap_95_ci": [
+              0.0,
+              0.013846153846153845
+            ],
+            "queries_improved": 1,
+            "queries_unchanged": 64,
+            "queries_worsened": 0
+          },
+          "ndcg_at_5": {
+            "mean_delta": 0.0065479805980461535,
+            "bootstrap_95_ci": [
+              0.0,
+              0.01685099113972308
+            ],
+            "queries_improved": 2,
+            "queries_unchanged": 63,
+            "queries_worsened": 0
+          },
+          "hit_at_1": {
+            "mean_delta": 0.0,
+            "bootstrap_95_ci": [
+              0.0,
+              0.0
+            ],
+            "queries_improved": 0,
+            "queries_unchanged": 65,
+            "queries_worsened": 0
+          },
+          "hit_at_5": {
+            "mean_delta": 0.0,
+            "bootstrap_95_ci": [
+              0.0,
+              0.0
+            ],
+            "queries_improved": 0,
+            "queries_unchanged": 65,
+            "queries_worsened": 0
+          },
+          "recall_at_5": {
+            "mean_delta": 0.0051282051281999995,
+            "bootstrap_95_ci": [
+              0.0,
+              0.015384615384599998
+            ],
+            "queries_improved": 1,
+            "queries_unchanged": 64,
+            "queries_worsened": 0
+          }
+        }
+      }
+    }
+  },
+  "ablation": {
+    "classification": "POSTHOC_BASELINE_ABLATION",
+    "variants": {
+      "extracted": {
+        "candidate": {
+          "decision_counts": {
+            "KEEP_BASELINE": 841
+          },
+          "table_candidate_count": 345,
+          "table_temporally_correct_before": 253,
+          "table_mismatch_count": 92,
+          "corrected_mismatches": 0,
+          "false_corrections": 0,
+          "wrong_reconciliations": 0,
+          "per_document": {
+            "FPT_Baocaotaichinh_Q1_2026_Hopnhat": {
+              "table_candidates": 83,
+              "correct_before": 60,
+              "mismatches": 23
+            },
+            "FPT_Baocaotaichinh_Q2_2025_Hopnhat": {
+              "table_candidates": 33,
+              "mismatches": 10,
+              "correct_before": 23
+            },
+            "FPT_Baocaotaichinh_Q2_2026_Congtyme": {
+              "table_candidates": 48,
+              "mismatches": 11,
+              "correct_before": 37
+            },
+            "HPG_Baocaotaichinh_Q2_2025_Congtyme": {
+              "table_candidates": 42,
+              "correct_before": 42
+            },
+            "HPG_Baocaotaichinh_Q2_2026_Hopnhat": {
+              "table_candidates": 26,
+              "mismatches": 8,
+              "correct_before": 18
+            },
+            "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme": {
+              "table_candidates": 27,
+              "mismatches": 23,
+              "correct_before": 4
+            },
+            "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "mismatches": 17,
+              "correct_before": 26
+            },
+            "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "correct_before": 43
+            }
+          }
+        },
+        "ranking": {
+          "hard_all_queries": {
+            "method": "hard_extracted",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.453448275862,
+            "ndcg_at_5": 0.375132110367,
+            "hit_at_1": 0.425287356322,
+            "hit_at_5": 0.505747126437,
+            "recall_at_5": 0.379310344828
+          },
+          "hard_candidate_conditional": {
+            "method": "hard_extracted",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.606923076923,
+            "ndcg_at_5": 0.502099901569,
+            "hit_at_1": 0.569230769231,
+            "hit_at_5": 0.676923076923,
+            "recall_at_5": 0.507692307692
+          },
+          "soft_all_queries": {
+            "method": "soft_extracted",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.533926705478,
+            "ndcg_at_5": 0.511056310386,
+            "hit_at_1": 0.436781609195,
+            "hit_at_5": 0.689655172414,
+            "recall_at_5": 0.620689655172
+          },
+          "soft_candidate_conditional": {
+            "method": "soft_extracted",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.71464035964,
+            "ndcg_at_5": 0.684029215439,
+            "hit_at_1": 0.584615384615,
+            "hit_at_5": 0.923076923077,
+            "recall_at_5": 0.830769230769
+          }
+        }
+      },
+      "v1_no_c7_c8": {
+        "candidate": {
+          "decision_counts": {
+            "ABSTAIN": 144,
+            "KEEP_VERIFIED": 160,
+            "RECONCILE": 41,
+            "SKIP": 496
+          },
+          "table_candidate_count": 345,
+          "table_temporally_correct_before": 253,
+          "table_mismatch_count": 92,
+          "corrected_mismatches": 37,
+          "false_corrections": 4,
+          "wrong_reconciliations": 4,
+          "per_document": {
+            "FPT_Baocaotaichinh_Q1_2026_Hopnhat": {
+              "table_candidates": 83,
+              "correct_before": 60,
+              "mismatches": 23,
+              "corrected": 10
+            },
+            "FPT_Baocaotaichinh_Q2_2025_Hopnhat": {
+              "table_candidates": 33,
+              "mismatches": 10,
+              "correct_before": 23
+            },
+            "FPT_Baocaotaichinh_Q2_2026_Congtyme": {
+              "table_candidates": 48,
+              "mismatches": 11,
+              "corrected": 10,
+              "correct_before": 37
+            },
+            "HPG_Baocaotaichinh_Q2_2025_Congtyme": {
+              "table_candidates": 42,
+              "correct_before": 42,
+              "false_corrections": 4
+            },
+            "HPG_Baocaotaichinh_Q2_2026_Hopnhat": {
+              "table_candidates": 26,
+              "mismatches": 8,
+              "correct_before": 18
+            },
+            "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme": {
+              "table_candidates": 27,
+              "mismatches": 23,
+              "correct_before": 4
+            },
+            "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "mismatches": 17,
+              "corrected": 17,
+              "correct_before": 26
+            },
+            "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "correct_before": 43
+            }
+          }
+        },
+        "ranking": {
+          "hard_all_queries": {
+            "method": "hard_v1_no_c7_c8",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.52816091954,
+            "ndcg_at_5": 0.453540023636,
+            "hit_at_1": 0.494252873563,
+            "hit_at_5": 0.586206896552,
+            "recall_at_5": 0.465517241379
+          },
+          "hard_candidate_conditional": {
+            "method": "hard_v1_no_c7_c8",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.706923076923,
+            "ndcg_at_5": 0.60704587779,
+            "hit_at_1": 0.661538461538,
+            "hit_at_5": 0.784615384615,
+            "recall_at_5": 0.623076923077
+          },
+          "soft_all_queries": {
+            "method": "soft_v1_no_c7_c8",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.53737498134,
+            "ndcg_at_5": 0.515948479798,
+            "hit_at_1": 0.436781609195,
+            "hit_at_5": 0.689655172414,
+            "recall_at_5": 0.624521072797
+          },
+          "soft_candidate_conditional": {
+            "method": "soft_v1_no_c7_c8",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.719255744256,
+            "ndcg_at_5": 0.690577196037,
+            "hit_at_1": 0.584615384615,
+            "hit_at_5": 0.923076923077,
+            "recall_at_5": 0.835897435897
+          }
+        }
+      },
+      "c7_only": {
+        "candidate": {
+          "decision_counts": {
+            "ABSTAIN": 148,
+            "KEEP_VERIFIED": 160,
+            "RECONCILE": 37,
+            "SKIP": 496
+          },
+          "table_candidate_count": 345,
+          "table_temporally_correct_before": 253,
+          "table_mismatch_count": 92,
+          "corrected_mismatches": 37,
+          "false_corrections": 0,
+          "wrong_reconciliations": 0,
+          "per_document": {
+            "FPT_Baocaotaichinh_Q1_2026_Hopnhat": {
+              "table_candidates": 83,
+              "correct_before": 60,
+              "mismatches": 23,
+              "corrected": 10
+            },
+            "FPT_Baocaotaichinh_Q2_2025_Hopnhat": {
+              "table_candidates": 33,
+              "mismatches": 10,
+              "correct_before": 23
+            },
+            "FPT_Baocaotaichinh_Q2_2026_Congtyme": {
+              "table_candidates": 48,
+              "mismatches": 11,
+              "corrected": 10,
+              "correct_before": 37
+            },
+            "HPG_Baocaotaichinh_Q2_2025_Congtyme": {
+              "table_candidates": 42,
+              "correct_before": 42
+            },
+            "HPG_Baocaotaichinh_Q2_2026_Hopnhat": {
+              "table_candidates": 26,
+              "mismatches": 8,
+              "correct_before": 18
+            },
+            "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme": {
+              "table_candidates": 27,
+              "mismatches": 23,
+              "correct_before": 4
+            },
+            "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "mismatches": 17,
+              "corrected": 17,
+              "correct_before": 26
+            },
+            "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "correct_before": 43
+            }
+          }
+        },
+        "ranking": {
+          "hard_all_queries": {
+            "method": "hard_c7_only",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.52816091954,
+            "ndcg_at_5": 0.453540023636,
+            "hit_at_1": 0.494252873563,
+            "hit_at_5": 0.586206896552,
+            "recall_at_5": 0.465517241379
+          },
+          "hard_candidate_conditional": {
+            "method": "hard_c7_only",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.706923076923,
+            "ndcg_at_5": 0.60704587779,
+            "hit_at_1": 0.661538461538,
+            "hit_at_5": 0.784615384615,
+            "recall_at_5": 0.623076923077
+          },
+          "soft_all_queries": {
+            "method": "soft_c7_only",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.53737498134,
+            "ndcg_at_5": 0.515948479798,
+            "hit_at_1": 0.436781609195,
+            "hit_at_5": 0.689655172414,
+            "recall_at_5": 0.624521072797
+          },
+          "soft_candidate_conditional": {
+            "method": "soft_c7_only",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.719255744256,
+            "ndcg_at_5": 0.690577196037,
+            "hit_at_1": 0.584615384615,
+            "hit_at_5": 0.923076923077,
+            "recall_at_5": 0.835897435897
+          }
+        }
+      },
+      "c8_only": {
+        "candidate": {
+          "decision_counts": {
+            "ABSTAIN": 148,
+            "KEEP_VERIFIED": 160,
+            "RECONCILE": 37,
+            "SKIP": 496
+          },
+          "table_candidate_count": 345,
+          "table_temporally_correct_before": 253,
+          "table_mismatch_count": 92,
+          "corrected_mismatches": 37,
+          "false_corrections": 0,
+          "wrong_reconciliations": 0,
+          "per_document": {
+            "FPT_Baocaotaichinh_Q1_2026_Hopnhat": {
+              "table_candidates": 83,
+              "correct_before": 60,
+              "mismatches": 23,
+              "corrected": 10
+            },
+            "FPT_Baocaotaichinh_Q2_2025_Hopnhat": {
+              "table_candidates": 33,
+              "mismatches": 10,
+              "correct_before": 23
+            },
+            "FPT_Baocaotaichinh_Q2_2026_Congtyme": {
+              "table_candidates": 48,
+              "mismatches": 11,
+              "corrected": 10,
+              "correct_before": 37
+            },
+            "HPG_Baocaotaichinh_Q2_2025_Congtyme": {
+              "table_candidates": 42,
+              "correct_before": 42
+            },
+            "HPG_Baocaotaichinh_Q2_2026_Hopnhat": {
+              "table_candidates": 26,
+              "mismatches": 8,
+              "correct_before": 18
+            },
+            "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme": {
+              "table_candidates": 27,
+              "mismatches": 23,
+              "correct_before": 4
+            },
+            "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "mismatches": 17,
+              "corrected": 17,
+              "correct_before": 26
+            },
+            "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "correct_before": 43
+            }
+          }
+        },
+        "ranking": {
+          "hard_all_queries": {
+            "method": "hard_c8_only",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.52816091954,
+            "ndcg_at_5": 0.453540023636,
+            "hit_at_1": 0.494252873563,
+            "hit_at_5": 0.586206896552,
+            "recall_at_5": 0.465517241379
+          },
+          "hard_candidate_conditional": {
+            "method": "hard_c8_only",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.706923076923,
+            "ndcg_at_5": 0.60704587779,
+            "hit_at_1": 0.661538461538,
+            "hit_at_5": 0.784615384615,
+            "recall_at_5": 0.623076923077
+          },
+          "soft_all_queries": {
+            "method": "soft_c8_only",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.53737498134,
+            "ndcg_at_5": 0.515948479798,
+            "hit_at_1": 0.436781609195,
+            "hit_at_5": 0.689655172414,
+            "recall_at_5": 0.624521072797
+          },
+          "soft_candidate_conditional": {
+            "method": "soft_c8_only",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.719255744256,
+            "ndcg_at_5": 0.690577196037,
+            "hit_at_1": 0.584615384615,
+            "hit_at_5": 0.923076923077,
+            "recall_at_5": 0.835897435897
+          }
+        }
+      },
+      "c7_c8_final": {
+        "candidate": {
+          "decision_counts": {
+            "ABSTAIN": 148,
+            "KEEP_VERIFIED": 160,
+            "RECONCILE": 37,
+            "SKIP": 496
+          },
+          "table_candidate_count": 345,
+          "table_temporally_correct_before": 253,
+          "table_mismatch_count": 92,
+          "corrected_mismatches": 37,
+          "false_corrections": 0,
+          "wrong_reconciliations": 0,
+          "per_document": {
+            "FPT_Baocaotaichinh_Q1_2026_Hopnhat": {
+              "table_candidates": 83,
+              "correct_before": 60,
+              "mismatches": 23,
+              "corrected": 10
+            },
+            "FPT_Baocaotaichinh_Q2_2025_Hopnhat": {
+              "table_candidates": 33,
+              "mismatches": 10,
+              "correct_before": 23
+            },
+            "FPT_Baocaotaichinh_Q2_2026_Congtyme": {
+              "table_candidates": 48,
+              "mismatches": 11,
+              "corrected": 10,
+              "correct_before": 37
+            },
+            "HPG_Baocaotaichinh_Q2_2025_Congtyme": {
+              "table_candidates": 42,
+              "correct_before": 42
+            },
+            "HPG_Baocaotaichinh_Q2_2026_Hopnhat": {
+              "table_candidates": 26,
+              "mismatches": 8,
+              "correct_before": 18
+            },
+            "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme": {
+              "table_candidates": 27,
+              "mismatches": 23,
+              "correct_before": 4
+            },
+            "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "mismatches": 17,
+              "corrected": 17,
+              "correct_before": 26
+            },
+            "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat": {
+              "table_candidates": 43,
+              "correct_before": 43
+            }
+          }
+        },
+        "ranking": {
+          "hard_all_queries": {
+            "method": "hard_c7_c8_final",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.52816091954,
+            "ndcg_at_5": 0.453540023636,
+            "hit_at_1": 0.494252873563,
+            "hit_at_5": 0.586206896552,
+            "recall_at_5": 0.465517241379
+          },
+          "hard_candidate_conditional": {
+            "method": "hard_c7_c8_final",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.706923076923,
+            "ndcg_at_5": 0.60704587779,
+            "hit_at_1": 0.661538461538,
+            "hit_at_5": 0.784615384615,
+            "recall_at_5": 0.623076923077
+          },
+          "soft_all_queries": {
+            "method": "soft_c7_c8_final",
+            "evaluation_view": "all_queries",
+            "num_queries": 87,
+            "mrr": 0.53737498134,
+            "ndcg_at_5": 0.515948479798,
+            "hit_at_1": 0.436781609195,
+            "hit_at_5": 0.689655172414,
+            "recall_at_5": 0.624521072797
+          },
+          "soft_candidate_conditional": {
+            "method": "soft_c7_c8_final",
+            "evaluation_view": "candidate_conditional",
+            "num_queries": 65,
+            "mrr": 0.719255744256,
+            "ndcg_at_5": 0.690577196037,
+            "hit_at_1": 0.584615384615,
+            "hit_at_5": 0.923076923077,
+            "recall_at_5": 0.835897435897
+          }
+        }
+      }
+    },
+    "independent_data": {
+      "pdf_count": 8,
+      "pool_source_pdf_count": 8,
+      "independent_pdf_count": 0,
+      "independent_pdf_files": [],
+      "status": "MISSING"
+    }
+  },
+  "code_refs": {
+    "apply_period_view": "run_downstream_evaluation.py:120-132",
+    "build_variant_decisions": "run_downstream_evaluation.py:135-191",
+    "build_pair_impact": "run_downstream_evaluation.py:278-324",
+    "paired_bootstrap": "run_downstream_evaluation.py:327-353"
+  }
+}

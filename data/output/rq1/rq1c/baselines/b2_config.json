@@ -1,0 +1,27 @@
+{
+  "method": "b2_table_structure_reparse",
+  "protocol": "conditional_shared_E1_localization",
+  "base_config": "baseline_config.json",
+  "numeric_columns": {
+    "minimum_financial_digits": 4,
+    "numeric_zone_start_ratio": 0.42,
+    "right_edge_cluster_tolerance_ratio": 0.035,
+    "minimum_support_rows": 3,
+    "minimum_support_ratio": 0.25,
+    "minimum_column_gap_ratio": 0.05,
+    "source_value_alignment_tolerance_ratio": 0.06
+  },
+  "headers": {
+    "maximum_parent_bands": 2,
+    "parent_gap_ratio": 2.8,
+    "cell_gap_height_ratio": 1.8,
+    "cell_gap_page_ratio": 0.018,
+    "leaf_alignment_tolerance_ratio": 0.08,
+    "single_parent_expansion_ratio": 0.035,
+    "context_line_limit": 14
+  },
+  "development_selection": {
+    "rule": "same_source_only_subset_as_b1_plus_generic_four_column_multi_parent_exposure",
+    "uses_gold": false
+  }
+}

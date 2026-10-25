@@ -1,0 +1,1570 @@
+{
+  "hard_gold": {
+    "method": "hard_gold",
+    "filtered_candidate_count": 2197,
+    "failed_field_counts": {
+      "company": 1221,
+      "evidence_periods": 1884,
+      "reporting_period": 1459,
+      "scope": 857,
+      "statement_type": 997
+    },
+    "gold_in_frozen_pool": 97,
+    "gold_survived_hard": 97,
+    "gold_filtered_by_hard": 0,
+    "gold_survival_rate": 1.0,
+    "filtered_gold_audit": []
+  },
+  "hard_extracted": {
+    "method": "hard_extracted",
+    "filtered_candidate_count": 2314,
+    "failed_field_counts": {
+      "company": 1221,
+      "evidence_periods": 2121,
+      "reporting_period": 1459,
+      "scope": 857,
+      "statement_type": 1073
+    },
+    "gold_in_frozen_pool": 97,
+    "gold_survived_hard": 49,
+    "gold_filtered_by_hard": 48,
+    "gold_survival_rate": 0.505154639175,
+    "filtered_gold_audit": [
+      {
+        "query_id": "Q002",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q005",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q009",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q010",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_014",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q011",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005",
+        "original_rank": 16,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q012",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_009",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q016",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_text_001",
+        "original_rank": 9,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q020",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_text_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q022",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_text_001",
+        "original_rank": 14,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q027",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q029",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_018",
+        "original_rank": 11,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q031",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0025_text_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q033",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_text_002",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q036",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q037",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004",
+        "original_rank": 14,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q039",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_text_003",
+        "original_rank": 9,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q040",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q044",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002",
+        "original_rank": 30,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q045",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+        "original_rank": 22,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q047",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+        "original_rank": 13,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q051",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+        "original_rank": 23,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q052",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_text_001",
+        "original_rank": 25,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q055",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_text_002",
+        "original_rank": 21,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q057",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q058",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q059",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_text_002",
+        "original_rank": 26,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q060",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 5,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q061",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_text_002",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q062",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0027_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q063",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q064",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 15,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q068",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003",
+        "original_rank": 15,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q069",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+        "original_rank": 5,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q071",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_text_003",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q073",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q074",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q074",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q077",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_008",
+        "original_rank": 21,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q079",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003",
+        "original_rank": 19,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q080",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q081",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q082",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q082",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001",
+        "original_rank": 12,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q088",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q089",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q089",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      }
+    ]
+  },
+  "hard_b1": {
+    "method": "hard_b1",
+    "filtered_candidate_count": 2314,
+    "failed_field_counts": {
+      "company": 1221,
+      "evidence_periods": 2120,
+      "reporting_period": 1459,
+      "scope": 857,
+      "statement_type": 1073
+    },
+    "gold_in_frozen_pool": 97,
+    "gold_survived_hard": 49,
+    "gold_filtered_by_hard": 48,
+    "gold_survival_rate": 0.505154639175,
+    "filtered_gold_audit": [
+      {
+        "query_id": "Q002",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q005",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q009",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q010",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_014",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q011",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005",
+        "original_rank": 16,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q012",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_009",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q016",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_text_001",
+        "original_rank": 9,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q020",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_text_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q022",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_text_001",
+        "original_rank": 14,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q027",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q029",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_018",
+        "original_rank": 11,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q031",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0025_text_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q033",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_text_002",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q036",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q037",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004",
+        "original_rank": 14,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q039",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_text_003",
+        "original_rank": 9,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q040",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q044",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002",
+        "original_rank": 30,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q045",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+        "original_rank": 22,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q047",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+        "original_rank": 13,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q051",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+        "original_rank": 23,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q052",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_text_001",
+        "original_rank": 25,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q055",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_text_002",
+        "original_rank": 21,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q057",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q058",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q059",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_text_002",
+        "original_rank": 26,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q060",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 5,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q061",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_text_002",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q062",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0027_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q063",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q064",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 15,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q068",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003",
+        "original_rank": 15,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q069",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+        "original_rank": 5,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q071",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_text_003",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q073",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q074",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q074",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q077",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_008",
+        "original_rank": 21,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q079",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003",
+        "original_rank": 19,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q080",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q081",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q082",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q082",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001",
+        "original_rank": 12,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q088",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q089",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q089",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      }
+    ]
+  },
+  "hard_b2": {
+    "method": "hard_b2",
+    "filtered_candidate_count": 2312,
+    "failed_field_counts": {
+      "company": 1221,
+      "evidence_periods": 2117,
+      "reporting_period": 1459,
+      "scope": 857,
+      "statement_type": 1073
+    },
+    "gold_in_frozen_pool": 97,
+    "gold_survived_hard": 50,
+    "gold_filtered_by_hard": 47,
+    "gold_survival_rate": 0.515463917526,
+    "filtered_gold_audit": [
+      {
+        "query_id": "Q002",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q005",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q009",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q010",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_014",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q011",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005",
+        "original_rank": 16,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q012",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_009",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q016",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_text_001",
+        "original_rank": 9,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q020",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_text_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q022",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_text_001",
+        "original_rank": 14,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q027",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q029",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_018",
+        "original_rank": 11,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q031",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0025_text_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q033",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_text_002",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q036",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q037",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004",
+        "original_rank": 14,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q039",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_text_003",
+        "original_rank": 9,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q040",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q044",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002",
+        "original_rank": 30,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q045",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+        "original_rank": 22,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q047",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+        "original_rank": 13,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q051",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+        "original_rank": 23,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q052",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_text_001",
+        "original_rank": 25,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q055",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_text_002",
+        "original_rank": 21,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q057",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q058",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q059",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_text_002",
+        "original_rank": 26,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q060",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 5,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q061",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_text_002",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q062",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0027_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q063",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q064",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 15,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q069",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+        "original_rank": 5,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q071",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_text_003",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q073",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q074",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q074",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q077",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_008",
+        "original_rank": 21,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q079",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003",
+        "original_rank": 19,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q080",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q081",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q082",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q082",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001",
+        "original_rank": 12,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q088",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q089",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q089",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      }
+    ]
+  },
+  "hard_sgstr": {
+    "method": "hard_sgstr",
+    "filtered_candidate_count": 2295,
+    "failed_field_counts": {
+      "company": 1221,
+      "evidence_periods": 2087,
+      "reporting_period": 1459,
+      "scope": 857,
+      "statement_type": 1073
+    },
+    "gold_in_frozen_pool": 97,
+    "gold_survived_hard": 59,
+    "gold_filtered_by_hard": 38,
+    "gold_survival_rate": 0.60824742268,
+    "filtered_gold_audit": [
+      {
+        "query_id": "Q005",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q016",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_text_001",
+        "original_rank": 9,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q020",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_text_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q022",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_text_001",
+        "original_rank": 14,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q031",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0025_text_001",
+        "original_rank": 1,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q033",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_text_002",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q036",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q037",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004",
+        "original_rank": 14,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q039",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_text_003",
+        "original_rank": 9,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q040",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q044",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_002",
+        "original_rank": 30,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q047",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+        "original_rank": 13,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q051",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002",
+        "original_rank": 23,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q052",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_text_001",
+        "original_rank": 25,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q055",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_text_002",
+        "original_rank": 21,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q057",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q058",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q059",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_text_002",
+        "original_rank": 26,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q060",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 5,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q061",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_text_002",
+        "original_rank": 2,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q062",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0027_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q063",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q064",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001",
+        "original_rank": 15,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q068",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003",
+        "original_rank": 15,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q069",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002",
+        "original_rank": 5,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q071",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_text_003",
+        "original_rank": 3,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q073",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q074",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q074",
+        "chunk_id": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q079",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003",
+        "original_rank": 19,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q080",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods"
+        ]
+      },
+      {
+        "query_id": "Q081",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q082",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q082",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001",
+        "original_rank": 12,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q088",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q089",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001",
+        "original_rank": 4,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      },
+      {
+        "query_id": "Q089",
+        "chunk_id": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001",
+        "original_rank": 10,
+        "failed_fields": [
+          "evidence_periods",
+          "statement_type"
+        ]
+      }
+    ]
+  }
+}
