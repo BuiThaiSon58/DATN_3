@@ -1,21 +1,21 @@
 {
-  "schema_version": "1.0",
-  "benchmark_version": "rq1a_pool_v2_q070_q084_semantic_fix",
+  "schema_version": "1.1",
+  "benchmark_version": "rq1a_pool_v2_q070_q084_semantic_fix_schema_clean_v1",
   "created_at": "2026-09-14T13:38:57.845293+00:00",
   "state": "LOCKED",
   "status": "FROZEN",
-  "migration_status": "READY_FOR_DELTA_AUDIT",
-  "annotation_migrated": false,
-  "benchmark_ready_for_experiments": false,
+  "migration_status": "FINAL_SCHEMA_CLEANUP_COMPLETE",
+  "annotation_migrated": true,
+  "benchmark_ready_for_experiments": true,
   "query_file": "E:\\DATN\\Gold provenance\\data\\queries\\queries.jsonl",
   "query_file_sha256": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
   "query_fingerprint": "0a65e68cc8c6dd3f6cdb1e67ca8382b226c708bfbb3c8bc961130359c4557dad",
   "corpus_file": "E:\\DATN\\Gold provenance\\data\\chunks\\chunks.jsonl",
-  "corpus_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
-  "candidate_file": "E:\\DATN\\Gold provenance\\data\\output\\query_candidates_v2.jsonl",
-  "pool_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
-  "candidate_file_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
-  "output_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+  "corpus_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "candidate_file": "E:\\DATN\\Gold provenance\\data\\output\\rq1\\shared\\v2\\query_candidates_v2.jsonl",
+  "pool_sha256": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",
+  "candidate_file_sha256": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",
+  "output_sha256": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",
   "top_n": 30,
   "candidate_depth": 30,
   "retrieval": "bm25-v1",
@@ -52,7 +52,7 @@
     "old_lock": "d809c9cd7c9f60a21f3fbeacfed08d1146e634a823a6d395e95ba5217f938e5c",
     "old_queries": "a10bff59596566a4e6fbe5b514d5b82c6e0dd8750024d23c55b758e64676a88f",
     "new_queries": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
-    "corpus": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26"
+    "corpus": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84"
   },
   "retriever_code_sha256": {
     "indexer": "b49593654158975aeb487f333f8b8d55c1258aca156752c56f22f79507acbd66",
@@ -499,5 +499,28 @@
         }
       ]
     }
-  ]
+  ],
+  "schema_cleanup": {
+    "version": "persisted_context_v2",
+    "finalized_at": "2026-11-02T04:22:15.743704+00:00",
+    "removed_context_fields": [
+      "layout_confidence",
+      "geometry_confidence",
+      "structure_confidence",
+      "geometry_score",
+      "structure_score",
+      "table_quality_score"
+    ],
+    "retained_ranking_fields": [
+      "rank",
+      "lexical_score",
+      "base_score"
+    ],
+    "previous_pool_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "previous_lock_sha256": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "candidate_membership_changed": false,
+    "candidate_order_changed": false,
+    "bm25_scores_changed": false,
+    "provenance_semantics_changed": false
+  }
 }

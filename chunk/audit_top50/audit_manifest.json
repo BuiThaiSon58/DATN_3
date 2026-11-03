@@ -1,0 +1,62 @@
+{
+  "status": "AUDIT_COMPLETE_GOLD_UNCHANGED",
+  "created_at": "2026-10-29T00:55:14+07:00",
+  "audit_only": true,
+  "official_metric_inputs_changed": false,
+  "query_count_retrieved": 81,
+  "candidate_depth": 100,
+  "pool_insufficient_query_count": 40,
+  "verified_only_results": {
+    "top30_sufficient_queries": 41,
+    "top50_sufficient_queries": 46,
+    "top100_sufficient_queries": 51,
+    "top50_newly_sufficient_queries": 5,
+    "top100_newly_sufficient_queries": 10,
+    "unreviewed_candidates_counted_as_negative": false
+  },
+  "top30_prefix_match_query_count_all_queries": 87,
+  "top30_prefix_mismatches": [],
+  "bm25": {
+    "implementation": "src.retrieval.indexer.BM25Index",
+    "k1": 1.5,
+    "b": 0.75,
+    "tokenizer": "fold_vietnamese + casefold + regex [a-z0-9]+",
+    "searchable_fields": [
+      "text",
+      "context.row_label",
+      "context.table_title",
+      "context.section"
+    ]
+  },
+  "python": "3.12.6",
+  "python_hash_seed_required": "0",
+  "protected_hashes_before": {
+    "data/queries/queries.jsonl": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
+    "data/chunks/chunks.jsonl": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+    "data/gold/rq2/manifest.json": "cb682eac64264c3c0381d4eeeac6a658c25ee8b474f9829fd47d12d253790e95",
+    "data/output/rq1/shared/v2/query_candidates_v2.jsonl": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "data/output/rq1/shared/v2/query_candidates_v2.lock.json": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "data/gold/rq2/query_requirements.jsonl": "688b69b4a74353f282fa6cad82858dfd483aab93999f1ea98008c691e26252e3",
+    "data/gold/rq2/support_annotation/unit_support_draft.jsonl": "1c264a81ce47a5928819f85af47d2f3495cfda6693121ec17107b5cc9f8a9278",
+    "data/output/rq2/raw_metrics/raw_pool_diagnostics.json": "b858b32a8d553735c757f2cd29a45655a798c7fd03a9891baab262d48dffe4c8"
+  },
+  "protected_hashes_after": {
+    "data/queries/queries.jsonl": "970fc4405f4b3beff71736b2f2a8d0c8b6cb10133ef24382c44be9565010b9dc",
+    "data/chunks/chunks.jsonl": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+    "data/gold/rq2/manifest.json": "cb682eac64264c3c0381d4eeeac6a658c25ee8b474f9829fd47d12d253790e95",
+    "data/output/rq1/shared/v2/query_candidates_v2.jsonl": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "data/output/rq1/shared/v2/query_candidates_v2.lock.json": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "data/gold/rq2/query_requirements.jsonl": "688b69b4a74353f282fa6cad82858dfd483aab93999f1ea98008c691e26252e3",
+    "data/gold/rq2/support_annotation/unit_support_draft.jsonl": "1c264a81ce47a5928819f85af47d2f3495cfda6693121ec17107b5cc9f8a9278",
+    "data/output/rq2/raw_metrics/raw_pool_diagnostics.json": "b858b32a8d553735c757f2cd29a45655a798c7fd03a9891baab262d48dffe4c8"
+  },
+  "outputs": {
+    "bm25_top100_audit.jsonl": "626a39bed5156ffc5a263a900cbf07d4b6d4331c2fb51fc46d605fd2f7d57ba7",
+    "pool_insufficient_worklist.jsonl": "8ce4f7c00b518ecded0ce52593b368bd3de9a014658f4bfa80effb35123efe06",
+    "verified_pool_sufficiency_audit.jsonl": "0322125165c076f2c37e41a7101b19a1b2ae0b9d8e6f2588dba0512f48630034",
+    "verified_support_set_ledger.jsonl": "37aee2311d67d25e2fd349025bd682c29d8c8e52d9b333a8e7ec596de3b83282",
+    "audit_summary.json": "e484834e4d06ac221615fdbcddf199e0e5300defbbe2cc02341965d223909cb3",
+    "TOP50_TOP100_AUDIT_REPORT.md": "57bdccc54f2aa6ad970bf88a15381d84bdaa6671fd2209618004281755ca9566",
+    "audit_top30_top50_top100.png": "42cbffccd2fc0eb0e6cea80dac50fa0f85e596c47e0e1086727c9b3b14483cd5"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "protocol": "RQ2_TEMPORAL_SOURCE_ELIGIBILITY_BLIND_V1",
+  "scope_record_count": 146,
+  "adjudicated_record_count": 146,
+  "decision_counts": {
+    "INELIGIBLE_NOT_TEMPORAL_ONLY": 133,
+    "ELIGIBLE_UNIQUE_TEMPORAL_MAPPING": 13
+  },
+  "eligible_pair_count": 13,
+  "eligible_unique_chunk_count": 11,
+  "eligible_chunk_type_counts": {
+    "table_row": 13
+  },
+  "unresolved_count": 0,
+  "adjudication_inputs": [
+    "blind_source_worklist.jsonl",
+    "source PDFs named by each record"
+  ],
+  "method_output_used_as_gold_reference": false,
+  "method_success_used_for_case_selection": false,
+  "all_partial_pairs_screened": true,
+  "annotator_prior_method_exposure": true,
+  "independent_second_review_required": false,
+  "official_gold_ready": false,
+  "sha256": {
+    "blind_source_worklist.jsonl": "4fe63c16458ff14ab0f466b3363f7d6808737c0d120b7c5b8c0654bc9890eae6",
+    "temporal_source_adjudication.jsonl": "45f5289adcece1f0d35bd7207b103f610f9f03ed1538f74192904676e27b60f6"
+  }
+}

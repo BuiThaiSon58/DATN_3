@@ -328,5 +328,32 @@
     "errors": []
   },
   "freeze_policy": "Never revise frozen requirements from RQ2 results. A factual annotation correction requires an explicitly documented new version; no silent edits.",
-  "completion_status": "RQ2 QUERY REQUIREMENTS FINAL HUMAN APPROVAL AND FREEZE COMPLETE"
+  "completion_status": "RQ2 QUERY REQUIREMENTS FINAL HUMAN APPROVAL AND FREEZE COMPLETE",
+  "current_frozen_inputs": {
+    "binding_version": "schema_clean_v1",
+    "bound_at": "2026-11-02",
+    "candidate_pool_path": "data/output/rq1/shared/v2/query_candidates_v2.jsonl",
+    "candidate_pool_sha256": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",
+    "candidate_lock_path": "data/output/rq1/shared/v2/query_candidates_v2.lock.json",
+    "candidate_lock_sha256": "68e4731663c4bb80f0c582a9312914ec70ee489f5f114991b734daafd4714d2a",
+    "chunks_path": "data/chunks/chunks.jsonl",
+    "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+    "binding_is_content_equivalent_to_previous_pool": true,
+    "candidate_membership_changed": false,
+    "candidate_order_changed": false,
+    "ranking_scores_changed": false
+  },
+  "schema_cleanup": {
+    "version": "persisted_context_v2",
+    "removed_context_fields": [
+      "layout_confidence",
+      "geometry_confidence",
+      "structure_confidence",
+      "geometry_score",
+      "structure_score",
+      "table_quality_score"
+    ],
+    "rq2_gold_or_annotation_payload_changed": false,
+    "historical_evaluation_manifests_preserved": true
+  }
 }

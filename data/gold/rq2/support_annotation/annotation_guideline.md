@@ -8,9 +8,20 @@ Giữ nguyên 81 query, 155 đơn vị thông tin và 30 ứng viên cố địn
 
 Đọc câu hỏi và mô tả từng đơn vị, kiểm tra văn bản và ngữ cảnh ứng viên. Không quyết định nhãn dựa vào phương pháp, thứ hạng, điểm số, mức liên quan RQ1 hoặc đáp án mong đợi. Mã C01–C30 chỉ nhận diện trong từng query, không phải thứ hạng.
 
+### 1.1. Tách sự thật tại nguồn và độ đầy đủ của biểu diễn
+
+Mỗi cặp ứng viên–đơn vị phải được xem ở hai lớp riêng biệt:
+
+- **Sự thật tại nguồn (`SOURCE_VERIFIED`)**: PDF/ảnh xác nhận dòng, giá trị, tiêu đề hoặc quan hệ cột thực sự đúng trong tài liệu gốc. Đây là căn cứ phân xử và chẩn đoán, không tự tạo nhãn `FULL`.
+- **Độ đầy đủ của biểu diễn (`REPRESENTATION_FULL`)**: chính candidate cố định giữ đủ các thông tin cần thiết để xác lập đơn vị, gồm liên kết hàng–giá trị–cột–kỳ và đơn vị/hệ số khi các thành phần đó có ý nghĩa phân biệt.
+
+Nhãn `FULL` chỉ áp dụng khi lớp biểu diễn đầy đủ. PDF được phép xác nhận thông tin đã hiện diện hoặc phân giải một liên kết còn mơ hồ giữa các thành phần đều đã có trong candidate; PDF không được dùng như một đoạn bằng chứng ngầm để bù kỳ, giá trị, toán hạng hoặc ngữ nghĩa thiết yếu mà candidate không giữ lại.
+
+Nếu PDF xác nhận giá trị nguồn là đúng nhưng candidate thiếu hoặc gán sai kỳ bắt buộc, cặp vẫn là `PARTIAL`/`PARTIAL_SUPPORT` ở lớp biểu diễn cố định. Trường hợp này có thể trở thành bằng chứng dùng được cho một phương pháp nếu output của phương pháp khôi phục đúng kỳ từ nguồn; việc đó được đánh giá ở lớp method-aware riêng, không đổi nhãn support Gold theo phương pháp.
+
 ## 2. Các tệp nhập kết quả
 
-Trong `../support_annotation/`, bộ làm việc hiện hành gồm bảy tệp theo chức năng:
+Trong `../support_annotation/`, bộ làm việc hiện hành gồm tám tệp theo chức năng:
 
 - `blinded_worklist.jsonl`: đọc câu hỏi, yêu cầu từng đơn vị và nội dung 30 ứng viên; không nhập nhãn vào đây.
 - `pair_support_review.jsonl`: nhập `proposed_label`, `support_type`, căn cứ và nhận xét sau khi đối chiếu nguồn.
@@ -54,8 +65,8 @@ Không biến danh sách gợi ý rỗng thành kết luận thiếu bằng ch�
 
 | Loại | Điều kiện |
 |---|---|
-| Trực tiếp (`DIRECT_SUPPORT`) | Một đoạn chứa đầy đủ thông tin đơn vị yêu cầu. |
-| Tái dựng (`RECONSTRUCTED_SUPPORT`) | Các đoạn liên kết rõ ràng khôi phục nội dung bị chia đoạn/bảng/tiêu đề, không tự tạo dữ kiện thiếu. |
+| Trực tiếp (`DIRECT_SUPPORT`) | Một candidate cố định tự chứa đầy đủ thông tin đơn vị yêu cầu; PDF chỉ xác minh, không bù thành phần thiết yếu bị thiếu. |
+| Tái dựng (`RECONSTRUCTED_SUPPORT`) | Các candidate cố định liên kết rõ ràng khôi phục nội dung bị chia đoạn/bảng/tiêu đề; mọi mảnh thông tin thực chất đều phải nằm trong nhóm, không lấy PDF làm một mảnh ngầm. |
 | Suy ra (`DERIVED_SUPPORT`) | Một hoặc nhiều đoạn đủ toán hạng cho đúng quy tắc và thỏa mọi điều kiện áp dụng. |
 | Một phần | Có thông tin hữu ích nhưng chưa đủ; không đưa đoạn riêng lẻ vào nhóm đầy đủ. |
 
@@ -63,7 +74,7 @@ Cột nhãn pair trong bộ dựng lại đang trống; chỉ điền sau khi đ
 
 ## 5. Số liệu và diễn giải
 
-Với `NUMERIC_FACT`, xác lập đúng doanh nghiệp, tài liệu, phạm vi hợp nhất/riêng, chỉ tiêu/vai trò tài chính, ngày/khoảng thời gian, đơn vị/hệ số và dấu. Một giá trị bảng phải có hàng + cột + giá trị, không chỉ số đúng. Phân biệt giá gốc/thuần, tổng/chi tiết, số dư/phát sinh, quý/lũy kế. Kỳ báo cáo không thay kỳ của giá trị; thời điểm không đồng nghĩa khoảng thời gian.
+Với `NUMERIC_FACT`, xác lập đúng doanh nghiệp, tài liệu, phạm vi hợp nhất/riêng, chỉ tiêu/vai trò tài chính, ngày/khoảng thời gian, đơn vị/hệ số và dấu. Một giá trị bảng phải có hàng + cột + giá trị, không chỉ số đúng. Phân biệt giá gốc/thuần, tổng/chi tiết, số dư/phát sinh, quý/lũy kế. Kỳ báo cáo không thay kỳ của giá trị; thời điểm không đồng nghĩa khoảng thời gian. Nếu candidate giữ đúng số nhưng chỉ còn năm hoặc ngày kết thúc, trong khi đơn vị yêu cầu phân biệt quý với lũy kế, candidate chưa đủ và phải là `PARTIAL` trừ khi ngữ nghĩa duration tương ứng còn hiện diện rõ trong chính văn bản/ngữ cảnh candidate.
 
 Với `NARRATIVE_ASSERTION`, giữ đủ ý nghĩa, điều kiện, ngoại lệ, phạm vi và phủ định có ý nghĩa, không cần giống nguyên văn. Chỉ ghép đoạn có liên kết xác định, không ghép tùy ý vì cùng chủ đề. Không suy nhân quả hoặc suy phủ định từ việc không tìm thấy thông tin.
 
@@ -79,6 +90,7 @@ Với `NARRATIVE_ASSERTION`, giữ đủ ý nghĩa, điều kiện, ngoại lệ
 | `SUM` | 1.0 | Ghép đáp án: cộng thành phần đầy đủ, không chồng lấn. |
 | `INVENTORY_NET_FROM_GROSS_AND_ALLOWANCE` | 1.0 | Suy ra đơn vị: tồn kho trước dự phòng cộng dự phòng có dấu. |
 | `SUM_COMPONENTS_TO_UNIT_TOTAL` | 1.1 | Suy ra đơn vị: tổng xác định từ ít nhất hai thành phần có căn cứ. |
+| `BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES` | 1.0 | Suy ra đơn vị: mã 280 bằng mã 440 trong cùng báo cáo tình hình tài chính khi ứng dụng đã được xác minh. |
 
 Không dùng `SUM_COMPONENTS_TO_UNIT_TOTAL` 1.0. SUM ghép đáp án không thay SUM suy ra đơn vị. Không thêm đơn vị kết quả hoặc sửa thao tác `LOOKUP` đã chốt. So sánh/thay đổi/tỷ lệ phải có đủ từng toán hạng. Phép tính không xác định, chẳng hạn mẫu 0, cần ghi riêng và không làm biến mất bằng chứng về các toán hạng. Gốc âm cần xem xét diễn giải, không tự đổi mẫu hay lấy trị tuyệt đối.
 
@@ -104,9 +116,20 @@ Trước khi chọn nhóm, kiểm tra:
 
 Kiểm tra toán hạng, biểu thức và điều kiện áp dụng trong `inference_audit.json`. Ghi kết luận cùng căn cứ lựa chọn nhóm một lần tại `review_note` của đơn vị và điền `human_support_sets` khi đã đủ căn cứ. Không nhập quyết định riêng vào inference_audit hoặc needs_review. Biểu thức sẵn có chỉ là đề xuất để đối chiếu, không chứng minh đã chấp nhận nhóm.
 
+### 8.1. Đẳng thức tổng tài sản và tổng nguồn vốn
+
+`BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES` 1.0 chỉ dùng để xác lập Tổng cộng tài sản mã 280 từ Tổng cộng nguồn vốn mã 440 khi candidate giữ rõ mã 440, giá trị, ngày, đơn vị và phạm vi; hai chỉ tiêu thuộc cùng báo cáo tình hình tài chính và application đã được xác minh riêng. Pair mã 440 vẫn là `PARTIAL/PARTIAL_SUPPORT` đối với unit mã 280; singleton chỉ được chọn dưới dạng `DERIVED_SUPPORT`.
+
+PDF được dùng để xác minh đúng mẫu, vai trò hai mã, ngày, chữ số và phương trình cân đối, không trở thành candidate mã 280 ngầm. Lỗi dấu phân nhóm được chấp nhận chỉ khi toàn bộ chữ số không đổi. Quy tắc hiện phê duyệt hai application Q026/U1/C27 và Q026/U2/C27 trên FPT hợp nhất Q1/2026; không tự mở rộng sang báo cáo khác.
+
 ## 9. PDF, OCR và mâu thuẫn
 
-PDF/ảnh chỉ dùng khi cần kiểm tra chữ số, bố cục, tiêu đề hoặc liên kết cột. Không sửa văn bản ứng viên cố định, không bổ sung toán hạng thiếu từ PDF.
+PDF/ảnh chỉ dùng khi cần kiểm tra chữ số, bố cục, tiêu đề hoặc liên kết cột. Không sửa văn bản ứng viên cố định, không bổ sung toán hạng, kỳ hoặc ngữ nghĩa thiết yếu bị thiếu từ PDF. Khi PDF cho thấy nguồn đúng nhưng candidate thiếu thông tin thiết yếu, ghi nhận `SOURCE_VERIFIED` trong lý do/ghi chú nhưng giữ nhãn cặp theo candidate representation.
+
+Ví dụ áp dụng:
+
+- Candidate có đủ dòng, giá trị và các tiêu đề ngày, đồng thời văn bản hoặc `table_title` giữ rõ “giai đoạn sáu tháng”: PDF có thể xác minh bố cục; candidate vẫn có thể là `FULL` dù trường `evidence_periods` cấu trúc hóa sai kiểu POINT.
+- Candidate chỉ giữ bốn giá trị với hai năm lặp, không giữ tiêu đề cha để phân biệt “Quý II” và “lũy kế sáu tháng”: dù PDF xác nhận thứ tự cột, candidate vẫn là `PARTIAL` ở lớp biểu diễn cố định.
 
 `ALLOW_VERIFIED_TOTAL_OCR_ONLY` cho phép xem xét nhóm SUM khi chỉ tổng trực tiếp bị OCR sai đã xác minh, còn mọi toán hạng có trong ứng viên đã được kiểm tra độc lập, đầy đủ và không chồng lấn. Đây không phải ngoại lệ cho mọi số sai. Mâu thuẫn nguồn thật hoặc chưa xác định nguyên nhân không được tự giải bằng SUM.
 
@@ -118,4 +141,20 @@ Giữ ghi chú đối chiếu này trong `review_note` của Q017/U1. Chỉ bỏ
 
 Kiểm tra kỹ thuật chỉ xác nhận cấu trúc, định danh đơn vị, thành viên ứng viên, tham chiếu quy tắc và tối thiểu theo bao hàm; không chứng minh ngữ nghĩa, OCR hoặc đã tìm hết nhóm thay thế. Không cần nhật ký, bản kê gán nhãn hoặc hệ thống trạng thái riêng.
 
-Chạy `python -X utf8 scripts/rebuild_rq2_annotation_files.py --check` để kiểm tra bộ bảy tệp mà không sửa dữ liệu. Lệnh không có `--check` chỉ tạo bộ tệp khi chưa tồn tại, không ghi đè annotation. Bộ kiểm tra cũ đòi đầy đủ trạng thái/quyết định/truy vết không tương thích với bộ nội dung giản lược này. Chỉ tạo Gold hỗ trợ chuẩn và chạy đánh giá khi có yêu cầu riêng, sau khi hoàn tất nội dung gán nhãn.
+Chạy `python -X utf8 scripts/rebuild_rq2_annotation_files.py --check` để kiểm tra bảy tệp có thể dựng lại mà không sửa dữ liệu. Lệnh không có `--check` chỉ tạo bộ tệp dựng lại khi chưa tồn tại, không ghi đè annotation. Bộ kiểm tra cũ đòi đầy đủ trạng thái/quyết định/truy vết không tương thích với bộ nội dung giản lược này. Chỉ tạo Gold hỗ trợ chuẩn và chạy đánh giá khi có yêu cầu riêng, sau khi hoàn tất nội dung gán nhãn.
+
+Temporal source eligibility không được tạo trong thư mục annotation này. Quy trình method-isolated nằm tại thư mục đồng cấp `data/gold/rq2/source_eligibility/`, bắt buộc rà toàn bộ cặp `PARTIAL` và khóa kết quả trước khi mở bất kỳ output phương pháp nào. Vị trí dưới cây Gold chỉ phục vụ tổ chức artifact; draft chưa qua kiểm tra độc lập lần hai không phải Gold chính thức.
+
+Khi đánh giá ranking theo phương pháp, cần báo cáo tách hai lớp:
+
+1. **Coverage theo thành viên support set**: chunk trong Gold support set có xuất hiện trong Top-k hay không; đây là chẩn đoán candidate/ranking.
+2. **Usable hoặc representation-aware coverage**: ngoài việc chunk xuất hiện, provenance/alignment hiệu lực của output phương pháp phải thỏa yêu cầu của unit. Đây là chỉ số cần dùng khi câu hỏi nghiên cứu đánh giá tác động của sửa provenance lên độ đầy đủ.
+
+Hai lớp cần hai ánh xạ Gold **độc lập với phương pháp**:
+
+- `representation_support_sets`: các nhóm tự đủ trong candidate representation hiện có; tương ứng với `human_support_sets` sau khi được duyệt/freeze.
+- `source_eligible_sets`: các nhóm mà PDF xác nhận đúng dòng/giá trị nguồn và sẽ đủ cho unit nếu các trường provenance/alignment thiếu được khôi phục đúng; mỗi nhóm phải ghi rõ điều kiện còn thiếu, không chỉ danh sách chunk.
+
+Một chunk `PARTIAL` do thiếu kỳ không được đưa vào `representation_support_sets`, nhưng có thể nằm trong `source_eligible_sets` sau source adjudication. Với phương pháp \(M\), nhóm chỉ trở thành usable nếu nằm trong Top-k và output hiệu lực của \(M\) thỏa toàn bộ điều kiện Gold của unit. Không lấy Gold period/query period làm input inference; Gold chỉ được mở ở evaluation. Nếu chưa có `source_eligible_sets` đã duyệt thì không được tính official usable coverage.
+
+Điều kiện temporal phải được chấm ở cấp giá trị: `value_index → raw_value → canonical period`. Chỉ trùng tập period nhưng gán sai cột không được tính `EFFECTIVE_FULL`. `ABSTAIN` hoặc output thiếu/không duy nhất không được nâng nhãn. Chỉ kiểm tra các claim cần thiết cho unit; ánh xạ các cột còn lại có thể lưu để audit nhưng không được biến thành yêu cầu thừa.

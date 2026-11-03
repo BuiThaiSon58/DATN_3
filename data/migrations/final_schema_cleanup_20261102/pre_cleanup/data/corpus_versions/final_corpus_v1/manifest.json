@@ -1,0 +1,88 @@
+{
+  "corpus_version": "final_corpus_v1",
+  "status": "FROZEN",
+  "migration": "replace_vnm_q4_2025_with_vnm_q1_2025",
+  "retired_document": "VNM_Baocaotaichinh_Q4_2025_Congtyme",
+  "replacement_document": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme",
+  "retired_queries": [
+    "Q023",
+    "Q024"
+  ],
+  "retained_queries": [
+    "Q001",
+    "Q002",
+    "Q003",
+    "Q004",
+    "Q005",
+    "Q006",
+    "Q007",
+    "Q008",
+    "Q009",
+    "Q010",
+    "Q011",
+    "Q012",
+    "Q013",
+    "Q014",
+    "Q015",
+    "Q016",
+    "Q017",
+    "Q018",
+    "Q019",
+    "Q020",
+    "Q021",
+    "Q022"
+  ],
+  "retained_query_texts_unchanged": true,
+  "retained_queries_are_not_the_final_query_set": true,
+  "final_query_set_status": "PENDING_40_TO_60_NEW_HUMAN_REVIEWED_QUERIES",
+  "pilot_candidate_lock_preserved": true,
+  "pilot_candidate_lock_role": "PILOT_PRE_MIGRATION_ONLY",
+  "final_bm25_not_yet_run": true,
+  "final_candidate_lock_created": false,
+  "total_documents": 8,
+  "total_chunks": 2383,
+  "duplicate_chunk_ids": 0,
+  "dangling_chunk_document_references": 0,
+  "timestamp": "2026-09-05T15:30:42+07:00",
+  "canonical_gold_document_provenance": {
+    "company": "VNM",
+    "reporting_period": {
+      "type": "QUARTER",
+      "label": "2025-Q1",
+      "start": "2025-01-01",
+      "end": "2025-03-31"
+    },
+    "scope": "SEPARATE"
+  },
+  "snapshot": {
+    "documents": {
+      "path": "data/corpus_versions/final_corpus_v1/documents.json",
+      "sha256": "60c9b2b97d77435b1ed1d4e5bc03d0e3066bb7b71c46c8f6e6fff285dd5a0740"
+    },
+    "chunks": {
+      "path": "data/corpus_versions/final_corpus_v1/chunks.jsonl",
+      "sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26"
+    },
+    "retained_pilot_queries": {
+      "path": "data/corpus_versions/final_corpus_v1/retained_pilot_queries.jsonl",
+      "sha256": "45cd5a267883444709ede163851291d58bc6e713b1d2ea4a22e9f915b6aec4b7"
+    },
+    "validation_report": {
+      "path": "data/corpus_versions/final_corpus_v1/validation_report.json",
+      "sha256": "fb7b9d15785bc4740a2e4c4128ab5f0cb82ba3566a9dc92e7ade7121664e8ee0"
+    }
+  },
+  "active_source_pdf_sha256": {
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "5adaee07d5aa1c5a16b2992ac20db480dc03dd9c02e61d0f361e6df479ec7012",
+    "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf": "0c0101d03c634e1b000b48a46e241f10014a62d9fc37b090ea325ca6fa9e29d2",
+    "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf": "1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+    "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf": "d67a1f325640b433ff07cf8123681ea783a9375b6106a3e4d2ec482f9c725180",
+    "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "8a02ac8e297c3d7d11af70dc43468fc57a62a422bc003548e3c81d02b7833031",
+    "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme.pdf": "64c3a4de0f2032e0a76ee61ab3bd5cbbc9e031099ac17d5c1e6c1fa2de00cb83",
+    "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf": "e546f23691b8d5d4048823d8202c658d9bf638c7076c98ba2fe95e7fc472d6b3",
+    "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf": "a6155aa757b320b893a78093b0454473f4a581aead225af4eb4ef1fbd6628561"
+  },
+  "pilot_artifact_snapshot": "data/migrations/replace_vnm_q4_2025_with_vnm_q1_2025/pre_migration_snapshot",
+  "validation_report": "data/corpus_versions/final_corpus_v1/validation_report.json",
+  "notes": "This freezes only the document/chunk corpus. The final query set, BM25 Top-20 pool and final candidate lock do not yet exist."
+}

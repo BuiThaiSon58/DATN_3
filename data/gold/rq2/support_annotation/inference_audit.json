@@ -128,7 +128,7 @@
     },
     "conflict": {
       "raw_total": "55.857.246.173.846",
-      "operands_independently_verified": false,
+      "operands_independently_verified": true,
       "source_conflict_scope": "DIRECT_TOTAL_ONLY"
     },
     "chunk_ids": [
@@ -137,7 +137,10 @@
     "proposed_joint_set": [
       "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001"
     ],
-    "included_in_draft_support_sets": false
+    "included_in_draft_support_sets": false,
+    "included_in_human_support_sets": true,
+    "application_approval_status": "HUMAN_APPROVED",
+    "approval_basis": "Explicit Q017/U1/C21 adjudication recorded in pair_support_review.jsonl and unit_support_draft.jsonl; the three source-table components, their common Q2/2026 column, VND unit, closed composition, arithmetic result and direct-total OCR conflict were approved. Draft support_sets remains unchanged."
   },
 
   {
@@ -336,5 +339,91 @@
       "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_002"
     ],
     "included_in_draft_support_sets": true
+  },
+  {
+    "query_id": "Q026",
+    "unit_id": "U1",
+    "application_id": "APPLICATION_Q026_U1_C27",
+    "support_type": "DERIVED_SUPPORT",
+    "rule_id": "BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES",
+    "rule_version": "1.0",
+    "instantiated_expression": "total_assets_code_280(2025-12-31) = total_resources_code_440(2025-12-31) = 88141991634625",
+    "source_operand": {
+      "source_metric": "Tổng cộng nguồn vốn",
+      "source_code": "440",
+      "raw_value": "88.141.991.634.625",
+      "canonical_value": 88141991634625,
+      "date": "2025-12-31",
+      "unit": "VND",
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010"
+    },
+    "target": {
+      "target_metric": "Tổng cộng tài sản",
+      "target_code": "280",
+      "canonical_value": 88141991634625,
+      "date": "2025-12-31",
+      "unit": "VND"
+    },
+    "source_verification": {
+      "source_file": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "total_assets_file_page": 4,
+      "total_resources_file_page": 6,
+      "same_statement_scope_date_unit": true,
+      "accounting_equation_verified": true
+    },
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010"
+    ],
+    "proposed_joint_set": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010"
+    ],
+    "included_in_draft_support_sets": true,
+    "included_in_human_support_sets": true,
+    "application_approval_status": "HUMAN_APPROVED",
+    "approval_basis": "Explicit PDF-verified domain-equivalence adjudication for Q026/U1/C27 recorded in pair_support_review.jsonl and unit_support_draft.jsonl."
+  },
+  {
+    "query_id": "Q026",
+    "unit_id": "U2",
+    "application_id": "APPLICATION_Q026_U2_C27",
+    "support_type": "DERIVED_SUPPORT",
+    "rule_id": "BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES",
+    "rule_version": "1.0",
+    "instantiated_expression": "total_assets_code_280(2026-03-31) = total_resources_code_440(2026-03-31) = 68586094785217",
+    "source_operand": {
+      "source_metric": "Tổng cộng nguồn vốn",
+      "source_code": "440",
+      "raw_value": "68.586.094.785,217",
+      "canonical_value": 68586094785217,
+      "normalization": "PDF_VERIFIED_NUMERIC_SEPARATOR",
+      "date": "2026-03-31",
+      "unit": "VND",
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010"
+    },
+    "target": {
+      "target_metric": "Tổng cộng tài sản",
+      "target_code": "280",
+      "canonical_value": 68586094785217,
+      "date": "2026-03-31",
+      "unit": "VND"
+    },
+    "source_verification": {
+      "source_file": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "total_assets_file_page": 4,
+      "total_resources_file_page": 6,
+      "same_statement_scope_date_unit": true,
+      "accounting_equation_verified": true,
+      "ocr_digits_unchanged": true
+    },
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010"
+    ],
+    "proposed_joint_set": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010"
+    ],
+    "included_in_draft_support_sets": true,
+    "included_in_human_support_sets": true,
+    "application_approval_status": "HUMAN_APPROVED",
+    "approval_basis": "Explicit PDF-verified domain-equivalence and digit-preserving separator adjudication for Q026/U2/C27 recorded in pair_support_review.jsonl and unit_support_draft.jsonl."
   }
 ]

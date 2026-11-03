@@ -1,0 +1,36 @@
+{
+  "protocol": "RQ2_SOURCE_ELIGIBILITY_BLIND_V1",
+  "scope_rule": "ALL_AND_ONLY_HUMAN_PARTIAL_PAIRS",
+  "record_count": 146,
+  "unique_query_unit_count": 86,
+  "unique_chunk_count": 85,
+  "chunk_type_counts": {
+    "table_row": 67,
+    "text": 79
+  },
+  "decision_counts": {
+    "UNADJUDICATED": 146
+  },
+  "method_outputs_accessed": false,
+  "method_predictions_embedded": false,
+  "ranking_features_accessed": false,
+  "input_sha256": {
+    "data/gold/rq2/support_annotation/pair_support_review.jsonl": "cbda3b93c2b31fd94c01a95d83201126a4a892c8545321324ff6db3e91fbc8b3",
+    "data/gold/rq2/support_annotation/blinded_worklist.jsonl": "194907d41a5d56bb4b08b67bf050f6ea2392068948fe3e8e28408b1b40d2865a",
+    "data/output/rq1/shared/v2/query_candidates_v2.jsonl": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "data/output/rq1/shared/v2/query_candidates_v2.lock.json": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be"
+  },
+  "output_sha256": "4fe63c16458ff14ab0f466b3363f7d6808737c0d120b7c5b8c0654bc9890eae6",
+  "forbidden_method_tokens_checked": [
+    "sg-str",
+    "sgstr",
+    "b1_ocr",
+    "b2_table",
+    "reconcile",
+    "abstain",
+    "effective_full",
+    "method_output"
+  ],
+  "annotation_status": "NOT_STARTED",
+  "official_gold_ready": false
+}

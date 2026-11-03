@@ -1,0 +1,656 @@
+{
+  "query_count": 81,
+  "pool_sufficient_query_count": 41,
+  "pool_insufficient_query_count": 40,
+  "pool_sufficiency_rate": 0.506172839506,
+  "per_query": [
+    {
+      "query_id": "Q001",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q002",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q003",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q004",
+      "required_unit_count": 5,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q005",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 10
+    },
+    {
+      "query_id": "Q006",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q007",
+      "required_unit_count": 7,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q008",
+      "required_unit_count": 4,
+      "pool_covered_unit_count": 3,
+      "pool_coverage": 0.75,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q009",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 14
+    },
+    {
+      "query_id": "Q010",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q011",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q012",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q013",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q014",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 3
+    },
+    {
+      "query_id": "Q015",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q016",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 9
+    },
+    {
+      "query_id": "Q017",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 26
+    },
+    {
+      "query_id": "Q018",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 9
+    },
+    {
+      "query_id": "Q019",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q020",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q021",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q022",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q025",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q026",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 17
+    },
+    {
+      "query_id": "Q027",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q028",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q029",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q030",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q032",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q033",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 4
+    },
+    {
+      "query_id": "Q034",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 23
+    },
+    {
+      "query_id": "Q035",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q036",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q037",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q038",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q039",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q040",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 3
+    },
+    {
+      "query_id": "Q041",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 12
+    },
+    {
+      "query_id": "Q042",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 10
+    },
+    {
+      "query_id": "Q043",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q044",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q045",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q046",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q047",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 13
+    },
+    {
+      "query_id": "Q048",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q049",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q052",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 16
+    },
+    {
+      "query_id": "Q053",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 23
+    },
+    {
+      "query_id": "Q054",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q055",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q056",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q057",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q059",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q060",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 5
+    },
+    {
+      "query_id": "Q061",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q063",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 3
+    },
+    {
+      "query_id": "Q064",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 15
+    },
+    {
+      "query_id": "Q065",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q066",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q067",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q068",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 15
+    },
+    {
+      "query_id": "Q069",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 5
+    },
+    {
+      "query_id": "Q070",
+      "required_unit_count": 6,
+      "pool_covered_unit_count": 4,
+      "pool_coverage": 0.666666666667,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q071",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 1
+    },
+    {
+      "query_id": "Q072",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q073",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 4
+    },
+    {
+      "query_id": "Q074",
+      "required_unit_count": 5,
+      "pool_covered_unit_count": 5,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 10
+    },
+    {
+      "query_id": "Q075",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q076",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q077",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q078",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q079",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 29
+    },
+    {
+      "query_id": "Q080",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 2,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 10
+    },
+    {
+      "query_id": "Q081",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q082",
+      "required_unit_count": 5,
+      "pool_covered_unit_count": 4,
+      "pool_coverage": 0.8,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q083",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q084",
+      "required_unit_count": 5,
+      "pool_covered_unit_count": 3,
+      "pool_coverage": 0.6,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q086",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q087",
+      "required_unit_count": 2,
+      "pool_covered_unit_count": 0,
+      "pool_coverage": 0.0,
+      "pool_sufficient": 0,
+      "first_sufficient_rank": null
+    },
+    {
+      "query_id": "Q088",
+      "required_unit_count": 1,
+      "pool_covered_unit_count": 1,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 4
+    },
+    {
+      "query_id": "Q089",
+      "required_unit_count": 5,
+      "pool_covered_unit_count": 5,
+      "pool_coverage": 1.0,
+      "pool_sufficient": 1,
+      "first_sufficient_rank": 28
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "status": "PASS",
+  "derived_singleton_checks": [
+    {
+      "query_id": "Q017",
+      "unit_id": "U1",
+      "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001",
+      "application_id": "Q017_U1_APPLICATION_01",
+      "rule_id": "SUM_COMPONENTS_TO_UNIT_TOTAL",
+      "checks": {
+        "raw_pair_remains_partial": true,
+        "singleton_human_support_selected": true,
+        "application_matches_unit_and_chunk": true,
+        "application_is_derived_support": true,
+        "registered_rule_and_version_match": true
+      },
+      "status": "PASS"
+    },
+    {
+      "query_id": "Q026",
+      "unit_id": "U1",
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010",
+      "application_id": "APPLICATION_Q026_U1_C27",
+      "rule_id": "BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES",
+      "checks": {
+        "raw_pair_remains_partial": true,
+        "singleton_human_support_selected": true,
+        "application_matches_unit_and_chunk": true,
+        "application_is_derived_support": true,
+        "registered_rule_and_version_match": true
+      },
+      "status": "PASS"
+    },
+    {
+      "query_id": "Q026",
+      "unit_id": "U2",
+      "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010",
+      "application_id": "APPLICATION_Q026_U2_C27",
+      "rule_id": "BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES",
+      "checks": {
+        "raw_pair_remains_partial": true,
+        "singleton_human_support_selected": true,
+        "application_matches_unit_and_chunk": true,
+        "application_is_derived_support": true,
+        "registered_rule_and_version_match": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "soft_candidate_set_equality": {
+    "SOFT_EXTRACTED": {
+      "checked_queries": 81,
+      "mismatch_count": 0,
+      "mismatch_query_ids": []
+    },
+    "SOFT_SGSTR": {
+      "checked_queries": 81,
+      "mismatch_count": 0,
+      "mismatch_query_ids": []
+    }
+  },
+  "hard_effective_length_summary": {
+    "HARD_EXTRACTED": {
+      "min": 0,
+      "max": 25,
+      "mean": 3.222222,
+      "length_distribution": {
+        "0": 32,
+        "1": 13,
+        "2": 13,
+        "3": 5,
+        "4": 2,
+        "5": 2,
+        "6": 5,
+        "7": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "21": 1,
+        "23": 2,
+        "24": 1,
+        "25": 1
+      }
+    },
+    "HARD_SGSTR": {
+      "min": 0,
+      "max": 25,
+      "mean": 3.45679,
+      "length_distribution": {
+        "0": 27,
+        "1": 13,
+        "2": 12,
+        "3": 8,
+        "4": 5,
+        "5": 2,
+        "6": 5,
+        "7": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "21": 1,
+        "23": 2,
+        "24": 1,
+        "25": 1
+      }
+    }
+  },
+  "pool_sufficient_population": {
+    "count": 41,
+    "query_ids": [
+      "Q001",
+      "Q005",
+      "Q009",
+      "Q013",
+      "Q014",
+      "Q015",
+      "Q016",
+      "Q017",
+      "Q018",
+      "Q019",
+      "Q020",
+      "Q022",
+      "Q025",
+      "Q026",
+      "Q033",
+      "Q034",
+      "Q039",
+      "Q040",
+      "Q041",
+      "Q042",
+      "Q047",
+      "Q049",
+      "Q052",
+      "Q053",
+      "Q055",
+      "Q056",
+      "Q057",
+      "Q059",
+      "Q060",
+      "Q061",
+      "Q063",
+      "Q064",
+      "Q068",
+      "Q069",
+      "Q071",
+      "Q073",
+      "Q074",
+      "Q079",
+      "Q080",
+      "Q088",
+      "Q089"
+    ],
+    "sha256": "933c6c0821be0daf1152aff2dfeb274d95c9114a58a32b70d91a6961d3486944",
+    "method_independence_checks": {
+      "HARD_EXTRACTED": true,
+      "SOFT_EXTRACTED": true,
+      "HARD_SGSTR": true,
+      "SOFT_SGSTR": true
+    }
+  },
+  "pool_coverage": {
+    "macro_query_weighted": 0.540946502058,
+    "micro_unit_weighted": 0.529032258065,
+    "covered_units": 82,
+    "required_units": 155
+  },
+  "statistics_scope": "Exploratory paired inference; no multiple-comparison correction",
+  "input_hashes": {
+    "raw_per_query_metrics": "38400b966c57c724af22df779157ef72ecb89afffc58931c0453e858d654878e",
+    "raw_pool_diagnostics": "b858b32a8d553735c757f2cd29a45655a798c7fd03a9891baab262d48dffe4c8"
+  }
+}

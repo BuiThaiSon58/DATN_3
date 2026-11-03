@@ -55,8 +55,8 @@ ABLATION_SUMMARY = OUT / "ablation_summary.json"
 DOWNSTREAM_SUMMARY = OUT / "downstream_summary.json"
 FINAL_MANIFEST = OUT / "manifest.json"
 
-EXPECTED_POOL = "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f"
-EXPECTED_LOCK = "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be"
+EXPECTED_POOL = "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678"
+EXPECTED_LOCK = "68e4731663c4bb80f0c582a9312914ec70ee489f5f114991b734daafd4714d2a"
 VARIANTS = ("extracted", "v1_no_c7_c8", "c7_only", "c8_only", "c7_c8_final")
 
 

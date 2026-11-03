@@ -1,0 +1,85 @@
+{
+  "protocol": "RQ2_RECOVERY_ELIGIBILITY_METHOD_NEUTRAL_V2.1",
+  "scope": "ALL_146_PARTIAL_PAIRS",
+  "record_count": 146,
+  "unique_blind_id_count": 146,
+  "structured_observation_record_count": 146,
+  "annotation_status_counts": {
+    "STRUCTURED_NOT_RECOVERABLE": 29,
+    "STRUCTURED_OBSERVATIONS_ONLY": 95,
+    "STRUCTURED_DEFICITS_ONLY": 6,
+    "STRUCTURED_CONFIRMED": 16
+  },
+  "potential_sufficiency_counts": {
+    "NOT_RECOVERABLE_UNDER_REGISTERED_OPERATIONS": 29,
+    "RECOVERY_PATH_NOT_ASSESSED": 95,
+    "RECOVERY_PATH_NOT_YET_CONFIRMED": 6,
+    "RECOVERABLE_IF_ALL_CONDITIONS_MET": 16
+  },
+  "hypothesis_status_counts": {
+    "NOT_ASSESSED": 13,
+    "CONFIRMED": 17
+  },
+  "operation_family_counts": {
+    "SOURCE_ATTRIBUTE_RECOVERY": 25,
+    "RULE_BASED_DERIVATION": 3,
+    "REPRESENTATION_NORMALIZATION": 2
+  },
+  "review_priority_counts": {
+    "LOW_REGISTERED_OPERATION_FIT": 34,
+    "HIGH_SOURCE_ATTRIBUTE_REVIEW": 33,
+    "HIGH_MULTI_DIMENSION_REVIEW": 6,
+    "STANDARD_OPERATION_REVIEW": 57,
+    "CONFIRMED_PLAN": 16
+  },
+  "observation_state_counts": {
+    "PRESENT": 427,
+    "MISSING": 176,
+    "NOT_ASSESSED": 456,
+    "INCORRECT": 23,
+    "NOT_APPLICABLE": 86
+  },
+  "adjudication_review_status_counts": {
+    "MIGRATED_UNREVIEWED": 130,
+    "HUMAN_ADJUDICATED": 16
+  },
+  "temporal_only_assessment_counts": {
+    "SUFFICIENT_IF_TEMPORAL_CORRECT": 12,
+    "INSUFFICIENT_AFTER_TEMPORAL": 1
+  },
+  "confirmed_recoverable_record_count": 16,
+  "confirmed_hypothesis_count": 17,
+  "not_assessed_record_count": 101,
+  "method_outputs_used": false,
+  "annotator_count": 1,
+  "independent_second_review_required": false,
+  "confirmed_plan_evaluation_ready": true,
+  "non_temporal_confirmed_plan_evaluation_ready": true,
+  "realized_temporal_evaluation_ready": true,
+  "evaluation_ready": false,
+  "blocking_reason": "101 records remain NOT_ASSESSED or NOT_YET_CONFIRMED; fail closed",
+  "q017_consistency": {
+    "registered_rule": true,
+    "application_human_approved": true,
+    "operands_independently_verified": true,
+    "included_in_human_support_sets": true,
+    "included_in_draft_support_sets": false,
+    "draft_history_preserved": true
+  },
+  "frozen_integrity": {
+    "pool_pre": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "pool_post": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "lock_pre": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "lock_post": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "unchanged": true
+  },
+  "input_sha256": {
+    "data/gold/rq2/source_eligibility/blind_source_worklist.jsonl": "4fe63c16458ff14ab0f466b3363f7d6808737c0d120b7c5b8c0654bc9890eae6",
+    "data/gold/rq2/source_eligibility/temporal_source_adjudication.jsonl": "45f5289adcece1f0d35bd7207b103f610f9f03ed1538f74192904676e27b60f6",
+    "data/gold/rq2/source_eligibility/temporal_only_adjudication.jsonl": "6763510f6a9b397f9742c7feec5260942e4bd177036bdb13b247b24e8713fdba",
+    "data/gold/rq2/support_annotation/unit_support_draft.jsonl": "1c264a81ce47a5928819f85af47d2f3495cfda6693121ec17107b5cc9f8a9278",
+    "data/gold/rq2/support_annotation/inference_audit.json": "ffcd84d37c9b145433b04b7be94ad65d150b5c5f1745ab542b8d69f7af94b7cb",
+    "data/gold/rq2/rules/inference_rules.json": "37be87eefea47835a4dbddc07b9c3c16abcce0edce6f60c41c1a1f64b421ce4d"
+  },
+  "output_sha256": "cba1d2d0510dbf54cdf08495944c068d490be4f6efcbb9674456e3ccef06abc0"
+}

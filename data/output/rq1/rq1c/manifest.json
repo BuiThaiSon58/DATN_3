@@ -47,5 +47,19 @@
       "evaluation/": "milestone5/ranking_evaluation/",
       "stage_reports": "RQ1C_FINAL_REPORT.md"
     }
+  },
+  "current_schema_binding": {
+    "binding_date": "2026-11-02",
+    "binding_version": "schema_clean_v1",
+    "candidate_pool_sha256": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",
+    "candidate_lock_sha256": "68e4731663c4bb80f0c582a9312914ec70ee489f5f114991b734daafd4714d2a",
+    "candidate_provenance_sha256": "8ec3f85d255e547c2322970f89fb6c2dccc0f80090c0c7de08eec050c33a7061",
+    "previous_run_hashes_preserved_above": true,
+    "metrics_recomputed": false,
+    "candidate_membership_changed": false,
+    "candidate_order_changed": false,
+    "ranking_scores_changed": false,
+    "provenance_semantics_changed": false,
+    "equivalence_manifest": "data/migrations/final_schema_cleanup_20261102/manifest.json"
   }
 }

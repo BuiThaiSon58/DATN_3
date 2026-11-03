@@ -1,12 +1,12 @@
 # DECISION_LOG.md
 
 **Dự án:** Đồ án tốt nghiệp
-**Phiên bản nhật ký:** 1.6
-**Cập nhật lần cuối:** 2026-10-25
+**Phiên bản nhật ký:** 1.8
+**Cập nhật lần cuối:** 2026-11-02
 
 > Không xóa quyết định cũ.
 > Nếu quyết định không còn áp dụng, đổi trạng thái thành DEPRECATED và ghi rõ quyết định thay thế.
-> Bản 1.6 ghi nhận tên đề tài hiện tại, việc mở rộng RQ1 với RQ1c, thiết kế SG-STR đã triển khai và quyền commit/push thuộc người dùng; không thay đổi frozen benchmark, Gold labels hoặc kết quả thí nghiệm.
+> Bản 1.8 bổ sung quyết định làm sạch schema lưu trữ và khóa lại pool; các quyết định RQ2 của bản 1.7 được giữ nguyên.
 
 ## Quy ước thuật ngữ và trạng thái
 
@@ -618,7 +618,7 @@ Giữ quy tắc gán nhãn ở `data/gold/rq2/rules/` và nội dung đang gán 
 1. Dùng `blinded_worklist.jsonl` để đọc nguồn; nhập nhãn cặp ở `pair_support_review.jsonl` với tám trường query_id, unit_id, display_id, chunk_id, proposed_label, support_type, support_reason, review_note.
 2. Giữ nhóm gợi ý ở `support_sets`; nhập lựa chọn nhóm của người gán nhãn ở `human_support_sets` và căn cứ tại `review_note` của đơn vị trong `unit_support_draft.jsonl`. Các nhóm là HOẶC, các đoạn trong nhóm là VÀ; `null` là chưa kết luận, `[]` là lựa chọn không có nhóm đủ, không phải bỏ qua đơn vị.
 3. Không dùng `human_decision` trong `needs_review.jsonl` hoặc `inference_audit.json`. Giữ nghi vấn thực sự cần kiểm tra, phép tính, toán hạng và điều kiện áp dụng; chỉ bỏ nghi vấn sau khi kết luận liên quan đã rõ ở unit. Không tự đóng nghi vấn do điền trường, tính ra số khớp hoặc xác minh riêng lỗi OCR.
-4. Dùng hướng dẫn tại `rules/annotation_guideline.md` và sáu quy tắc trong `rules/inference_rules.json`; các bản trong thư mục gán nhãn phục vụ đối chiếu đồng bộ. Hai quy tắc suy ra đơn vị là INVENTORY_NET_FROM_GROSS_AND_ALLOWANCE 1.0 và SUM_COMPONENTS_TO_UNIT_TOTAL 1.1; không tự chấp nhận nhóm chỉ vì quy tắc đã có. SUM suy ra chỉ áp dụng cho NUMERIC_FACT có mục tiêu là tổng xác định và đủ điều kiện nguồn/toán hạng.
+4. Dùng hướng dẫn tại `rules/annotation_guideline.md` và bảy quy tắc trong `rules/inference_rules.json`; các bản trong thư mục gán nhãn phục vụ đối chiếu đồng bộ. Ba quy tắc suy ra đơn vị là INVENTORY_NET_FROM_GROSS_AND_ALLOWANCE 1.0, SUM_COMPONENTS_TO_UNIT_TOTAL 1.1 và BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES 1.0; không tự chấp nhận nhóm chỉ vì quy tắc đã có. Mỗi application phải thỏa điều kiện và được duyệt riêng.
 5. Không thay query requirements, ứng viên cố định, dữ liệu OCR, tham số hoặc kết quả RQ1 trong quá trình gán nhãn. PDF dùng xác minh nguồn, không đưa toán hạng ngoài tập ứng viên vào bằng chứng để tính độ đầy đủ. Chốt Gold hỗ trợ và đánh giá RQ2 phải là bước riêng, không tự thực hiện khi cập nhật tài liệu.
 
 ### Tiến độ kiểm tra tại thời điểm ghi nhận
@@ -626,6 +626,8 @@ Giữ quy tắc gán nhãn ở `data/gold/rq2/rules/` và nội dung đang gán 
 4.470/4.650 cặp đã có nhãn, thuộc 78 query đã điền đủ cặp; Q067–Q069 còn 180 cặp trống. Có sáu nhãn NEEDS_REVIEW. `human_support_sets` đã được điền ở 147/155 đơn vị: 79 có nhóm, 68 là danh sách rỗng; tám đơn vị còn null. Đây là tiến độ nhập nội dung, không phải xác nhận ngữ nghĩa hoặc phê duyệt cuối. Chi tiết ở CURRENT_STATE mục 42.
 
 **Cập nhật trạng thái 2026-10-25:** kiểm tra trực tiếp hiện có 4.650/4.650 cặp mang nhãn, 81/81 query đã điền đủ; phân bố FULL/PARTIAL/NONE/NEEDS_REVIEW là 80/141/4.422/7. `human_support_sets` vẫn được điền ở 147/155 đơn vị, còn tám `null`. Đây vẫn là tiến độ nhập annotation, không phải thay đổi quyết định D025 hay chốt Gold hỗ trợ; trạng thái đầy đủ nằm ở CURRENT_STATE mục 42.
+
+**Cập nhật trạng thái 2026-10-28:** `data/output/rq2/metrics_foundation/` có implementation/test/đặc tả nền tảng membership-only, không phải output benchmark chính thức. Lớp source eligibility cũ có tham chiếu kết quả phương pháp đã được rollback; D030 được bổ sung protocol method-isolated.
 
 Khi ghi nhận ban đầu, bộ kiểm tra dừng ở lỗi worklist khác nguồn đối chiếu: 180 bản ghi Q067–Q069 mang cấu trúc phiếu nhãn thay vì nội dung worklist. Cập nhật tiếp cùng ngày theo yêu cầu người dùng: đã khôi phục riêng 180 bản ghi này từ nguồn dựng còn giữ, giữ nguyên định danh/thứ tự, toàn bộ nhãn và lựa chọn nhóm. Kiểm tra cấu trúc hiện PASS, 15 bài kiểm thử PASS; 173 tệp dữ liệu khác và phần worklist ngoài ba query giữ nguyên byte. Đây là sửa cấu trúc, không phải phê duyệt annotation hoặc thay đổi quyết định nghiên cứu. Danh sách 122 mục needs_review chưa được đối chiếu lại đầy đủ với nhãn mới; không suy ra các mục cũ vẫn mở/đã đóng và không tự sửa nhãn để làm kiểm tra đạt.
 
@@ -745,6 +747,35 @@ Người dùng muốn trực tiếp kiểm soát lịch sử Git và việc côn
 - **Cấu trúc dữ liệu:** không thay đổi schema; trạng thái file Word trong Git cần được người dùng xác nhận khi commit.
 - **Thực nghiệm:** không ảnh hưởng kết quả; manifest/hash vẫn phải được kiểm tra trước khi bàn giao.
 - **Trình bày:** báo cáo trạng thái phải nói rõ “chưa commit/push” khi working tree còn thay đổi.
+
+---
+
+## D030 — Tách xác minh PDF khỏi độ đầy đủ của candidate trong RQ2
+
+**Ngày:** 2026-10-27
+**Trạng thái:** ACTIVE
+**Thay thế:** làm rõ D025, không thay yêu cầu/loại trừ D023 hoặc Gold RQ1.
+
+### Quyết định
+
+RQ2 phân biệt hai lớp: `SOURCE_VERIFIED` xác nhận sự thật tại PDF nguồn; `REPRESENTATION_FULL` xác nhận candidate cố định tự giữ đủ thông tin để hỗ trợ unit. PDF được dùng để kiểm tra OCR, bố cục và quan hệ cột nhưng không trở thành một evidence candidate ngầm. Candidate có đúng dòng/giá trị nhưng thiếu kỳ hoặc ngữ nghĩa thiết yếu vẫn là `PARTIAL` ở lớp frozen representation.
+
+Gold support không thay đổi theo phương pháp. Dùng hai ánh xạ method-independent: `representation_support_sets` cho nhóm tự đủ trong candidate gốc và `source_eligible_sets` cho nhóm được PDF xác nhận sẽ đủ nếu các điều kiện provenance/alignment ghi kèm được khôi phục đúng. Khi một phương pháp khôi phục đúng provenance bị thiếu, hiệu quả được đánh giá bằng lớp usable/representation-aware trên source-eligible set: chunk phải vừa nằm trong ranking vừa có output hiệu lực thỏa yêu cầu kỳ/alignment của unit. Coverage chỉ dựa trên representation chunk membership được giữ làm chẩn đoán, không đủ để kết luận tác động provenance.
+
+### Lý do
+
+Nếu dùng PDF để bù trực tiếp một tiêu đề cha không còn trong candidate, benchmark sẽ chấm một biểu diễn thiếu như bằng chứng đầy đủ và không còn đo đúng dữ liệu mà hệ thống thực sự nhận. Ngược lại, bỏ hẳn xác minh PDF sẽ mất ground truth cần thiết để đánh giá các phương pháp khôi phục provenance. Hai lớp giữ được cả source truth và tính công bằng của đánh giá.
+
+### Ảnh hưởng
+
+- **Annotation:** cặp đúng giá trị nhưng thiếu kỳ bắt buộc giữ `PARTIAL`; các nhãn/nhóm hiện có trái quy tắc phải được adjudicate trước khi freeze.
+- **Chỉ số:** membership coverage chỉ được đánh giá từ support Gold đã freeze. Mọi metric cần source eligibility tiếp tục bị chặn cho đến khi blind draft được kiểm tra độc lập lần hai và freeze.
+- **Dữ liệu:** không sửa PDF, candidate pool, requirements hoặc output phương pháp; không lấy Gold/query period làm input inference.
+- **Trạng thái biểu diễn:** giữ quyết định hạ Q002/U1/C28 xuống PARTIAL và `human_support_sets=[]` của Q002/U1, Q011/U1. Không thay đổi pair Gold hoặc unit support khi rollback.
+
+### Bổ sung chống rò rỉ — 2026-10-28
+
+Source eligibility không được chọn từ intersection với lỗi, correction hoặc success/failure của một phương pháp. Quy trình mới phải lấy toàn bộ cặp `PARTIAL`, giữ cả ca âm lẫn ca dương trong audit, và chỉ đọc candidate, query-unit requirement cùng PDF nguồn. Sau các adjudication Q017, Q026 và Q077, worklist hiện có 146 cặp: 127 ca âm và 19 ca dương. Q017/U1/C21 và Q026/U1–U2/C27 là ca âm ở lớp temporal source eligibility vì cần suy luận ngoài temporal mapping; Q077/U1/C23 là ca dương vì PDF xác nhận duy nhất cột thứ nhất là Q2/2025. Draft hiện được lưu tại `data/gold/rq2/source_eligibility/`; việc đặt trong cây Gold không đồng nghĩa đã freeze. `official_gold_ready=false` vì cần người kiểm tra độc lập lần hai. Không mở output phương pháp và không chạy metric trước khi freeze.
 
 ---
 
@@ -911,3 +942,10 @@ Lý do:
 - thực nghiệm:
 - trình bày:
 ```
+## D-final-schema-cleanup — 2026-11-02
+
+Quyết định cuối cùng trước giai đoạn benchmark độc lập là không lưu các điểm chẩn đoán parsing trong schema chunk/candidate sau khi dòng bảng đã được phát hành. Sáu trường `layout_confidence`, `geometry_confidence`, `structure_confidence`, `geometry_score`, `structure_score`, `table_quality_score` bị loại khỏi artifacts đang hoạt động vì không có downstream consumer và dễ bị hiểu nhầm là thành phần của BM25, Soft hoặc SG-STR. Các điểm này vẫn có thể tồn tại nội bộ trong parser để thực hiện validation trước khi tạo chunk.
+
+Giữ lại `lexical_score` và `base_score` vì chúng là dữ liệu xếp hạng thực sự. Thay đổi chỉ là schema-only: không đổi thành viên pool, thứ tự, điểm BM25, Gold, provenance semantics hoặc support annotation. Pool được khóa lại bằng hash mới; manifest thực nghiệm lịch sử giữ nguyên hash lần chạy cũ và chỉ bổ sung liên kết tương đương tới lock hiện tại. Người dùng tiếp tục tự commit/push; agent không commit.
+
+\n

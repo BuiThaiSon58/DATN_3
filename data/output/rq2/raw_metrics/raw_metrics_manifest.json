@@ -1,0 +1,247 @@
+{
+  "run_type": "RQ2_RAW_REPRESENTATION_SUFFICIENCY",
+  "status": "DEVELOPMENT_AUDIT_NOT_OFFICIAL",
+  "created_at": "2026-10-29T00:28:18+07:00",
+  "current_schema_binding": {
+    "binding_date": "2026-11-02",
+    "binding_version": "schema_clean_v1",
+    "candidate_pool_sha256": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",
+    "candidate_lock_sha256": "68e4731663c4bb80f0c582a9312914ec70ee489f5f114991b734daafd4714d2a",
+    "previous_run_hashes_preserved": true,
+    "metrics_recomputed": false,
+    "candidate_membership_changed": false,
+    "candidate_order_changed": false,
+    "ranking_scores_changed": false,
+    "gold_support_changed": false,
+    "equivalence_manifest": "data/migrations/final_schema_cleanup_20261102/manifest.json"
+  },
+  "git_commit": "c24b4ec5f80ae3c36fa77f4f7fb50224ff0ef291",
+  "python": "3.12.6",
+  "methods": [
+    "BM25",
+    "HARD_EXTRACTED",
+    "SOFT_EXTRACTED",
+    "HARD_SGSTR",
+    "SOFT_SGSTR"
+  ],
+  "cutoffs": [
+    1,
+    3,
+    5,
+    10,
+    30
+  ],
+  "support_field": "human_support_sets",
+  "support_semantics": "current human-approved complete support sets; may include approved derivations",
+  "explicitly_not_loaded": [
+    "PDF",
+    "source_eligibility",
+    "SG-STR value-period recovery outputs"
+  ],
+  "official_evaluation": false,
+  "official_blocking_flags": {
+    "query_requirements_final": true,
+    "exclusions_final": true,
+    "support_mapping_final": false,
+    "evaluation_ready": false,
+    "whole_RQ2_gold_final": false
+  },
+  "eligible_query_count": 81,
+  "excluded_query_count": 6,
+  "required_unit_count": 155,
+  "support_summary": {
+    "required_units": 155,
+    "units_with_support": 82,
+    "units_without_support": 73,
+    "support_set_count": 102,
+    "support_set_size_distribution": {
+      "1": 84,
+      "2": 18
+    },
+    "approved_partial_singleton_count": 3,
+    "approved_partial_singletons": [
+      {
+        "query_id": "Q017",
+        "unit_id": "U1",
+        "chunk_id": "HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001",
+        "support_type": "PARTIAL_SUPPORT"
+      },
+      {
+        "query_id": "Q026",
+        "unit_id": "U1",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010",
+        "support_type": "PARTIAL_SUPPORT"
+      },
+      {
+        "query_id": "Q026",
+        "unit_id": "U2",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010",
+        "support_type": "PARTIAL_SUPPORT"
+      }
+    ],
+    "pair_label_counts_eligible": {
+      "FULL": 81,
+      "NONE": 4423,
+      "PARTIAL": 146
+    }
+  },
+  "first_sufficient_rank_summary": {
+    "BM25": {
+      "sufficient_query_count": 41,
+      "insufficient_query_count": 40,
+      "mean_first_sufficient_rank_among_sufficient": 8.170731707317,
+      "median_first_sufficient_rank_among_sufficient": 4,
+      "min_first_sufficient_rank": 1,
+      "max_first_sufficient_rank": 29
+    },
+    "HARD_EXTRACTED": {
+      "sufficient_query_count": 21,
+      "insufficient_query_count": 60,
+      "mean_first_sufficient_rank_among_sufficient": 1.238095238095,
+      "median_first_sufficient_rank_among_sufficient": 1,
+      "min_first_sufficient_rank": 1,
+      "max_first_sufficient_rank": 6
+    },
+    "SOFT_EXTRACTED": {
+      "sufficient_query_count": 41,
+      "insufficient_query_count": 40,
+      "mean_first_sufficient_rank_among_sufficient": 3.951219512195,
+      "median_first_sufficient_rank_among_sufficient": 2,
+      "min_first_sufficient_rank": 1,
+      "max_first_sufficient_rank": 25
+    },
+    "HARD_SGSTR": {
+      "sufficient_query_count": 23,
+      "insufficient_query_count": 58,
+      "mean_first_sufficient_rank_among_sufficient": 1.260869565217,
+      "median_first_sufficient_rank_among_sufficient": 1,
+      "min_first_sufficient_rank": 1,
+      "max_first_sufficient_rank": 6
+    },
+    "SOFT_SGSTR": {
+      "sufficient_query_count": 41,
+      "insufficient_query_count": 40,
+      "mean_first_sufficient_rank_among_sufficient": 3.975609756098,
+      "median_first_sufficient_rank_among_sufficient": 2,
+      "min_first_sufficient_rank": 1,
+      "max_first_sufficient_rank": 25
+    }
+  },
+  "protected_hash_check": "PASS",
+  "input_hashes_before": {
+    "rq2_manifest": "cb682eac64264c3c0381d4eeeac6a658c25ee8b474f9829fd47d12d253790e95",
+    "requirements": "688b69b4a74353f282fa6cad82858dfd483aab93999f1ea98008c691e26252e3",
+    "exclusions": "b7fff78e252058cf0f620af07e43e19976403e49a2f1e29c6571af074a90669d",
+    "unit_support": "1c264a81ce47a5928819f85af47d2f3495cfda6693121ec17107b5cc9f8a9278",
+    "pair_support": "cbda3b93c2b31fd94c01a95d83201126a4a892c8545321324ff6db3e91fbc8b3",
+    "candidate_pool": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "candidate_lock": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "hard_extracted": "ecee2866cc804b7d5e1fda0769c3526292d010c83413b4dbad643fc930e8c574",
+    "soft_extracted": "1b0f7d53aba7afa228cedfa121e4f12c90aeb07d405e03a650968f6a3923c07b",
+    "hard_sgstr": "cb5867b2c2da4b2afaef50199ec2e3824cf2115d67513dd561e6a8f465c10c5e",
+    "soft_sgstr": "b491799545f0a1f568173a53eaa2576521b921933b5fd0c398b992e66bed735f",
+    "metric_module": "7f15a74475f0161f668cad6263e40042d91ec8eb44a7e8cc01b175dd690c694d"
+  },
+  "input_hashes_after": {
+    "rq2_manifest": "cb682eac64264c3c0381d4eeeac6a658c25ee8b474f9829fd47d12d253790e95",
+    "requirements": "688b69b4a74353f282fa6cad82858dfd483aab93999f1ea98008c691e26252e3",
+    "exclusions": "b7fff78e252058cf0f620af07e43e19976403e49a2f1e29c6571af074a90669d",
+    "unit_support": "1c264a81ce47a5928819f85af47d2f3495cfda6693121ec17107b5cc9f8a9278",
+    "pair_support": "cbda3b93c2b31fd94c01a95d83201126a4a892c8545321324ff6db3e91fbc8b3",
+    "candidate_pool": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "candidate_lock": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+    "hard_extracted": "ecee2866cc804b7d5e1fda0769c3526292d010c83413b4dbad643fc930e8c574",
+    "soft_extracted": "1b0f7d53aba7afa228cedfa121e4f12c90aeb07d405e03a650968f6a3923c07b",
+    "hard_sgstr": "cb5867b2c2da4b2afaef50199ec2e3824cf2115d67513dd561e6a8f465c10c5e",
+    "soft_sgstr": "b491799545f0a1f568173a53eaa2576521b921933b5fd0c398b992e66bed735f",
+    "metric_module": "7f15a74475f0161f668cad6263e40042d91ec8eb44a7e8cc01b175dd690c694d"
+  },
+  "output_hashes": {
+    "raw_per_query_metrics.jsonl": "38400b966c57c724af22df779157ef72ecb89afffc58931c0453e858d654878e",
+    "raw_aggregate_metrics.json": "26270d9e9944e2b425dcfe97be7b1ec3d54cda6a05706c3d0b786ec9b15e46ed",
+    "raw_aggregate_metrics.csv": "852fdfbe53f6bc37491a89e6966a4b387fbfae49a13361a9d9eb94dbfdac591e",
+    "raw_pool_diagnostics.json": "b858b32a8d553735c757f2cd29a45655a798c7fd03a9891baab262d48dffe4c8"
+  },
+  "validation_reports": {
+    "BM25": {
+      "status": "PASS",
+      "official_evaluation": false,
+      "official_gate": "NOT_REQUESTED",
+      "method": "BM25",
+      "ks": [
+        1,
+        3,
+        5,
+        10,
+        30
+      ],
+      "eligible_query_count": 81,
+      "excluded_query_count": 6,
+      "required_unit_count": 155
+    },
+    "HARD_EXTRACTED": {
+      "status": "PASS",
+      "official_evaluation": false,
+      "official_gate": "NOT_REQUESTED",
+      "method": "HARD_EXTRACTED",
+      "ks": [
+        1,
+        3,
+        5,
+        10,
+        30
+      ],
+      "eligible_query_count": 81,
+      "excluded_query_count": 6,
+      "required_unit_count": 155
+    },
+    "SOFT_EXTRACTED": {
+      "status": "PASS",
+      "official_evaluation": false,
+      "official_gate": "NOT_REQUESTED",
+      "method": "SOFT_EXTRACTED",
+      "ks": [
+        1,
+        3,
+        5,
+        10,
+        30
+      ],
+      "eligible_query_count": 81,
+      "excluded_query_count": 6,
+      "required_unit_count": 155
+    },
+    "HARD_SGSTR": {
+      "status": "PASS",
+      "official_evaluation": false,
+      "official_gate": "NOT_REQUESTED",
+      "method": "HARD_SGSTR",
+      "ks": [
+        1,
+        3,
+        5,
+        10,
+        30
+      ],
+      "eligible_query_count": 81,
+      "excluded_query_count": 6,
+      "required_unit_count": 155
+    },
+    "SOFT_SGSTR": {
+      "status": "PASS",
+      "official_evaluation": false,
+      "official_gate": "NOT_REQUESTED",
+      "method": "SOFT_SGSTR",
+      "ks": [
+        1,
+        3,
+        5,
+        10,
+        30
+      ],
+      "eligible_query_count": 81,
+      "excluded_query_count": 6,
+      "required_unit_count": 155
+    }
+  }
+}

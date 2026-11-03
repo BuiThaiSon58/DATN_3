@@ -61,7 +61,7 @@
     },
     "chunks": {
       "path": "data/corpus_versions/final_corpus_v1/chunks.jsonl",
-      "sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26"
+      "sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84"
     },
     "retained_pilot_queries": {
       "path": "data/corpus_versions/final_corpus_v1/retained_pilot_queries.jsonl",
@@ -84,5 +84,21 @@
   },
   "pilot_artifact_snapshot": "data/migrations/replace_vnm_q4_2025_with_vnm_q1_2025/pre_migration_snapshot",
   "validation_report": "data/corpus_versions/final_corpus_v1/validation_report.json",
-  "notes": "This freezes only the document/chunk corpus. The final query set, BM25 Top-20 pool and final candidate lock do not yet exist."
+  "notes": "This freezes only the document/chunk corpus. The final query set, BM25 Top-20 pool and final candidate lock do not yet exist.",
+  "schema_cleanup": {
+    "version": "persisted_context_v2",
+    "date": "2026-11-02",
+    "removed_context_fields": [
+      "layout_confidence",
+      "geometry_confidence",
+      "structure_confidence",
+      "geometry_score",
+      "structure_score",
+      "table_quality_score"
+    ],
+    "semantic_content_changed": false,
+    "retrieval_fields_changed": false,
+    "previous_chunks_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+    "current_chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84"
+  }
 }

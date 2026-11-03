@@ -1,0 +1,107 @@
+{
+  "migration": "final_schema_cleanup_20261102",
+  "status": "COMPLETE_AND_FROZEN",
+  "scope": "Remove unused parsing-time quality scores from persisted active schemas",
+  "removed_context_fields": [
+    "layout_confidence",
+    "geometry_confidence",
+    "structure_confidence",
+    "geometry_score",
+    "structure_score",
+    "table_quality_score"
+  ],
+  "retained_score_fields": {
+    "lexical_score": "BM25 retrieval score; required by pool validation",
+    "base_score": "Required by Hard/Soft ranking and tie-breaking"
+  },
+  "changed_files": {
+    "data/chunks/chunks.jsonl": {
+      "before_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+      "after_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+      "records": 2383,
+      "removed_field_instances": 14298
+    },
+    "data/corpus_versions/final_corpus_v1/chunks.jsonl": {
+      "before_sha256": "9790df4a6d13c5737c37d635cc90dd882c3c7fd6ee4e064719225051e2594e26",
+      "after_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+      "records": 2383,
+      "removed_field_instances": 14298
+    },
+    "data/output/rq1/shared/v2/query_candidates_v2.jsonl": {
+      "before_sha256": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+      "after_sha256": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",
+      "records": 87,
+      "removed_field_instances": 15660
+    },
+    "data/output/rq1/shared/unique_candidates_for_provenance.jsonl": {
+      "before_sha256": "d42caf32d64568301aaf3766329a5f599a5e5fb882aca88e1c0764434eeb1cda",
+      "after_sha256": "e17007a4e184b81cdf082ab2de31174665d428728fed8f20e5ff1b47a5d1603b",
+      "records": 842,
+      "removed_field_instances": 5052
+    },
+    "data/gold/rq1/candidate_provenance.jsonl": {
+      "before_sha256": "772a8449450307dfb64cafeb75f1638688a52ce889aeb34d2b8ddb7ef6156085",
+      "after_sha256": "8ec3f85d255e547c2322970f89fb6c2dccc0f80090c0c7de08eec050c33a7061",
+      "records": 841,
+      "removed_field_instances": 5046
+    },
+    "data/corpus_versions/final_corpus_v1/manifest.json": {
+      "before_sha256": "c250034983cf772bb2c07b70deec82d0cc302000041e849f9bf79a3d85045fae",
+      "after_sha256": "98084114c827844a7a3b55744f8f32a776dc5c9ff8960cf7648fea22d2c0c3ef",
+      "records": null,
+      "removed_field_instances": 0
+    },
+    "data/output/rq1/shared/v2/query_candidates_v2.lock.json": {
+      "before_sha256": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be",
+      "after_sha256": "68e4731663c4bb80f0c582a9312914ec70ee489f5f114991b734daafd4714d2a",
+      "records": null,
+      "removed_field_instances": 0
+    },
+    "data/gold/rq2/manifest.json": {
+      "before_sha256": "cb682eac64264c3c0381d4eeeac6a658c25ee8b474f9829fd47d12d253790e95",
+      "after_sha256": "826165de8137ffdacb0d0308654ddfff329c89b406efe497def610232aeb12f8",
+      "records": null,
+      "removed_field_instances": 0
+    }
+  },
+  "new_frozen_hashes": {
+    "chunks": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+    "candidate_pool": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",
+    "candidate_lock": "68e4731663c4bb80f0c582a9312914ec70ee489f5f114991b734daafd4714d2a",
+    "candidate_provenance": "8ec3f85d255e547c2322970f89fb6c2dccc0f80090c0c7de08eec050c33a7061",
+    "unique_candidates": "e17007a4e184b81cdf082ab2de31174665d428728fed8f20e5ff1b47a5d1603b"
+  },
+  "invariants": {
+    "active_chunks_equal_corpus_snapshot": true,
+    "query_count": 87,
+    "candidate_entries": 2610,
+    "unique_candidate_chunks": 841,
+    "candidate_membership_unchanged": true,
+    "candidate_rank_order_unchanged": true,
+    "lexical_and_base_scores_unchanged": true,
+    "all_non_removed_fields_byte_semantically_equal": true,
+    "rq2_gold_and_annotation_files_rewritten": false
+  },
+  "historical_artifacts": {
+    "policy": "Historical result manifests retain the hashes used when those runs were produced.",
+    "pre_cleanup_root": "data/migrations/final_schema_cleanup_20261102/pre_cleanup"
+  },
+  "implementation_and_binding_hashes": {
+    "config.py": "6b2dc793e87ca82afa32632cc0f16f118717e61fa46e61ccbbd6b762fe02d4c5",
+    "scripts/finalize_schema_cleanup.py": "e1a912068ccfd2592b0c0d02496e0543a732ef6c8b2305324b3c58667f3d1561",
+    "data/migrations/final_schema_cleanup_20261102/FINAL_SCHEMA_CLEANUP_REPORT.md": "30a74cbd3dc7bcb913c2e28fc4ed4f0b8d2d6d6777093a949d2c20038cab75cd",
+    "scripts/test_validate_rq2_annotation.py": "d222f4338ebffbdf6198c2dd79d29651dd2e4ef0d9bd84b0539ad07e14025004",
+    "src/schemas/models.py": "54fe0700b67b2d7b935a680570506c7f69f340cbf3daa83f93b0882c7a01c516",
+    "src/chunking/table_chunker.py": "c8c260cf833a46943d62203dc6e3fd2ea4309295798ddc53a4fe8016cb23fafe",
+    "data/output/rq1/rq1c/manifest.json": "69dc145df2742a1afc7e12f0e1c0438be8fde2ee2a7b979bb78aca24514e6993",
+    "data/output/rq2/raw_metrics/raw_metrics_manifest.json": "e541879ccbb7356d3e31ddbf6e6bb4c3f167ed950a22ebf26c9019142944bfb5",
+    "data/gold/rq2/manifest.json": "826165de8137ffdacb0d0308654ddfff329c89b406efe497def610232aeb12f8",
+    "chunk/audit_top50/run_bm25_top100_audit.py": "447c8434a65050b48b3a55c7e6d33bd56ccd42e458652d93aa44af4d45000b15",
+    "data/gold/rq2/source_eligibility/build_recovery_annotation_v21.py": "6d8edcb62317ff831fcbb7f8ff72233864d2502275e19def7b4816d6685004ea",
+    "data/gold/rq2/source_eligibility/build_blind_source_worklist.py": "1b133a89166600003b5f97a12b499e7b7621c0b453be9714f75ed99f226aaa76",
+    "data/output/rq2/raw_metrics/run_raw_metrics.py": "1774557ceaecb4a2fc845a674452f427b611a69228e936aeba1efad7dfead1ae",
+    "data/output/rq1/rq1c/run_downstream_evaluation.py": "237598129b8c7e90b45ef4670b847c077e114fe060fb6234d4b203164e1c5948",
+    "data/output/rq1/rq1c/milestone5/run_milestone5_evaluation.py": "45b1befcdcf30603d378ad82e208f5417975252d0ca3956c024d5964c7baa2ee",
+    "data/output/rq1/rq1c/baselines/baseline_config.json": "ca650a52daba84637e473c949398e221e12fcb25bf0c2efd7aab728f87d90024"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "status": "AUDIT_COMPLETE_GOLD_UNCHANGED",
+  "population": {
+    "eligible_queries": 81,
+    "top30_sufficient_queries": 41,
+    "top30_insufficient_queries_audited": 40,
+    "required_units": 155
+  },
+  "verified_only_results": {
+    "top30": {
+      "sufficient_queries": 41,
+      "query_sufficiency_rate": 0.5061728395061729,
+      "supported_units": 82,
+      "unit_support_rate": 0.5290322580645161
+    },
+    "top50": {
+      "sufficient_queries": 46,
+      "query_sufficiency_rate": 0.5679012345679012,
+      "newly_sufficient_queries_vs_top30": [
+        "Q004",
+        "Q021",
+        "Q038",
+        "Q070",
+        "Q084"
+      ],
+      "absolute_gain_vs_top30": 0.06172839506172839,
+      "supported_units": 95,
+      "new_supported_units_vs_top30": 13
+    },
+    "top100": {
+      "sufficient_queries": 51,
+      "query_sufficiency_rate": 0.6296296296296297,
+      "newly_sufficient_queries_vs_top30": [
+        "Q002",
+        "Q004",
+        "Q006",
+        "Q021",
+        "Q036",
+        "Q038",
+        "Q067",
+        "Q070",
+        "Q082",
+        "Q084"
+      ],
+      "newly_sufficient_queries_vs_top50": [
+        "Q002",
+        "Q006",
+        "Q036",
+        "Q067",
+        "Q082"
+      ],
+      "absolute_gain_vs_top30": 0.12345679012345678,
+      "supported_units": 101,
+      "new_supported_units_vs_top30": 19
+    }
+  },
+  "failure_class_counts_after_top100": {
+    "CONCLUSION_CONTINUATION_BEYOND_TOP100": 1,
+    "MISSING_MIDDLE_CONTINUATION_AND_OCR_CORRUPTION": 1,
+    "OCR_VALUE_DIGITS_MISSING_FOR_ONE_REQUIRED_UNIT": 1,
+    "PARENT_HEADER_AND_FULL_TABLE_TEXT_BEYOND_TOP100": 5,
+    "PARENT_HEADER_BEYOND_TOP100_AND_RAW_NUMERIC_SEPARATOR_ERROR": 1,
+    "PARTIAL_ROW_WITHOUT_VERIFIED_COMPLETING_CONTEXT": 1,
+    "SECOND_REQUIRED_UNIT_CONTINUATION_BEYOND_TOP100": 1,
+    "TARGET_CONTINUATION_BEYOND_TOP100": 4,
+    "TARGET_ROW_AND_SOURCE_CHUNKS_BEYOND_TOP100": 1,
+    "TARGET_ROW_PRESENT_BUT_COLUMN_HEADERS_BEYOND_TOP100": 1,
+    "TARGET_ROW_PRESENT_BUT_PARENT_HEADER_BEYOND_TOP100": 1,
+    "TARGET_SOURCE_CHUNKS_BEYOND_TOP100": 7,
+    "TARGET_SOURCE_CONTINUATIONS_BEYOND_TOP100": 1,
+    "TARGET_VALUE_CONTINUATIONS_BEYOND_TOP100": 1,
+    "VALUE_COLUMNS_NOT_RETRIEVED; ONLY_LABELS_HEADERS_OR_ROUNDED_SECONDARY_VALUE": 1,
+    "WRONG_SECTION_NEAR_MATCH; TARGET_SOURCE_CHUNKS_BEYOND_TOP100": 2
+  },
+  "interpretation": "Verified-only lower bound. Unreviewed candidates are excluded from both positive and negative counts.",
+  "integrity_before": {
+    "pool": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "lock": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be"
+  },
+  "integrity_after": {
+    "pool": "52aac0c1591f3aaec1f3d5c36f58bac4158016791a1020f40198d0ff7076548f",
+    "lock": "3c7d59e28443fa1f20cfd6f9a4ed6f216c736146e333970ca9faf035cfba61be"
+  },
+  "frozen_inputs_unchanged": true,
+  "artifacts": {
+    "bm25_top100_audit.jsonl": "626a39bed5156ffc5a263a900cbf07d4b6d4331c2fb51fc46d605fd2f7d57ba7",
+    "verified_pool_sufficiency_audit.jsonl": "0322125165c076f2c37e41a7101b19a1b2ae0b9d8e6f2588dba0512f48630034",
+    "verified_support_set_ledger.jsonl": "37aee2311d67d25e2fd349025bd682c29d8c8e52d9b333a8e7ec596de3b83282"
+  }
+}

@@ -103,9 +103,19 @@ class ReconstructionTests(unittest.TestCase):
             check(rows)
 
     def test_rules_and_applications(self):
-        self.assertEqual(len(self.rows['inference_rules.jsonl']), 6)
+        self.assertEqual(len(self.rows['inference_rules.jsonl']), 7)
         self.assertEqual(self.rows['inference_rules.jsonl'], self.source[3]['rules'])
         self.assertEqual(len(self.rows['inference_audit.json']), 15)
+        self.assertIn(
+            ('BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES', '1.0'),
+            {(r['rule_id'], r['rule_version']) for r in self.rows['inference_rules.jsonl']},
+        )
+        actual_apps = load(SUPPORT / 'inference_audit.json')
+        self.assertEqual(len(actual_apps), 17)
+        self.assertEqual(
+            {a['application_id'] for a in actual_apps if a['query_id'] == 'Q026'},
+            {'APPLICATION_Q026_U1_C27', 'APPLICATION_Q026_U2_C27'},
+        )
         self.assertNotIn(('SUM_COMPONENTS_TO_UNIT_TOTAL', '1.0'), {(r['rule_id'], r['rule_version']) for r in self.rows['inference_rules.jsonl']})
 
     def test_blank_lines_only_between_queries(self):

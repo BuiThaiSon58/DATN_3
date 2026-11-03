@@ -264,12 +264,6 @@ class ChunkContext:
     normalized_unit: str | None = None
     unit_source: str | None = None
     unit_scope: str | None = None
-    layout_confidence: float | None = None
-    geometry_confidence: float | None = None
-    structure_confidence: float | None = None
-    geometry_score: float | None = None
-    structure_score: float | None = None
-    table_quality_score: float | None = None
     structured_table_validated: bool | None = None
     source_bbox: dict[str, int] | None = None
     values: tuple[dict[str, Any], ...] = ()
@@ -287,12 +281,6 @@ class ChunkContext:
                 "code": self.code, "note_reference": self.note_reference,
                 "raw_unit": self.raw_unit, "normalized_unit": self.normalized_unit,
                 "unit_source": self.unit_source, "unit_scope": self.unit_scope,
-                "layout_confidence": self.layout_confidence,
-                "geometry_confidence": self.geometry_confidence,
-                "structure_confidence": self.structure_confidence,
-                "geometry_score": self.geometry_score,
-                "structure_score": self.structure_score,
-                "table_quality_score": self.table_quality_score,
                 "structured_table_validated": self.structured_table_validated,
                 "source_bbox": dict(self.source_bbox) if self.source_bbox else None,
                 "values": [dict(value) for value in self.values],
@@ -342,12 +330,6 @@ class Chunk:
                 note_reference=context.get("note_reference"), raw_unit=context.get("raw_unit"),
                 normalized_unit=context.get("normalized_unit"),
                 unit_source=context.get("unit_source"), unit_scope=context.get("unit_scope"),
-                layout_confidence=context.get("layout_confidence"),
-                geometry_confidence=context.get("geometry_confidence"),
-                structure_confidence=context.get("structure_confidence"),
-                geometry_score=context.get("geometry_score"),
-                structure_score=context.get("structure_score"),
-                table_quality_score=context.get("table_quality_score"),
                 structured_table_validated=context.get("structured_table_validated"),
                 source_bbox=context.get("source_bbox"),
                 values=tuple(context.get("values") or ()),

@@ -100,8 +100,10 @@ class CurrentDataTests(unittest.TestCase):
         form, evidence, rules = load(SUPPORT / 'annotate.json'), load(SUPPORT / 'evidence.json'), load(RULES)
         result = validate(form, evidence, rules, load(BASE / 'query_requirements.jsonl'),
                           load(ROOT / 'data/output/rq1/shared/v2/query_candidates_v2.jsonl'))
-        self.assertEqual((result['queries'], result['units'], result['query_candidates'], result['rules']), (81, 155, 2430, 6))
-        self.assertNotIn(('SUM_COMPONENTS_TO_UNIT_TOTAL', '1.0'), {(r['rule_id'], r['rule_version']) for r in rules['rules']})
+        self.assertEqual((result['queries'], result['units'], result['query_candidates'], result['rules']), (81, 155, 2430, 7))
+        registry = {(r['rule_id'], r['rule_version']) for r in rules['rules']}
+        self.assertIn(('BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES', '1.0'), registry)
+        self.assertNotIn(('SUM_COMPONENTS_TO_UNIT_TOTAL', '1.0'), registry)
 
     def test_q017_human_ocr_note_retained(self):
         form = load(SUPPORT / 'annotate.json')

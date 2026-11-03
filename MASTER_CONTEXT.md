@@ -2,8 +2,8 @@
 
 **Project:** Đồ án tốt nghiệp  
 **Current priority version:** Nâng cao độ tin cậy và độ đầy đủ của bằng chứng trong hỏi–đáp báo cáo tài chính PDF tiếng Việt
-**Version:** 1.2
-**Last updated:** 2026-10-25
+**Version:** 1.3
+**Last updated:** 2026-11-02
 
 ---
 
@@ -671,6 +671,9 @@ Current frozen population gồm **87 RQ1 queries, 81 RQ2-eligible queries, 6 exc
 Sau khi query requirements được freeze, bước tiếp theo là annotate `unit_support` để xác định candidate chunk nào thực sự cung cấp evidence cho từng `(query_id, unit_id)`.
 Support annotation chỉ sử dụng **frozen BM25 Top-30 candidate pool** của từng query; không reretrieve, không thêm passage ngoài pool và không dùng PDF như một evidence candidate mới.
 PDF hoặc page image chỉ được dùng để hiểu layout, kiểm tra OCR hoặc adjudicate ambiguity; nếu thông tin chỉ tồn tại trong PDF nhưng không được candidate representation giữ lại thì candidate đó không được coi là support.
+RQ2 tách **sự thật tại nguồn** (`SOURCE_VERIFIED`) khỏi **độ đầy đủ của biểu diễn** (`REPRESENTATION_FULL`). PDF xác nhận một dòng/giá trị đúng không làm candidate thành `FULL` nếu candidate thiếu kỳ, liên kết cột hoặc ngữ nghĩa thiết yếu; trường hợp đó giữ `PARTIAL` ở Gold support của frozen representation.
+Khi so sánh phương pháp, Gold support không thay đổi theo phương pháp. Temporal source eligibility phải được tạo bằng một lượt rà độc lập trên toàn bộ cặp `PARTIAL`, chỉ dùng candidate, query-unit requirement và PDF; không dùng output hoặc mức thành công của bất kỳ phương pháp nào để chọn ca. Không dùng Gold/query period để gán ngược trong inference.
+Lượt rà method-isolated ngày 28/10/2026 hiện bao phủ 146/146 cặp `PARTIAL`, ghi 19 cặp có ánh xạ temporal nguồn duy nhất và 127 cặp không chỉ thiếu temporal mapping. Q017/U1/C21 thuộc nhóm thứ hai vì cần suy ra tổng từ ba thành phần; Q026/U1–U2/C27 cũng thuộc nhóm thứ hai vì cần đẳng thức kế toán mã 440→280. Các unit này có thể được phê duyệt `DERIVED_SUPPORT` nhưng không trở thành temporal source-eligible. Q077/U1/C23 thuộc nhóm thứ nhất: PDF xác nhận duy nhất giá trị ở cột thứ nhất là Q2/2025. Đây là draft cần kiểm tra độc lập lần hai vì người adjudicate đã từng tiếp xúc với kết quả phương pháp; chưa phải Gold source eligibility đã freeze và chưa được dùng để tính metric chính thức.
 Canonical support được biểu diễn dưới dạng `support_sets`, ví dụ `[["A"], ["B","C"]]`, trong đó các alternative sets là **OR** và các chunks trong cùng một set là **AND**.
 Mỗi support set phải là **minimal**: nếu chunk `A` một mình đã đủ thì không lưu `[A,B]`; nếu chỉ `B+C` cùng nhau mới đủ thì `[B,C]` là một valid joint support set.
 Đối với `NUMERIC_FACT`, support phải đủ để xác định metric/row identity, numerical value, relevant date hoặc period, value-to-column association và unit/scale khi cần; entity, scope hoặc financial role cũng phải đúng nếu chúng cần thiết để phân biệt fact.
@@ -1061,3 +1064,19 @@ Khi bắt đầu session mới:
 - không coi historical metrics là final nếu benchmark version đã thay đổi.
 
 Không cần tóm tắt lại toàn bộ context nếu task hiện tại không yêu cầu.
+## Final persisted-schema cleanup — 2026-11-02
+
+The active chunk, candidate provenance and frozen Top-30 pool schemas no longer persist the parsing-time diagnostics `layout_confidence`, `geometry_confidence`, `structure_confidence`, `geometry_score`, `structure_score`, and `table_quality_score`. These values were used only inside parsing/chunking to decide whether a structured row could be emitted; no downstream BM25, Hard/Soft, SG-STR, RQ2 annotation or RQ2 metric consumer read them from the persisted records. The duplicated `geometry_score`/`structure_score` fields and the remaining persisted confidence/quality values were therefore removed together so that they cannot be mistaken for documented ranking features.
+
+`lexical_score` and `base_score` remain in the frozen candidate pool because they are the BM25 score representation used by pool validation, Soft reranking and tie-breaking. Candidate membership, query-specific rank order, both retained scores, provenance semantics, Gold labels and RQ2 support annotations are unchanged.
+
+Current final hashes after the schema-only migration:
+
+- chunks: `8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84`;
+- frozen Top-30 pool: `0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678`;
+- frozen pool lock: `68e4731663c4bb80f0c582a9312914ec70ee489f5f114991b734daafd4714d2a`;
+- RQ1 candidate provenance: `8ec3f85d255e547c2322970f89fb6c2dccc0f80090c0c7de08eec050c33a7061`.
+
+Historical result manifests retain the old hashes that were actually used when their runs were produced. Their `current_schema_binding` points to the new, content-equivalent lock without claiming that the historical metrics were rerun. The exact old/new mapping and pre-cleanup copies are stored under `data/migrations/final_schema_cleanup_20261102/`.
+
+\n

@@ -262,6 +262,55 @@
           "document": "Định nghĩa tổng hữu hạn các thành phần có dấu trong expression của bản quy tắc này"
         }
       ]
+    },
+    {
+      "rule_id": "BALANCE_SHEET_TOTAL_ASSETS_FROM_TOTAL_RESOURCES",
+      "rule_version": "1.0",
+      "rule_category": "DOMAIN_EQUIVALENCE",
+      "usage_scope": [
+        "UNIT_DERIVATION"
+      ],
+      "description": "Xác lập Tổng cộng tài sản mã 280 từ Tổng cộng nguồn vốn mã 440 khi phương trình cân đối và toàn bộ điều kiện cùng báo cáo được xác minh.",
+      "inputs": [
+        "total_resources_code_440"
+      ],
+      "output": "total_assets_code_280",
+      "expression": "total_assets_code_280(t) = total_resources_code_440(t)",
+      "applicability_conditions": [
+        "Required unit là NUMERIC_FACT yêu cầu Tổng cộng tài sản mã 280 tại một ngày xác định.",
+        "Candidate cố định phải giữ rõ dòng Tổng cộng nguồn vốn mã 440, giá trị, ngày, đơn vị và phạm vi báo cáo; PDF không được bù toán hạng thiếu.",
+        "Mã 280 và mã 440 phải thuộc cùng báo cáo tình hình tài chính, cùng doanh nghiệp, cùng phạm vi hợp nhất/riêng, cùng ngày, tiền tệ và hệ số.",
+        "Mẫu báo cáo và tài liệu nguồn phải xác nhận mã 280 là Tổng cộng tài sản và mã 440 là Tổng cộng nguồn vốn; không suy chỉ từ hai số tình cờ bằng nhau.",
+        "Ứng dụng phải xác minh phương trình cân đối tại đúng tài liệu và ngày; không trộn kỳ hoặc nguồn khác.",
+        "Lỗi dấu phân nhóm OCR chỉ được chuẩn hóa khi PDF xác nhận toàn bộ chữ số không mất hoặc thay đổi; không sửa frozen candidate.",
+        "Pair nguồn mã 440 giữ PARTIAL/PARTIAL_SUPPORT đối với unit mã 280; kết quả đầy đủ chỉ được ghi là DERIVED_SUPPORT sau khi từng application được người gán nhãn phê duyệt.",
+        "Không dùng output phương pháp, đáp án kỳ vọng hoặc Gold temporal để chọn hay xác nhận application."
+      ],
+      "failure_modes": [
+        "Candidate không xác lập được mã 440, giá trị, ngày, đơn vị hoặc phạm vi.",
+        "Khác doanh nghiệp, báo cáo, phạm vi, ngày, tiền tệ hoặc hệ số.",
+        "Nguồn không xác nhận đúng vai trò mã 280 và mã 440 trong cùng mẫu báo cáo.",
+        "OCR mất hoặc thay chữ số thay vì chỉ sai dấu phân nhóm.",
+        "Quy tắc hoặc application chưa được phê duyệt."
+      ],
+      "eligible_unit_types": [
+        "NUMERIC_FACT"
+      ],
+      "required_relation_types": [
+        "BALANCE_SHEET_ACCOUNTING_EQUATION",
+        "SAME_STATEMENT_SAME_DATE"
+      ],
+      "source_references": [
+        {
+          "document": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "file_page_total_assets": 4,
+          "printed_page_total_assets": 3,
+          "file_page_total_resources": 6,
+          "printed_page_total_resources": 5,
+          "verified_relation": "Trong cùng Báo cáo tình hình tài chính hợp nhất, mã 280 và mã 440 có cùng giá trị tại 31/03/2026 và 31/12/2025.",
+          "limitation": "Căn cứ này phê duyệt hai application Q026 trên báo cáo FPT nêu trên; không tự mở rộng sang tài liệu hoặc mẫu báo cáo khác."
+        }
+      ]
     }
   ]
 }
