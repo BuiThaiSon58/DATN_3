@@ -1,0 +1,43 @@
+{
+  "artifact_inputs": {
+    "new_decisions_sha256": "2541ebd659edd9ec1cf3dc30c3991bf04d685fe91c28dd96f2bc72da5487c974",
+    "new_gold_evaluation_sha256": "ac1b431f7491ff00b6fd49323c2a0f273a63c3c305b23fe5bb21fa6581350bbd",
+    "old_gold_evaluation_sha256": "d18e94f1e99595e63e493b4f7886b127430ecec023a7a3e73cfae3a7e45664bd"
+  },
+  "audit_scope": "SGSTR_STAGE_C_TO_C8_FINAL_PRE_FREEZE",
+  "c8_contract": {
+    "expected_membership_source": "REPEATED_CHILD_HEADER_SEQUENCE_AND_ORDERED_PARENT_GEOMETRY",
+    "passed_contract_valid": true,
+    "passed_parent_groups": 60,
+    "producer_basis": [
+      "complete repeated child-header sequence",
+      "ordered parent geometry",
+      "unique nearest-parent geometry",
+      "agreement between expected and observed partitions"
+    ],
+    "producer_does_not_use_e2_assigned_membership": true,
+    "unverified_contract_valid": true,
+    "unverified_parent_groups": 25
+  },
+  "correct_publications_withdrawn": 22,
+  "issued_all_inference": 898,
+  "issued_approved_gold": 897,
+  "issued_outside_approved_gold": [
+    "BCE_Baocaotaichinh_Q1_2025_Congtyme_p0008_table_001"
+  ],
+  "net_correct_change": -15,
+  "same_population_and_inputs": {
+    "chunks_sha256": true,
+    "gold_record_keys": true,
+    "gold_sha256": true,
+    "included_source_files": true,
+    "page_processing_sha256": true
+  },
+  "same_population_and_inputs_all_pass": true,
+  "transition_count": 25,
+  "transition_counts": {
+    "KEEP_VERIFIED->ABSTAIN": 7,
+    "RECONCILE->ABSTAIN": 18
+  },
+  "wrong_publications_withdrawn": 3
+}

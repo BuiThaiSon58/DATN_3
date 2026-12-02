@@ -1,0 +1,52 @@
+{
+  "scope": {
+    "split": "dev",
+    "records": 20,
+    "target_values": 40,
+    "stage1_requests": 20,
+    "stage2_requests": 120,
+    "gold_accessed": false,
+    "held_out_accessed": false
+  },
+  "decisions": {
+    "row": {"COMPLETE": 0, "ABSTAIN": 20, "FAILED": 0},
+    "value": {"MAPPED": 0, "ABSTAIN": 40, "FAILED": 0},
+    "value_reason": {"INVALID_SOURCE_GROUNDING": 40},
+    "emitted_value_period_mappings": 0
+  },
+  "stage1": {
+    "status": {"DETERMINED": 20, "ABSTAIN": 0, "FAILED": 0},
+    "prompt_eval_count": {"min": 2625, "max": 9255, "median": 6071.0, "mean": 6029.5},
+    "eval_count": {"min": 58, "max": 159, "median": 152.0, "mean": 136.65},
+    "done_reason": {"stop": 20},
+    "thinking_present": 0
+  },
+  "stage2": {
+    "sample_validity": {"VALID": 0, "INVALID": 120},
+    "sample_reason": {"INVALID_STAGE2_OUTPUT": 118, "INVALID_JSON": 2},
+    "prompt_eval_count": {"min": 3316, "max": 10132, "median": 6822.5, "mean": 6958.2},
+    "eval_count": {"min": 108, "max": 1024, "median": 228.0, "mean": 239.83},
+    "done_reason": {"stop": 118, "length": 2},
+    "thinking_present": 0,
+    "agreement": {"DISPUTED": 40, "MAJORITY": 0, "UNANIMOUS": 0},
+    "selected_votes": 0
+  },
+  "overlapping_validation_errors": {
+    "canonical_period_not_supported_by_cited_tokens": 111,
+    "child_header_not_above_target_row": 40
+  },
+  "runtime": {
+    "seconds": 1923.3008643000503,
+    "minutes": 32.05501440500084,
+    "model_digest": "2bfd38a7daaf4b1037efe517ccb73d1a3bbd4822cf89f1a82be1569050a114e0",
+    "ollama_context_length": 32768,
+    "runtime_size_bytes": 8032301873,
+    "size_vram_bytes": 6262536273,
+    "vram_residency_ratio": 0.7797
+  },
+  "interpretation": {
+    "gold_accuracy_computed": false,
+    "configuration_ready_to_freeze": false,
+    "blocking_reason": "No Stage 2 sample passed source-grounding validation; no value mapping reached a 2-of-3 vote."
+  }
+}

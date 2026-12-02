@@ -1,16 +1,35 @@
 # CURRENT_STATE.md
 
 **Dự án:** Đồ án tốt nghiệp
-**Ngày ghi nhận trạng thái:** 2026-11-02
-**Phiên bản trạng thái:** 2.3
+**Ngày ghi nhận trạng thái:** 2026-12-02
+**Phiên bản trạng thái:** 2.4
 
 > Tệp này phản ánh trạng thái thực hiện hiện tại, không thay thế MASTER_CONTEXT hoặc DECISION_LOG.
-> Phiên bản 2.3 bổ sung lần làm sạch schema cuối cùng và khóa lại candidate pool ngày 2026-11-02; các quyết định RQ2 của phiên bản 2.2 được giữ nguyên.
+> Phiên bản 2.4 bổ sung trạng thái SG-STR trước đánh giá Final. Phần lịch sử RQ1/RQ2 bên dưới giữ mốc và số liệu của từng lượt nghiên cứu.
 > “Dữ liệu chuẩn” chỉ dữ liệu Gold đã được kiểm tra; “dữ liệu trích xuất” chỉ dữ liệu Extracted từ hệ thống tự động; “thông tin nguồn gốc” tương ứng với provenance. Các tên trường, mã trạng thái, tên phương pháp và đường dẫn được giữ nguyên để đối chiếu với mã nguồn.
 
 ---
 
-## 1. Giai đoạn nghiên cứu hiện tại
+## Trạng thái SG-STR trước Final — 2026-12-02
+
+**Final v1 chưa chạy inference và chưa chấm điểm. Final v2 cũng chưa chạy inference.** Hai tập đã đóng băng và đang chờ phê duyệt bắt đầu đánh giá Final.
+
+- **Method Freeze:** `METHOD_FREEZE_VERIFIED`. SG-STR v1.1 là phương pháp đề xuất theo quyết định nghiên cứu hậu kiểm trên Adaptation. SG-STR v1.0 là đối chứng phiên bản. Phase 3 giữ kết luận lịch sử `RETAIN_V1_0` và các hạn chế A05/A07. [Method Freeze Manifest](chunk/benchmark/results/method_freeze/METHOD_FREEZE_MANIFEST.json)
+- **Thiết kế khóa luận:** B0 Extracted, B1 Rule-Based (ABC), B2 SG-STR v1.0, A1 Semantic V3, A2 SG-STR Pre-HSV, M SG-STR v1.1. E1–E3 dùng chung một đợt chạy. E4 so sánh độ nhạy OCR trên các dòng ghép cặp. [Thiết kế thực nghiệm](chunk/benchmark/results/thesis_results/EXPERIMENTAL_DESIGN.md)
+- **Development và Adaptation:** Đã chạy và chấm sáu cấu hình, với Extracted được tính từ đầu vào gốc. Các số dưới đây là micro PS-EM và VPM-EM, trùng nhau trong từng hàng. Adaptation dùng Gold revision 124.
+
+| Phạm vi | Dòng đủ điều kiện | SG-STR v1.0 | SG-STR v1.1 |
+|---|---:|---:|---:|
+| Development | 812 | 90,76% | 90,02% |
+| Adaptation gộp dev/test | 2.923 | 68,90% | 73,14% |
+| Adaptation test | 997 | 71,82% | 84,25% |
+
+- **Kết quả khóa luận:** Biểu đồ, bảng và checksum nguồn nằm trong [thesis_results](chunk/benchmark/results/thesis_results/). Các lượt comparison gốc giữ kết quả chấm và manifest trỏ đến biểu đồ trong thư mục này.
+- **Final v1:** `FINAL_GOLD_V1_FROZEN`. Đánh giá chính trên 3.621 dòng đủ điều kiện, 48 dòng loại trừ. Gold SHA-256 `777beae49ad724e7fd8de429544c7c1de02ab3a1287daa43286395cc1300981e`. [Final v1 Freeze Manifest](chunk/benchmark/data/final_test/freeze/FINAL_GOLD_V1_FREEZE_MANIFEST.json)
+- **Final v2:** `FINAL_GOLD_V2_FROZEN`. Đánh giá độ nhạy OCR với 3.686 dòng đủ điều kiện, 48 dòng loại trừ và 3.601 dòng đủ điều kiện ghép cặp với v1. [Final v2 Freeze Manifest](chunk/benchmark/data/final_test_v2/freeze/FINAL_V2_FREEZE_MANIFEST.json)
+- **Workspace và Git:** Đã dọn cache và tệp nháp KDH. Bảy nhóm evidence trùng đã được hợp nhất bằng hard link, giữ nguyên đường dẫn benchmark. Development dùng 59 JSON geometry đã đăng ký trên 59 trang. Còn 10 JSON ngoài registry đang giữ tại chỗ. `.gitignore` chặn PDF mới. Tại thời điểm kiểm tra, Git vẫn theo dõi 41 PDF cũ và chưa có commit mới chờ push.
+
+## 1. Trạng thái RQ1/RQ2 ở mốc 2026-11-02
 
 RQ1a/RQ1b đã hoàn tất chạy và phân tích. RQ1c đã hoàn tất chuỗi khảo sát, triển khai SG-STR và hai baseline, full inference Gold-blind, Gold evaluation, pair-impact/ranking evaluation và ablation an toàn trên frozen benchmark hiện tại. Chưa có holdout PDF độc lập nên chưa thể khẳng định khả năng khái quát. Yêu cầu thông tin của truy vấn và các trường hợp loại trừ ngữ nghĩa trong RQ2 đã được người dùng phê duyệt và chốt cố định. Kiểm tra trực tiếp đến ngày 2026-10-28 cho thấy 4.650/4.650 cặp RQ2 đã có nhãn và 155/155 đơn vị đã nhập lựa chọn nhóm hỗ trợ; không còn `NEEDS_REVIEW` hoặc `human_support_sets=null`. Đây vẫn là dữ liệu annotation chưa freeze thành Gold hỗ trợ cuối cùng; K, đánh giá RQ2, kiểm tra bản phát hành và viết khóa luận chưa hoàn tất.
 

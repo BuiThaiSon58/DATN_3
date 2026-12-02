@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "independent_temporal_method_output.schema.json",
+  "title": "Normalized output for independent SG-STR/C2 comparison",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "record_id", "chunk_id", "method", "status", "reason", "value_period_mappings"],
+  "properties": {
+    "schema_version": {"const": "independent_temporal_method_output_v1"},
+    "record_id": {"type": "string", "pattern": "^R[0-9]{6}$"},
+    "chunk_id": {"type": "string", "minLength": 1},
+    "method": {"enum": ["SG_STR", "QWEN3_4B_C2"]},
+    "status": {"enum": ["COMPLETE", "ABSTAIN", "FAILED"]},
+    "reason": {"type": ["string", "null"]},
+    "value_period_mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["value_index", "source_column_ordinal", "raw_value", "canonical_period", "raw_header_evidence", "resolution_basis"],
+        "properties": {
+          "value_index": {"type": "integer", "minimum": 0},
+          "source_column_ordinal": {"type": "integer", "minimum": 0},
+          "raw_value": {"type": "string", "minLength": 1},
+          "canonical_period": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["type", "date"],
+                "properties": {"type": {"const": "POINT_IN_TIME"}, "date": {"type": "string", "format": "date"}}
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["type", "start", "end"],
+                "properties": {"type": {"const": "RANGE"}, "start": {"type": "string", "format": "date"}, "end": {"type": "string", "format": "date"}}
+              }
+            ]
+          },
+          "raw_header_evidence": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["raw_text", "evidence_token_ids"],
+            "properties": {
+              "raw_text": {"type": "string", "minLength": 1},
+              "evidence_token_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+            }
+          },
+          "resolution_basis": {"enum": ["RAW_HEADER_ONLY", "RAW_HEADER_PLUS_DOCUMENT_REPORTING_CONTEXT"]}
+        }
+      }
+    }
+  }
+}

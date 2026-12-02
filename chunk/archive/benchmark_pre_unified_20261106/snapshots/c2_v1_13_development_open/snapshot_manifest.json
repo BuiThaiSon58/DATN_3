@@ -1,0 +1,33 @@
+{
+  "schema_version": "c2_recoverable_development_snapshot_v1",
+  "version": "c2_prompt_v1_13",
+  "status": "DEVELOPMENT_OPEN_NOT_FROZEN",
+  "created_on": "2026-11-05",
+  "git_commit_context": "a393019366978414cf9e2e1f238ff7fb50f7bdc3",
+  "python": "3.12.6",
+  "dependencies": {
+    "pytest": "8.4.2",
+    "jsonschema": "4.26.0",
+    "requests": "2.34.2",
+    "ollama": "0.40.13"
+  },
+  "files": {
+    "config/c2_default.json": "8369b0741eab061576a7e1b178786337f361b82e7501e1ee82da51152c120572",
+    "config/c2_v1_13_unseen_dev_pilot.json": "870e09c3427c13feed382707988ac11b099fb6dc8ad957373d5df3a777a963e9",
+    "prompts/stage1.txt": "088e587f140394a87e111080374c2c5f3a867de87a74f1d19fb637b3ad2202a2",
+    "prompts/stage2.txt": "797606506697975664256d093cb06ca5927c2f7c9c5f15e8de13eba1352733d9",
+    "run_manifests/replay_manifest.json": "151540d96f295969fe005b12f6540ff80e257d00f7755f0e8f435c0772e586a9",
+    "run_manifests/run_manifest.json": "3b86659b014b1a2ab3c4e0d1dadcf4256ce55b86279f9d0f30c1334b05377452",
+    "schemas/temporal_recovery_output.schema.json": "8518ad4c35494c392f87cefa30128b180c19d5aa14b6badac7e169e965be9068",
+    "scripts/audit_c2_dev_selector.py": "e18fab32b5d6c7b17edb94df2c8f42d1b3b57931003f3ca3a030f2a3cca2cdbd",
+    "scripts/audit_c2_value1_failures.py": "765fd2330df887a67fbfeb85b5640bdbbc6a66c97ef3601851852911bce288e9",
+    "scripts/c2_core.py": "a6d51b2933fe90c56008aaba095373bb157121d27ae2e4484ef903e71566b499",
+    "scripts/ollama_client.py": "e185c98e16aab04cda1bd2a89effbbe721c6c3a7c826cfb66a92fddc4d41efd0",
+    "scripts/replay_c2_validator.py": "d7ad5054bf643320e6a28739658767dfd0d52c235568f1ea24500ad61bc921c8",
+    "scripts/run_c2.py": "2d86710700df057ba75467cce7319063552a2829558412885bdb6663c0860f9b",
+    "tests/conftest.py": "0ede0d9027a2b0384a5a3eba8fa7f48f8a0c559a075b5694ab74a3be594aa496",
+    "tests/test_c2_core.py": "1530faf4d2feec9810cb76be88fcbb59d23760fcda00e5bc0ab4418759cb6e79",
+    "tests/test_ollama_client.py": "bf8141c8252261a4eaa25fcb8ce1f0442331249ba423fa4b3679901440cfc27f"
+  },
+  "note": "Recoverable development snapshot only. It does not freeze C2 and does not authorize held-out execution."
+}

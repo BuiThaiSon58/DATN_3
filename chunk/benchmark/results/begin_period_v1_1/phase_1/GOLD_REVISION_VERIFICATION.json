@@ -1,0 +1,26 @@
+{
+  "gold_revision_path": "results/begin_period_v1_1/gold_opening_date_review_20261128/value_period_gold.jsonl",
+  "gold_revision_sha256": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+  "original_gold_sha256": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86",
+  "change_log_sha256": "765614e0762acdd01aeed9a3736cac4c9cf5df62cc43cce674e2b4d888ecfd36",
+  "audit_sha256": "75239d6fe3c36e024b92be049e8c178a9af1c3d2a127bebc5f89e6a5cb53cf22",
+  "changed": 91,
+  "changed_by_pdf": {
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf": 65,
+    "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": 26
+  },
+  "all_approved_ordered_mapping_checked": 2923,
+  "rescored_period_sets_match_ordered_mapping": true,
+  "unverified_literal_header_mappings_by_audit": {
+    "SOURCE_SUPPORTS_CURRENT_GOLD": 6,
+    "PROPOSE_CHANGE_FROM_SOURCE": 91,
+    "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL": 29,
+    "VERIFY_RECLASSIFIED_BALANCE_DATE": 25,
+    "VERIFY_NOTE_TABLE_SCOPE": 57
+  },
+  "additional_grouped_values": [
+    "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0034_table_001",
+    "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0034_table_002"
+  ],
+  "adaptation_unverified_unique_records": 84
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "semantic_publication_gate": true,
+  "c8_contract": "pre_verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 1003,
+  "pages": 127,
+  "documents": 14,
+  "include_pdf_manifest": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\deferred\\annotated_35pdf_set_not_in_use\\adaptation\\test\\pdf_manifest.jsonl",
+  "included_source_files": [
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+    "BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+    "BID_Baocaotaichinh_Q2_2024_Hopnhat.pdf",
+    "BID_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+    "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+    "GAS_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+    "GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "GAS_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+    "VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf",
+    "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+    "VTP_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "VTP_Baocaotaichinh_Q3_2025_Congtyme.pdf",
+    "VTP_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+    "VTP_Baocaotaichinh_Q4_2024_Congtyme.pdf"
+  ],
+  "decision_counts": {
+    "ABSTAIN": 640,
+    "RECONCILE": 121,
+    "KEEP_VERIFIED": 242
+  },
+  "decision_reason_counts": {
+    "TABLE_AS_OF_DATE_CONFLICT": 149,
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 121,
+    "NO_UNIQUE_ROW_MATCH": 11,
+    "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 63,
+    "RANGE_START_UNVERIFIED": 35,
+    "TEMPORAL_APPLICABILITY_UNVERIFIED": 208,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 54,
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 242,
+    "HEADER_CONTEXT_INCOMPLETE": 103,
+    "COMPARATIVE_AS_OF_DATE_MISSING": 10,
+    "OCR_DATE_TOKEN_INVALID": 7
+  },
+  "e1_status_counts": {
+    "PASS": 992,
+    "FAIL": 11
+  },
+  "e2_status_counts": {
+    "FAIL": 640,
+    "PASS": 363
+  },
+  "e2_failure_reasons": {
+    "TABLE_AS_OF_DATE_CONFLICT": 149,
+    "E1_NOT_SUCCESSFUL": 11,
+    "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 63,
+    "RANGE_START_UNVERIFIED": 35,
+    "TEMPORAL_APPLICABILITY_UNVERIFIED": 208,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 54,
+    "HEADER_CONTEXT_INCOMPLETE": 103,
+    "COMPARATIVE_AS_OF_DATE_MISSING": 10,
+    "OCR_DATE_TOKEN_INVALID": 7
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 1003
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 244.69715859997086,
+  "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+  "decisions_sha256": "ac38977bb9233a04f7e1c5f4942c58d51e927e7f4ba0f693a98a1ebadd8bb6e8",
+  "source_evidence_sha256": "97f6bbb404066965d9e88e50fd5b3a00ee212d541227f2ff4817f30ddf26f930",
+  "page_processing_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER"
+}

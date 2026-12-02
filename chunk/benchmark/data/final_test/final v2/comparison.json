@@ -1,0 +1,61 @@
+{
+  "selection": "fewer than 20 raw table rows and native text selected on every page",
+  "ocr": {
+    "dpi": 250,
+    "languages": [
+      "vie",
+      "eng"
+    ],
+    "native_min_chars": 1000000000,
+    "threads_per_process": 1
+  },
+  "original_chunk_artifact_sha256": {
+    "chunks_raw.jsonl": "c9416367a0abe8f004bd6e6b1bd5ca24b264eba98afe14492479a5ffd657e387",
+    "chunks_clean.jsonl": "3a05deebf90d9b2278fa27f853b8d48fb003f1f739ff7f293a725d008680b4a0",
+    "page_processing.jsonl": "274febcec01dbf510e9bea861e4e0f4176bf188682f45ab75cf1e469ce6eae80",
+    "manifest.json": "0e54406831f4a268e3b13773fe43d7ddcbb620402ce30852b3ab330739ee318c"
+  },
+  "source_pdf_sha256": {
+    "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "cfd947150af9af28647b3faa156582aa902749157f49001f44ab8c1aaba8d078",
+    "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf": "e32ebc197e6634b774d0b3f02db9fc83ce1dd5d95277a930e7315f2343cd5f6e",
+    "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "60a648d5f32bc89462580357896740b7aa38bdb279a18d4daeaefc88aeb2f553"
+  },
+  "pdfs": [
+    {
+      "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "pages": 82,
+      "ocr_selected_pages": 82,
+      "processing_errors": 0,
+      "raw_v1": 18,
+      "raw_ocr": 15,
+      "raw_delta": -3,
+      "clean_v1": 18,
+      "clean_ocr": 15,
+      "clean_delta": -3
+    },
+    {
+      "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+      "pages": 40,
+      "ocr_selected_pages": 40,
+      "processing_errors": 0,
+      "raw_v1": 0,
+      "raw_ocr": 50,
+      "raw_delta": 50,
+      "clean_v1": 0,
+      "clean_ocr": 50,
+      "clean_delta": 50
+    },
+    {
+      "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pages": 51,
+      "ocr_selected_pages": 51,
+      "processing_errors": 0,
+      "raw_v1": 2,
+      "raw_ocr": 20,
+      "raw_delta": 18,
+      "clean_v1": 2,
+      "clean_ocr": 20,
+      "clean_delta": 18
+    }
+  ]
+}

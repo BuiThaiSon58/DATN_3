@@ -1,0 +1,34 @@
+{
+  "schema_version": "e1_scoring_audit_v1",
+  "status": "AUDIT_COMPLETE_KEEP_BASELINE_WEIGHTS",
+  "weights": {
+    "bbox": 0.25,
+    "row_label": 0.3,
+    "ordered_values": 0.4,
+    "table_title": 0.05
+  },
+  "baseline_operating_point": {
+    "threshold": 0.8,
+    "margin": 0.1,
+    "records": 878,
+    "candidate_recall_count": 862,
+    "candidate_recall_rate": 0.9817767653758542,
+    "top1_correct": 862,
+    "top1_accuracy": 0.9817767653758542,
+    "conditional_top1_accuracy": 1.0,
+    "accepted": 874,
+    "abstained": 4,
+    "acceptance_rate": 0.9954441913439636,
+    "correct_accepted": 858,
+    "correct_accepted_rate": 0.9772209567198178,
+    "wrong_accepted": 16,
+    "wrong_acceptance_frequency": 0.018223234624145785,
+    "selective_risk": 0.018306636155606407,
+    "selective_risk_wilson95": [
+      0.011299329474410848,
+      0.02952975015101958
+    ]
+  },
+  "finding": "Top-1 is 100% conditional on Gold being present in fixed Top-5; weight optimization is not justified by this population.",
+  "scope": "OPEN_DEVELOPMENT_FIXED_CANDIDATE_POOL"
+}

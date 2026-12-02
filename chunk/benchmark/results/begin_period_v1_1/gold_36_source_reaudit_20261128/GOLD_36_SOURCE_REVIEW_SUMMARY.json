@@ -1,0 +1,49 @@
+{
+  "review_records": 36,
+  "review_counts": {
+    "SOURCE_SUPPORTS_2025_12_31": 33,
+    "SOURCE_DATE_NOT_UNIQUE": 3
+  },
+  "extraction_discrepancies": [
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_004",
+      "details": [
+        {
+          "value_index": 0,
+          "pdf_value": "5.608.760",
+          "extracted_value": "5.608."
+        }
+      ]
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_007",
+      "details": [
+        {
+          "value_index": 0,
+          "pdf_value": "10.371.467",
+          "extracted_value": "10.371.497"
+        }
+      ]
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_012",
+      "details": [
+        {
+          "value_index": 1,
+          "pdf_value": "393.572.791",
+          "extracted_value": "398.572.791"
+        }
+      ]
+    }
+  ],
+  "input_sha256": {
+    "results\\begin_period_v1_1\\gold_opening_date_review_20261128\\value_period_gold.jsonl": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+    "data\\adaptation\\chunks\\chunks_clean.jsonl": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+    "results\\begin_period_v1_1\\phase_3_20261128\\NEW_WRONG_PUBLICATIONS.jsonl": "f72373d93ac5660992582e4da25df89de2b15e84b0388bbc4b0e8f8607fdf182",
+    "data\\adaptation\\pdf\\BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf": "3c3f6c39c9ca9f737c3d8d52893d7320be29dbb1a4bcecfdf062fad2b45106d2",
+    "data\\adaptation\\pdf\\GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": "7f0a956ecd8bd72e30355cd4c5ee41ab9075ea858cad28a2f285536c0dcbaa57"
+  },
+  "gold_updated": false,
+  "phase3_rescored": false,
+  "final_accessed": false
+}

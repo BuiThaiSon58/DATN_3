@@ -1,0 +1,2 @@
+"""Deterministic financial-report chunking."""
+

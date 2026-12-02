@@ -1,0 +1,3826 @@
+{
+  "locked_records": 149,
+  "values": {
+    "v1_0": {
+      "values": 151,
+      "counts": {
+        "UNRESOLVED": 149,
+        "MISSING_HYPOTHESIS": 2
+      },
+      "resolution_rate": {
+        "n": 0,
+        "d": 151,
+        "rate": 0.0
+      },
+      "resolution_precision": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "resolution_rules": {},
+      "unresolved_reasons": {
+        "TABLE_AS_OF_DATE_CONFLICT": 149
+      }
+    },
+    "v1_1": {
+      "values": 151,
+      "counts": {
+        "RESOLVED_CORRECT": 91,
+        "RESOLVED_WRONG": 36,
+        "UNRESOLVED": 22,
+        "MISSING_HYPOTHESIS": 2
+      },
+      "resolution_rate": {
+        "n": 127,
+        "d": 151,
+        "rate": 0.8410596026490066
+      },
+      "resolution_precision": {
+        "n": 91,
+        "d": 127,
+        "rate": 0.7165354330708661
+      },
+      "resolution_rules": {
+        "BEGIN_PERIOD_VERIFIED_SOURCE_COMPARISON": 127
+      },
+      "unresolved_reasons": {
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 22
+      }
+    }
+  },
+  "no_longer_conflict_records": 149,
+  "records_with_resolved_begin_period": 127,
+  "blocked_after_resolved_by_reason": {},
+  "new_full_record_correctness": {
+    "ps_em": 91,
+    "vpm_em": 91
+  },
+  "overall": {
+    "sgstr_v1_0": {
+      "records": 149,
+      "decisions": {
+        "KEEP_VERIFIED": 0,
+        "RECONCILE": 0,
+        "ABSTAIN": 149
+      },
+      "ps_em": {
+        "extracted": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "final": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "initial_mismatches": 149,
+        "corrected_mismatches": 0,
+        "corrected_mismatch_rate": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "false_corrections": 0,
+        "false_correction_rate": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "net_error_reduction": 0,
+        "net_error_reduction_rate": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "correct_publications": 0,
+        "wrong_publications": 0,
+        "issuance_precision": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "issuance_coverage": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        }
+      },
+      "vpm_em": {
+        "extracted": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "final": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "initial_mismatches": 149,
+        "corrected_mismatches": 0,
+        "corrected_mismatch_rate": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "false_corrections": 0,
+        "false_correction_rate": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "net_error_reduction": 0,
+        "net_error_reduction_rate": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "correct_publications": 0,
+        "wrong_publications": 0,
+        "issuance_precision": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "issuance_coverage": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        }
+      }
+    },
+    "sgstr_v1_1": {
+      "records": 149,
+      "decisions": {
+        "KEEP_VERIFIED": 0,
+        "RECONCILE": 127,
+        "ABSTAIN": 22
+      },
+      "ps_em": {
+        "extracted": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "final": {
+          "n": 91,
+          "d": 149,
+          "rate": 0.610738255033557
+        },
+        "initial_mismatches": 149,
+        "corrected_mismatches": 91,
+        "corrected_mismatch_rate": {
+          "n": 91,
+          "d": 149,
+          "rate": 0.610738255033557
+        },
+        "false_corrections": 0,
+        "false_correction_rate": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "net_error_reduction": 91,
+        "net_error_reduction_rate": {
+          "n": 91,
+          "d": 149,
+          "rate": 0.610738255033557
+        },
+        "correct_publications": 91,
+        "wrong_publications": 36,
+        "issuance_precision": {
+          "n": 91,
+          "d": 127,
+          "rate": 0.7165354330708661
+        },
+        "issuance_coverage": {
+          "n": 127,
+          "d": 149,
+          "rate": 0.8523489932885906
+        }
+      },
+      "vpm_em": {
+        "extracted": {
+          "n": 0,
+          "d": 149,
+          "rate": 0.0
+        },
+        "final": {
+          "n": 91,
+          "d": 149,
+          "rate": 0.610738255033557
+        },
+        "initial_mismatches": 149,
+        "corrected_mismatches": 91,
+        "corrected_mismatch_rate": {
+          "n": 91,
+          "d": 149,
+          "rate": 0.610738255033557
+        },
+        "false_corrections": 0,
+        "false_correction_rate": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "net_error_reduction": 91,
+        "net_error_reduction_rate": {
+          "n": 91,
+          "d": 149,
+          "rate": 0.610738255033557
+        },
+        "correct_publications": 91,
+        "wrong_publications": 36,
+        "issuance_precision": {
+          "n": 91,
+          "d": 127,
+          "rate": 0.7165354330708661
+        },
+        "issuance_coverage": {
+          "n": 127,
+          "d": 149,
+          "rate": 0.8523489932885906
+        }
+      }
+    }
+  },
+  "decision_records": [
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_005",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_006",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_007",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_008",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_009",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_010",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_011",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_012",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_013",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_014",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_015",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_016",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_017",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_018",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_019",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_020",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_021",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_022",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_023",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_024",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_025",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_026",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_027",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_028",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_029",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_030",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_005",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_006",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_007",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_008",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_009",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_010",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_011",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_012",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_013",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_014",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_015",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_016",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_017",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_018",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_019",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_020",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_021",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_005",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_006",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_007",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_008",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_009",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_010",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_011",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_012",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_013",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_014",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0036_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0036_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0036_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_005",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_006",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_007",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_008",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_005",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_006",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_010",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_011",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_012",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_005",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_006",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_007",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_008",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_009",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_010",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_011",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_012",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_013",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_014",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_015",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_016",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_017",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_018",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_019",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_020",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_021",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_022",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_023",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_024",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_025",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_026",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_CORRECT",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": true
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0026_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0026_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0034_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0034_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_005",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "RECONCILE",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": true,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_006",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_007",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_008",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_005",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_006",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_007",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_001",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_002",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_003",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_004",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_005",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_006",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_007",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    },
+    {
+      "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_008",
+      "annotation_status": "HUMAN_APPROVED",
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED",
+      "scores": {
+        "ps_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        },
+        "vpm_em": {
+          "transition": "WRONG_TO_WRONG",
+          "newly_introduced_false_correction": false,
+          "newly_introduced_wrong_publication": false,
+          "wrong_publication_removed": false,
+          "correct_publication_lost": false,
+          "correct_publication_gained": false
+        }
+      }
+    }
+  ]
+}

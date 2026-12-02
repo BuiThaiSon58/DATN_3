@@ -1,0 +1,20 @@
+{
+  "schema_version": "c2_predeclared_dev_pilot_v1",
+  "declared_on": "2026-11-05",
+  "purpose": "Final independent development safety check declared before rejecting degenerate RANGE periods",
+  "selection_policy": "Ten HUMAN_APPROVED development records absent from all prior ACTUAL_LOCAL_INFERENCE logs at declaration time; fixed-seed stratification across all four dev PDFs and both POINT_IN_TIME and RANGE periods.",
+  "record_ids": [
+    "R000084",
+    "R000117",
+    "R000151",
+    "R000196",
+    "R000228",
+    "R000238",
+    "R000253",
+    "R000310",
+    "R000334",
+    "R000338"
+  ],
+  "gold_access_policy": "Gold may be used only after inference to evaluate this development pilot; it must not be included in model input.",
+  "held_out_access": false
+}

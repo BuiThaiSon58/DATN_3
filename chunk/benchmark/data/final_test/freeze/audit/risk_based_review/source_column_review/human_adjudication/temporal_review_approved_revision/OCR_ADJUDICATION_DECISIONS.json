@@ -1,0 +1,1347 @@
+{
+  "gold_sha256": "777beae49ad724e7fd8de429544c7c1de02ab3a1287daa43286395cc1300981e",
+  "cases": [
+    {
+      "case_id": "O01",
+      "chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_005",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O02",
+      "chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_010",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O03",
+      "chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_013",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O04",
+      "chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0046_table_011",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      }
+    },
+    {
+      "case_id": "O05",
+      "chunk_id": "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0018_table_004",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O06",
+      "chunk_id": "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0018_table_006",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O07",
+      "chunk_id": "CII_Baocaotaichinh_Q2_2026_Hopnhat_p0083_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    },
+    {
+      "case_id": "O08",
+      "chunk_id": "CII_Baocaotaichinh_Q2_2026_Hopnhat_p0083_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-06-30"
+      }
+    },
+    {
+      "case_id": "O09",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0010_table_002",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-09-30"
+      }
+    },
+    {
+      "case_id": "O10",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0050_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": {
+        "old": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "new": {
+          "type": "POINT_IN_TIME",
+          "date": "2025-12-31",
+          "start": null,
+          "end": null
+        }
+      },
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O11",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0074_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": {
+        "old": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "new": {
+          "type": "POINT_IN_TIME",
+          "date": "2025-12-31",
+          "start": null,
+          "end": null
+        }
+      },
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O12",
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0034_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O13",
+      "chunk_id": "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_021",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O14",
+      "chunk_id": "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0020_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O15",
+      "chunk_id": "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0029_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O16",
+      "chunk_id": "GMD_Baocaotaichinh_Q1_2026_Hopnhat_p0004_table_006",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O17",
+      "chunk_id": "GMD_Baocaotaichinh_Q1_2026_Hopnhat_p0034_table_011",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O18",
+      "chunk_id": "GMD_Baocaotaichinh_Q2_2026_Hopnhat_p0035_table_010",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O19",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0036_table_006",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O20",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0037_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O21",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_007",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": {
+        "old": {
+          "type": "POINT_IN_TIME",
+          "date": "2025-12-31",
+          "start": null,
+          "end": null
+        },
+        "new": {
+          "type": "POINT_IN_TIME",
+          "date": "2025-01-01",
+          "start": null,
+          "end": null
+        }
+      },
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O22",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0041_table_010",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O23",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0025_table_005",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O24",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O25",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_004",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O26",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_005",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O27",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_009",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O28",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_015",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O29",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_024",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O30",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_002",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O31",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_003",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30"
+      }
+    },
+    {
+      "case_id": "O32",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O33",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_005",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O34",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_006",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30"
+      }
+    },
+    {
+      "case_id": "O35",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_007",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_009",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30"
+      }
+    },
+    {
+      "case_id": "O37",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_011",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O38",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_014",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30"
+      }
+    },
+    {
+      "case_id": "O39",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_012",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": {
+        "old": {
+          "type": "POINT_IN_TIME",
+          "date": "2028-01-01"
+        },
+        "new": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        }
+      },
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O40",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_013",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": {
+        "old": {
+          "type": "POINT_IN_TIME",
+          "date": "2028-01-01"
+        },
+        "new": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        }
+      },
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O41",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0014_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O42",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0014_table_004",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O43",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0014_table_005",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O44",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0014_table_007",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O45",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0015_table_002",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O46",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0015_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O47",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0015_table_004",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O48",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0015_table_005",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O49",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0016_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O50",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0016_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O51",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0019_table_002",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O52",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0019_table_002",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O53",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0059_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O54",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0059_table_004",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O55",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0059_table_006",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O56",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0069_table_001",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O57",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0069_table_006",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O58",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0070_table_002",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O59",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0070_table_004",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O60",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0070_table_005",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O61",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0070_table_006",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O62",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0070_table_007",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O63",
+      "chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0033_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O64",
+      "chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0045_table_008",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O65",
+      "chunk_id": "SAB_Baocaotaichinh_Q3_2025_Hopnhat_p0035_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O66",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0001_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O67",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0001_table_007",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O68",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0002_table_010",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O69",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O70",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_002",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O71",
+      "chunk_id": "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0027_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O72",
+      "chunk_id": "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0038_table_004",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O73",
+      "chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_008",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "case_id": "O74",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_009",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O75",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_017",
+      "value_index": 0,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O76",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0062_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": {
+        "old": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "new": {
+          "type": "POINT_IN_TIME",
+          "date": "2025-12-31",
+          "start": null,
+          "end": null
+        }
+      },
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O77",
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_005",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "EXCLUDED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O78",
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0038_table_001",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O79",
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0040_table_002",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O80",
+      "chunk_id": "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_012",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O81",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_006",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O82",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_008",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O83",
+      "chunk_id": "SAB_Baocaotaichinh_Q2_2026_Hopnhat_p0033_table_010",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O84",
+      "chunk_id": "SAB_Baocaotaichinh_Q3_2025_Hopnhat_p0007_table_008",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01"
+      }
+    },
+    {
+      "case_id": "O85",
+      "chunk_id": "SAB_Baocaotaichinh_Q3_2025_Hopnhat_p0007_table_014",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01"
+      }
+    },
+    {
+      "case_id": "O86",
+      "chunk_id": "SAB_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_005",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01"
+      }
+    },
+    {
+      "case_id": "O87",
+      "chunk_id": "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0021_table_005",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O88",
+      "chunk_id": "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0022_table_003",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "case_id": "O95",
+      "chunk_id": "SAB_Baocaotaichinh_Q2_2026_Hopnhat_p0009_table_002",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01"
+      }
+    },
+    {
+      "case_id": "O96",
+      "chunk_id": "SAB_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_002",
+      "value_index": 1,
+      "human_decision": "APPROVE",
+      "disposition": "LOG_OCR_KEEP_EXISTING_ELIGIBILITY",
+      "eligibility": "HUMAN_APPROVED",
+      "temporal_change": null,
+      "gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01"
+      }
+    }
+  ]
+}

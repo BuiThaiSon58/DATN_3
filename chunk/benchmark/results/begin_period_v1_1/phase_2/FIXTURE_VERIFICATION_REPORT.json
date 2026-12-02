@@ -1,0 +1,99 @@
+{
+  "status": "BLOCKED_REQUIRED_SOURCE_APPLICABILITY",
+  "fixture": "BP20 (and the six corresponding BP13 hypotheses)",
+  "protected_hypotheses_total": 29,
+  "hypotheses_affected_by_blocker": [
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_001",
+      "value_index": 1,
+      "rule": "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END",
+      "period": [
+        "POINT_IN_TIME",
+        "2024-12-31"
+      ],
+      "page": 8
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_002",
+      "value_index": 1,
+      "rule": "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END",
+      "period": [
+        "POINT_IN_TIME",
+        "2024-12-31"
+      ],
+      "page": 8
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_003",
+      "value_index": 1,
+      "rule": "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END",
+      "period": [
+        "POINT_IN_TIME",
+        "2024-12-31"
+      ],
+      "page": 8
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_004",
+      "value_index": 1,
+      "rule": "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END",
+      "period": [
+        "POINT_IN_TIME",
+        "2024-12-31"
+      ],
+      "page": 8
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_005",
+      "value_index": 1,
+      "rule": "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END",
+      "period": [
+        "POINT_IN_TIME",
+        "2024-12-31"
+      ],
+      "page": 8
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_006",
+      "value_index": 1,
+      "rule": "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END",
+      "period": [
+        "POINT_IN_TIME",
+        "2024-12-31"
+      ],
+      "page": 8
+    }
+  ],
+  "hypotheses_not_completed": 23,
+  "source_pdf": "data/development/pdf/test/ADP_Baocaotaichinh_Q2_2025.pdf",
+  "pdf_sha256": "eab8c1447c1af09653c46e9e2abc58d5f418ee23c5bf82b230e0058d431e98b1",
+  "retained_ocr_sha256": {
+    "8": "7963ff80aa520e228dfc2251a12419b62910f73518f46f332ab7e8aaf87698b8",
+    "14": "89f7f53fd2fc3b3818b125d3444e5107fa906e3d486fad52d37777fbbac4bafd",
+    "32": "807634b0da3dbc93c61507529504330ed4e5975bf2d8a16cb0efcbe8300b1905"
+  },
+  "source_observations": [
+    {
+      "page": 8,
+      "evidence": "Bảng cân đối kế toán ghi ngày 31/03/2025 và cột Số đầu kỳ. Cột không in ngày cụ thể."
+    },
+    {
+      "page": 14,
+      "evidence": "OCR đọc được niên độ từ 01/01 đến 31/12 hằng năm."
+    },
+    {
+      "page": 32,
+      "evidence": "Ảnh PDF ghi số liệu so sánh lấy từ báo cáo tài chính năm 2024 kết thúc 31/12/2024. OCR bỏ mất ngày trong câu. Câu chỉ ghi Báo cáo tài chính và không chỉ đích danh báo cáo tình hình tài chính hay cột đích.",
+      "retained_ocr_excerpt": [
+        "S6 liệu so sánh là số liệu trên Báo cáo tài chính cho năm tài chính 2024 kết kh, Bay 4. aa tugc Céng ty"
+      ],
+      "image": "ADP_2025_page32.png"
+    }
+  ],
+  "blocker": "Theo hợp đồng đã khóa, bằng chứng cấp báo cáo phải xác minh được đối tượng báo cáo và quan hệ với cột đích. Ghép năm 2024 và quy tắc niên độ có thể suy ra ngày nhưng chưa cung cấp liên kết cột theo hợp đồng. Lần chạy v1.0 suy ra ngày từ ngày chốt cục bộ và fallback cuối năm. Không thể dùng chính đầu ra đó để xác minh fixture.",
+  "implementation_started": false,
+  "tests_run": false,
+  "baseline_inference_run": false,
+  "candidate_inference_run": false,
+  "evaluation_run": false
+}

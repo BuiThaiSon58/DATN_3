@@ -7,6 +7,15 @@ venv/
 .mypy_cache/
 .ruff_cache/
 
+# Local PDF inputs and PDF exports.
+*.[pP][dD][fF]
+
+# Local historical chunking archives and diagnostic runs.
+/chunk/archive/benchmark_pre_unified_20261106/chunking/
+/chunk/archive/locked_chunking_original/
+/output/sgstr_dpm_q2_2026_test/
+/output/sgstr_dpm_page29_20261126/
+
 # Local credentials; do not ignore benchmark data or experiment outputs.
 .env
 .env.*

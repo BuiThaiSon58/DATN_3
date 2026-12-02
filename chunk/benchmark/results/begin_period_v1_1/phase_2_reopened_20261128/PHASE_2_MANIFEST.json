@@ -1,0 +1,68 @@
+{
+  "status": "PHASE_2_READY",
+  "phase_3_approval": "PENDING_USER_APPROVAL",
+  "date_local": "2026-11-28",
+  "timezone": "Asia/Saigon",
+  "candidate_version": "SG-STR v1.1 Candidate",
+  "verified_v1_0_snapshot_files": 168,
+  "gold_revision_sha256": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+  "gold_scoring_performed": false,
+  "final_accessed": false,
+  "regression": {
+    "runs": {
+      "development": {
+        "input_and_output_records": 812,
+        "begin_period_rows": 27,
+        "changed_rows": 27
+      },
+      "adaptation_dev": {
+        "input_and_output_records": 1936,
+        "begin_period_rows": 0,
+        "changed_rows": 0
+      },
+      "adaptation_test": {
+        "input_and_output_records": 1003,
+        "begin_period_rows": 175,
+        "changed_rows": 175
+      }
+    },
+    "changed_records": 202,
+    "unexpected_changes": 0,
+    "begin_period_traces": 210,
+    "atomic_abstentions_checked": 60,
+    "fixture_failures": 0,
+    "allowed_cohort_not_used_in_inference": true
+  },
+  "inputs_sha256": {
+    "phase_1/PHASE_1_FINAL_MANIFEST.json": "a8361dc0ca9261173090785270b70dd477b2116988c20052207232a68748e566",
+    "phase_1/BEGIN_PERIOD_CONTRACT_FINAL.md": "a033f9e02c9464bf6338ecfa308f5c20326f9606589e3808916c5d21ad188b73",
+    "phase_1/BASELINE_VERSION_POLICY_FINAL.md": "913de0aa3e0959d91002246a88de805c526d68d774b00ac2f9b2e55927e2d372",
+    "phase_1_amendment_reopening_20261128/PHASE_1_AMENDMENT_MANIFEST.json": "4154b29c0945cb0d29279c2286e82d24513bb562c8236424ca8e1bf0edd07ab2",
+    "phase_1_amendment_reopening_20261128/ACCEPTANCE_CRITERIA_AMENDED.json": "6aeab3d7a5127e751cd5c3753024f415d00768e916800a97ed537eae9ef37e63",
+    "phase_1_amendment_reopening_20261128/BEGIN_PERIOD_TEST_PLAN_AMENDED.md": "fe053a0310087f9633dac34fe0d4a79bd531cdb4eded67f2eeb364162ca40ff3",
+    "phase_1_amendment_reopening_20261128/EXPECTED_EVIDENCE_ABSTENTION_COHORT.jsonl": "3ec3c254b167a09f99823ab892d8c459a970d1c2d534d708b3e5faee125f23aa"
+  },
+  "outputs_sha256": {
+    "AMENDMENT_APPROVAL.json": "24cd2168672a3d7eaa7d74b8fc245f85aa71304228cf860ac3cdf4f3e9fc1479",
+    "IMPLEMENTATION_DIFF.md": "21aa77ae08703b387bf12b12c841a461aef8fb50351d22e4da3253eb95ac413a",
+    "implementation_locked.patch": "05e3988a203dd03852b2e7f6d12dbe785f07db461805c5803b198ef9457ca62b",
+    "SGSTR_V1_1_CHANGELOG.md": "d1dec430a0c50452a2e9ee5dc238b04e411566e0a6273dc8d4607c6e394da5b9",
+    "UNIT_TEST_REPORT.json": "0bf62d2d905fec49d4870bc8b60f41e33b1bce4785d03ccc1b45a44d46344e0f",
+    "BASELINE_INFERENCE_MANIFEST.json": "d226016691f0e4d483c21807367272a19393273848fd3bce394106353bf06efd",
+    "INFERENCE_MANIFEST.json": "f389392950216da46d05fe584a3c1bc85ca75cefd3050d593b9bc9497462d61e",
+    "PREDICTION_FREEZE_MANIFEST.json": "c8781ab40869172e536bb75398c4f439b295e0bfe215a22f47348488f4616297",
+    "PHASE_2_REPORT.md": "c231b8a41cf007e3f105204484aa067ad3a3332db8664ce7e40fdbdd7aef29af",
+    "REPLAY.md": "9cc24ee04d75a378b8df32fc79b75c164f9b81cb13d2264fc03081c19940bf83",
+    "run_candidate_locked.py": "51e0a7a5e425e8ac3ebb79f9fbe3a0dd07ad44e81d551c73eb56fd85261e6d65",
+    "verify_candidate_locked.py": "3deda241a25deae9de35d8faa49053f23c8c3ca248a41b61d026e0b4e6f5ea54",
+    "freeze_locked_predictions.py": "e8ca2c2d2f819e9da657a6cceefc7b46688385a86c938447054a2a2e61425d9c",
+    "close_phase_2.py": "497281723d5c2d849f4cce6e7c58b2c71ef7a8c90896e2f25b61e7d068035401",
+    "sgstr_v1_1_candidate_locked_source.tar.gz": "c4ce4195b54dd51a823c3c7eaa2839a5e3b5fb6634bd19ce90b8bfe078342fec",
+    "dependencies.json": "97de113c997da0a96fb4bc3632c3a026c8f8e42a0aea80009fb8ed7fbedbb289",
+    "environment_inventory.json": "786302ab1c3066dbb751cb04e7ed4634a966ddbae9d6b6f423aef46c570bce0a",
+    "locked_regression/CHANGED_RECORDS.jsonl": "bf98248295cdc7ed86be334c10bac2bc6e79675c7413ec32c6dee5290b848c23",
+    "locked_regression/FIXTURE_VERIFICATION_REPORT.json": "ead20462019a9374eea148cdffe31f5d31126edb3685fcbae390abd4f6609c98",
+    "locked_regression/REGRESSION_REPORT.json": "7e61bd1672a6be29679b67c22394a8abb60732069671c192eac216e9bc975f62",
+    "locked_regression/UNEXPECTED_CHANGES.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

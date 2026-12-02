@@ -1,0 +1,152 @@
+{
+  "development": {
+    "ps_em": {
+      "transition": {
+        "WRONG_TO_WRONG": 77,
+        "CORRECT_TO_CORRECT": 729,
+        "CORRECT_TO_WRONG": 6
+      },
+      "publication_and_false_correction_flags": {
+        "correct_publication_lost": 6
+      },
+      "net_correctness": -6,
+      "gained_verified_labels": 0,
+      "gained_unverified_labels": 0
+    },
+    "vpm_em": {
+      "transition": {
+        "WRONG_TO_WRONG": 77,
+        "CORRECT_TO_CORRECT": 729,
+        "CORRECT_TO_WRONG": 6
+      },
+      "publication_and_false_correction_flags": {
+        "correct_publication_lost": 6
+      },
+      "net_correctness": -6,
+      "gained_verified_labels": 0,
+      "gained_unverified_labels": 0
+    }
+  },
+  "adaptation_dev": {
+    "ps_em": {
+      "transition": {
+        "WRONG_TO_WRONG": 628,
+        "CORRECT_TO_CORRECT": 1298
+      },
+      "publication_and_false_correction_flags": {},
+      "net_correctness": 0,
+      "gained_verified_labels": 0,
+      "gained_unverified_labels": 0
+    },
+    "vpm_em": {
+      "transition": {
+        "WRONG_TO_WRONG": 628,
+        "CORRECT_TO_CORRECT": 1298
+      },
+      "publication_and_false_correction_flags": {},
+      "net_correctness": 0,
+      "gained_verified_labels": 0,
+      "gained_unverified_labels": 0
+    }
+  },
+  "adaptation_test": {
+    "ps_em": {
+      "transition": {
+        "WRONG_TO_CORRECT": 91,
+        "CORRECT_TO_CORRECT": 716,
+        "WRONG_TO_WRONG": 190
+      },
+      "publication_and_false_correction_flags": {
+        "correct_publication_gained": 91,
+        "newly_introduced_wrong_publication": 36,
+        "wrong_publication_removed": 16
+      },
+      "net_correctness": 91,
+      "gained_verified_labels": 91,
+      "gained_unverified_labels": 0
+    },
+    "vpm_em": {
+      "transition": {
+        "WRONG_TO_CORRECT": 91,
+        "CORRECT_TO_CORRECT": 716,
+        "WRONG_TO_WRONG": 190
+      },
+      "publication_and_false_correction_flags": {
+        "correct_publication_gained": 91,
+        "newly_introduced_wrong_publication": 36,
+        "wrong_publication_removed": 16
+      },
+      "net_correctness": 91,
+      "gained_verified_labels": 91,
+      "gained_unverified_labels": 0
+    }
+  },
+  "adaptation_combined": {
+    "ps_em": {
+      "transition": {
+        "WRONG_TO_WRONG": 818,
+        "CORRECT_TO_CORRECT": 2014,
+        "WRONG_TO_CORRECT": 91
+      },
+      "publication_and_false_correction_flags": {
+        "correct_publication_gained": 91,
+        "newly_introduced_wrong_publication": 36,
+        "wrong_publication_removed": 16
+      },
+      "net_correctness": 91,
+      "gained_verified_labels": 91,
+      "gained_unverified_labels": 0
+    },
+    "vpm_em": {
+      "transition": {
+        "WRONG_TO_WRONG": 818,
+        "CORRECT_TO_CORRECT": 2014,
+        "WRONG_TO_CORRECT": 91
+      },
+      "publication_and_false_correction_flags": {
+        "correct_publication_gained": 91,
+        "newly_introduced_wrong_publication": 36,
+        "wrong_publication_removed": 16
+      },
+      "net_correctness": 91,
+      "gained_verified_labels": 91,
+      "gained_unverified_labels": 0
+    }
+  },
+  "overall": {
+    "ps_em": {
+      "transition": {
+        "WRONG_TO_WRONG": 895,
+        "CORRECT_TO_CORRECT": 2743,
+        "CORRECT_TO_WRONG": 6,
+        "WRONG_TO_CORRECT": 91
+      },
+      "publication_and_false_correction_flags": {
+        "correct_publication_lost": 6,
+        "correct_publication_gained": 91,
+        "newly_introduced_wrong_publication": 36,
+        "wrong_publication_removed": 16
+      },
+      "net_correctness": 85,
+      "gained_verified_labels": 91,
+      "gained_unverified_labels": 0
+    },
+    "vpm_em": {
+      "transition": {
+        "WRONG_TO_WRONG": 895,
+        "CORRECT_TO_CORRECT": 2743,
+        "CORRECT_TO_WRONG": 6,
+        "WRONG_TO_CORRECT": 91
+      },
+      "publication_and_false_correction_flags": {
+        "correct_publication_lost": 6,
+        "correct_publication_gained": 91,
+        "newly_introduced_wrong_publication": 36,
+        "wrong_publication_removed": 16
+      },
+      "net_correctness": 85,
+      "gained_verified_labels": 91,
+      "gained_unverified_labels": 0
+    }
+  }
+}

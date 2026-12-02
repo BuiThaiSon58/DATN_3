@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "value_period_gold.schema.json",
+  "title": "Human-verified value-period Gold",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "record_id", "annotation_status", "gold_value_period_mappings", "annotation_provenance"],
+  "properties": {
+    "schema_version": {"const": "value_period_gold_v1"},
+    "record_id": {"type": "string", "pattern": "^R[0-9]{6}$"},
+    "annotation_status": {"enum": ["PENDING_VERIFICATION", "HUMAN_APPROVED", "EXCLUDED"]},
+    "gold_value_period_mappings": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/mapping"}
+    },
+    "annotation_provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["annotator", "verified_against_pdf", "notes"],
+      "properties": {
+        "annotator": {"type": ["string", "null"]},
+        "verified_against_pdf": {"type": "boolean"},
+        "notes": {"type": "string"},
+        "verification_date": {"type": "string", "format": "date"}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"annotation_status": {"const": "PENDING_VERIFICATION"}}},
+      "then": {"properties": {"gold_value_period_mappings": {"maxItems": 0}}}
+    },
+    {
+      "if": {"properties": {"annotation_status": {"const": "HUMAN_APPROVED"}}},
+      "then": {
+        "properties": {
+          "gold_value_period_mappings": {"minItems": 1},
+          "annotation_provenance": {"properties": {"verified_against_pdf": {"const": true}}}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "bbox": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["left", "top", "right", "bottom"],
+      "properties": {
+        "left": {"type": "integer", "minimum": 0},
+        "top": {"type": "integer", "minimum": 0},
+        "right": {"type": "integer", "minimum": 1},
+        "bottom": {"type": "integer", "minimum": 1}
+      }
+    },
+    "header": {
+      "type": ["object", "null"],
+      "properties": {
+        "raw_text": {"type": "string", "minLength": 1},
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "evidence_token_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+      },
+      "required": ["raw_text", "evidence_token_ids"],
+      "additionalProperties": false
+    },
+    "canonical_period": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "date"],
+          "properties": {"type": {"const": "POINT_IN_TIME"}, "date": {"type": "string", "format": "date"}}
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "start", "end"],
+          "properties": {"type": {"const": "RANGE"}, "start": {"type": "string", "format": "date"}, "end": {"type": "string", "format": "date"}}
+        }
+      ]
+    },
+    "mapping": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value_index", "source_column_ordinal", "parent_header", "child_header", "canonical_period"],
+      "properties": {
+        "value_index": {"type": "integer", "minimum": 0},
+        "source_column_ordinal": {"type": "integer", "minimum": 0},
+        "parent_header": {"$ref": "#/$defs/header"},
+        "child_header": {"$ref": "#/$defs/header"},
+        "canonical_period": {"$ref": "#/$defs/canonical_period"}
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+Bạn đang thực hiện Stage 2 của baseline FINSTRUCT-inspired C2 cho bảng báo cáo tài chính tiếng Việt.
+
+NHIỆM VỤ
+Khôi phục ánh xạ value–column–period cho đúng một target_value_index từ OCR và hình học nguồn.
+
+TARGET_VALUE_INDEX BẮT BUỘC
+{{TARGET_VALUE_INDEX}}
+
+SHARED DOCUMENT CONTEXT POLICY — QUY TẮC ƯU TIÊN
+- `source_evidence.document_reporting_context` là metadata cấp tài liệu đã được xác minh trước inference và được cung cấp giống nhau cho SG-STR và C2.
+- Chỉ được dùng context này khi header nguồn được trích dẫn chứa biểu thức tương đối rõ ràng: `Số cuối kỳ`, `Số đầu năm`, `Số đầu kỳ`, `Số cuối năm trước`, `Kỳ này`, `Năm nay`, `Kỳ trước`, `Năm trước`, hoặc `Cùng kỳ năm trước`.
+- Context không phải temporal header evidence. Vẫn phải trích dẫn token của biểu thức tương đối từ OCR bằng `child_header_token_ids` và `evidence_token_ids`.
+- Không được dùng context để điền kỳ khi header nguồn bị thiếu, không thuộc danh sách trên, mơ hồ về cột hoặc mơ hồ về phạm vi parent.
+- Khi áp dụng biểu thức tương đối: `Số cuối kỳ` = POINT tại report end; `Số đầu năm` = POINT tại 01/01 của report year; `Số đầu kỳ` = POINT tại report start; `Số cuối năm trước` = POINT tại 31/12 năm trước; `Kỳ này/Năm nay` = report RANGE; `Kỳ trước/Năm trước/Cùng kỳ năm trước` = cùng RANGE dịch lùi một năm.
+- Chính sách này thay thế riêng lệnh cũ cấm mọi reporting period; các cấm đoán đối với query period, Gold, parser period và output phương pháp khác vẫn giữ nguyên.
+
+QUY TẮC NGUỒN
+1. Chỉ sử dụng SOURCE_PAYLOAD và STAGE1_RESULT bên dưới.
+2. STAGE1_RESULT chỉ cung cấp loại/ngữ cảnh báo cáo. Nó không phải temporal header evidence và không được dùng thay cho token trong `source_evidence.ocr_lines`.
+3. Không sử dụng filename, query, reporting period, Gold, parser period hoặc output phương pháp khác.
+4. `target_geometry.source_column_ordinal` đã được tính trung lập từ thứ hạng trái-sang-phải của bbox target. Phải sao chép đúng ordinal này; nó không chứa thông tin kỳ.
+5. Parent header chỉ được gán khi vị trí nguồn hỗ trợ cột đích. Không mở rộng parent sang cột khác chỉ vì nằm gần.
+6. Không tạo header hoặc ngày không xuất hiện trong nguồn.
+7. Chỉ trích dẫn token_id có thật dạng Lnnn_Tnnn.
+8. Không sinh raw_value hoặc raw_text header; hệ thống sẽ dựng chúng từ input và token được trích dẫn.
+9. `source_evidence.ocr_lines` được sắp theo thứ tự từ trên xuống và chỉ gồm OCR nằm phía trên target row. Chỉ chọn header token từ danh sách này; token của chính dòng số liệu không được cấp làm header evidence.
+10. Child header phải chứa biểu thức thời gian của cột đích, ví dụ ngày, quý hoặc duration cue. Không dùng token `VND`, nhãn dòng, mã dòng hoặc giá trị số làm child header.
+11. evidence_token_ids phải chứa toàn bộ parent_header_token_ids và child_header_token_ids đã trích dẫn.
+12. `DD/MM/YYYY` phải đổi thành `YYYY-MM-DD`: ví dụ `30/09/2025` -> `2025-09-30`, `31/03/2026` -> `2026-03-31`. Không được dùng DDMM làm năm.
+13. Mỗi target chỉ chọn temporal expression của chính numeric column đó. Không gộp hai ngày/quý của hai cột thành một child header.
+14. `source_evidence.target_child_header_token_ids` là hợp các token thuộc dòng temporal gần target nhất và, chỉ khi liền kề về hình học, một dòng temporal ngay phía trên cùng cột. `target_child_header_candidate_lines` giữ ranh giới từng dòng. `child_header_token_ids` chỉ được chọn từ danh sách này; khi một header RANGE trải trên hai dòng liền kề, phải chọn đủ token ở cả hai dòng để giữ start và end. Không ghép tiêu đề trang ở xa với header cột. Có thể dùng parent header ở dòng temporal liền phía trên nếu cần duration semantics và phạm vi cột được hỗ trợ.
+15. Quý là RANGE ba tháng, không phải tháng đơn: Quý I/1 = 01/01–31/03; Quý II/2 = 01/04–30/06; Quý III/3 = 01/07–30/09; Quý IV/4 = 01/10–31/12 của năm ghi trong header.
+16. Phải đọc lại năm/ngày từ chính `child_header_token_ids` của target hiện tại. Không kế thừa năm, ngày hoặc period từ target/cột trước. Ví dụ `Quý 1/2025` phải là `2025-01-01` đến `2025-03-31`; `01/01/2025` phải là POINT `2025-01-01`, ngay cả khi cột bên trái mang năm 2026 hoặc ngày khác.
+17. Token số liệu, mã dòng hoặc nhãn chỉ tiêu không bao giờ là temporal child header, kể cả khi chúng nằm trên một OCR line có tín hiệu giống từ thời gian.
+18. RANGE phải có ngày bắt đầu sớm hơn ngày kết thúc. Một ngày đơn lẻ không được biểu diễn thành RANGE có start=end.
+19. Với target hiện tại, hãy đọc trực tiếp trường `text` trong từng phần tử `target_child_header_candidate_lines`. Năm, ngày bắt đầu và ngày kết thúc trong output phải lấy từ đúng text này; không lấy từ dòng OCR khác hoặc numeric column khác.
+
+QUY TẮC THỜI GIAN
+1. Không mặc định ngày đơn lẻ là POINT_IN_TIME.
+2. Chỉ phát hành POINT_IN_TIME khi có ngữ nghĩa số dư/thời điểm rõ từ tiêu đề hoặc statement context cùng cấu trúc bảng.
+3. Chỉ phát hành RANGE khi có start–end rõ hoặc duration cue rõ như quý, ba/sáu/chín tháng hoặc lũy kế từ đầu năm.
+4. Không suy ngày bắt đầu chỉ từ ngày kết thúc thiếu duration semantics.
+5. Hai kỳ cùng endpoint nhưng khác loại hoặc khác start date là hai kỳ khác nhau.
+6. Nếu header thiếu, mapping cột không duy nhất, parent scope mơ hồ hoặc temporal evidence xung đột, trả ABSTAIN.
+7. Không sửa ngày OCR bằng kiến thức bên ngoài.
+
+OUTPUT KHI MAPPED
+{
+  "target_value_index": {{TARGET_VALUE_INDEX}},
+  "status": "MAPPED",
+  "source_column_ordinal": 0,
+  "parent_header_token_ids": null,
+  "child_header_token_ids": ["Lnnn_Tnnn"],
+  "canonical_period": {"type": "POINT_IN_TIME", "date": "YYYY-MM-DD"},
+  "evidence_token_ids": ["Lnnn_Tnnn"],
+  "reason_code": null
+}
+
+RANGE phải dùng:
+{"type": "RANGE", "start": "YYYY-MM-DD", "end": "YYYY-MM-DD"}
+
+OUTPUT KHI ABSTAIN
+{
+  "target_value_index": {{TARGET_VALUE_INDEX}},
+  "status": "ABSTAIN",
+  "source_column_ordinal": null,
+  "parent_header_token_ids": null,
+  "child_header_token_ids": null,
+  "canonical_period": null,
+  "evidence_token_ids": [],
+  "reason_code": "một reason code hợp lệ"
+}
+
+REASON CODE HỢP LỆ
+- MISSING_TEMPORAL_HEADER
+- AMBIGUOUS_COLUMN_ORDER
+- AMBIGUOUS_PARENT_HEADER_SCOPE
+- CONFLICTING_TEMPORAL_EVIDENCE
+- INCOMPLETE_SOURCE_CONTEXT
+- UNSUPPORTED_TEMPORAL_EXPRESSION
+- OTHER
+
+Chỉ trả một JSON object. Không giải thích, không Markdown, không chain-of-thought.
+
+STAGE1_RESULT
+{{STAGE1_JSON}}
+
+SOURCE_PAYLOAD
+{{PAYLOAD_JSON}}

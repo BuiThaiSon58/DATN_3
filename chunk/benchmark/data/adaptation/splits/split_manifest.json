@@ -1,0 +1,90 @@
+{
+  "schema_version": "sgstr_adaptation_pdf_split_v1",
+  "created_date": "2026-11-17",
+  "policy": "COMPANY_DISJOINT_PDF_SPLIT",
+  "source_root": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\deferred\\annotated_35pdf_set_not_in_use",
+  "development_rule": "Only adaptation/dev may be used for record-level error analysis and E2 rule design.",
+  "test_rule": "adaptation/test is reserved for internal generalization checks and must not guide rule design.",
+  "test_company_prefixes": [
+    "VTP_",
+    "BID_",
+    "GAS_"
+  ],
+  "stats": {
+    "dev": {
+      "pdf_count": 20,
+      "pdfs_with_gold": 19,
+      "gold_records": 1936,
+      "gold_approved": 1926,
+      "all_chunks": 4777,
+      "table_rows": 1936,
+      "companies": [
+        "2",
+        "4",
+        "ABI",
+        "BCE",
+        "FPT",
+        "HPG",
+        "VI"
+      ],
+      "pdf_manifest_sha256": "619077819bffd83a0aa98ff9b8fce1682a01b2d24a5c3d03d45b14defe19d3c4",
+      "gold_sha256": "4e42085e2f1df9fe02c76d816ac38c517132cfae75277c12bde4640965bc59fd",
+      "chunks_sha256": "57fb4cf823d0e642533166f2cb553a1597efc9d5d172fabe7cd1c6204eb7af03"
+    },
+    "test": {
+      "pdf_count": 15,
+      "pdfs_with_gold": 14,
+      "gold_records": 1003,
+      "gold_approved": 997,
+      "all_chunks": 4130,
+      "table_rows": 1003,
+      "companies": [
+        "BID",
+        "GAS",
+        "VTP"
+      ],
+      "pdf_manifest_sha256": "ce8148810086c659529bbebe9b3e8a0a600bdc281380bf8ae8047a1580b8fe37",
+      "gold_sha256": "33c0e3d91836fc0ac6ba47e051a120bae155f610746397374c0603e5f543d4cf",
+      "chunks_sha256": "de083f938255e39f00df54c37a8d2f38160ffe058a469e43ab15855b3625a28e"
+    }
+  },
+  "dev_source_files": [
+    "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.pdf",
+    "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf",
+    "ABI_Baocaotaichinh_Q3_2025.pdf",
+    "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+    "BCE_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+    "BCE_Baocaotaichinh_Q1_2025_Congtyme.pdf",
+    "BCE_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+    "BCE_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+    "BCE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "FPT_Baocaotaichinh_6T_2024_Soatxet_Congtyme.pdf",
+    "FPT_Baocaotaichinh_Q2_2023_Congtyme.pdf",
+    "FPT_Baocaotaichinh_Q2_2024_Congtyme.pdf",
+    "FPT_Baocaotaichinh_Q3_2023_Hopnhat.pdf",
+    "FPT_Baocaotaichinh_Q3_2024_Congtyme.pdf",
+    "FPT_Baocaotaichinh_Q3_2024_Hopnhat.pdf",
+    "HPG_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+    "HPG_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+    "HPG_Baocaotaichinh_Q4_2024_Hopnhat.pdf",
+    "HPG_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+    "vi_baocaotaichinh_q2_2025pdf.pdf"
+  ],
+  "test_source_files": [
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+    "BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+    "BID_Baocaotaichinh_Q2_2024_Hopnhat.pdf",
+    "BID_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+    "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+    "GAS_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+    "GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "GAS_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+    "VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf",
+    "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+    "VTP_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "VTP_Baocaotaichinh_Q3_2025_Congtyme.pdf",
+    "VTP_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+    "VTP_Baocaotaichinh_Q4_2024_Congtyme.pdf"
+  ]
+}

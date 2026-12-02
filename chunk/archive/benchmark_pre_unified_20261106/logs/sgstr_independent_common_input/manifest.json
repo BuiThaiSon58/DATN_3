@@ -1,0 +1,20 @@
+{
+  "schema_version": "sgstr_common_input_run_v1",
+  "status": "SOURCE_RECONSTRUCTION_COMPLETE_NO_GOLD_ACCESS",
+  "records": 435,
+  "e1_status_counts": {
+    "PASS": 435
+  },
+  "e2_status_counts": {
+    "PASS": 349,
+    "FAIL": 86
+  },
+  "runtime_seconds": 43.09929399995599,
+  "input_sha256": "9b7ba9c6526f3e2f653a65d25de9e699afa8ba1d825f6b20d32b5d8508ecaf60",
+  "source_evidence_sha256": "563f533cf5af1d6ceae1f06f3128511b1207cf2ca910855ce6f828b291ed4c63",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "initial_extracted_periods_accessed": false,
+  "document_context_policy": "RELATIVE_EXPRESSIONS_ONLY",
+  "localization_policy": "CONDITIONAL_ON_SHARED_REPARSED_SOURCE_GEOMETRY"
+}

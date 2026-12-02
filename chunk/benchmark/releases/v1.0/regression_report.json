@@ -1,0 +1,282 @@
+{
+  "population": "adaptation/test",
+  "methods": {
+    "sgstr": {
+      "reference": "chunk/benchmark/evaluation/sgstr_freeze_20261125/main",
+      "replay": "chunk/benchmark/results/adaptation/test/refactor_regression/sgstr",
+      "files": {
+        "decisions.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "3382bf4d8ad721c4aa5f93aa4acbc1a25553fb8e770aaff42d0c3e5d78d39812",
+          "replay_sha256": "3382bf4d8ad721c4aa5f93aa4acbc1a25553fb8e770aaff42d0c3e5d78d39812"
+        },
+        "source_evidence.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "6918e7841939fc2a24e6a57472a85a5967f1f186ffd55731cc7aa83b0e4448f8",
+          "replay_sha256": "6918e7841939fc2a24e6a57472a85a5967f1f186ffd55731cc7aa83b0e4448f8"
+        },
+        "gold_evaluation_records.jsonl": {
+          "reference_records": 997,
+          "replay_records": 997,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "69f07a75cdbe240af002ba7f73a46a158b5498cd16e5119715258c9aa5987fd3",
+          "replay_sha256": "69f07a75cdbe240af002ba7f73a46a158b5498cd16e5119715258c9aa5987fd3"
+        },
+        "page_processing.jsonl": {
+          "reference_records": 127,
+          "replay_records": 127,
+          "byte_identical": true,
+          "reference_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558",
+          "replay_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558"
+        }
+      }
+    },
+    "pre_hsv": {
+      "reference": "chunk/benchmark/evaluation/sgstr_freeze_20261125/pre_hsv",
+      "replay": "chunk/benchmark/results/adaptation/test/refactor_regression/pre_hsv",
+      "files": {
+        "decisions.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "ac38977bb9233a04f7e1c5f4942c58d51e927e7f4ba0f693a98a1ebadd8bb6e8",
+          "replay_sha256": "ac38977bb9233a04f7e1c5f4942c58d51e927e7f4ba0f693a98a1ebadd8bb6e8"
+        },
+        "source_evidence.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "97f6bbb404066965d9e88e50fd5b3a00ee212d541227f2ff4817f30ddf26f930",
+          "replay_sha256": "97f6bbb404066965d9e88e50fd5b3a00ee212d541227f2ff4817f30ddf26f930"
+        },
+        "gold_evaluation_records.jsonl": {
+          "reference_records": 997,
+          "replay_records": 997,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "d59d107a8a5a83a5ebc93e32c29b731266121fb918fe18ad3e8d95a54f2cb6f8",
+          "replay_sha256": "d59d107a8a5a83a5ebc93e32c29b731266121fb918fe18ad3e8d95a54f2cb6f8"
+        },
+        "page_processing.jsonl": {
+          "reference_records": 127,
+          "replay_records": 127,
+          "byte_identical": true,
+          "reference_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558",
+          "replay_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558"
+        }
+      }
+    },
+    "rule_based": {
+      "reference": "chunk/benchmark/evaluation/sgstr_accuracy_supplement_20261125/test_abc",
+      "replay": "chunk/benchmark/results/adaptation/test/refactor_regression/rule_based",
+      "files": {
+        "decisions.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "a9863c1cbf70308a54a83dc5d5a045dd26b50e4dcb6a1825d374b62ca555cd7f",
+          "replay_sha256": "a9863c1cbf70308a54a83dc5d5a045dd26b50e4dcb6a1825d374b62ca555cd7f"
+        },
+        "source_evidence.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "180363254e0290960a900adfdfd8e0122f462310e300b6298cc43b5c28e182e0",
+          "replay_sha256": "180363254e0290960a900adfdfd8e0122f462310e300b6298cc43b5c28e182e0"
+        },
+        "gold_evaluation_records.jsonl": {
+          "reference_records": 997,
+          "replay_records": 997,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "89f45f0b027e2c9eecaca3c1a02d6cfc84384e54d35ccbad25aa3ebb89f51640",
+          "replay_sha256": "89f45f0b027e2c9eecaca3c1a02d6cfc84384e54d35ccbad25aa3ebb89f51640"
+        },
+        "page_processing.jsonl": {
+          "reference_records": 127,
+          "replay_records": 127,
+          "byte_identical": true,
+          "reference_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558",
+          "replay_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558"
+        }
+      }
+    },
+    "semantic_v3": {
+      "reference": "chunk/benchmark/evaluation/sgstr_accuracy_supplement_20261125/test_semantic_replay",
+      "replay": "chunk/benchmark/results/adaptation/test/refactor_regression/semantic_v3",
+      "files": {
+        "decisions.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "207afef22d47ea0f88f27f02e39f633d125e296397342e8b616ec96537ca4b61",
+          "replay_sha256": "207afef22d47ea0f88f27f02e39f633d125e296397342e8b616ec96537ca4b61"
+        },
+        "source_evidence.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "5ecf9a5a89048980a82325902d9c314dfaeded3c9ede81f2519c50e9f20c9b7b",
+          "replay_sha256": "5ecf9a5a89048980a82325902d9c314dfaeded3c9ede81f2519c50e9f20c9b7b"
+        },
+        "gold_evaluation_records.jsonl": {
+          "reference_records": 997,
+          "replay_records": 997,
+          "missing": [],
+          "extra": [],
+          "changed": [],
+          "reference_sha256": "cb647785ee11b8e32cee23b45d394931b96a0e2e30b40f1e9a92538902c826fd",
+          "replay_sha256": "cb647785ee11b8e32cee23b45d394931b96a0e2e30b40f1e9a92538902c826fd"
+        },
+        "page_processing.jsonl": {
+          "reference_records": 127,
+          "replay_records": 127,
+          "byte_identical": true,
+          "reference_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558",
+          "replay_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558"
+        }
+      }
+    }
+  },
+  "metrics": {
+    "extracted": {
+      "records": 997,
+      "period_set_accuracy": 0.6379137412236711,
+      "ordered_mapping_accuracy": 0.6379137412236711
+    },
+    "rule_based": {
+      "records": 997,
+      "period_set_accuracy": 0.6098294884653962,
+      "ordered_mapping_accuracy": 0.6098294884653962,
+      "corrected_mismatches": 0,
+      "false_corrections": 28,
+      "wrong_publications": 53,
+      "issuance_precision": 0.886021505376344,
+      "issuance_coverage": 0.4663991975927783
+    },
+    "semantic_v3": {
+      "records": 997,
+      "period_set_accuracy": 0.7181544633901705,
+      "ordered_mapping_accuracy": 0.7181544633901705,
+      "corrected_mismatches": 86,
+      "false_corrections": 6,
+      "wrong_publications": 35,
+      "issuance_precision": 0.9387040280210157,
+      "issuance_coverage": 0.5727181544633901
+    },
+    "pre_hsv": {
+      "records": 997,
+      "period_set_accuracy": 0.7181544633901705,
+      "ordered_mapping_accuracy": 0.7181544633901705,
+      "corrected_mismatches": 86,
+      "false_corrections": 6,
+      "wrong_publications": 35,
+      "issuance_precision": 0.9035812672176309,
+      "issuance_coverage": 0.3640922768304915
+    },
+    "sgstr": {
+      "records": 997,
+      "period_set_accuracy": 0.7181544633901705,
+      "ordered_mapping_accuracy": 0.7181544633901705,
+      "corrected_mismatches": 86,
+      "false_corrections": 6,
+      "wrong_publications": 26,
+      "issuance_precision": 0.9174603174603174,
+      "issuance_coverage": 0.3159478435305918
+    }
+  },
+  "snapshot_smoke": {
+    "dataset": "adaptation/test",
+    "pdfs": 1,
+    "pages": 5,
+    "records": 18,
+    "identical_to_traced_smoke": true,
+    "benchmark_tests_passed": 110
+  },
+  "gold_isolation_smoke": {
+    "dataset": "adaptation/test",
+    "pdfs": 1,
+    "records": 18,
+    "observed_paths_relative_to_benchmark": [
+      "data/adaptation/chunks/chunks_clean.jsonl",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0003_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0004_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0005_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0006_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0007_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0008_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0009_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0010_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0011_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0012_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0013_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0014_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0015_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0016_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0017_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0018_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0019_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0020_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0021_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0022_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0023_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0024_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0025_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0026_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0027_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0028_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0029_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0030_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0031_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0032_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0033_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0034_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/chunks/ocr_cache/BID_Baocaotaichinh_Q3_2026_Congtyme/p0035_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+      "data/adaptation/pdf/BID_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "results/adaptation/test/refactor_regression/isolation/decisions.jsonl",
+      "results/adaptation/test/refactor_regression/isolation/manifest.json",
+      "results/adaptation/test/refactor_regression/isolation/page_processing.jsonl",
+      "results/adaptation/test/refactor_regression/isolation/source_evidence.jsonl",
+      "results/adaptation/test/refactor_regression/isolation_pdf_manifest.jsonl",
+      "scripts/sgstr/__pycache__/__init__.cpython-312.pyc",
+      "scripts/sgstr/__pycache__/a.cpython-312.pyc",
+      "scripts/sgstr/__pycache__/ab.cpython-312.pyc",
+      "scripts/sgstr/__pycache__/abc.cpython-312.pyc",
+      "scripts/sgstr/__pycache__/baseline.cpython-312.pyc",
+      "scripts/sgstr/__pycache__/config.cpython-312.pyc",
+      "scripts/sgstr/__pycache__/semantic_v1.cpython-312.pyc",
+      "scripts/sgstr/__pycache__/semantic_v2.cpython-312.pyc",
+      "scripts/sgstr/__pycache__/semantic_v3.cpython-312.pyc",
+      "scripts/sgstr_relative/__pycache__/failure_taxonomy.cpython-312.pyc",
+      "src/ablations/__pycache__/pre_hsv.cpython-312.pyc",
+      "src/ablations/pre_hsv.py",
+      "src/sgstr/__pycache__/temporal_pipeline.cpython-312.pyc",
+      "src/sgstr/pipeline.py",
+      "src/sgstr/temporal_pipeline.py"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "ablation": {
+    "abstain": 634,
+    "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+    "correct_publications": 328,
+    "corrected_mismatches": 86,
+    "decision_counts": {
+      "ABSTAIN": 634,
+      "KEEP_VERIFIED": 242,
+      "RECONCILE": 121
+    },
+    "decisions_sha256": "ac38977bb9233a04f7e1c5f4942c58d51e927e7f4ba0f693a98a1ebadd8bb6e8",
+    "evaluation_records_sha256": "d59d107a8a5a83a5ebc93e32c29b731266121fb918fe18ad3e8d95a54f2cb6f8",
+    "existing_correct_to_incorrect": 6,
+    "false_corrections": 6,
+    "final_accuracy": 0.718154,
+    "final_correct": 716,
+    "gold_rows": 997,
+    "gold_sha256": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86",
+    "initial_mismatches": 361,
+    "issuance_coverage": 0.3640922768304915,
+    "issuance_precision": 0.9035812672176309,
+    "issued": 363,
+    "issued_mappings_with_complete_source_trace": 796,
+    "issued_value_mappings": 796,
+    "mismatch_recovery_rate": 0.238227,
+    "original_correct": 636,
+    "source_trace_completeness": 1.0,
+    "wrong_publications": 35,
+    "wrong_publications_by_decision": {
+      "RECONCILE": 35
+    }
+  },
+  "artifact_hashes": {
+    "ablation_manifest_sha256": "a2446b71cc6ff76eed6f74d8f4c1b41e5966c214d64ecb9904551453789bbc00",
+    "main_manifest_sha256": "d2e976980cac46c33163aed0787cd6aab0c55355b1a975d1614dc8434a291461"
+  },
+  "c8_main": {
+    "parent_group_status_counts_all_inference": {
+      "C8_UNVERIFIED": 48
+    },
+    "record_status_counts_all_inference": {
+      "C8_NOT_APPLICABLE": 955,
+      "C8_UNVERIFIED": 48
+    }
+  },
+  "main": {
+    "abstain": 682,
+    "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+    "correct_publications": 289,
+    "corrected_mismatches": 86,
+    "decision_counts": {
+      "ABSTAIN": 682,
+      "KEEP_VERIFIED": 203,
+      "RECONCILE": 112
+    },
+    "decisions_sha256": "3382bf4d8ad721c4aa5f93aa4acbc1a25553fb8e770aaff42d0c3e5d78d39812",
+    "evaluation_records_sha256": "69f07a75cdbe240af002ba7f73a46a158b5498cd16e5119715258c9aa5987fd3",
+    "existing_correct_to_incorrect": 6,
+    "false_corrections": 6,
+    "final_accuracy": 0.718154,
+    "final_correct": 716,
+    "gold_rows": 997,
+    "gold_sha256": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86",
+    "initial_mismatches": 361,
+    "issuance_coverage": 0.3159478435305918,
+    "issuance_precision": 0.9174603174603174,
+    "issued": 315,
+    "issued_mappings_with_complete_source_trace": 630,
+    "issued_value_mappings": 630,
+    "mismatch_recovery_rate": 0.238227,
+    "original_correct": 636,
+    "source_trace_completeness": 1.0,
+    "wrong_publications": 26,
+    "wrong_publications_by_decision": {
+      "RECONCILE": 26
+    }
+  },
+  "main_minus_ablation": {
+    "abstain": 48,
+    "correct_publications": -39,
+    "corrected_mismatches": 0,
+    "existing_correct_to_incorrect": 0,
+    "false_corrections": 0,
+    "final_accuracy": 0.0,
+    "final_correct": 0,
+    "issuance_coverage": -0.0481444332998997,
+    "issuance_precision": 0.013879050242686541,
+    "issued": -48,
+    "issued_mappings_with_complete_source_trace": -166,
+    "issued_value_mappings": -166,
+    "source_trace_completeness": 0.0,
+    "wrong_publications": -9
+  },
+  "paired_transitions": {
+    "ablation_better_records": 0,
+    "correct_publications_withdrawn": 39,
+    "count": 48,
+    "main_better_records": 0,
+    "source_file_counts": {
+      "BID_Baocaotaichinh_Q3_2026_Congtyme.pdf": 2,
+      "VTP_Baocaotaichinh_Q1_2024_Congtyme.pdf": 11,
+      "VTP_Baocaotaichinh_Q2_2026_Hopnhat.pdf": 9,
+      "VTP_Baocaotaichinh_Q3_2025_Congtyme.pdf": 7,
+      "VTP_Baocaotaichinh_Q3_2025_Hopnhat.pdf": 19
+    },
+    "types": {
+      "KEEP_VERIFIED->ABSTAIN": 39,
+      "RECONCILE->ABSTAIN": 9
+    },
+    "wrong_publications_withdrawn": 9
+  },
+  "protocol": {
+    "ablation": "SEMANTIC_V3_BEFORE_VERIFIED_C8_MEMBERSHIP",
+    "inference_completed_before_gold_access": true,
+    "main": "SEMANTIC_V3_WITH_VERIFIED_C8_MEMBERSHIP",
+    "rules_changed_after_test": false
+  },
+  "same_inputs": {
+    "chunks_sha256": true,
+    "gold_record_keys": true,
+    "gold_sha256": true,
+    "included_source_files": true,
+    "page_processing_sha256": true
+  },
+  "same_inputs_all_pass": true,
+  "scope": "ADAPTATION_TEST_MAIN_VS_ABLATION"
+}

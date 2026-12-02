@@ -1,0 +1,17 @@
+{
+  "status": "OFFICIAL_FINAL_METHOD",
+  "method": "SG-STR v1.1",
+  "source_snapshot": {
+    "path": "chunk/benchmark/releases/v1.1/sgstr_source.tar.gz",
+    "sha256": "c4ce4195b54dd51a823c3c7eaa2839a5e3b5fb6634bd19ce90b8bfe078342fec"
+  },
+  "canonical_method_freeze_reference": "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/sgstr_v1_1_candidate_locked_source.tar.gz",
+  "method_freeze_manifest": "chunk/benchmark/results/method_freeze/METHOD_FREEZE_MANIFEST.json",
+  "working_source_difference_from_release": [
+    "chunk/benchmark/src/evaluation/evaluator.py",
+    "chunk/benchmark/src/sgstr/begin_period.py",
+    "chunk/benchmark/src/sgstr/pipeline.py",
+    "chunk/benchmark/src/sgstr/temporal_pipeline.py"
+  ],
+  "final_inference_run": false
+}

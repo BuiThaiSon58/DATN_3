@@ -1,0 +1,3282 @@
+{
+  "policy": "Giữ ngày tham chiếu có căn cứ nguồn. Không quy đổi 31/12 và 01/01.",
+  "scope": "Header con chứa Số đầu kỳ. Các cột nhóm có nhãn khác cần khảo sát riêng.",
+  "gold_sha256": {
+    "development": "43933997805ddfcf67969e7ff023068da79532e6895cf2fbbc077aadf1ab0685",
+    "adaptation": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86"
+  },
+  "summary": {
+    "SOURCE_SUPPORTS_CURRENT_GOLD": 6,
+    "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL": 29,
+    "PROPOSE_CHANGE_FROM_SOURCE": 91,
+    "VERIFY_NOTE_TABLE_SCOPE": 57,
+    "VERIFY_RECLASSIFIED_BALANCE_DATE": 25
+  },
+  "groups": [
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2025.pdf",
+      "source_page": 8,
+      "header_bbox": {
+        "bottom": 445,
+        "left": 1671,
+        "right": 1809,
+        "top": 408
+      },
+      "review_status": "SOURCE_SUPPORTS_CURRENT_GOLD",
+      "proposed_date": "2024-12-31",
+      "reason": "Ghi chú đối chiếu trang 32 nêu ngày kết thúc năm của số so sánh trên bảng cân đối.",
+      "evidence_page": 32,
+      "table_header_lines": [
+        "Chỉ tiêu Mãsế Thuyết Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "như buộc phải ngừng hoạt động, hoặc thu hẹp đáng kể quy mô hoạt động của mình. ‘tt",
+        "6. SO LIEU SO SANH AA =",
+        "‘ ậ j 920 i",
+        "S6 liệu so sánh là số liệu trên Báo cáo tài chính cho năm tài chính 2024 kết kh, Bay 4. aa tugc Céng ty",
+        "TNHH Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam (AASCS)/fiễm/f6ẩhÔJ0J Ty \\",
+        "si ”Vập,Bsẩy/19 tháng 07-ndin 2025",
+        "Người lập bié Kế (dá trtởn hó Tổng Giáj dóc/Ñƒđởng trực",
+        "gười lập biểu E + - GỐI (Em",
+        "là IVE /R"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_001",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_002",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_003",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_004",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_005",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_006",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2025.pdf",
+      "source_page": 20,
+      "header_bbox": {
+        "bottom": 585,
+        "left": 1750,
+        "right": 1878,
+        "top": 550
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2024-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 32,
+      "table_header_lines": [
+        "Số cuối ky Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối ky Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "như buộc phải ngừng hoạt động, hoặc thu hẹp đáng kể quy mô hoạt động của mình. ‘tt",
+        "6. SO LIEU SO SANH AA =",
+        "‘ ậ j 920 i",
+        "S6 liệu so sánh là số liệu trên Báo cáo tài chính cho năm tài chính 2024 kết kh, Bay 4. aa tugc Céng ty",
+        "TNHH Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam (AASCS)/fiễm/f6ẩhÔJ0J Ty \\",
+        "si ”Vập,Bsẩy/19 tháng 07-ndin 2025",
+        "Người lập bié Kế (dá trtởn hó Tổng Giáj dóc/Ñƒđởng trực",
+        "gười lập biểu E + - GỐI (Em",
+        "là IVE /R"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0020_table_001",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2025.pdf",
+      "source_page": 20,
+      "header_bbox": {
+        "bottom": 1377,
+        "left": 1739,
+        "right": 1876,
+        "top": 1340
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2024-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 32,
+      "table_header_lines": [
+        "Số cuối ky Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối ky Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "như buộc phải ngừng hoạt động, hoặc thu hẹp đáng kể quy mô hoạt động của mình. ‘tt",
+        "6. SO LIEU SO SANH AA =",
+        "‘ ậ j 920 i",
+        "S6 liệu so sánh là số liệu trên Báo cáo tài chính cho năm tài chính 2024 kết kh, Bay 4. aa tugc Céng ty",
+        "TNHH Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam (AASCS)/fiễm/f6ẩhÔJ0J Ty \\",
+        "si ”Vập,Bsẩy/19 tháng 07-ndin 2025",
+        "Người lập bié Kế (dá trtởn hó Tổng Giáj dóc/Ñƒđởng trực",
+        "gười lập biểu E + - GỐI (Em",
+        "là IVE /R"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0020_table_002",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2025.pdf",
+      "source_page": 20,
+      "header_bbox": {
+        "bottom": 1886,
+        "left": 1735,
+        "right": 1873,
+        "top": 1850
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2024-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 32,
+      "table_header_lines": [
+        "Số cuối ky Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối ky Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "như buộc phải ngừng hoạt động, hoặc thu hẹp đáng kể quy mô hoạt động của mình. ‘tt",
+        "6. SO LIEU SO SANH AA =",
+        "‘ ậ j 920 i",
+        "S6 liệu so sánh là số liệu trên Báo cáo tài chính cho năm tài chính 2024 kết kh, Bay 4. aa tugc Céng ty",
+        "TNHH Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam (AASCS)/fiễm/f6ẩhÔJ0J Ty \\",
+        "si ”Vập,Bsẩy/19 tháng 07-ndin 2025",
+        "Người lập bié Kế (dá trtởn hó Tổng Giáj dóc/Ñƒđởng trực",
+        "gười lập biểu E + - GỐI (Em",
+        "là IVE /R"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0020_table_003",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2025.pdf",
+      "source_page": 24,
+      "header_bbox": {
+        "bottom": 2042,
+        "left": 1696,
+        "right": 1827,
+        "top": 2004
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2024-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 32,
+      "table_header_lines": [
+        "Số cuối ky Số đầu kỳ",
+        "Số đầu kỳ Số phải nộp Số đã thực nộp Số cuối kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "như buộc phải ngừng hoạt động, hoặc thu hẹp đáng kể quy mô hoạt động của mình. ‘tt",
+        "6. SO LIEU SO SANH AA =",
+        "‘ ậ j 920 i",
+        "S6 liệu so sánh là số liệu trên Báo cáo tài chính cho năm tài chính 2024 kết kh, Bay 4. aa tugc Céng ty",
+        "TNHH Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam (AASCS)/fiễm/f6ẩhÔJ0J Ty \\",
+        "si ”Vập,Bsẩy/19 tháng 07-ndin 2025",
+        "Người lập bié Kế (dá trtởn hó Tổng Giáj dóc/Ñƒđởng trực",
+        "gười lập biểu E + - GỐI (Em",
+        "là IVE /R"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0024_table_001",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0024_table_002",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2025.pdf",
+      "source_page": 32,
+      "header_bbox": {
+        "bottom": 520,
+        "left": 1129,
+        "right": 1244,
+        "top": 487
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2024-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 32,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu ky Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "như buộc phải ngừng hoạt động, hoặc thu hẹp đáng kể quy mô hoạt động của mình. ‘tt",
+        "6. SO LIEU SO SANH AA =",
+        "‘ ậ j 920 i",
+        "S6 liệu so sánh là số liệu trên Báo cáo tài chính cho năm tài chính 2024 kết kh, Bay 4. aa tugc Céng ty",
+        "TNHH Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam (AASCS)/fiễm/f6ẩhÔJ0J Ty \\",
+        "si ”Vập,Bsẩy/19 tháng 07-ndin 2025",
+        "Người lập bié Kế (dá trtởn hó Tổng Giáj dóc/Ñƒđởng trực",
+        "gười lập biểu E + - GỐI (Em",
+        "là IVE /R"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0032_table_001",
+          "value_index": 1,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu ky",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2025.pdf",
+      "source_page": 32,
+      "header_bbox": {
+        "bottom": 522,
+        "left": 1619,
+        "right": 1732,
+        "top": 489
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2024-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 32,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu ky Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "như buộc phải ngừng hoạt động, hoặc thu hẹp đáng kể quy mô hoạt động của mình. ‘tt",
+        "6. SO LIEU SO SANH AA =",
+        "‘ ậ j 920 i",
+        "S6 liệu so sánh là số liệu trên Báo cáo tài chính cho năm tài chính 2024 kết kh, Bay 4. aa tugc Céng ty",
+        "TNHH Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam (AASCS)/fiễm/f6ẩhÔJ0J Ty \\",
+        "si ”Vập,Bsẩy/19 tháng 07-ndin 2025",
+        "Người lập bié Kế (dá trtởn hó Tổng Giáj dóc/Ñƒđởng trực",
+        "gười lập biểu E + - GỐI (Em",
+        "là IVE /R"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0032_table_001",
+          "value_index": 3,
+          "gold": {
+            "date": "2024-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2026.pdf",
+      "source_page": 23,
+      "header_bbox": {
+        "bottom": 677,
+        "left": 1625,
+        "right": 1770,
+        "top": 638
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2025-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 35,
+      "table_header_lines": [
+        "Các khoản tiền và tương đương tiền doanh nghiệp Số cuối kỳ Số đầu ky",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "khoản mục trên Báo cáo tài chính nếu sự không chắc chắn có thể xảy ra trong năm tài chính tiếp theo.",
+        "9. Số liệu so sánh",
+        "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12",
+        "năm 2025 và Báo cáo kết quả hoạt động kinh doanh giữa niên độ và Báo cáo lưu chuyển tiền tệ giữa",
+        "tân 4A 48 3 £ : nea",
+        "niên độ cho kỳ kê toán 06 tháng dau nam 2025 ket thúc tại n rớt ñ/082023)đã được Công ty TNHH",
+        "Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam - JA Ses Siem tờ aN oát xét.",
+        "; “2",
+        ". he P)ˆ#'pÂ(Â gà \\ láng 07 năm 2026"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0023_table_001",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu ky",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0023_table_002",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu ky",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0023_table_003",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu ky",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2026.pdf",
+      "source_page": 23,
+      "header_bbox": {
+        "bottom": 2103,
+        "left": 1631,
+        "right": 1775,
+        "top": 2059
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2025-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 35,
+      "table_header_lines": [
+        "Các khoản tiền và tương đương tiền doanh nghiệp Số cuối kỳ Số đầu ky",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "khoản mục trên Báo cáo tài chính nếu sự không chắc chắn có thể xảy ra trong năm tài chính tiếp theo.",
+        "9. Số liệu so sánh",
+        "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12",
+        "năm 2025 và Báo cáo kết quả hoạt động kinh doanh giữa niên độ và Báo cáo lưu chuyển tiền tệ giữa",
+        "tân 4A 48 3 £ : nea",
+        "niên độ cho kỳ kê toán 06 tháng dau nam 2025 ket thúc tại n rớt ñ/082023)đã được Công ty TNHH",
+        "Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam - JA Ses Siem tờ aN oát xét.",
+        "; “2",
+        ". he P)ˆ#'pÂ(Â gà \\ láng 07 năm 2026"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0023_table_004",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2026.pdf",
+      "source_page": 27,
+      "header_bbox": {
+        "bottom": 2065,
+        "left": 1693,
+        "right": 1829,
+        "top": 2025
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2025-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 35,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số đầu kỳ Số phải nộp Số đã thực nộp Số cuối kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "khoản mục trên Báo cáo tài chính nếu sự không chắc chắn có thể xảy ra trong năm tài chính tiếp theo.",
+        "9. Số liệu so sánh",
+        "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12",
+        "năm 2025 và Báo cáo kết quả hoạt động kinh doanh giữa niên độ và Báo cáo lưu chuyển tiền tệ giữa",
+        "tân 4A 48 3 £ : nea",
+        "niên độ cho kỳ kê toán 06 tháng dau nam 2025 ket thúc tại n rớt ñ/082023)đã được Công ty TNHH",
+        "Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam - JA Ses Siem tờ aN oát xét.",
+        "; “2",
+        ". he P)ˆ#'pÂ(Â gà \\ láng 07 năm 2026"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0027_table_001",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0027_table_002",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2026.pdf",
+      "source_page": 35,
+      "header_bbox": {
+        "bottom": 588,
+        "left": 1143,
+        "right": 1280,
+        "top": 548
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2025-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 35,
+      "table_header_lines": [
+        "Số cuối ky Số đầu kỳ Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [
+        "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12"
+      ],
+      "comparative_note_excerpt": [
+        "khoản mục trên Báo cáo tài chính nếu sự không chắc chắn có thể xảy ra trong năm tài chính tiếp theo.",
+        "9. Số liệu so sánh",
+        "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12",
+        "năm 2025 và Báo cáo kết quả hoạt động kinh doanh giữa niên độ và Báo cáo lưu chuyển tiền tệ giữa",
+        "tân 4A 48 3 £ : nea",
+        "niên độ cho kỳ kê toán 06 tháng dau nam 2025 ket thúc tại n rớt ñ/082023)đã được Công ty TNHH",
+        "Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam - JA Ses Siem tờ aN oát xét.",
+        "; “2",
+        ". he P)ˆ#'pÂ(Â gà \\ láng 07 năm 2026"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_001",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_002",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_003",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_004",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_005",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_006",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_007",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_008",
+          "value_index": 1,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "pdf": "ADP_Baocaotaichinh_Q2_2026.pdf",
+      "source_page": 35,
+      "header_bbox": {
+        "bottom": 585,
+        "left": 1648,
+        "right": 1784,
+        "top": 544
+      },
+      "review_status": "CURRENT_GOLD_SOURCE_SUPPORTED_AT_REPORT_LEVEL",
+      "proposed_date": "2025-12-31",
+      "reason": "Ghi chú của Gold dẫn ngày cuối năm của báo cáo đối chiếu. Rà lại phạm vi áp dụng nếu từng bảng thuyết minh có ngày riêng.",
+      "evidence_page": 35,
+      "table_header_lines": [
+        "Số cuối ky Số đầu kỳ Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [
+        "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12"
+      ],
+      "comparative_note_excerpt": [
+        "khoản mục trên Báo cáo tài chính nếu sự không chắc chắn có thể xảy ra trong năm tài chính tiếp theo.",
+        "9. Số liệu so sánh",
+        "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12",
+        "năm 2025 và Báo cáo kết quả hoạt động kinh doanh giữa niên độ và Báo cáo lưu chuyển tiền tệ giữa",
+        "tân 4A 48 3 £ : nea",
+        "niên độ cho kỳ kê toán 06 tháng dau nam 2025 ket thúc tại n rớt ñ/082023)đã được Công ty TNHH",
+        "Dich vụ Tư vấn Tài chính Kế toán và Kiểm toán Phía Nam - JA Ses Siem tờ aN oát xét.",
+        "; “2",
+        ". he P)ˆ#'pÂ(Â gà \\ láng 07 năm 2026"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_001",
+          "value_index": 3,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_002",
+          "value_index": 3,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_003",
+          "value_index": 3,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_004",
+          "value_index": 3,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_005",
+          "value_index": 3,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_006",
+          "value_index": 3,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_007",
+          "value_index": 3,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_008",
+          "value_index": 3,
+          "gold": {
+            "date": "2025-12-31",
+            "type": "POINT_IN_TIME"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 8,
+      "header_bbox": {
+        "bottom": 637,
+        "left": 1764,
+        "right": 1912,
+        "top": 602
+      },
+      "review_status": "PROPOSE_CHANGE_FROM_SOURCE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 quy chiếu số so sánh của báo cáo tình hình tài chính về 31/12/2025.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "STT CHỈTIÊU minh Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [
+        "Hà Nội, CHXHCN Việt Nam ngày 31 tháng 12 năm 2014 của Ngân hàng Nhà nước Việt Nam"
+      ],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_007",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_008",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_009",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_010",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_011",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_012",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_013",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_014",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_015",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_016",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_017",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_018",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_019",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_020",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_021",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_022",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_023",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_024",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_025",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_026",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_027",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_028",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_029",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_030",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 9,
+      "header_bbox": {
+        "bottom": 589,
+        "left": 1766,
+        "right": 1913,
+        "top": 555
+      },
+      "review_status": "PROPOSE_CHANGE_FROM_SOURCE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 quy chiếu số so sánh của báo cáo tình hình tài chính về 31/12/2025.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "STT CHỈTIÊU minh Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [
+        "Hà Nội, CHXHCN Việt Nam ngày 31 tháng 12 năm 2014 của Ngân hàng Nhà nước Việt Nam"
+      ],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_007",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_008",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_009",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_010",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_011",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_012",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_013",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_014",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_015",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_016",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_017",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_018",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_019",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_020",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0009_table_021",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 10,
+      "header_bbox": {
+        "bottom": 654,
+        "left": 1764,
+        "right": 1913,
+        "top": 620
+      },
+      "review_status": "PROPOSE_CHANGE_FROM_SOURCE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 quy chiếu số so sánh của báo cáo tình hình tài chính về 31/12/2025.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "STT CHỈTIÊU minh Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [
+        "Hà Nội, CHXHCN Việt Nam ngày 31 tháng 12 năm 2014 của Ngân hàng Nhà nước Việt Nam"
+      ],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_007",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_008",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_009",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_010",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_011",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_012",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_013",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0010_table_014",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 36,
+      "header_bbox": {
+        "bottom": 1424,
+        "left": 1764,
+        "right": 1912,
+        "top": 1390
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0036_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0036_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0036_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 38,
+      "header_bbox": {
+        "bottom": 956,
+        "left": 1770,
+        "right": 1919,
+        "top": 921
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 39,
+      "header_bbox": {
+        "bottom": 1148,
+        "left": 1765,
+        "right": 1913,
+        "top": 1114
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ 1"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 40,
+      "header_bbox": {
+        "bottom": 1345,
+        "left": 1766,
+        "right": 1915,
+        "top": 1311
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối ky Số đầu kỳ &",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 40,
+      "header_bbox": {
+        "bottom": 2073,
+        "left": 1766,
+        "right": 1916,
+        "top": 2039
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối ky Số đầu kỳ &",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_007",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_008",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 41,
+      "header_bbox": {
+        "bottom": 772,
+        "left": 1751,
+        "right": 1899,
+        "top": 740
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 41,
+      "header_bbox": {
+        "bottom": 1585,
+        "left": 1765,
+        "right": 1914,
+        "top": 1552
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "source_page": 45,
+      "header_bbox": {
+        "bottom": 1985,
+        "left": 1771,
+        "right": 1920,
+        "top": 1951
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ ệ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về khả năng so sánh thông tin trên báo cáo tài chính hợp nhất giữa niên độ :",
+        "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị",
+        "là số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng",
+        "12 năm 2025. Số liệu so sánh của báo cáo kết quả hoạt động hợp nhất giữa niên độ, báo cáo lưu ,",
+        "chuyển tiền tệ hợp nhất giữa niên độ và các thuyết minh tương ứng là số Liệu của báo cáo tài chính",
+        "hợp nhất giữa niên độ đã được soát xét cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng 6 năm 2025.",
+        "12"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_010",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_011",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_012",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 8,
+      "header_bbox": {
+        "bottom": 520,
+        "left": 1732,
+        "right": 1886,
+        "top": 485
+      },
+      "review_status": "PROPOSE_CHANGE_FROM_SOURCE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 quy chiếu số so sánh của báo cáo tình hình tài chính về 31/12/2025.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "| TAISAN Mã Thuyết Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về kha năng so sánh thông tin trên báo cáo tài chính riêng giữa niên độ",
+        "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương",
+        "ứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày",
+        "31 tháng 12 năm 2025 đã được kiểm toán.",
+        "Số liệu so sánh trên Báo cáo kết quả hoạt động kinh doanh riêng giữa niên độ, Báo cáo lưu",
+        "chuyển tiền tệ riêng giữa niên độ và các thuyết minh tương ứng là số liệu của báo cáo tài",
+        "ị chính riêng giữa niên độ của Tổng Công ty cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng",
+        "6 năm 2025 đã được soát xét.",
+        "Như đã trình bày tại Thuyết minh số 03, kể từ ngày 01 tháng 01 năm 2026, Tổng Công ty đã"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_007",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_008",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_009",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_010",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_011",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_012",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_013",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_014",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_015",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_016",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_017",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_018",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_019",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_020",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_021",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_022",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_023",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_024",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_025",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_026",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 26,
+      "header_bbox": {
+        "bottom": 1607,
+        "left": 1746,
+        "right": 1901,
+        "top": 1572
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "| Số cuối ky Số đầu kỳ 3Ì"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về kha năng so sánh thông tin trên báo cáo tài chính riêng giữa niên độ",
+        "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương",
+        "ứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày",
+        "31 tháng 12 năm 2025 đã được kiểm toán.",
+        "Số liệu so sánh trên Báo cáo kết quả hoạt động kinh doanh riêng giữa niên độ, Báo cáo lưu",
+        "chuyển tiền tệ riêng giữa niên độ và các thuyết minh tương ứng là số liệu của báo cáo tài",
+        "ị chính riêng giữa niên độ của Tổng Công ty cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng",
+        "6 năm 2025 đã được soát xét.",
+        "Như đã trình bày tại Thuyết minh số 03, kể từ ngày 01 tháng 01 năm 2026, Tổng Công ty đã"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0026_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0026_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 36,
+      "header_bbox": {
+        "bottom": 1389,
+        "left": 1750,
+        "right": 1898,
+        "top": 1357
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ |",
+        "Số cuối ky Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về kha năng so sánh thông tin trên báo cáo tài chính riêng giữa niên độ",
+        "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương",
+        "ứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày",
+        "31 tháng 12 năm 2025 đã được kiểm toán.",
+        "Số liệu so sánh trên Báo cáo kết quả hoạt động kinh doanh riêng giữa niên độ, Báo cáo lưu",
+        "chuyển tiền tệ riêng giữa niên độ và các thuyết minh tương ứng là số liệu của báo cáo tài",
+        "ị chính riêng giữa niên độ của Tổng Công ty cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng",
+        "6 năm 2025 đã được soát xét.",
+        "Như đã trình bày tại Thuyết minh số 03, kể từ ngày 01 tháng 01 năm 2026, Tổng Công ty đã"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 41,
+      "header_bbox": {
+        "bottom": 727,
+        "left": 1734,
+        "right": 1890,
+        "top": 693
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "i Số cuối ky Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về kha năng so sánh thông tin trên báo cáo tài chính riêng giữa niên độ",
+        "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương",
+        "ứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày",
+        "31 tháng 12 năm 2025 đã được kiểm toán.",
+        "Số liệu so sánh trên Báo cáo kết quả hoạt động kinh doanh riêng giữa niên độ, Báo cáo lưu",
+        "chuyển tiền tệ riêng giữa niên độ và các thuyết minh tương ứng là số liệu của báo cáo tài",
+        "ị chính riêng giữa niên độ của Tổng Công ty cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng",
+        "6 năm 2025 đã được soát xét.",
+        "Như đã trình bày tại Thuyết minh số 03, kể từ ngày 01 tháng 01 năm 2026, Tổng Công ty đã"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 41,
+      "header_bbox": {
+        "bottom": 2340,
+        "left": 1765,
+        "right": 1920,
+        "top": 2305
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "i Số cuối ky Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về kha năng so sánh thông tin trên báo cáo tài chính riêng giữa niên độ",
+        "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương",
+        "ứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày",
+        "31 tháng 12 năm 2025 đã được kiểm toán.",
+        "Số liệu so sánh trên Báo cáo kết quả hoạt động kinh doanh riêng giữa niên độ, Báo cáo lưu",
+        "chuyển tiền tệ riêng giữa niên độ và các thuyết minh tương ứng là số liệu của báo cáo tài",
+        "ị chính riêng giữa niên độ của Tổng Công ty cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng",
+        "6 năm 2025 đã được soát xét.",
+        "Như đã trình bày tại Thuyết minh số 03, kể từ ngày 01 tháng 01 năm 2026, Tổng Công ty đã"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_007",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_008",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 47,
+      "header_bbox": {
+        "bottom": 1739,
+        "left": 1752,
+        "right": 1907,
+        "top": 1705
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "i Số cuối ky Số đầu kỳ",
+        "Số cuối ky Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về kha năng so sánh thông tin trên báo cáo tài chính riêng giữa niên độ",
+        "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương",
+        "ứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày",
+        "31 tháng 12 năm 2025 đã được kiểm toán.",
+        "Số liệu so sánh trên Báo cáo kết quả hoạt động kinh doanh riêng giữa niên độ, Báo cáo lưu",
+        "chuyển tiền tệ riêng giữa niên độ và các thuyết minh tương ứng là số liệu của báo cáo tài",
+        "ị chính riêng giữa niên độ của Tổng Công ty cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng",
+        "6 năm 2025 đã được soát xét.",
+        "Như đã trình bày tại Thuyết minh số 03, kể từ ngày 01 tháng 01 năm 2026, Tổng Công ty đã"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 47,
+      "header_bbox": {
+        "bottom": 2304,
+        "left": 1763,
+        "right": 1918,
+        "top": 2269
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "i Số cuối ky Số đầu kỳ",
+        "Số cuối ky Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về kha năng so sánh thông tin trên báo cáo tài chính riêng giữa niên độ",
+        "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương",
+        "ứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày",
+        "31 tháng 12 năm 2025 đã được kiểm toán.",
+        "Số liệu so sánh trên Báo cáo kết quả hoạt động kinh doanh riêng giữa niên độ, Báo cáo lưu",
+        "chuyển tiền tệ riêng giữa niên độ và các thuyết minh tương ứng là số liệu của báo cáo tài",
+        "ị chính riêng giữa niên độ của Tổng Công ty cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng",
+        "6 năm 2025 đã được soát xét.",
+        "Như đã trình bày tại Thuyết minh số 03, kể từ ngày 01 tháng 01 năm 2026, Tổng Công ty đã"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0047_table_007",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 52,
+      "header_bbox": {
+        "bottom": 661,
+        "left": 1744,
+        "right": 1891,
+        "top": 627
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        ": Số cuối ky Số đầu kỳ ⁄"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về kha năng so sánh thông tin trên báo cáo tài chính riêng giữa niên độ",
+        "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương",
+        "ứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày",
+        "31 tháng 12 năm 2025 đã được kiểm toán.",
+        "Số liệu so sánh trên Báo cáo kết quả hoạt động kinh doanh riêng giữa niên độ, Báo cáo lưu",
+        "chuyển tiền tệ riêng giữa niên độ và các thuyết minh tương ứng là số liệu của báo cáo tài",
+        "ị chính riêng giữa niên độ của Tổng Công ty cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng",
+        "6 năm 2025 đã được soát xét.",
+        "Như đã trình bày tại Thuyết minh số 03, kể từ ngày 01 tháng 01 năm 2026, Tổng Công ty đã"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 52,
+      "header_bbox": {
+        "bottom": 1362,
+        "left": 1752,
+        "right": 1900,
+        "top": 1329
+      },
+      "review_status": "VERIFY_NOTE_TABLE_SCOPE",
+      "proposed_date": "2025-12-31",
+      "reason": "Trang 16 dẫn 31/12/2025 cho các thuyết minh tương ứng. Cần xác nhận liên kết của bảng này trước khi đổi.",
+      "evidence_page": 16,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        ": Số cuối ky Số đầu kỳ ⁄"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "Thuyết minh về kha năng so sánh thông tin trên báo cáo tài chính riêng giữa niên độ",
+        "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương",
+        "ứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày",
+        "31 tháng 12 năm 2025 đã được kiểm toán.",
+        "Số liệu so sánh trên Báo cáo kết quả hoạt động kinh doanh riêng giữa niên độ, Báo cáo lưu",
+        "chuyển tiền tệ riêng giữa niên độ và các thuyết minh tương ứng là số liệu của báo cáo tài",
+        "ị chính riêng giữa niên độ của Tổng Công ty cho kỳ hoạt động 6 tháng kết thúc ngày 30 tháng",
+        "6 năm 2025 đã được soát xét.",
+        "Như đã trình bày tại Thuyết minh số 03, kể từ ngày 01 tháng 01 năm 2026, Tổng Công ty đã"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_007",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0052_table_008",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": true
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 8,
+      "header_bbox": {
+        "bottom": 565,
+        "left": 1756,
+        "right": 1906,
+        "top": 531
+      },
+      "review_status": "VERIFY_RECLASSIFIED_BALANCE_DATE",
+      "proposed_date": null,
+      "reason": "Header tương đối. Thuyết minh phân loại lại số so sánh chưa xác nhận ngày cho ô đích.",
+      "evidence_page": 15,
+      "table_header_lines": [
+        "TÀI SẢN Mã số Thuyết Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "1 Thông tư số 99/2025/TT-BTC. Theo đó, một số số liệu của kỳ báo cáo trước trên Báo cáo tình hình tài",
+        "chính riêng giữa niên độ được phân loại Lại để phù hợp với việc so sánh với số liệu của kỳ này, cụ thể",
+        "fl như sau:",
+        "Chitiéu Mã số Số đã báo cáo Phân loại lại Số sau phân loại lại",
+        "[1] [21 [3]=[1]+[2]",
+        "1 VND VND VND",
+        "Đầu tư nắm giữ đến 123 2.053.000.000.000 35.304.067.123 2.088.304.067.123",
+        "ngày đáo hạn ngắn han",
+        "Phải thu ngắn hạn khác 135 412.004.744.008 (35.304.067.123) 376.700.676.885"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_006",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_007",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_008",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_009",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_010",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_011",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_012",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_013",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0008_table_014",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 32,
+      "header_bbox": {
+        "bottom": 2244,
+        "left": 1756,
+        "right": 1905,
+        "top": 2210
+      },
+      "review_status": "VERIFY_RECLASSIFIED_BALANCE_DATE",
+      "proposed_date": null,
+      "reason": "Header tương đối. Thuyết minh phân loại lại số so sánh chưa xác nhận ngày cho ô đích.",
+      "evidence_page": 15,
+      "table_header_lines": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ =",
+        "1 S6 dau ky Số phảinộp Số đã thực nộp Số cuối kỳ ]",
+        "| Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "1 Thông tư số 99/2025/TT-BTC. Theo đó, một số số liệu của kỳ báo cáo trước trên Báo cáo tình hình tài",
+        "chính riêng giữa niên độ được phân loại Lại để phù hợp với việc so sánh với số liệu của kỳ này, cụ thể",
+        "fl như sau:",
+        "Chitiéu Mã số Số đã báo cáo Phân loại lại Số sau phân loại lại",
+        "[1] [21 [3]=[1]+[2]",
+        "1 VND VND VND",
+        "Đầu tư nắm giữ đến 123 2.053.000.000.000 35.304.067.123 2.088.304.067.123",
+        "ngày đáo hạn ngắn han",
+        "Phải thu ngắn hạn khác 135 412.004.744.008 (35.304.067.123) 376.700.676.885"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0032_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0032_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0032_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0032_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0032_table_005",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 33,
+      "header_bbox": {
+        "bottom": 963,
+        "left": 1755,
+        "right": 1905,
+        "top": 930
+      },
+      "review_status": "VERIFY_RECLASSIFIED_BALANCE_DATE",
+      "proposed_date": null,
+      "reason": "Header tương đối. Thuyết minh phân loại lại số so sánh chưa xác nhận ngày cho ô đích.",
+      "evidence_page": 15,
+      "table_header_lines": [
+        "S6 cudi ky Số đầu ky",
+        "ï Số cuối kỳ Số đầu kỳ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "1 Thông tư số 99/2025/TT-BTC. Theo đó, một số số liệu của kỳ báo cáo trước trên Báo cáo tình hình tài",
+        "chính riêng giữa niên độ được phân loại Lại để phù hợp với việc so sánh với số liệu của kỳ này, cụ thể",
+        "fl như sau:",
+        "Chitiéu Mã số Số đã báo cáo Phân loại lại Số sau phân loại lại",
+        "[1] [21 [3]=[1]+[2]",
+        "1 VND VND VND",
+        "Đầu tư nắm giữ đến 123 2.053.000.000.000 35.304.067.123 2.088.304.067.123",
+        "ngày đáo hạn ngắn han",
+        "Phải thu ngắn hạn khác 135 412.004.744.008 (35.304.067.123) 376.700.676.885"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0033_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0033_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0033_table_003",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0033_table_004",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    },
+    {
+      "dataset": "adaptation",
+      "pdf": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "source_page": 41,
+      "header_bbox": {
+        "bottom": 333,
+        "left": 1762,
+        "right": 1911,
+        "top": 299
+      },
+      "review_status": "VERIFY_RECLASSIFIED_BALANCE_DATE",
+      "proposed_date": null,
+      "reason": "Header tương đối. Thuyết minh phân loại lại số so sánh chưa xác nhận ngày cho ô đích.",
+      "evidence_page": 15,
+      "table_header_lines": [
+        "1 Cổ phiếu Số cuối kỳ Số đầu kỳ",
+        "Đăng ky Doanh nghiệp sửa Số cuối kỳ Số đầu kỳ ÌPh Ậ"
+      ],
+      "source_date_lines": [],
+      "comparative_note_excerpt": [
+        "1 Thông tư số 99/2025/TT-BTC. Theo đó, một số số liệu của kỳ báo cáo trước trên Báo cáo tình hình tài",
+        "chính riêng giữa niên độ được phân loại Lại để phù hợp với việc so sánh với số liệu của kỳ này, cụ thể",
+        "fl như sau:",
+        "Chitiéu Mã số Số đã báo cáo Phân loại lại Số sau phân loại lại",
+        "[1] [21 [3]=[1]+[2]",
+        "1 VND VND VND",
+        "Đầu tư nắm giữ đến 123 2.053.000.000.000 35.304.067.123 2.088.304.067.123",
+        "ngày đáo hạn ngắn han",
+        "Phải thu ngắn hạn khác 135 412.004.744.008 (35.304.067.123) 376.700.676.885"
+      ],
+      "mappings": [
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_001",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        },
+        {
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_002",
+          "value_index": 1,
+          "gold": {
+            "type": "POINT_IN_TIME",
+            "date": "2026-01-01"
+          },
+          "header": "Số đầu kỳ",
+          "conflict": false
+        }
+      ]
+    }
+  ]
+}

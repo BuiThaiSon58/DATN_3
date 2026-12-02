@@ -1,0 +1,4866 @@
+[
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0008_table_001",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 8,
+    "row_label": "Lợi nhuận trước thuế",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "73.044.230.322",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1275,
+          "top": 533,
+          "right": 1511,
+          "bottom": 581
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_QUARTERLY_CASH_FLOW_DURATION",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "110.093.858.820",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1629,
+          "top": 530,
+          "right": 1883,
+          "bottom": 578
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_QUARTERLY_CASH_FLOW_DURATION",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0008.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0008_table_002",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 8,
+    "row_label": "thương mại a2",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "236.019.525.738",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1258,
+          "top": 653,
+          "right": 1516,
+          "bottom": 708
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "239.445.604.797",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1629,
+          "top": 652,
+          "right": 1883,
+          "bottom": 706
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "239.445.694.797",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0008.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0008_table_003",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 8,
+    "row_label": "Các khodn dy phỏng ga",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "(21.703.780.316)",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1258,
+          "top": 700,
+          "right": 1511,
+          "bottom": 747
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "(21.703.750.316)",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      },
+      {
+        "value_index": 1,
+        "value": "14.384.138.113",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1650,
+          "top": 696,
+          "right": 1883,
+          "bottom": 744
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "14.354.136.112",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0008.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0008_table_004",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 8,
+    "row_label": "trước thay đổi vẫn lưu động OB",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "579.517.354.627",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1254,
+          "top": 913,
+          "right": 1513,
+          "bottom": 960
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "579.517.354.827",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      },
+      {
+        "value_index": 1,
+        "value": "548.507.979.709",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1629,
+          "top": 924,
+          "right": 1883,
+          "bottom": 948
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0008.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_001",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 9,
+    "row_label": "tải chỉnh ao",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "410.649.058.942",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1258,
+          "top": 799,
+          "right": 1511,
+          "bottom": 823
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_QUARTERLY_CASH_FLOW_DURATION",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "289.567.529.696",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1625,
+          "top": 787,
+          "right": 1881,
+          "bottom": 835
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_QUARTERLY_CASH_FLOW_DURATION",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0009.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0009_table_002",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 9,
+    "row_label": "Tiên và trong đương tiên đầu ky",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "776.200.994.232",
+        "header": "Kỳ này",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1254,
+          "top": 1002,
+          "right": 1511,
+          "bottom": 1048
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng tiền và tương đương tiền đầu kỳ của báo cáo lưu chuyển tiền tệ quý I.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "1.351.910.461.900",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2025-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1602,
+          "top": 1011,
+          "right": 1883,
+          "bottom": 1035
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng tiền và tương đương tiền đầu kỳ của báo cáo lưu chuyển tiền tệ quý I.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "1.351.810.461.900",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0009.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0076_table_001",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 76,
+    "row_label": "Giả vẫn boat động thu phi giao thông",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "250.103.744.140",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1282,
+          "top": 1477,
+          "right": 1536,
+          "bottom": 1525
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "250.103.744.130",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      },
+      {
+        "value_index": 1,
+        "value": "214.478.288.748",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1633,
+          "top": 1490,
+          "right": 1883,
+          "bottom": 1514
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "213.478.288.748",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0076.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0076_table_002",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 76,
+    "row_label": "Giá vẫn hoại động kinh doanh bật động sản",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "17.718.573.855",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1303,
+          "top": 1647,
+          "right": 1536,
+          "bottom": 1697
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "128.018",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1768,
+          "top": 1647,
+          "right": 1883,
+          "bottom": 1696
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "20.607.128.019",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0076.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0076_table_003",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 76,
+    "row_label": "Giá vẫn các địch wụ cung cấp",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "858",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1487,
+          "top": 1689,
+          "right": 1539,
+          "bottom": 1737
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "13.132.993.659",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      },
+      {
+        "value_index": 1,
+        "value": "168.477.759.732",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1654,
+          "top": 1702,
+          "right": 1883,
+          "bottom": 1726
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "16.477.759.732",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0076.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0076_table_004",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 76,
+    "row_label": "Cộng",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "385.022.856.192",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1282,
+          "top": 1738,
+          "right": 1536,
+          "bottom": 1783
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "270.836.337.536",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1633,
+          "top": 1744,
+          "right": 1883,
+          "bottom": 1771
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "270.936.337.536",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0076.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0077_table_001",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 77,
+    "row_label": "Chị phi môi giới, hoa hỗng",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "534.870.880",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1344,
+          "top": 1389,
+          "right": 1536,
+          "bottom": 1438
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "534.870.990",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      },
+      {
+        "value_index": 1,
+        "value": "517.1495.857",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1695,
+          "top": 1400,
+          "right": 1879,
+          "bottom": 1424
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "517.195.557",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0077.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0077_table_002",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 77,
+    "row_label": "liền khiác",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "8.153.276.147",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1316,
+          "top": 1483,
+          "right": 1532,
+          "bottom": 1507
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "2.153.226.147",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      },
+      {
+        "value_index": 1,
+        "value": "280.554",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1759,
+          "top": 1471,
+          "right": 1883,
+          "bottom": 1519
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "809.280.554",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0077.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0077_table_003",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 77,
+    "row_label": "Cộng",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "20.733.820.240",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1292,
+          "top": 1513,
+          "right": 1536,
+          "bottom": 1561
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "20.732.829.248",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      },
+      {
+        "value_index": 1,
+        "value": "101.350",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1758,
+          "top": 1513,
+          "right": 1882,
+          "bottom": 1561
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "21.487.101.350",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0077.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0080_table_001",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 80,
+    "row_label": "Ba Nguyễn Mai Bao Tram Nhận tiên hỗ trợ vbr",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "-",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1525,
+          "top": 906,
+          "right": 1535,
+          "bottom": 913
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "3.800.002.002",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1671,
+          "top": 892,
+          "right": 1883,
+          "bottom": 920
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "3.800.000.000",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0080.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0080_table_002",
+    "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "page": 80,
+    "row_label": "Chi phi lãi vay",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "-",
+        "header": "Kỳ này",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1525,
+          "top": 1118,
+          "right": 1535,
+          "bottom": 1122
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "181.873.873",
+        "header": "Kỳ trước",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1698,
+          "top": 1104,
+          "right": 1883,
+          "bottom": 1132
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "pdf_printed_value": "181.873.973",
+        "ocr_review": "OCR_VALUE_DISCREPANCY_SOURCE_CELL_IDENTIFIED"
+      }
+    ],
+    "image": "evidence/CII_Baocaotaichinh_Q1_2026_Hopnhat_p0080.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "Ngân hàng TMCP Ngoại thương VN",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "286,926,051,412",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1130,
+          "top": 894,
+          "right": 1369,
+          "bottom": 928
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "98,703,268,085",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1530,
+          "top": 890,
+          "right": 1749,
+          "bottom": 923
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "Ngan hang TMCP Céng thuong VN",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "89,349,470,690",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1149,
+          "top": 944,
+          "right": 1369,
+          "bottom": 977
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "33,999,378,565",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1530,
+          "top": 940,
+          "right": 1749,
+          "bottom": 973
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_003",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "Ngân hàng TMCP Tiên Phong",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "11,878,058,960",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1152,
+          "top": 1078,
+          "right": 1370,
+          "bottom": 1110
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "13,048,513,241",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1534,
+          "top": 1074,
+          "right": 1748,
+          "bottom": 1106
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_004",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "Ngân hàng TMCP Quân đội",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "621,749,983",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1185,
+          "top": 1126,
+          "right": 1369,
+          "bottom": 1160
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "34,648,193,444",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1531,
+          "top": 1123,
+          "right": 1751,
+          "bottom": 1155
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_TEMPORAL_MAPPING_ONLY_OCR_VALUE_DISCREPANCY",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_005",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "Ngân hàng TNHH MTV VN Hiện đại",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "288,993,816,408",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1131,
+          "top": 1176,
+          "right": 1370,
+          "bottom": 1209
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "909,379,466",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1576,
+          "top": 1173,
+          "right": 1751,
+          "bottom": 1204
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_1.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_006",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "Ngân hàng TMCP Lộc Phát",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "57,671,073,077",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1150,
+          "top": 1226,
+          "right": 1371,
+          "bottom": 1259
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "22,743,313,105",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1531,
+          "top": 1221,
+          "right": 1750,
+          "bottom": 1254
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_007",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "Khác",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "61,154,170,509",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1150,
+          "top": 1275,
+          "right": 1370,
+          "bottom": 1308
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "21,461,299,195",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1531,
+          "top": 1271,
+          "right": 1750,
+          "bottom": 1304
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_008",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "Cộng",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "918,175,192,966",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1132,
+          "top": 1322,
+          "right": 1371,
+          "bottom": 1354
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "272,093,590,520",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1514,
+          "top": 1318,
+          "right": 1753,
+          "bottom": 1350
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_009",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "BIDV CN Thủ Thiêm",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "1,068,493,151",
+        "header": "31/03/2026 Số dư",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 888,
+          "top": 1685,
+          "right": 1083,
+          "bottom": 1717
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "202,017,260,274",
+        "header": "01/01/2026 Số dư",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1204,
+          "top": 1682,
+          "right": 1441,
+          "bottom": 1714
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017_table_010",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 17,
+    "row_label": "VIB CN.Sài Gòn",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "1,730,958,904",
+        "header": "31/03/2026 Số dư",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 887,
+          "top": 1734,
+          "right": 1085,
+          "bottom": 1766
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "153,290,547,945",
+        "header": "01/01/2026 Số dư",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1207,
+          "top": 1730,
+          "right": 1440,
+          "bottom": 1763
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0017.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0023_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 23,
+    "row_label": "Céng cu, dung cu",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "6,372,941,704",
+        "header": "31/03/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1011,
+          "top": 676,
+          "right": 1206,
+          "bottom": 708
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "6,478,037,397",
+        "header": "01/01/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1560,
+          "top": 670,
+          "right": 1755,
+          "bottom": 701
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0023.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0023_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 23,
+    "row_label": "Chi kinh phí doanh sản dé xuất, dang",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "46,422,771,515",
+        "header": "31/03/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 994,
+          "top": 742,
+          "right": 1206,
+          "bottom": 775
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "37,112,398,480",
+        "header": "01/01/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1542,
+          "top": 737,
+          "right": 1756,
+          "bottom": 769
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0023.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0023_table_003",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 23,
+    "row_label": "Hang hoá",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "694,045,774,920",
+        "header": "31/03/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 979,
+          "top": 855,
+          "right": 1208,
+          "bottom": 886
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "871,764,989,678",
+        "header": "01/01/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1527,
+          "top": 850,
+          "right": 1756,
+          "bottom": 881
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0023.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0023_table_004",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 23,
+    "row_label": "Hang gửi bán",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "10,342,217",
+        "header": "31/03/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1059,
+          "top": 900,
+          "right": 1208,
+          "bottom": 931
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "12,021,440",
+        "header": "01/01/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1608,
+          "top": 894,
+          "right": 1758,
+          "bottom": 925
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0023.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 26,
+    "row_label": "a. Ngắn hạn Chi phí bảo hiểm",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "30,540,035,550",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1266,
+          "top": 2046,
+          "right": 1495,
+          "bottom": 2075
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "6,445,643,527",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1614,
+          "top": 2044,
+          "right": 1823,
+          "bottom": 2073
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 26,
+    "row_label": "Công cụ, dụng cụ xuất dùng chờ phân bổ",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "6,625,485,435",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1284,
+          "top": 2094,
+          "right": 1495,
+          "bottom": 2122
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "8,246,554,561",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1615,
+          "top": 2091,
+          "right": 1819,
+          "bottom": 2120
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026_table_003",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 26,
+    "row_label": "Chi phí bảo tri hệ thống công nghệ thông tin",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "11,696,939,155",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1268,
+          "top": 2140,
+          "right": 1495,
+          "bottom": 2168
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "16,147,363,171",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1598,
+          "top": 2138,
+          "right": 1819,
+          "bottom": 2167
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026_table_004",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 26,
+    "row_label": "Chi phi trả trước ngắn hạn khác",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "29,071,844,087",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1266,
+          "top": 2173,
+          "right": 1495,
+          "bottom": 2222
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "4,474,881,679",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1614,
+          "top": 2185,
+          "right": 1824,
+          "bottom": 2213
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026_table_005",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 26,
+    "row_label": "b. Dài hạn Chi phí sửa chữa tài sản cố định",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "12,326,683,979",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1266,
+          "top": 2410,
+          "right": 1495,
+          "bottom": 2438
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "14,416,856,552",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1598,
+          "top": 2408,
+          "right": 1823,
+          "bottom": 2436
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026_table_006",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 26,
+    "row_label": "Công cụ, dung cụ xuất dùng chờ phân bổ",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "9,601,642,819",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1284,
+          "top": 2455,
+          "right": 1495,
+          "bottom": 2483
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "11,032,001,390",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1598,
+          "top": 2453,
+          "right": 1823,
+          "bottom": 2480
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0026.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0031_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 31,
+    "row_label": "a. Ngắn hạn Chỉ phí thuê đất",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "15,559,804,369",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 911,
+          "top": 2214,
+          "right": 1108,
+          "bottom": 2242
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "20,259,088,279",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1225,
+          "top": 2211,
+          "right": 1425,
+          "bottom": 2240
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0031.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0031_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 31,
+    "row_label": "Chỉ phí khí",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "17,663,054,754",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 911,
+          "top": 2262,
+          "right": 1108,
+          "bottom": 2291
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "17,663,054,754",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1227,
+          "top": 2260,
+          "right": 1425,
+          "bottom": 2289
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0031.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0031_table_003",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 31,
+    "row_label": "Chỉ phí vận chuyển, bốc xếp",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "22,298,266,015",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 907,
+          "top": 2311,
+          "right": 1106,
+          "bottom": 2340
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "12,308,597,111",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1228,
+          "top": 2309,
+          "right": 1423,
+          "bottom": 2339
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0031.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0031_table_004",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 31,
+    "row_label": "Chi phí thưởng an toàn, định mức",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "8,069,799,974",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 925,
+          "top": 2482,
+          "right": 1106,
+          "bottom": 2510
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "3,212,195,246",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1241,
+          "top": 2480,
+          "right": 1425,
+          "bottom": 2509
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0031.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "a. Ngắn hạn Tài sản thừa chờ giải quyết",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "11,463,221",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 994,
+          "top": 851,
+          "right": 1145,
+          "bottom": 884
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "-",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1478,
+          "top": 861,
+          "right": 1488,
+          "bottom": 865
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_2.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "Kinh phi céng doan",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "390,049,026",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 974,
+          "top": 901,
+          "right": 1149,
+          "bottom": 934
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "(258,060)",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1351,
+          "top": 896,
+          "right": 1489,
+          "bottom": 931
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_003",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "Bảo hiểm xã hội",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "(1,744,895)",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 988,
+          "top": 950,
+          "right": 1151,
+          "bottom": 984
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "(1,744,895)",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1325,
+          "top": 945,
+          "right": 1490,
+          "bottom": 980
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_004",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "Bao hiém y té",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "(258,060)",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1014,
+          "top": 1000,
+          "right": 1152,
+          "bottom": 1034
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "1,527,700",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1353,
+          "top": 996,
+          "right": 1489,
+          "bottom": 1029
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_005",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "Bao hiém that nghiép",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "1,543,900",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1014,
+          "top": 1049,
+          "right": 1152,
+          "bottom": 1082
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "321,529,828",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1314,
+          "top": 1045,
+          "right": 1489,
+          "bottom": 1078
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_006",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "Nhận ký quỹ, ký cược ngắn hạn",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "5,727,684,574",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 950,
+          "top": 1099,
+          "right": 1151,
+          "bottom": 1132
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "4,191,917,977",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1288,
+          "top": 1095,
+          "right": 1490,
+          "bottom": 1128
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_007",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "Các khoản phải trả, phải nộp",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "161,638,111,153",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 918,
+          "top": 1148,
+          "right": 1150,
+          "bottom": 1180
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "70,832,113,069",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1270,
+          "top": 1144,
+          "right": 1490,
+          "bottom": 1177
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_008",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "khác CỘNG",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "167,766,848,919",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 916,
+          "top": 1233,
+          "right": 1152,
+          "bottom": 1265
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "75,345,085,619",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1271,
+          "top": 1229,
+          "right": 1492,
+          "bottom": 1262
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_009",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "b.Dài hạn Nhận ký quỹ, ký cược dài hạn",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "4,224,658,000",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 950,
+          "top": 1344,
+          "right": 1153,
+          "bottom": 1377
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "4,224,658,000",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1289,
+          "top": 1340,
+          "right": 1492,
+          "bottom": 1373
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_010",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "CỘNG",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "4,224,658,000",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 951,
+          "top": 1468,
+          "right": 1154,
+          "bottom": 1516
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "4,224,658,000",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1290,
+          "top": 1475,
+          "right": 1493,
+          "bottom": 1508
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_011",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "a. Ngan hạn Cho thué kho tai Nghi Son Thanh Héa",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "31,818,181",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1111,
+          "top": 1835,
+          "right": 1265,
+          "bottom": 1867
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "31,818,181",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1545,
+          "top": 1830,
+          "right": 1699,
+          "bottom": 1862
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_012",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "Cho thuê Trung tâm TM Cửu Long",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "209,250,000",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1093,
+          "top": 1902,
+          "right": 1269,
+          "bottom": 1933
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "-",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1694,
+          "top": 1910,
+          "right": 1704,
+          "bottom": 1914
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_013",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "Cho thuê kho cảng Cái Cui",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "1,641,998,912",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1069,
+          "top": 1949,
+          "right": 1269,
+          "bottom": 1982
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "-",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1694,
+          "top": 1959,
+          "right": 1704,
+          "bottom": 1963
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_014",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "b.Dai han",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "-",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1260,
+          "top": 2062,
+          "right": 1269,
+          "bottom": 2066
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "-",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1694,
+          "top": 2057,
+          "right": 1704,
+          "bottom": 2061
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_015",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "c. Khả năng không thực hiện được",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "-",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1261,
+          "top": 2210,
+          "right": 1270,
+          "bottom": 2214
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "-",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1695,
+          "top": 2205,
+          "right": 1705,
+          "bottom": 2209
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032_table_016",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 32,
+    "row_label": "CỘNG",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "1,883,067,093",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1071,
+          "top": 2341,
+          "right": 1270,
+          "bottom": 2373
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "31,818,181",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1548,
+          "top": 2334,
+          "right": 1704,
+          "bottom": 2367
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0032.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0036_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 36,
+    "row_label": "Đô La Mỹ (USD)",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "2,128,079",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1321,
+          "top": 800,
+          "right": 1463,
+          "bottom": 833
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "1,449,877",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1710,
+          "top": 796,
+          "right": 1847,
+          "bottom": 829
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0036.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0036_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 36,
+    "row_label": "Euro (EUR)",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "32,731",
+        "header": "31/03/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-03-31",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1366,
+          "top": 851,
+          "right": 1460,
+          "bottom": 882
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "32,712",
+        "header": "01/01/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1751,
+          "top": 846,
+          "right": 1847,
+          "bottom": 878
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0036.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 38,
+    "row_label": "a) Các khoản chỉ phí quản lý doanh nghiệp",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "161,191,560,659",
+        "header": "Quý 1/2026",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1266,
+          "top": 1269,
+          "right": 1503,
+          "bottom": 1300
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "139,163,078,059",
+        "header": "Quý 1/2025",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1649,
+          "top": 1265,
+          "right": 1884,
+          "bottom": 1298
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 38,
+    "row_label": "Chi phí nhân viên quản lý",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "64,318,465,685",
+        "header": "Quý 1/2026",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1283,
+          "top": 1371,
+          "right": 1502,
+          "bottom": 1404
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "51,922,341,094",
+        "header": "Quý 1/2025",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1665,
+          "top": 1369,
+          "right": 1884,
+          "bottom": 1400
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038_table_003",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 38,
+    "row_label": "Chi phi khẩu hao",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "10,974,649,345",
+        "header": "Quý 1/2026",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1285,
+          "top": 1421,
+          "right": 1502,
+          "bottom": 1453
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "8,267,482,319",
+        "header": "Quý 1/2025",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1683,
+          "top": 1418,
+          "right": 1884,
+          "bottom": 1450
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038.jpg",
+    "cell_panel": "evidence/cells_3.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038_table_004",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 38,
+    "row_label": "Chi phí dự phòng phải tra PVN liên quan đến nghĩa",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "33,218,356,975",
+        "header": "Quý 1/2026",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1283,
+          "top": 1470,
+          "right": 1502,
+          "bottom": 1503
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "32,684,243,212",
+        "header": "Quý 1/2025",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1665,
+          "top": 1466,
+          "right": 1884,
+          "bottom": 1499
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038_table_005",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 38,
+    "row_label": "Chi phi nhan vién ban hang",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "12,185,956,280",
+        "header": "Quý 1/2026",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1285,
+          "top": 1653,
+          "right": 1504,
+          "bottom": 1685
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "10,359,136,104",
+        "header": "Quý 1/2025",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1668,
+          "top": 1649,
+          "right": 1884,
+          "bottom": 1681
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038_table_006",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 38,
+    "row_label": "Các khoản chỉ phí BH khác",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "27,850,123,658",
+        "header": "Quý 1/2026",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1284,
+          "top": 1898,
+          "right": 1504,
+          "bottom": 1930
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "22,291,251,891",
+        "header": "Quý 1/2025",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1666,
+          "top": 1894,
+          "right": 1882,
+          "bottom": 1926
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0038.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0040_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 40,
+    "row_label": "Sé tiền di vay thực thu trong ky",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "1,975,824,472,287",
+        "header": "Quý 1/2026",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1288,
+          "top": 395,
+          "right": 1557,
+          "bottom": 425
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": false,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "1,695,093,320,370",
+        "header": "Quý 1/2025",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1668,
+          "top": 392,
+          "right": 1934,
+          "bottom": 423
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0040.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0040_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "page": 40,
+    "row_label": "Số Aah. tiên đã an thực trả sk gốc vay trong ky: `»",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "3,090,947,479,178",
+        "header": "Quý 1/2026",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "bbox": {
+          "left": 1288,
+          "top": 637,
+          "right": 1558,
+          "bottom": 669
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "1,686,840,466,153",
+        "header": "Quý 1/2025",
+        "period": {
+          "type": "RANGE",
+          "date": null,
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "bbox": {
+          "left": 1668,
+          "top": 635,
+          "right": 1936,
+          "bottom": 666
+        },
+        "explicit_date_consistent": false,
+        "annotation_basis": "PDF_EXPLICIT_QUARTER",
+        "native_digits_on_page": true,
+        "period_review_basis": "Dòng phát sinh quý I theo cột hiện tại hoặc so sánh.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q1_2026_Congtyme_1_p0040.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 27,
+    "row_label": "Ngân hang TMCP Công thương Việt Nam",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "319,427,711,720",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1324,
+          "top": 787,
+          "right": 1543,
+          "bottom": 816
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "45,400,413,984",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1664,
+          "top": 787,
+          "right": 1869,
+          "bottom": 816
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 27,
+    "row_label": "Ngân hang TMCP Quân đội",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "22,621,580,046",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1340,
+          "top": 876,
+          "right": 1543,
+          "bottom": 905
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "34,677,851,837",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1665,
+          "top": 876,
+          "right": 1870,
+          "bottom": 905
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027_table_003",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 27,
+    "row_label": "Ngan hang TMCP Léc Phat Viét Nam",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "22,808,048,363",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1340,
+          "top": 974,
+          "right": 1543,
+          "bottom": 1004
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "22,743,313,105",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1665,
+          "top": 974,
+          "right": 1869,
+          "bottom": 1003
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027_table_004",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 27,
+    "row_label": "Ngân hang TNHH MTV VN Hiện đại",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "1,143,511,749",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1361,
+          "top": 1019,
+          "right": 1545,
+          "bottom": 1048
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "1,013,850,307",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1687,
+          "top": 1019,
+          "right": 1872,
+          "bottom": 1048
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027_table_005",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 27,
+    "row_label": "Ngân hàng Thương mại Cổ phần Đông Nam Á",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "132,150,425,060",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1329,
+          "top": 1064,
+          "right": 1545,
+          "bottom": 1093
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "3,631,634",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1742,
+          "top": 1062,
+          "right": 1872,
+          "bottom": 1091
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027_table_006",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 27,
+    "row_label": "Ngân hang Thương mại Cổ phan Đại Chúng Việt Nam",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "4,001,899,109",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1359,
+          "top": 1241,
+          "right": 1547,
+          "bottom": 1270
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "16,635,096,009",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1671,
+          "top": 1240,
+          "right": 1873,
+          "bottom": 1269
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027_table_007",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 27,
+    "row_label": "Khác",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "620,852,876",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1384,
+          "top": 1285,
+          "right": 1547,
+          "bottom": 1314
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "354,101,141",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1711,
+          "top": 1285,
+          "right": 1869,
+          "bottom": 1314
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027_table_008",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 27,
+    "row_label": "Cộng",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "1,044,830,434,997",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1304,
+          "top": 1330,
+          "right": 1547,
+          "bottom": 1359
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "321,434,278,285",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1651,
+          "top": 1329,
+          "right": 1874,
+          "bottom": 1358
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0027.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 30,
+    "row_label": "Công ty TNHH VTNN Hưng Thạnh",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "507,147,885",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1345,
+          "top": 549,
+          "right": 1506,
+          "bottom": 578
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "87,750,046,557",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1991,
+          "top": 543,
+          "right": 2195,
+          "bottom": 572
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 30,
+    "row_label": "Công ty TNHH TMDV XNK Tường Nguyên",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "66,749,999,401",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1304,
+          "top": 591,
+          "right": 1504,
+          "bottom": 620
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "78,538,679,766",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1990,
+          "top": 584,
+          "right": 2195,
+          "bottom": 613
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_003",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 30,
+    "row_label": "Công ty TNHH Thương mại Thiên Long",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "19,186,767,187",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1306,
+          "top": 633,
+          "right": 1508,
+          "bottom": 663
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "62,150,000,000",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1990,
+          "top": 626,
+          "right": 2195,
+          "bottom": 655
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_004",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 30,
+    "row_label": "Công ty TNHH MTV Thương mại và Dịch vụ Minh Dũng",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "61,969,727,500",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1304,
+          "top": 684,
+          "right": 1508,
+          "bottom": 713
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "47,913,863,260",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1990,
+          "top": 676,
+          "right": 2195,
+          "bottom": 705
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_005",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 30,
+    "row_label": "Công ty TNHH Thương mại Dịch vụ Minh Khoa",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "43,202,147,409",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1304,
+          "top": 726,
+          "right": 1508,
+          "bottom": 755
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "23,000,001,317",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1990,
+          "top": 719,
+          "right": 2195,
+          "bottom": 748
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_006",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 30,
+    "row_label": "Công ty TNHH Thuong mại Dich vụ Phan bón Tuan Vũ",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "39,110,265,424",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1304,
+          "top": 777,
+          "right": 1508,
+          "bottom": 807
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "21,373,116,724",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1990,
+          "top": 770,
+          "right": 2195,
+          "bottom": 799
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0030.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0032_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 32,
+    "row_label": "Ky cuge, ky quy",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "284,000,000",
+        "header": "30/9/2026 Giá trị ghi sổ",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1373,
+          "top": 574,
+          "right": 1539,
+          "bottom": 603
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "114,000,000",
+        "header": "1/1/2026 Giá trị ghi sổ",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 2081,
+          "top": 566,
+          "right": 2246,
+          "bottom": 596
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0032.jpg",
+    "cell_panel": "evidence/cells_4.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0033_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 33,
+    "row_label": "Hàng mua đang đi đường",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "30,415,417,068",
+        "header": "30/9/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1276,
+          "top": 1352,
+          "right": 1474,
+          "bottom": 1379
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "109,519,366,331",
+        "header": "1/1/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1981,
+          "top": 1345,
+          "right": 2190,
+          "bottom": 1373
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0033.jpg",
+    "cell_panel": "evidence/cells_5.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0033_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 33,
+    "row_label": "Công cụ, dụng cụ",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "14,930,346,365",
+        "header": "30/9/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1280,
+          "top": 1421,
+          "right": 1473,
+          "bottom": 1465
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "7,394,505,826",
+        "header": "1/1/2026 Giá gốc",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 2010,
+          "top": 1425,
+          "right": 2194,
+          "bottom": 1453
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0033.jpg",
+    "cell_panel": "evidence/cells_5.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0046_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 46,
+    "row_label": "Số lượng cỗ phiêu đang lưu hành",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "679,925,021",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1303,
+          "top": 1637,
+          "right": 1472,
+          "bottom": 1668
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "679,925,021",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1670,
+          "top": 1635,
+          "right": 1838,
+          "bottom": 1665
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0046.jpg",
+    "cell_panel": "evidence/cells_5.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0046_table_002",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 46,
+    "row_label": "+ Cả phiếu phổ thông",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "679,925,021",
+        "header": "30/9/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1304,
+          "top": 1684,
+          "right": 1471,
+          "bottom": 1714
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "679,925,021",
+        "header": "1/1/2026",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1671,
+          "top": 1681,
+          "right": 1839,
+          "bottom": 1711
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_EXPLICIT_AS_OF_DATE",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0046.jpg",
+    "cell_panel": "evidence/cells_5.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  },
+  {
+    "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0032_table_001",
+    "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "page": 32,
+    "row_label": "Phải thu về cỗ tức và lợi nhuận được chia Phải thu của người lao động",
+    "mappings": [
+      {
+        "value_index": 0,
+        "value": "2,327,048,000",
+        "header": "30/9/2026 Giá trị ghi sổ",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-09-30",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 1346,
+          "top": 530,
+          "right": 1539,
+          "bottom": 560
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": true,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      },
+      {
+        "value_index": 1,
+        "value": "3,413,611,490",
+        "header": "1/1/2026 Giá trị ghi sổ",
+        "period": {
+          "type": "POINT_IN_TIME",
+          "date": "2026-01-01",
+          "start": null,
+          "end": null
+        },
+        "bbox": {
+          "left": 2053,
+          "top": 524,
+          "right": 2247,
+          "bottom": 554
+        },
+        "explicit_date_consistent": true,
+        "annotation_basis": "PDF_VERIFIED_DATE_PARENT_AND_VALUE_CHILD_COLUMN",
+        "native_digits_on_page": false,
+        "period_review_basis": "Ngày in trực tiếp trên cột nguồn.",
+        "period_review": "CONSISTENT_WITH_SOURCE_HEADER_AND_ROW_ROLE",
+        "ocr_review": "NO_NUMERIC_DISCREPANCY_NOTED_IN_VISUAL_CHECK"
+      }
+    ],
+    "image": "evidence/DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0032.jpg",
+    "cell_panel": "evidence/cells_5.jpg",
+    "header_panel": "evidence/headers_1.jpg"
+  }
+]

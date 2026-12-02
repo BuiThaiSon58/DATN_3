@@ -1,0 +1,286 @@
+{
+  "population": "ADAPTATION_DEVELOPMENT",
+  "final_mismatch_records": 613,
+  "initial_mismatch_still_wrong": 613,
+  "originally_correct_but_abstained": 0,
+  "by_stage": {
+    "E2_SCOPE_VALIDATION": 272,
+    "E2_HEADER_COMPOSITION": 236,
+    "E2_SOURCE_NORMALIZATION": 55,
+    "E2_SEMANTIC_PUBLICATION": 34,
+    "E1_LOCALIZATION": 9,
+    "E2_PERIOD_COMPLETION": 7
+  },
+  "by_reason": {
+    "HEADER_CONTEXT_INCOMPLETE": 236,
+    "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 204,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 61,
+    "OCR_DATE_TOKEN_INVALID": 55,
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 31,
+    "NO_UNIQUE_ROW_MATCH": 9,
+    "PARENT_ASSIGNMENT_AMBIGUOUS": 7,
+    "RANGE_START_UNVERIFIED": 4,
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 3,
+    "TABLE_AS_OF_DATE_MISSING": 3
+  },
+  "by_reason_detail": {
+    "DURATION_CUE_SCOPE_UNVERIFIED": {
+      "total": 61,
+      "initial_mismatch": 61,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 61,
+      "gold_point_mappings": 66,
+      "gold_range_mappings": 56,
+      "e2_verified_scoped_paths": 122
+    },
+    "HEADER_CONTEXT_INCOMPLETE": {
+      "total": 236,
+      "initial_mismatch": 236,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 236,
+      "gold_point_mappings": 106,
+      "gold_range_mappings": 398,
+      "e2_verified_scoped_paths": 504
+    },
+    "NO_UNIQUE_ROW_MATCH": {
+      "total": 9,
+      "initial_mismatch": 9,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 9,
+      "gold_point_mappings": 6,
+      "gold_range_mappings": 12,
+      "e2_verified_scoped_paths": 0
+    },
+    "OCR_DATE_TOKEN_INVALID": {
+      "total": 55,
+      "initial_mismatch": 55,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 55,
+      "gold_point_mappings": 44,
+      "gold_range_mappings": 66,
+      "e2_verified_scoped_paths": 110
+    },
+    "PARENT_ASSIGNMENT_AMBIGUOUS": {
+      "total": 7,
+      "initial_mismatch": 7,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 7,
+      "gold_point_mappings": 0,
+      "gold_range_mappings": 28,
+      "e2_verified_scoped_paths": 0
+    },
+    "RANGE_START_UNVERIFIED": {
+      "total": 4,
+      "initial_mismatch": 4,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 4,
+      "gold_point_mappings": 0,
+      "gold_range_mappings": 8,
+      "e2_verified_scoped_paths": 8
+    },
+    "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": {
+      "total": 204,
+      "initial_mismatch": 204,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 204,
+      "gold_point_mappings": 32,
+      "gold_range_mappings": 376,
+      "e2_verified_scoped_paths": 408
+    },
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": {
+      "total": 3,
+      "initial_mismatch": 3,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 3,
+      "gold_point_mappings": 2,
+      "gold_range_mappings": 4,
+      "e2_verified_scoped_paths": 6
+    },
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": {
+      "total": 31,
+      "initial_mismatch": 31,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 31,
+      "gold_point_mappings": 8,
+      "gold_range_mappings": 60,
+      "e2_verified_scoped_paths": 68
+    },
+    "TABLE_AS_OF_DATE_MISSING": {
+      "total": 3,
+      "initial_mismatch": 3,
+      "originally_correct": 0,
+      "source_evidence_annotated_method_missed": 3,
+      "gold_point_mappings": 6,
+      "gold_range_mappings": 0,
+      "e2_verified_scoped_paths": 6
+    }
+  },
+  "by_header_class_initial_mismatch": {
+    "OTHER_OR_EMPTY": 231,
+    "BARE_YEAR_OR_YEAR_HEADER": 189,
+    "EXPLICIT_DATE": 157,
+    "RELATIVE_COMPARATIVE": 36
+  },
+  "by_recoverability_initial_mismatch": {
+    "SOURCE_EVIDENCE_ANNOTATED_METHOD_MISSED": 613
+  },
+  "top_document_reason_initial_mismatch": [
+    {
+      "source_file": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.pdf",
+      "reason": "HEADER_CONTEXT_INCOMPLETE",
+      "count": 73
+    },
+    {
+      "source_file": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.pdf",
+      "reason": "DURATION_CUE_SCOPE_UNVERIFIED",
+      "count": 61
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "reason": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "count": 50
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "reason": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "count": 45
+    },
+    {
+      "source_file": "FPT_Baocaotaichinh_Q2_2024_Congtyme.pdf",
+      "reason": "HEADER_CONTEXT_INCOMPLETE",
+      "count": 44
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+      "reason": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "count": 31
+    },
+    {
+      "source_file": "FPT_Baocaotaichinh_Q3_2024_Congtyme.pdf",
+      "reason": "HEADER_CONTEXT_INCOMPLETE",
+      "count": 30
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_Q1_2025_Congtyme.pdf",
+      "reason": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "count": 29
+    },
+    {
+      "source_file": "FPT_Baocaotaichinh_Q3_2023_Hopnhat.pdf",
+      "reason": "HEADER_CONTEXT_INCOMPLETE",
+      "count": 26
+    },
+    {
+      "source_file": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.pdf",
+      "reason": "OCR_DATE_TOKEN_INVALID",
+      "count": 24
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "reason": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "count": 24
+    },
+    {
+      "source_file": "FPT_Baocaotaichinh_Q2_2023_Congtyme.pdf",
+      "reason": "HEADER_CONTEXT_INCOMPLETE",
+      "count": 23
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "count": 22
+    },
+    {
+      "source_file": "FPT_Baocaotaichinh_Q3_2024_Hopnhat.pdf",
+      "reason": "HEADER_CONTEXT_INCOMPLETE",
+      "count": 20
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+      "reason": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "count": 16
+    },
+    {
+      "source_file": "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf",
+      "reason": "OCR_DATE_TOKEN_INVALID",
+      "count": 10
+    },
+    {
+      "source_file": "HPG_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+      "reason": "HEADER_CONTEXT_INCOMPLETE",
+      "count": 10
+    },
+    {
+      "source_file": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.pdf",
+      "reason": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "count": 9
+    },
+    {
+      "source_file": "FPT_Baocaotaichinh_Q2_2024_Congtyme.pdf",
+      "reason": "OCR_DATE_TOKEN_INVALID",
+      "count": 8
+    },
+    {
+      "source_file": "ABI_Baocaotaichinh_Q3_2025.pdf",
+      "reason": "PARENT_ASSIGNMENT_AMBIGUOUS",
+      "count": 7
+    },
+    {
+      "source_file": "FPT_Baocaotaichinh_Q3_2024_Congtyme.pdf",
+      "reason": "OCR_DATE_TOKEN_INVALID",
+      "count": 7
+    },
+    {
+      "source_file": "ABI_Baocaotaichinh_Q3_2025.pdf",
+      "reason": "HEADER_CONTEXT_INCOMPLETE",
+      "count": 6
+    },
+    {
+      "source_file": "FPT_Baocaotaichinh_Q2_2023_Congtyme.pdf",
+      "reason": "OCR_DATE_TOKEN_INVALID",
+      "count": 6
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "reason": "NO_UNIQUE_ROW_MATCH",
+      "count": 4
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "count": 4
+    },
+    {
+      "source_file": "ABI_Baocaotaichinh_Q3_2025.pdf",
+      "reason": "SOURCE_PERIODS_AGREE_WITH_EXTRACTED",
+      "count": 3
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_Q1_2025_Congtyme.pdf",
+      "reason": "TABLE_AS_OF_DATE_MISSING",
+      "count": 3
+    },
+    {
+      "source_file": "HPG_Baocaotaichinh_Q4_2024_Hopnhat.pdf",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "count": 3
+    },
+    {
+      "source_file": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.pdf",
+      "reason": "RANGE_START_UNVERIFIED",
+      "count": 2
+    },
+    {
+      "source_file": "BCE_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+      "reason": "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED",
+      "count": 2
+    }
+  ],
+  "integrity": {
+    "evaluation_records": 1926,
+    "gold_records": 1926,
+    "source_evidence_records": 1936,
+    "audited_csv_records": 613,
+    "all_audited_records_have_gold": true
+  }
+}

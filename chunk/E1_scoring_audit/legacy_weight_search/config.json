@@ -1,0 +1,75 @@
+{
+  "schema_version": "e1_optimization_config_draft_v1",
+  "status": "DEVELOPMENT_OPTIMIZATION_EXECUTED",
+  "objective": "Select an explainable E1 configuration using independent PDF-verified source-row Gold with safety-first acceptance.",
+  "baseline": {
+    "weights": {
+      "bbox": 0.25,
+      "row_label": 0.30,
+      "ordered_values": 0.40,
+      "table_title": 0.05
+    },
+    "total_score_min": 0.80,
+    "unique_margin_min": 0.10,
+    "fixed_gates": {
+      "value_score_min": 0.75,
+      "label_score_min": 0.70,
+      "bbox_score_min_as_label_alternative": 0.60
+    }
+  },
+  "comparators": [
+    {
+      "name": "baseline",
+      "weights": [0.25, 0.30, 0.40, 0.05]
+    },
+    {
+      "name": "equal_weights",
+      "weights": [0.25, 0.25, 0.25, 0.25]
+    }
+  ],
+  "search": {
+    "coarse_weight_step": 0.05,
+    "fine_weight_step": 0.01,
+    "fine_search_only_around_validation_winners": true,
+    "weight_constraints": {
+      "minimum": 0.0,
+      "sum": 1.0
+    },
+    "total_score_min_values": [0.70, 0.75, 0.80, 0.85, 0.90],
+    "unique_margin_min_values": [0.00, 0.05, 0.10, 0.15, 0.20],
+    "fixed_gates_unchanged": true
+  },
+  "selection_policy": {
+    "principle": "SAFETY_FIRST",
+    "wrong_accepted_rate_max": 0.01,
+    "primary_metric_after_safety_constraint": "correct_accepted_rate",
+    "tie_break_order": [
+      "accepted_precision",
+      "worst_pdf_correct_accepted_rate",
+      "distance_to_baseline_ascending"
+    ],
+    "test_used_for_selection": false
+  },
+  "data_policy": {
+    "current_20_pdfs_role": "OPEN_DEVELOPMENT_ONLY",
+    "grouping_unit": "COMPANY_THEN_PDF",
+    "recommended_selection": "GROUPED_CROSS_VALIDATION",
+    "final_test": "NEW_UNSEEN_COMPANIES_OR_PDFS_REQUIRED",
+    "annotation_must_be_prediction_blind": true,
+    "temporal_gold_allowed_for_e1_annotation": false,
+    "query_or_relevance_gold_allowed": false
+  },
+  "candidate_experiments": {
+    "fixed_candidate": {
+      "input": "candidates.jsonl",
+      "claim_scope": "SCORING_AND_ACCEPTANCE_ONLY"
+    },
+    "end_to_end": {
+      "candidate_generation_must_be_weight_independent": true,
+      "candidate_recall_report_required": true,
+      "status": "NOT_IMPLEMENTED"
+    }
+  },
+  "seed": 20261114
+}
+

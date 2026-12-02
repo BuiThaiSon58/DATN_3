@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "verified_hash_entries": 2041,
+  "inference_runs": [
+    {
+      "split": "development",
+      "method": "sgstr",
+      "resolver_version": "v1.1 Candidate",
+      "configuration": {
+        "e2_change_level": "SEMANTIC_V3",
+        "semantic_publication_gate": true,
+        "c8_contract": "verified_membership"
+      },
+      "records": 812,
+      "pages": 107,
+      "manifest": "predictions_locked/development/sgstr/manifest.json",
+      "input_chunk_ids_match_reference": true
+    },
+    {
+      "split": "adaptation_dev",
+      "method": "sgstr",
+      "resolver_version": "v1.1 Candidate",
+      "configuration": {
+        "e2_change_level": "SEMANTIC_V3",
+        "semantic_publication_gate": true,
+        "c8_contract": "verified_membership"
+      },
+      "records": 1936,
+      "pages": 220,
+      "manifest": "predictions_locked/adaptation_dev/sgstr/manifest.json",
+      "input_chunk_ids_match_reference": true
+    },
+    {
+      "split": "adaptation_dev",
+      "method": "pre_hsv",
+      "resolver_version": "v1.1 Candidate",
+      "configuration": {
+        "e2_change_level": "SEMANTIC_V3",
+        "semantic_publication_gate": true,
+        "c8_contract": "pre_verified_membership"
+      },
+      "records": 1936,
+      "pages": 220,
+      "manifest": "predictions_locked/adaptation_dev/pre_hsv/manifest.json",
+      "input_chunk_ids_match_reference": true
+    },
+    {
+      "split": "adaptation_dev",
+      "method": "semantic_v3",
+      "resolver_version": "v1.1 Candidate",
+      "configuration": {
+        "e2_change_level": "SEMANTIC_V3",
+        "semantic_publication_gate": false,
+        "c8_contract": "pre_verified_membership"
+      },
+      "records": 1936,
+      "pages": 220,
+      "manifest": "predictions_locked/adaptation_dev/semantic_v3/manifest.json",
+      "input_chunk_ids_match_reference": true
+    },
+    {
+      "split": "adaptation_dev",
+      "method": "semantic_v3_v1_0",
+      "resolver_version": "v1.0",
+      "configuration": {
+        "e2_change_level": "SEMANTIC_V3",
+        "semantic_publication_gate": false,
+        "c8_contract": "pre_verified_membership"
+      },
+      "records": 1936,
+      "pages": 220,
+      "manifest": "reference_v1_0/adaptation_dev/semantic_v3_predictions/manifest.json",
+      "input_chunk_ids_match_reference": true
+    },
+    {
+      "split": "adaptation_test",
+      "method": "sgstr",
+      "resolver_version": "v1.1 Candidate",
+      "configuration": {
+        "e2_change_level": "SEMANTIC_V3",
+        "semantic_publication_gate": true,
+        "c8_contract": "verified_membership"
+      },
+      "records": 1003,
+      "pages": 127,
+      "manifest": "predictions_locked/adaptation_test/sgstr/manifest.json",
+      "input_chunk_ids_match_reference": true
+    },
+    {
+      "split": "adaptation_test",
+      "method": "pre_hsv",
+      "resolver_version": "v1.1 Candidate",
+      "configuration": {
+        "e2_change_level": "SEMANTIC_V3",
+        "semantic_publication_gate": true,
+        "c8_contract": "pre_verified_membership"
+      },
+      "records": 1003,
+      "pages": 127,
+      "manifest": "predictions_locked/adaptation_test/pre_hsv/manifest.json",
+      "input_chunk_ids_match_reference": true
+    },
+    {
+      "split": "adaptation_test",
+      "method": "semantic_v3",
+      "resolver_version": "v1.1 Candidate",
+      "configuration": {
+        "e2_change_level": "SEMANTIC_V3",
+        "semantic_publication_gate": false,
+        "c8_contract": "pre_verified_membership"
+      },
+      "records": 1003,
+      "pages": 127,
+      "manifest": "predictions_locked/adaptation_test/semantic_v3/manifest.json",
+      "input_chunk_ids_match_reference": true
+    }
+  ],
+  "development_evaluator_sha256": "12f423ed0db49344d61fe267156713c95785821dcb4cc6abfe80076309fd1f9c",
+  "development_current_evaluator_sha256": "43339d6f31adf68b3b435fd0c5e9cfe37773d5cb9ae741ccaec980de9d50e6fc",
+  "development_current_diff": "INPUT_PATHS_ONLY",
+  "development_evaluator_executed": "BYTE_IDENTICAL_V1_0_SNAPSHOT",
+  "adaptation_evaluator_sha256": "9338ce8a0de4b7a6ed727db95ade396bf7b0f8d98d0cb64e6d441a40237f3510",
+  "phase_2_manifest_sha256": "62197da14c9a9083a3b23d1d408abe3827b202389908f680bb89dd4076bb7db5",
+  "prediction_freeze_manifest_sha256": "c8781ab40869172e536bb75398c4f439b295e0bfe215a22f47348488f4616297",
+  "gold_revision_manifest_sha256": "b8778c587df8141d701bb17e39236e3999f35ca898a333c711e63552a9369ce8",
+  "final_accessed": false
+}

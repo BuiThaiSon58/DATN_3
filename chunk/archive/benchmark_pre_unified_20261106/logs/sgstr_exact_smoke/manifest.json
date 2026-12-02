@@ -1,0 +1,29 @@
+{
+  "status": "INFERENCE_COMPLETE_BEFORE_GOLD_ACCESS",
+  "implementation": "DIRECT_IMPORT_OF_RQ1C_LEGACY_FUNCTIONS",
+  "legacy_runner_path": "data\\gold\\rq1\\rq1c_audit\\experiment\\run_rq1c.py",
+  "legacy_runner_sha256": "bbf9c98d3827b5d1cfa70a4e926bbfbe72aab2bf4f2368d9f358b9c9cbf28072",
+  "split": "dev",
+  "selected_record_ids": [
+    "R000067"
+  ],
+  "records": 1,
+  "pages": 1,
+  "input_contract_counts": {
+    "table_title": 1,
+    "statement_type": 1,
+    "row_label": 1,
+    "values": 1,
+    "column_headers": 1,
+    "evidence_periods": 1,
+    "source_bbox": 1,
+    "unit": 1
+  },
+  "decision_counts": {
+    "KEEP_VERIFIED": 1
+  },
+  "runtime_seconds": 9.005712000071071,
+  "source_evidence_sha256": "64af686ef61c90cc2b5776e56b6ea43350fc6dcb09ad5a7df9fa228c9538cb5d",
+  "decisions_sha256": "328344779b642712e8c2afc00ac0b9f4728d07615be71d61ea79a9fdf85d0816",
+  "gold_opened": false
+}

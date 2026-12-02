@@ -1,0 +1,32 @@
+{
+  "schema_version": "independent_method_comparison_manifest_v1",
+  "status": "INPUTS_READY_NO_METHOD_INFERENCE_RUN",
+  "comparison_design": "CONDITIONAL_ON_SHARED_SOURCE_LOCALIZATION_AND_DOCUMENT_CONTEXT",
+  "records": 435,
+  "values": 901,
+  "value_count_distribution": {
+    "2": 419,
+    "4": 15,
+    "3": 1
+  },
+  "split_counts": {
+    "DEVELOPMENT_AUDIT_EXPOSED_NO_GOLD": 435
+  },
+  "source_pdf_split": "test",
+  "evaluation_independence": "NOT_HELD_OUT_AFTER_71_PAGE_SOURCE_AUDIT_AND_RULE_DEVELOPMENT",
+  "leakage_policy": {
+    "gold_accessed": false,
+    "query_accessed": false,
+    "parser_value_periods_exposed": false,
+    "normalized_temporal_headers_exposed": false,
+    "method_predictions_exposed": false,
+    "shared_document_reporting_context_exposed": true,
+    "document_context_scope": "RELATIVE_EXPRESSIONS_ONLY"
+  },
+  "sha256": {
+    "common_source_input": "9b7ba9c6526f3e2f653a65d25de9e699afa8ba1d825f6b20d32b5d8508ecaf60",
+    "c2_stage1_input": "f428cbfc9f842afca51de094a31e373d528d0f3cdb8e31c5db41d2a3d6913b3d",
+    "c2_stage2_input": "5615b961a05eedbab69c2fc85858ae9fea5be2ed17b929c7ec030fea3f571b29",
+    "record_registry": "76e2927011d6ae2a90c952c9768b3b40fb4f89c1fc7a1b591ae00f891f9f2b54"
+  }
+}

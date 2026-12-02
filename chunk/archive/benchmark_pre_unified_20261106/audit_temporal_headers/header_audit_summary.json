@@ -1,0 +1,55 @@
+{
+  "classification": "SOURCE_HEADER_RULE_COVERAGE_AUDIT",
+  "chunks_scanned": 3281,
+  "chunk_types": {
+    "text": 2785,
+    "table_row": 496
+  },
+  "unique_pages_scanned": 815,
+  "table_rows": 496,
+  "structured_table_rows": 479,
+  "structured_value_headers": 1022,
+  "structured_rule_classes": {
+    "EXPLICIT_POINT": 362,
+    "EXPLICIT_QUARTER": 142,
+    "ENDPOINT_WITH_STATEMENT_CONTEXT": 216,
+    "EXPLICIT_RANGE": 102,
+    "NON_TEMPORAL_FALSE_TABLE": 34,
+    "YEAR_ONLY": 166
+  },
+  "structured_rule_statuses": {
+    "COVERED_DIRECT": 606,
+    "NEEDS_DURATION_OR_TABLE_SEMANTICS": 216,
+    "NOT_APPLICABLE": 34,
+    "NEEDS_PARENT_OR_STATEMENT_CONTEXT": 166
+  },
+  "unknown_structured_headers": {},
+  "unique_relative_text_candidates": 107,
+  "unique_relative_candidate_pages": 76,
+  "relative_candidate_kinds": {
+    "END_OF_PREVIOUS_FISCAL_YEAR": 2,
+    "END_PERIOD__BEGIN_YEAR": 64,
+    "YEAR_TO_REPORTING_END": 6,
+    "CURRENT__PREVIOUS_PERIOD": 5,
+    "END_PERIOD_ONLY": 10,
+    "SAME_PERIOD_PREVIOUS_YEAR": 2,
+    "END_PERIOD__BEGIN_PERIOD": 18
+  },
+  "context_scope_counts": {
+    "CURRENT_PAGE": 85,
+    "PREVIOUS_PAGE": 3,
+    "DOCUMENT_HEADER_OR_FIRST_PAGE": 19
+  },
+  "pdf_page_read_statuses": {
+    "READ_OK": 107
+  },
+  "evidence_classifications": {
+    "OBSERVED_OCR_PDF_PAGE_READ": 77,
+    "PDF_TEXT_LAYER_CONFIRMED": 30
+  },
+  "high_medium_candidates": 103,
+  "high_medium_candidates_without_table_rows": 99,
+  "high_medium_candidate_pages": 74,
+  "high_medium_candidate_pages_without_table_rows": 71,
+  "method_note": "Text candidates are OCR observations, not confirmed column headers until PDF geometry/table reparse verifies them."
+}

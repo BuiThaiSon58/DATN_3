@@ -9,3 +9,17 @@
 *.txt text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
+
+# Preserve archived, generated, and frozen artifacts byte for byte.
+data/** -text !eol
+output/** -text !eol
+gold_provenance_archive/** -text !eol
+chunk/archive/** -text !eol
+chunk/audit_top50/** -text !eol
+chunk/E1_scoring_audit/** -text !eol
+chunk/benchmark/archive/** -text !eol
+chunk/benchmark/data/** -text !eol
+chunk/benchmark/evaluation/** -text !eol
+chunk/benchmark/releases/** -text !eol
+chunk/benchmark/results/** -text !eol
+chunk/benchmark/src/evaluation/evaluator.py -text !eol

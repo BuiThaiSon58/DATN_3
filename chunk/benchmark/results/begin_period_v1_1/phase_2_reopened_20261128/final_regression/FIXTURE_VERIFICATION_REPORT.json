@@ -1,0 +1,268 @@
+{
+  "record_checks": [
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_001",
+      "value_index": 1,
+      "fixture": "BP20",
+      "passed": true,
+      "selected_date": null,
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED"
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_002",
+      "value_index": 1,
+      "fixture": "BP20",
+      "passed": true,
+      "selected_date": null,
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED"
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_003",
+      "value_index": 1,
+      "fixture": "BP20",
+      "passed": true,
+      "selected_date": null,
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED"
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_004",
+      "value_index": 1,
+      "fixture": "BP20",
+      "passed": true,
+      "selected_date": null,
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED"
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_005",
+      "value_index": 1,
+      "fixture": "BP20",
+      "passed": true,
+      "selected_date": null,
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED"
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2025_p0008_table_006",
+      "value_index": 1,
+      "fixture": "BP20",
+      "passed": true,
+      "selected_date": null,
+      "decision": "ABSTAIN",
+      "reason": "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED"
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0023_table_001",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0023_table_002",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0023_table_003",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0023_table_004",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0024_table_001",
+      "value_index": 2,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0027_table_001",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0027_table_002",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_001",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_001",
+      "value_index": 3,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_002",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_002",
+      "value_index": 3,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_003",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_003",
+      "value_index": 3,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_004",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_004",
+      "value_index": 3,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_005",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_005",
+      "value_index": 3,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_006",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_006",
+      "value_index": 3,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_007",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_007",
+      "value_index": 3,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_008",
+      "value_index": 1,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    },
+    {
+      "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_008",
+      "value_index": 3,
+      "fixture": "BP13",
+      "passed": true,
+      "selected_date": "2025-12-31",
+      "decision": "RECONCILE",
+      "reason": null
+    }
+  ],
+  "failed": 0,
+  "not_reached": 0,
+  "gold_evaluation_run": false
+}

@@ -1,0 +1,13 @@
+{
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "packages": {
+    "PyMuPDF": "1.28.2",
+    "pdfplumber": "0.11.10",
+    "pytesseract": "0.3.13",
+    "Pillow": "12.2.0",
+    "pytest": "8.4.2",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.4.3",
+    "pydantic": "2.11.1"
+  }
+}

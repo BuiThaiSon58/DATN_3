@@ -1,0 +1,53 @@
+{
+  "new_127": {
+    "annotation_status": {
+      "HUMAN_APPROVED": 127
+    },
+    "unverified_gold": 36,
+    "by_metric": {
+      "ps_em": {
+        "RECONCILE:WRONG_TO_CORRECT": 91,
+        "RECONCILE:WRONG_TO_WRONG": 36
+      },
+      "vpm_em": {
+        "RECONCILE:WRONG_TO_CORRECT": 91,
+        "RECONCILE:WRONG_TO_WRONG": 36
+      }
+    }
+  },
+  "withdrawn_16": {
+    "annotation_status": {
+      "HUMAN_APPROVED": 16
+    },
+    "unverified_gold": 16,
+    "by_metric": {
+      "ps_em": {
+        "ABSTAIN:WRONG_TO_WRONG": 16
+      },
+      "vpm_em": {
+        "ABSTAIN:WRONG_TO_WRONG": 16
+      }
+    }
+  },
+  "expected_development_6": {
+    "annotation_status": {
+      "HUMAN_APPROVED": 6
+    },
+    "unverified_gold": 0,
+    "by_metric": {
+      "ps_em": {
+        "ABSTAIN:CORRECT_TO_WRONG": 6
+      },
+      "vpm_em": {
+        "ABSTAIN:CORRECT_TO_WRONG": 6
+      }
+    }
+  },
+  "withdrawn_overlap_wrong_fallback": 16,
+  "new_wrong_matched_balance_pair": 36,
+  "new_wrong_by_pdf": {
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf": 27,
+    "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": 9
+  },
+  "new_wrong_verified_gold": 0
+}

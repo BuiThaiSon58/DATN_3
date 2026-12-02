@@ -1,0 +1,71 @@
+{
+  "schema_version": "c2_run_manifest_v1",
+  "run_id": "20261104T081844Z_dry_e56e3d3cfe",
+  "created_at_utc": "2026-11-04T08:18:44.946541+00:00",
+  "status": "DRY_RUN_COMPLETE",
+  "mode": "DRY_RUN",
+  "split": "dev",
+  "record_count": 285,
+  "value_count": 570,
+  "model": "qwen3:4b-q4_K_M",
+  "config_fingerprint": "e56e3d3cfe8edfe65f5c4f158e2f516deac6cc7d395d55d70027472816112788",
+  "config": {
+    "schema_version": "c2_runtime_config_v1",
+    "prompt_version": "c2_prompt_v1_1",
+    "model": "qwen3:4b-q4_K_M",
+    "ollama_base_url": "http://127.0.0.1:11434",
+    "request_timeout_seconds": 240,
+    "max_transport_retries": 1,
+    "keep_alive": "5m",
+    "stage1": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 20,
+      "repeat_penalty": 1.0,
+      "num_predict": 256,
+      "num_ctx": 32768,
+      "seed": 20261104,
+      "think": false
+    },
+    "stage2": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 20,
+      "repeat_penalty": 1.0,
+      "num_predict": 1024,
+      "num_ctx": 32768,
+      "sample_count": 3,
+      "sample_seeds": [
+        20261104,
+        20261105,
+        20261106
+      ],
+      "think": false
+    }
+  },
+  "git_commit": "a393019366978414cf9e2e1f238ff7fb50f7bdc3",
+  "inputs": {
+    "stage1_path": "chunk/benchmark/inputs/qwen_stage1_input.jsonl",
+    "stage1_sha256": "ac51e52d7157480e60a42c1c5a7cf89430bba753936ea53b8dd97e97263a05e9",
+    "stage2_path": "chunk/benchmark/inputs/qwen_stage2_input.jsonl",
+    "stage2_sha256": "9a218482ed0b83e4e3612d4501ce068868b9723e7940c4fb0553e78a62c6c701"
+  },
+  "prompts": {
+    "stage1_sha256": "35d5678ef12a9a4603163f4c3094a38f609146554cd92d1f1be051a0a3fbb82d",
+    "stage2_sha256": "70310946ff75723809ce769c6477642566c075a79b58f57e5ff53f23b6f0436f",
+    "version": "c2_prompt_v1_1"
+  },
+  "access_policy": {
+    "qwen_stage_inputs_only": true,
+    "common_input_opened": false,
+    "reference_labels_opened": false,
+    "initial_parser_provenance_opened": false,
+    "sgstr_output_opened": false
+  },
+  "completed_at_utc": "2026-11-04T08:18:47.694323+00:00",
+  "prompt_statistics": {
+    "stage1_max_characters": 52285,
+    "stage2_max_characters": 54522
+  },
+  "ollama_called": false
+}

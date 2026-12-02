@@ -1,0 +1,283 @@
+{
+  "status": "PROPOSED_FOR_METHOD_FREEZE",
+  "source_archive_sha256": {
+    "v1_0": "07e67021bc87db0a190e5393dba401d0ae6c820200185f00b01b080ac6da8e68",
+    "v1_1": "c4ce4195b54dd51a823c3c7eaa2839a5e3b5fb6634bd19ce90b8bfe078342fec"
+  },
+  "common_inference_entry": "chunk/benchmark/src/sgstr/pipeline.py",
+  "common_thresholds": {
+    "srl_total_min": 0.8,
+    "srl_value_min": 0.75,
+    "srl_label_min": 0.7,
+    "srl_bbox_min": 0.6,
+    "srl_label_or_bbox": true,
+    "srl_unique_margin_min": 0.1,
+    "tpr_child_header_x_tolerance_page_ratio": 0.08,
+    "tpr_child_search_lines": 8,
+    "tpr_parent_search_lines": 4,
+    "tpr_line_y_tolerance_ratio": 0.5,
+    "table_allow_single_row": true,
+    "begin_period_v1_1_eligible_date_count": 1,
+    "begin_period_v1_1_allow_competing_unverified_date": false,
+    "method_specific_tuned_thresholds": false
+  },
+  "configurations": [
+    {
+      "id": "extracted",
+      "source_snapshot": null,
+      "resolver_version": null,
+      "e2_change_level": null,
+      "semantic_publication_gate": null,
+      "c8_contract": null,
+      "evaluation_only": true,
+      "threshold_profile": null,
+      "components": {
+        "srl": false,
+        "tpr": false,
+        "begin_period": null,
+        "hsv_verified_membership": false,
+        "c8_legacy_membership": false,
+        "tcc_c7_after_c8": false,
+        "selective_decision": false,
+        "atomic_propose_then_commit": false,
+        "abstain_preserves_extracted": false,
+        "evidence_tracing": null,
+        "gold_in_inference": null
+      }
+    },
+    {
+      "id": "rule_based",
+      "source_snapshot": "v1.0",
+      "resolver_version": "v1.0",
+      "e2_change_level": "ABC",
+      "semantic_publication_gate": false,
+      "c8_contract": "pre_verified_membership",
+      "evaluation_only": false,
+      "threshold_profile": "common_thresholds",
+      "components": {
+        "srl": true,
+        "tpr": true,
+        "begin_period": "legacy_when_reached",
+        "hsv_verified_membership": false,
+        "c8_legacy_membership": true,
+        "tcc_c7_after_c8": true,
+        "selective_decision": true,
+        "atomic_propose_then_commit": false,
+        "abstain_preserves_extracted": true,
+        "evidence_tracing": "E1/E2",
+        "gold_in_inference": false
+      }
+    },
+    {
+      "id": "semantic_v3",
+      "source_snapshot": "v1.1",
+      "resolver_version": "v1.1",
+      "e2_change_level": "SEMANTIC_V3",
+      "semantic_publication_gate": false,
+      "c8_contract": "pre_verified_membership",
+      "evaluation_only": false,
+      "threshold_profile": "common_thresholds",
+      "components": {
+        "srl": true,
+        "tpr": true,
+        "begin_period": "source_role_and_applicability",
+        "hsv_verified_membership": false,
+        "c8_legacy_membership": true,
+        "tcc_c7_after_c8": true,
+        "selective_decision": true,
+        "atomic_propose_then_commit": false,
+        "abstain_preserves_extracted": true,
+        "evidence_tracing": "E1/E2 plus BEGIN_PERIOD",
+        "gold_in_inference": false
+      }
+    },
+    {
+      "id": "pre_hsv",
+      "source_snapshot": "v1.1",
+      "resolver_version": "v1.1",
+      "e2_change_level": "SEMANTIC_V3",
+      "semantic_publication_gate": true,
+      "c8_contract": "pre_verified_membership",
+      "evaluation_only": false,
+      "threshold_profile": "common_thresholds",
+      "components": {
+        "srl": true,
+        "tpr": true,
+        "begin_period": "source_role_and_applicability",
+        "hsv_verified_membership": false,
+        "c8_legacy_membership": true,
+        "tcc_c7_after_c8": true,
+        "selective_decision": true,
+        "atomic_propose_then_commit": true,
+        "abstain_preserves_extracted": true,
+        "evidence_tracing": "E1/E2 plus BEGIN_PERIOD",
+        "gold_in_inference": false
+      }
+    },
+    {
+      "id": "sgstr_v1_0",
+      "source_snapshot": "v1.0",
+      "resolver_version": "v1.0",
+      "e2_change_level": "SEMANTIC_V3",
+      "semantic_publication_gate": true,
+      "c8_contract": "verified_membership",
+      "evaluation_only": false,
+      "threshold_profile": "common_thresholds",
+      "components": {
+        "srl": true,
+        "tpr": true,
+        "begin_period": "legacy_when_reached",
+        "hsv_verified_membership": true,
+        "c8_legacy_membership": false,
+        "tcc_c7_after_c8": true,
+        "selective_decision": true,
+        "atomic_propose_then_commit": true,
+        "abstain_preserves_extracted": true,
+        "evidence_tracing": "E1/E2",
+        "gold_in_inference": false
+      }
+    },
+    {
+      "id": "sgstr_v1_1",
+      "source_snapshot": "v1.1",
+      "resolver_version": "v1.1",
+      "e2_change_level": "SEMANTIC_V3",
+      "semantic_publication_gate": true,
+      "c8_contract": "verified_membership",
+      "evaluation_only": false,
+      "threshold_profile": "common_thresholds",
+      "components": {
+        "srl": true,
+        "tpr": true,
+        "begin_period": "source_role_and_applicability",
+        "hsv_verified_membership": true,
+        "c8_legacy_membership": false,
+        "tcc_c7_after_c8": true,
+        "selective_decision": true,
+        "atomic_propose_then_commit": true,
+        "abstain_preserves_extracted": true,
+        "evidence_tracing": "E1/E2 plus BEGIN_PERIOD",
+        "gold_in_inference": false
+      }
+    }
+  ],
+  "pairwise_contrasts": [
+    {
+      "from": "extracted",
+      "to": "rule_based",
+      "changed": [
+        "whole_pipeline_vs_extracted"
+      ]
+    },
+    {
+      "from": "extracted",
+      "to": "semantic_v3",
+      "changed": [
+        "whole_pipeline_vs_extracted"
+      ]
+    },
+    {
+      "from": "extracted",
+      "to": "pre_hsv",
+      "changed": [
+        "whole_pipeline_vs_extracted"
+      ]
+    },
+    {
+      "from": "extracted",
+      "to": "sgstr_v1_0",
+      "changed": [
+        "whole_pipeline_vs_extracted"
+      ]
+    },
+    {
+      "from": "extracted",
+      "to": "sgstr_v1_1",
+      "changed": [
+        "whole_pipeline_vs_extracted"
+      ]
+    },
+    {
+      "from": "rule_based",
+      "to": "semantic_v3",
+      "changed": [
+        "resolver_snapshot",
+        "e2_change_level"
+      ]
+    },
+    {
+      "from": "rule_based",
+      "to": "pre_hsv",
+      "changed": [
+        "resolver_snapshot",
+        "e2_change_level",
+        "publication_gate"
+      ]
+    },
+    {
+      "from": "rule_based",
+      "to": "sgstr_v1_0",
+      "changed": [
+        "e2_change_level",
+        "publication_gate",
+        "c8_contract"
+      ]
+    },
+    {
+      "from": "rule_based",
+      "to": "sgstr_v1_1",
+      "changed": [
+        "resolver_snapshot",
+        "e2_change_level",
+        "publication_gate",
+        "c8_contract"
+      ]
+    },
+    {
+      "from": "semantic_v3",
+      "to": "pre_hsv",
+      "changed": [
+        "publication_gate"
+      ]
+    },
+    {
+      "from": "semantic_v3",
+      "to": "sgstr_v1_0",
+      "changed": [
+        "resolver_snapshot",
+        "publication_gate",
+        "c8_contract"
+      ]
+    },
+    {
+      "from": "semantic_v3",
+      "to": "sgstr_v1_1",
+      "changed": [
+        "publication_gate",
+        "c8_contract"
+      ]
+    },
+    {
+      "from": "pre_hsv",
+      "to": "sgstr_v1_0",
+      "changed": [
+        "resolver_snapshot",
+        "c8_contract"
+      ]
+    },
+    {
+      "from": "pre_hsv",
+      "to": "sgstr_v1_1",
+      "changed": [
+        "c8_contract"
+      ]
+    },
+    {
+      "from": "sgstr_v1_0",
+      "to": "sgstr_v1_1",
+      "changed": [
+        "resolver_snapshot"
+      ]
+    }
+  ]
+}

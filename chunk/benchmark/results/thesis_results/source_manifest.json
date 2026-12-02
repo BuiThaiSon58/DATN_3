@@ -1,0 +1,198 @@
+{
+  "scope": [
+    "development",
+    "adaptation"
+  ],
+  "datasets": {
+    "development": {
+      "approved_rows": 812,
+      "gold": {
+        "path": "chunk/benchmark/data/development/gold/value_period_gold.jsonl",
+        "sha256": "43933997805ddfcf67969e7ff023068da79532e6895cf2fbbc077aadf1ab0685"
+      },
+      "analysis_manifest": {
+        "path": "chunk/benchmark/results/development/comparison_20261202_182127_4c429fb0/analysis_manifest.json",
+        "sha256": "a5609bfa6e1b484a21bdbf4af807f2df391e5cd4a84efd3350306fdd0be45204"
+      },
+      "run_manifest": {
+        "path": "chunk/benchmark/results/development/comparison_20261202_182127_4c429fb0/run_manifest.json",
+        "sha256": "2143ea5073bc6a6da45709eda2865dadfc3797ed6636345494a61b5d8c032497"
+      }
+    },
+    "adaptation": {
+      "approved_rows": 2923,
+      "gold": {
+        "path": "chunk/benchmark/results/begin_period_v1_1/gold_opening_date_revision_124_20261128/value_period_gold.jsonl",
+        "sha256": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7"
+      },
+      "analysis_manifest": {
+        "path": "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/analysis_manifest.json",
+        "sha256": "6943ef0b4193083740592652b86a4b78647da072c691041ce55bcfb18443c1d4"
+      },
+      "run_manifest": {
+        "path": "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/run_manifest.json",
+        "sha256": "26f9b619e6ca7d6489517a832021c067696ffb959c31c42736802e99b7933769"
+      }
+    }
+  },
+  "files": {
+    "figures/development/fig01_dataset_distribution.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig01_dataset_distribution.pdf",
+      "sha256": "41b2ebc7f9b61b142fba36570e727373337f433397f9651155dea79a7bcfd69c",
+      "dataset": "development"
+    },
+    "figures/development/fig01_dataset_distribution.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig01_dataset_distribution.png",
+      "sha256": "37c5d40424b695551a01b35a87066043f7c9279f626a37fbe11e1252070d9fa7",
+      "dataset": "development"
+    },
+    "figures/development/fig02_temporal_distribution.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig02_temporal_distribution.pdf",
+      "sha256": "ec16b029b6a05f912229cb0d274d6070f32263f5aa96cc7e935829039b557cd4",
+      "dataset": "development"
+    },
+    "figures/development/fig02_temporal_distribution.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig02_temporal_distribution.png",
+      "sha256": "24b74da02579c848c0838f3cd07e31d0d18e7a7e3b16eaf6c6b09e1593549e01",
+      "dataset": "development"
+    },
+    "figures/development/fig04_baseline_comparison.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig04_baseline_comparison.pdf",
+      "sha256": "97e6af8a5d780b9c3903ec635d90ddf3df7c508395ef0b53b36ce270b4de671d",
+      "dataset": "development"
+    },
+    "figures/development/fig04_baseline_comparison.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig04_baseline_comparison.png",
+      "sha256": "21e7069d1b17b3523c468ed91f288cb10b2e63bdfc889d605b2a88830a97c5ed",
+      "dataset": "development"
+    },
+    "figures/development/fig05_correction_safety.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig05_correction_safety.pdf",
+      "sha256": "70c28bef82eb15f2ce29eedd879de6b3cdcc0e1a72ac7baec9e8b00f46ce30fe",
+      "dataset": "development"
+    },
+    "figures/development/fig05_correction_safety.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig05_correction_safety.png",
+      "sha256": "2e63335ac5ce96971d292b2a1f86451d41fc48c5644751379ff87b947754d180",
+      "dataset": "development"
+    },
+    "figures/development/fig06_precision_coverage.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig06_precision_coverage.pdf",
+      "sha256": "2190a038e4ca58c4a694e340f0c958e17ee4fc327516bb5fcee5c6b0be585442",
+      "dataset": "development"
+    },
+    "figures/development/fig06_precision_coverage.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig06_precision_coverage.png",
+      "sha256": "6bb33e3933b118db03b9d681ddd284d4dbc0dc668839cee3963775cf7e3a972b",
+      "dataset": "development"
+    },
+    "figures/development/fig07_ablation.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig07_ablation.pdf",
+      "sha256": "b0b4e9f65d1dc20a860bf2ad41c2d9767aa3d169189c5d3501d421cac134d8a5",
+      "dataset": "development"
+    },
+    "figures/development/fig07_ablation.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig07_ablation.png",
+      "sha256": "0fb384d245b04922bb2833692ff89a985fdf80976607061d8f87f836d42a480e",
+      "dataset": "development"
+    },
+    "figures/development/fig09_header_category_heatmap.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig09_header_category_heatmap.pdf",
+      "sha256": "8bfd2d69ff5d70f9f0886b9992d704b39bdf600d43cd79313ccf1871127ac108",
+      "dataset": "development"
+    },
+    "figures/development/fig09_header_category_heatmap.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/development/fig09_header_category_heatmap.png",
+      "sha256": "a6e74ebdbf9cb763423327ff11c37eb7e6aa52af970c6c32d716b0e7b8f0b790",
+      "dataset": "development"
+    },
+    "tables/development/metrics.csv": {
+      "path": "chunk/benchmark/results/development/comparison_20261202_182127_4c429fb0/metrics.csv",
+      "sha256": "80a2ad9a75e43c4b201ab9253bd709904907ccf39be8a6feba7e9532c42744df"
+    },
+    "figures/adaptation/fig01_dataset_distribution.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig01_dataset_distribution.pdf",
+      "sha256": "b030632b8be1f113456995503567ab435a58dfd2905fa439fda0465b2d2daf49",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig01_dataset_distribution.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig01_dataset_distribution.png",
+      "sha256": "45282853999723d9e869c7fcfd4ac92a75cdbe91af5398f9cd4cdd041c6774fd",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig02_temporal_distribution.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig02_temporal_distribution.pdf",
+      "sha256": "97abeda33603e1ca3e7c520ac6f42bbc972690c24f09e67a4a6d2c382b5bac73",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig02_temporal_distribution.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig02_temporal_distribution.png",
+      "sha256": "d10ededdbdd491c952fe0901557413007872fedc134d88ef6e56bd23e190cc7f",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig03_gold_audit.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig03_gold_audit.pdf",
+      "sha256": "1d62a87a6cb5fbe199a8a8d030ad2cc252be7c82e741bd12257b891ce27d018f",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig03_gold_audit.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig03_gold_audit.png",
+      "sha256": "c34e1837eee86b359c8cc4485c2d2e6fc888c670107259f575e78249a4bee21a",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig04_baseline_comparison.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig04_baseline_comparison.pdf",
+      "sha256": "1ed29081a776bb99f028353bf6fc1673c4b61c5d09cde3eca63277bcc0cf6482",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig04_baseline_comparison.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig04_baseline_comparison.png",
+      "sha256": "fff80baf96b5aa63839c85b4fbc0d83aa438ae5e2fd2d9f0e8f6c1bf1634ceea",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig05_correction_safety.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig05_correction_safety.pdf",
+      "sha256": "a158cd43a8b4e6a18f5487f1ff34ec52048cc470f8780787c2f99fd31ce5cf56",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig05_correction_safety.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig05_correction_safety.png",
+      "sha256": "61aa3882dd6bfe6bf2d1d217f905bebc28e6c4c2dfadc65af9ba7db883ac55a5",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig06_precision_coverage.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig06_precision_coverage.pdf",
+      "sha256": "108c452050c619e6e66ae1a5dfd3fa76bd3309d577a1ddf822d35d3618bf778b",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig06_precision_coverage.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig06_precision_coverage.png",
+      "sha256": "71a72b09437ad96892f047ed7b3baa3eeb670d6408587b19a84f4739c76cb42b",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig07_ablation.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig07_ablation.pdf",
+      "sha256": "2403a57dd97782ee8ebc04d08a7e9b1f61875c4f9f7ad54affc2e36769c73fd3",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig07_ablation.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig07_ablation.png",
+      "sha256": "e4223cb2a2a11b4cd5ab8ae30f27f45c797d0401c9ed9a7bc01827abdaaf6f86",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig09_header_category_heatmap.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig09_header_category_heatmap.pdf",
+      "sha256": "71840721e4880c0a1168f0ec17beb7aa79a7e2c6a8d146290cef4943c25fc5d7",
+      "dataset": "adaptation"
+    },
+    "figures/adaptation/fig09_header_category_heatmap.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig09_header_category_heatmap.png",
+      "sha256": "35ea317ef5bba8c0fda3860a9b64cb02f0572eb1ecd245c4a4cc7754d9fac535",
+      "dataset": "adaptation"
+    },
+    "tables/adaptation/metrics.csv": {
+      "path": "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/metrics.csv",
+      "sha256": "2b9f96c58d9378cc427dc0626ca998a9aab4eea7bf3f4de127c21a882e337dd8"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "rq1c_relative_header_reparse_v1",
+  "status": "EXPERIMENTAL_REPARSE_COMPLETE",
+  "verified_pages_input": 68,
+  "pages_with_rows": 48,
+  "pages_without_rows": 20,
+  "rows_emitted": 435,
+  "split_page_counts": {
+    "test": 67,
+    "dev": 1
+  },
+  "source_mode_counts": {
+    "OCR_CACHE": 46,
+    "NATIVE_PDF_TEXT": 22
+  },
+  "schema_policy": "UNCHANGED_RQ1C_TABLE_ROW_FIELDS",
+  "temporal_extraction_policy": "RQ1A_EXPLICIT_ONLY_UNKNOWN_FOR_UNRESOLVED_RELATIVE_HEADERS",
+  "value_index_used": false,
+  "gold_accessed": false,
+  "relative_period_resolution": "DEFERRED_TO_SGSTR",
+  "chunks_sha256": "390b7d353fdfc1be651a8d04e20dd6934fef39e552f4db2d7013ee354740a988",
+  "page_results_sha256": "1e248adc48f149c00ac3ddf8a31942d26ecb01567a33baea1bbd8f8d74e910e5"
+}

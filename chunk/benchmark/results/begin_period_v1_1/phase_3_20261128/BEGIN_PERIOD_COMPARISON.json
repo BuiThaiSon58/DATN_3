@@ -1,0 +1,1208 @@
+{
+  "development": {
+    "values": {
+      "sgstr_v1_0": {
+        "values": 36,
+        "counts": {
+          "RESOLVED_CORRECT": 29,
+          "UNRESOLVED": 6,
+          "MISSING_HYPOTHESIS": 1
+        },
+        "resolution_rate": {
+          "n": 29,
+          "d": 36,
+          "rate": 0.8055555555555556
+        },
+        "resolution_precision": {
+          "n": 29,
+          "d": 29,
+          "rate": 1.0
+        },
+        "resolution_rules": {
+          "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END": 6,
+          "R3_VERIFIED_COMPARATIVE_AS_OF_DATE": 23
+        },
+        "unresolved_reasons": {
+          "COMPARATIVE_AS_OF_DATE_MISSING": 6
+        }
+      },
+      "sgstr_v1_1": {
+        "values": 36,
+        "counts": {
+          "UNRESOLVED": 12,
+          "MISSING_HYPOTHESIS": 1,
+          "RESOLVED_CORRECT": 23
+        },
+        "resolution_rate": {
+          "n": 23,
+          "d": 36,
+          "rate": 0.6388888888888888
+        },
+        "resolution_precision": {
+          "n": 23,
+          "d": 23,
+          "rate": 1.0
+        },
+        "resolution_rules": {
+          "BEGIN_PERIOD_VERIFIED_SOURCE_COMPARISON": 23
+        },
+        "unresolved_reasons": {
+          "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12
+        }
+      }
+    },
+    "records": {
+      "sgstr_v1_0": {
+        "records": 27,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 21,
+          "ABSTAIN": 6
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 27,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 21,
+            "d": 27,
+            "rate": 0.7777777777777778
+          },
+          "initial_mismatches": 27,
+          "corrected_mismatches": 21,
+          "corrected_mismatch_rate": {
+            "n": 21,
+            "d": 27,
+            "rate": 0.7777777777777778
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 21,
+          "net_error_reduction_rate": {
+            "n": 21,
+            "d": 27,
+            "rate": 0.7777777777777778
+          },
+          "correct_publications": 21,
+          "wrong_publications": 0,
+          "issuance_precision": {
+            "n": 21,
+            "d": 21,
+            "rate": 1.0
+          },
+          "issuance_coverage": {
+            "n": 21,
+            "d": 27,
+            "rate": 0.7777777777777778
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 27,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 21,
+            "d": 27,
+            "rate": 0.7777777777777778
+          },
+          "initial_mismatches": 27,
+          "corrected_mismatches": 21,
+          "corrected_mismatch_rate": {
+            "n": 21,
+            "d": 27,
+            "rate": 0.7777777777777778
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 21,
+          "net_error_reduction_rate": {
+            "n": 21,
+            "d": 27,
+            "rate": 0.7777777777777778
+          },
+          "correct_publications": 21,
+          "wrong_publications": 0,
+          "issuance_precision": {
+            "n": 21,
+            "d": 21,
+            "rate": 1.0
+          },
+          "issuance_coverage": {
+            "n": 21,
+            "d": 27,
+            "rate": 0.7777777777777778
+          }
+        }
+      },
+      "sgstr_v1_1": {
+        "records": 27,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 15,
+          "ABSTAIN": 12
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 27,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 15,
+            "d": 27,
+            "rate": 0.5555555555555556
+          },
+          "initial_mismatches": 27,
+          "corrected_mismatches": 15,
+          "corrected_mismatch_rate": {
+            "n": 15,
+            "d": 27,
+            "rate": 0.5555555555555556
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 15,
+          "net_error_reduction_rate": {
+            "n": 15,
+            "d": 27,
+            "rate": 0.5555555555555556
+          },
+          "correct_publications": 15,
+          "wrong_publications": 0,
+          "issuance_precision": {
+            "n": 15,
+            "d": 15,
+            "rate": 1.0
+          },
+          "issuance_coverage": {
+            "n": 15,
+            "d": 27,
+            "rate": 0.5555555555555556
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 27,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 15,
+            "d": 27,
+            "rate": 0.5555555555555556
+          },
+          "initial_mismatches": 27,
+          "corrected_mismatches": 15,
+          "corrected_mismatch_rate": {
+            "n": 15,
+            "d": 27,
+            "rate": 0.5555555555555556
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 15,
+          "net_error_reduction_rate": {
+            "n": 15,
+            "d": 27,
+            "rate": 0.5555555555555556
+          },
+          "correct_publications": 15,
+          "wrong_publications": 0,
+          "issuance_precision": {
+            "n": 15,
+            "d": 15,
+            "rate": 1.0
+          },
+          "issuance_coverage": {
+            "n": 15,
+            "d": 27,
+            "rate": 0.5555555555555556
+          }
+        }
+      }
+    }
+  },
+  "adaptation_dev": {
+    "values": {
+      "sgstr_v1_0": {
+        "values": 0,
+        "counts": {},
+        "resolution_rate": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "resolution_precision": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "resolution_rules": {},
+        "unresolved_reasons": {}
+      },
+      "sgstr_v1_1": {
+        "values": 0,
+        "counts": {},
+        "resolution_rate": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "resolution_precision": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "resolution_rules": {},
+        "unresolved_reasons": {}
+      }
+    },
+    "records": {
+      "sgstr_v1_0": {
+        "records": 0,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 0,
+          "ABSTAIN": 0
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "final": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "initial_mismatches": 0,
+          "corrected_mismatches": 0,
+          "corrected_mismatch_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 0,
+          "net_error_reduction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "correct_publications": 0,
+          "wrong_publications": 0,
+          "issuance_precision": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "issuance_coverage": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "final": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "initial_mismatches": 0,
+          "corrected_mismatches": 0,
+          "corrected_mismatch_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 0,
+          "net_error_reduction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "correct_publications": 0,
+          "wrong_publications": 0,
+          "issuance_precision": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "issuance_coverage": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          }
+        }
+      },
+      "sgstr_v1_1": {
+        "records": 0,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 0,
+          "ABSTAIN": 0
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "final": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "initial_mismatches": 0,
+          "corrected_mismatches": 0,
+          "corrected_mismatch_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 0,
+          "net_error_reduction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "correct_publications": 0,
+          "wrong_publications": 0,
+          "issuance_precision": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "issuance_coverage": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "final": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "initial_mismatches": 0,
+          "corrected_mismatches": 0,
+          "corrected_mismatch_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 0,
+          "net_error_reduction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "correct_publications": 0,
+          "wrong_publications": 0,
+          "issuance_precision": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "issuance_coverage": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          }
+        }
+      }
+    }
+  },
+  "adaptation_test": {
+    "values": {
+      "sgstr_v1_0": {
+        "values": 179,
+        "counts": {
+          "UNRESOLVED": 159,
+          "MISSING_HYPOTHESIS": 4,
+          "RESOLVED_WRONG": 16
+        },
+        "resolution_rate": {
+          "n": 16,
+          "d": 179,
+          "rate": 0.0893854748603352
+        },
+        "resolution_precision": {
+          "n": 0,
+          "d": 16,
+          "rate": 0.0
+        },
+        "resolution_rules": {
+          "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END": 16
+        },
+        "unresolved_reasons": {
+          "TABLE_AS_OF_DATE_CONFLICT": 149,
+          "COMPARATIVE_AS_OF_DATE_MISSING": 10
+        }
+      },
+      "sgstr_v1_1": {
+        "values": 179,
+        "counts": {
+          "RESOLVED_CORRECT": 91,
+          "RESOLVED_WRONG": 36,
+          "MISSING_HYPOTHESIS": 4,
+          "UNRESOLVED": 48
+        },
+        "resolution_rate": {
+          "n": 127,
+          "d": 179,
+          "rate": 0.7094972067039106
+        },
+        "resolution_precision": {
+          "n": 91,
+          "d": 127,
+          "rate": 0.7165354330708661
+        },
+        "resolution_rules": {
+          "BEGIN_PERIOD_VERIFIED_SOURCE_COMPARISON": 127
+        },
+        "unresolved_reasons": {
+          "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 22,
+          "COMPARATIVE_AS_OF_DATE_MISSING": 26
+        }
+      }
+    },
+    "records": {
+      "sgstr_v1_0": {
+        "records": 177,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 16,
+          "ABSTAIN": 161
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "initial_mismatches": 177,
+          "corrected_mismatches": 0,
+          "corrected_mismatch_rate": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 0,
+          "net_error_reduction_rate": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "correct_publications": 0,
+          "wrong_publications": 16,
+          "issuance_precision": {
+            "n": 0,
+            "d": 16,
+            "rate": 0.0
+          },
+          "issuance_coverage": {
+            "n": 16,
+            "d": 177,
+            "rate": 0.0903954802259887
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "initial_mismatches": 177,
+          "corrected_mismatches": 0,
+          "corrected_mismatch_rate": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 0,
+          "net_error_reduction_rate": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "correct_publications": 0,
+          "wrong_publications": 16,
+          "issuance_precision": {
+            "n": 0,
+            "d": 16,
+            "rate": 0.0
+          },
+          "issuance_coverage": {
+            "n": 16,
+            "d": 177,
+            "rate": 0.0903954802259887
+          }
+        }
+      },
+      "sgstr_v1_1": {
+        "records": 177,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 127,
+          "ABSTAIN": 50
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "initial_mismatches": 177,
+          "corrected_mismatches": 91,
+          "corrected_mismatch_rate": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 91,
+          "net_error_reduction_rate": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "correct_publications": 91,
+          "wrong_publications": 36,
+          "issuance_precision": {
+            "n": 91,
+            "d": 127,
+            "rate": 0.7165354330708661
+          },
+          "issuance_coverage": {
+            "n": 127,
+            "d": 177,
+            "rate": 0.7175141242937854
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "initial_mismatches": 177,
+          "corrected_mismatches": 91,
+          "corrected_mismatch_rate": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 91,
+          "net_error_reduction_rate": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "correct_publications": 91,
+          "wrong_publications": 36,
+          "issuance_precision": {
+            "n": 91,
+            "d": 127,
+            "rate": 0.7165354330708661
+          },
+          "issuance_coverage": {
+            "n": 127,
+            "d": 177,
+            "rate": 0.7175141242937854
+          }
+        }
+      }
+    }
+  },
+  "adaptation_combined": {
+    "values": {
+      "sgstr_v1_0": {
+        "values": 179,
+        "counts": {
+          "UNRESOLVED": 159,
+          "MISSING_HYPOTHESIS": 4,
+          "RESOLVED_WRONG": 16
+        },
+        "resolution_rate": {
+          "n": 16,
+          "d": 179,
+          "rate": 0.0893854748603352
+        },
+        "resolution_precision": {
+          "n": 0,
+          "d": 16,
+          "rate": 0.0
+        },
+        "resolution_rules": {
+          "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END": 16
+        },
+        "unresolved_reasons": {
+          "TABLE_AS_OF_DATE_CONFLICT": 149,
+          "COMPARATIVE_AS_OF_DATE_MISSING": 10
+        }
+      },
+      "sgstr_v1_1": {
+        "values": 179,
+        "counts": {
+          "RESOLVED_CORRECT": 91,
+          "RESOLVED_WRONG": 36,
+          "MISSING_HYPOTHESIS": 4,
+          "UNRESOLVED": 48
+        },
+        "resolution_rate": {
+          "n": 127,
+          "d": 179,
+          "rate": 0.7094972067039106
+        },
+        "resolution_precision": {
+          "n": 91,
+          "d": 127,
+          "rate": 0.7165354330708661
+        },
+        "resolution_rules": {
+          "BEGIN_PERIOD_VERIFIED_SOURCE_COMPARISON": 127
+        },
+        "unresolved_reasons": {
+          "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 22,
+          "COMPARATIVE_AS_OF_DATE_MISSING": 26
+        }
+      }
+    },
+    "records": {
+      "sgstr_v1_0": {
+        "records": 177,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 16,
+          "ABSTAIN": 161
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "initial_mismatches": 177,
+          "corrected_mismatches": 0,
+          "corrected_mismatch_rate": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 0,
+          "net_error_reduction_rate": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "correct_publications": 0,
+          "wrong_publications": 16,
+          "issuance_precision": {
+            "n": 0,
+            "d": 16,
+            "rate": 0.0
+          },
+          "issuance_coverage": {
+            "n": 16,
+            "d": 177,
+            "rate": 0.0903954802259887
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "initial_mismatches": 177,
+          "corrected_mismatches": 0,
+          "corrected_mismatch_rate": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 0,
+          "net_error_reduction_rate": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "correct_publications": 0,
+          "wrong_publications": 16,
+          "issuance_precision": {
+            "n": 0,
+            "d": 16,
+            "rate": 0.0
+          },
+          "issuance_coverage": {
+            "n": 16,
+            "d": 177,
+            "rate": 0.0903954802259887
+          }
+        }
+      },
+      "sgstr_v1_1": {
+        "records": 177,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 127,
+          "ABSTAIN": 50
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "initial_mismatches": 177,
+          "corrected_mismatches": 91,
+          "corrected_mismatch_rate": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 91,
+          "net_error_reduction_rate": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "correct_publications": 91,
+          "wrong_publications": 36,
+          "issuance_precision": {
+            "n": 91,
+            "d": 127,
+            "rate": 0.7165354330708661
+          },
+          "issuance_coverage": {
+            "n": 127,
+            "d": 177,
+            "rate": 0.7175141242937854
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 177,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "initial_mismatches": 177,
+          "corrected_mismatches": 91,
+          "corrected_mismatch_rate": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 91,
+          "net_error_reduction_rate": {
+            "n": 91,
+            "d": 177,
+            "rate": 0.5141242937853108
+          },
+          "correct_publications": 91,
+          "wrong_publications": 36,
+          "issuance_precision": {
+            "n": 91,
+            "d": 127,
+            "rate": 0.7165354330708661
+          },
+          "issuance_coverage": {
+            "n": 127,
+            "d": 177,
+            "rate": 0.7175141242937854
+          }
+        }
+      }
+    }
+  },
+  "overall": {
+    "values": {
+      "sgstr_v1_0": {
+        "values": 215,
+        "counts": {
+          "RESOLVED_CORRECT": 29,
+          "UNRESOLVED": 165,
+          "MISSING_HYPOTHESIS": 5,
+          "RESOLVED_WRONG": 16
+        },
+        "resolution_rate": {
+          "n": 45,
+          "d": 215,
+          "rate": 0.20930232558139536
+        },
+        "resolution_precision": {
+          "n": 29,
+          "d": 45,
+          "rate": 0.6444444444444445
+        },
+        "resolution_rules": {
+          "R3_VERIFIED_FINANCIAL_POSITION_PRIOR_YEAR_END": 22,
+          "R3_VERIFIED_COMPARATIVE_AS_OF_DATE": 23
+        },
+        "unresolved_reasons": {
+          "COMPARATIVE_AS_OF_DATE_MISSING": 16,
+          "TABLE_AS_OF_DATE_CONFLICT": 149
+        }
+      },
+      "sgstr_v1_1": {
+        "values": 215,
+        "counts": {
+          "UNRESOLVED": 60,
+          "MISSING_HYPOTHESIS": 5,
+          "RESOLVED_CORRECT": 114,
+          "RESOLVED_WRONG": 36
+        },
+        "resolution_rate": {
+          "n": 150,
+          "d": 215,
+          "rate": 0.6976744186046512
+        },
+        "resolution_precision": {
+          "n": 114,
+          "d": 150,
+          "rate": 0.76
+        },
+        "resolution_rules": {
+          "BEGIN_PERIOD_VERIFIED_SOURCE_COMPARISON": 150
+        },
+        "unresolved_reasons": {
+          "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 34,
+          "COMPARATIVE_AS_OF_DATE_MISSING": 26
+        }
+      }
+    },
+    "records": {
+      "sgstr_v1_0": {
+        "records": 204,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 37,
+          "ABSTAIN": 167
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 204,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 21,
+            "d": 204,
+            "rate": 0.10294117647058823
+          },
+          "initial_mismatches": 204,
+          "corrected_mismatches": 21,
+          "corrected_mismatch_rate": {
+            "n": 21,
+            "d": 204,
+            "rate": 0.10294117647058823
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 21,
+          "net_error_reduction_rate": {
+            "n": 21,
+            "d": 204,
+            "rate": 0.10294117647058823
+          },
+          "correct_publications": 21,
+          "wrong_publications": 16,
+          "issuance_precision": {
+            "n": 21,
+            "d": 37,
+            "rate": 0.5675675675675675
+          },
+          "issuance_coverage": {
+            "n": 37,
+            "d": 204,
+            "rate": 0.18137254901960784
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 204,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 21,
+            "d": 204,
+            "rate": 0.10294117647058823
+          },
+          "initial_mismatches": 204,
+          "corrected_mismatches": 21,
+          "corrected_mismatch_rate": {
+            "n": 21,
+            "d": 204,
+            "rate": 0.10294117647058823
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 21,
+          "net_error_reduction_rate": {
+            "n": 21,
+            "d": 204,
+            "rate": 0.10294117647058823
+          },
+          "correct_publications": 21,
+          "wrong_publications": 16,
+          "issuance_precision": {
+            "n": 21,
+            "d": 37,
+            "rate": 0.5675675675675675
+          },
+          "issuance_coverage": {
+            "n": 37,
+            "d": 204,
+            "rate": 0.18137254901960784
+          }
+        }
+      },
+      "sgstr_v1_1": {
+        "records": 204,
+        "decisions": {
+          "KEEP_VERIFIED": 0,
+          "RECONCILE": 142,
+          "ABSTAIN": 62
+        },
+        "ps_em": {
+          "extracted": {
+            "n": 0,
+            "d": 204,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 106,
+            "d": 204,
+            "rate": 0.5196078431372549
+          },
+          "initial_mismatches": 204,
+          "corrected_mismatches": 106,
+          "corrected_mismatch_rate": {
+            "n": 106,
+            "d": 204,
+            "rate": 0.5196078431372549
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 106,
+          "net_error_reduction_rate": {
+            "n": 106,
+            "d": 204,
+            "rate": 0.5196078431372549
+          },
+          "correct_publications": 106,
+          "wrong_publications": 36,
+          "issuance_precision": {
+            "n": 106,
+            "d": 142,
+            "rate": 0.7464788732394366
+          },
+          "issuance_coverage": {
+            "n": 142,
+            "d": 204,
+            "rate": 0.696078431372549
+          }
+        },
+        "vpm_em": {
+          "extracted": {
+            "n": 0,
+            "d": 204,
+            "rate": 0.0
+          },
+          "final": {
+            "n": 106,
+            "d": 204,
+            "rate": 0.5196078431372549
+          },
+          "initial_mismatches": 204,
+          "corrected_mismatches": 106,
+          "corrected_mismatch_rate": {
+            "n": 106,
+            "d": 204,
+            "rate": 0.5196078431372549
+          },
+          "false_corrections": 0,
+          "false_correction_rate": {
+            "n": 0,
+            "d": 0,
+            "rate": null
+          },
+          "net_error_reduction": 106,
+          "net_error_reduction_rate": {
+            "n": 106,
+            "d": 204,
+            "rate": 0.5196078431372549
+          },
+          "correct_publications": 106,
+          "wrong_publications": 36,
+          "issuance_precision": {
+            "n": 106,
+            "d": 142,
+            "rate": 0.7464788732394366
+          },
+          "issuance_coverage": {
+            "n": 142,
+            "d": 204,
+            "rate": 0.696078431372549
+          }
+        }
+      }
+    }
+  }
+}

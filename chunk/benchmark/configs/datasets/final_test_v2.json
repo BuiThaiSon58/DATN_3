@@ -1,0 +1,8 @@
+{
+  "runner": "independent",
+  "pdf_root": "data/final_test_v2/pdf",
+  "chunking_root": "data/final_test_v2/chunks",
+  "gold_root": "data/final_test_v2/gold",
+  "results": "results/final_test_v2",
+  "independent": true
+}

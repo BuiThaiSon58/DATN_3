@@ -1,0 +1,4 @@
+﻿method,population,records,values,keep_verified,reconcile,abstain,e2_pass,e2_fail,correct_sets_before,correct_sets_after,set_accuracy_before,set_accuracy_after,mismatches_before,mismatches_corrected,correct_reconcile,mismatches_reconciled_wrong,mismatches_abstained,mismatches_kept_unresolved,incorrect_keep_verified,false_corrections,issuance_precision,issuance_coverage,value_mapping_accuracy_after,source_mapping_precision
+SEMANTIC,all_approved,812,1655,250,411,151,661,151,326,737,0.401478,0.907635,486,411,411,0,75,0,0,0,1.0,0.8140394088669951,0.913595,1.0
+SEMANTIC,dev,232,464,215,0,17,215,17,232,232,1.0,1.0,0,0,0,0,0,0,0,0,1.0,0.9267241379310345,1.0,1.0
+SEMANTIC,test,580,1191,35,411,134,446,134,94,505,0.162069,0.87069,486,411,411,0,75,0,0,0,1.0,0.7689655172413793,0.879933,1.0

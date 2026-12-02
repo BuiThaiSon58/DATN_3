@@ -1,0 +1,8 @@
+{
+  "runner": "independent",
+  "pdf_root": "data/adaptation/pdf",
+  "chunking_root": "data/adaptation/chunks",
+  "gold_root": "data/adaptation/gold",
+  "split": "data/adaptation/splits/test/pdf_manifest.jsonl",
+  "results": "results/adaptation/test"
+}

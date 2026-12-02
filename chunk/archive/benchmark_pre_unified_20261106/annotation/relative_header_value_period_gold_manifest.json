@@ -1,0 +1,24 @@
+{
+  "schema_version": "relative_header_value_period_gold_manifest_v1",
+  "created_at": "2026-11-06",
+  "annotation_source": "SOURCE_PDF_ONLY",
+  "method_outputs_used_as_labels": false,
+  "evaluation_status": "DEVELOPMENT_AUDIT_EXPOSED_GOLD_CREATED_AFTER_METHOD_AUDIT",
+  "input": {
+    "chunk/benchmark/reparse_relative_headers/reparsed_table_chunks.jsonl": "995060c241a286ac347fa29da8051503933763cbff372ec5ad5a06e2e3b7f8ad",
+    "chunk/benchmark/inputs/independent_method_comparison/record_registry.jsonl": "76e2927011d6ae2a90c952c9768b3b40fb4f89c1fc7a1b591ae00f891f9f2b54",
+    "chunk/benchmark/inputs/independent_method_comparison/common_source_input.jsonl": "9b7ba9c6526f3e2f653a65d25de9e699afa8ba1d825f6b20d32b5d8508ecaf60"
+  },
+  "counts": {
+    "input_records": 435,
+    "human_approved_records": 435,
+    "needs_review_records": 0,
+    "approved_value_mappings": 901,
+    "verified_page_groups": 48,
+    "documents": 6
+  },
+  "output_sha256": {
+    "relative_header_value_period_gold.jsonl": "65681030f2698c8017c154b02fb0507540daba28725105e099cfe1dd25b9ce36",
+    "relative_header_value_period_need_review.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

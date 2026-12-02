@@ -1,0 +1,92 @@
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\.sgstr_bp11_final\\chunk\\benchmark\\data\\adaptation\\pdf",
+  "chunking_root": "E:\\DATN\\Gold provenance\\.sgstr_bp11_final\\chunk\\benchmark\\data\\adaptation\\chunks",
+  "semantic_publication_gate": false,
+  "c8_contract": "pre_verified_membership",
+  "publication_lifecycle": "LEGACY_EARLY_PUBLICATION",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 1936,
+  "pages": 220,
+  "documents": 19,
+  "include_pdf_manifest": "E:\\DATN\\Gold provenance\\.sgstr_bp11_final\\chunk\\benchmark\\data\\adaptation\\splits\\dev\\pdf_manifest.jsonl",
+  "included_source_files": [
+    "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.pdf",
+    "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf",
+    "ABI_Baocaotaichinh_Q3_2025.pdf",
+    "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+    "BCE_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+    "BCE_Baocaotaichinh_Q1_2025_Congtyme.pdf",
+    "BCE_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+    "BCE_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+    "BCE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "FPT_Baocaotaichinh_6T_2024_Soatxet_Congtyme.pdf",
+    "FPT_Baocaotaichinh_Q2_2023_Congtyme.pdf",
+    "FPT_Baocaotaichinh_Q2_2024_Congtyme.pdf",
+    "FPT_Baocaotaichinh_Q3_2023_Hopnhat.pdf",
+    "FPT_Baocaotaichinh_Q3_2024_Congtyme.pdf",
+    "FPT_Baocaotaichinh_Q3_2024_Hopnhat.pdf",
+    "HPG_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+    "HPG_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+    "HPG_Baocaotaichinh_Q4_2024_Hopnhat.pdf",
+    "HPG_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+    "vi_baocaotaichinh_q2_2025pdf.pdf"
+  ],
+  "decision_counts": {
+    "ABSTAIN": 1013,
+    "KEEP_VERIFIED": 698,
+    "RECONCILE": 225
+  },
+  "decision_reason_counts": {
+    "HEADER_CONTEXT_INCOMPLETE": 464,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 245,
+    "NO_UNIQUE_ROW_MATCH": 24,
+    "CHILD_HEADERS_NOT_ALIGNED": 1,
+    "RANGE_START_UNVERIFIED": 4,
+    "OCR_DATE_TOKEN_INVALID": 61,
+    "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 204,
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 698,
+    "PARENT_ASSIGNMENT_AMBIGUOUS": 7,
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 225,
+    "TABLE_AS_OF_DATE_MISSING": 3
+  },
+  "e1_status_counts": {
+    "PASS": 1912,
+    "FAIL": 24
+  },
+  "e2_status_counts": {
+    "FAIL": 1013,
+    "PASS": 923
+  },
+  "e2_failure_reasons": {
+    "HEADER_CONTEXT_INCOMPLETE": 464,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 245,
+    "E1_NOT_SUCCESSFUL": 24,
+    "CHILD_HEADERS_NOT_ALIGNED": 1,
+    "RANGE_START_UNVERIFIED": 4,
+    "OCR_DATE_TOKEN_INVALID": 61,
+    "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 204,
+    "PARENT_ASSIGNMENT_AMBIGUOUS": 7,
+    "TABLE_AS_OF_DATE_MISSING": 3
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 1936
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 139.97491039999295,
+  "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+  "decisions_sha256": "049c94bf8d87627ef0ccf07f5a2172e2444b12aa4c1eac6c197b71bda65e1996",
+  "source_evidence_sha256": "ac19bca7d75660ac0c1c60fad3bcb262a51d2f47ef48eda31da39f5808315e9c",
+  "page_processing_sha256": "321b5f7a9f4a7d64832e57749cbb0adb99f135558815d1dde5f3f7cd2e793daf",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER"
+}

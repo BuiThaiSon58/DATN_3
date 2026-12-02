@@ -1,0 +1,68 @@
+{
+  "schema_version": "rq1c_dev_test_unified_benchmark_v1",
+  "status": "UNIFIED_BENCHMARK_EVALUATED_NOT_FROZEN",
+  "active_dataset_name": "RQ1C_DEV_TEST_BENCHMARK",
+  "development_splits": {
+    "DEV_ACTIVE": "chunk/benchmark/pdf/dev",
+    "TEST_USED_FOR_DEVELOPMENT": "chunk/benchmark/pdf/test"
+  },
+  "final_evaluation_sets": {
+    "FINAL_EVALUATION_GOLD": "chunk/benchmark/deferred/annotated_35pdf_set_not_in_use"
+  },
+  "pdf_count": 20,
+  "chunk_counts": {
+    "text": 2785,
+    "table_row": 954
+  },
+  "clean_chunks": 3739,
+  "benchmark_records": 812,
+  "human_approved_gold_records": 812,
+  "retained_core_records": 377,
+  "relative_header_records": 435,
+  "legacy_core_records_excluded_after_rerun": 102,
+  "relative_rows_reproduced_by_corpus_pass": 234,
+  "relative_rows_added_from_pdf_verified_page_pass": 201,
+  "temporal_extraction_policy": "RQ1A_EXPLICIT_ONLY_UNKNOWN_FOR_UNRESOLVED_RELATIVE_HEADERS",
+  "schema_policy": "CORE_POPULATION_SCHEMAS_PRESERVED",
+  "excluded_record_policy": "NOT_EMITTED_ROWS_ARE_EXCLUDED_NOT_NEGATIVE",
+  "gold_prediction_leakage": false,
+  "bm25_run": false,
+  "hashes": {
+    "chunking/chunks_clean.jsonl": "af921794b58638e78d4d5f71fedfc87cc75a2ebb8b51b5eeb277b623af467066",
+    "source/benchmark_records.jsonl": "6786d1a4642d2b7d8f186f73220a469c3ee05f32b298640f6a0aabd7d966e01a",
+    "source/excluded_legacy_gold_records.jsonl": "e15c2dfb8ce7d6fad0f0cf6f38714ff0d3d95cc737035ea4c1b370709b88f23d",
+    "sealed/value_period_gold.jsonl": "43933997805ddfcf67969e7ff023068da79532e6895cf2fbbc077aadf1ab0685",
+    "sealed/extracted_provenance.jsonl": "318a56271270fe33e73077436c448a15af85d0a27ec6badf97d5baab5909d11f",
+    "source/verified_relative_pages.jsonl": "39ba9a117b0872106ae1bd4b760ab799449daf59e6398c2f2e90457f76758773"
+  },
+  "sgstr_evaluation": {
+    "inference_completed_before_gold_access": true,
+    "active_run": "chunk/benchmark/evaluation/sgstr_dev_test_current",
+    "records": 812,
+    "initial_mismatches": 486,
+    "mismatches_corrected": 364,
+    "mismatches_reconciled_wrong": 2,
+    "false_corrections_of_initially_correct": 0,
+    "evaluation_summary_sha256": "2c332c9588f2ad8c5cd33f83cc0d2471c80d54587302423817645e9756f0a268",
+    "candidate_outcomes_sha256": "632c38cfff525b7c65b1978ef7eba7cb1baa97cde749192be23dad62b82f62a0",
+    "inference_manifest_sha256": "921ef2ccca71be0d5f3a2465670115630216a6375e4d243b7430d9319d9b9598",
+    "abstain_analysis_sha256": "c9dc56a338b76d51eadb6ccd57263e0d9226cd6ffdf8bd3714a4d9842d289c09",
+    "mismatch_recovery_metric_sha256": "37a959548b02be7db0a197053de539027f9ef4db8a39e4a69d3a09d797d470b1",
+    "mismatch_recovery_report_sha256": "1ec5db1bf19cdbece0b90b5ca8b8f6bd52d7caae6b22e6b7e69679269a55405a"
+  },
+  "final_evaluation_gold": {
+    "folder_name_retained_for_path_compatibility": "deferred/annotated_35pdf_set_not_in_use",
+    "dev_and_test_excluded_as_final_gold": true,
+    "pdf_files": 35,
+    "pdf_files_with_table_rows": 33,
+    "all_table_rows": 2939,
+    "human_approved_gold_records": 2923,
+    "excluded_records": 16,
+    "gold_file": "deferred/annotated_35pdf_set_not_in_use/value_period_gold.jsonl",
+    "gold_sha256": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86",
+    "sgstr_evaluation_status": "CANCELLED_OUTPUTS_REMOVED",
+    "sgstr_inference_completed_before_gold_access": false,
+    "sgstr_run_dir": null,
+    "evaluation_results": null
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "base_manifest": {
+    "path": "chunk/benchmark/data/final_test_v2/FINAL_V2_MATCHED_SUBSET_MANIFEST.json",
+    "sha256": "2b508c366a47128dd432356917ba30367f1758963e245c5e8dcdda70919cd7e8"
+  },
+  "additional_v1_only_reasons": [
+    {
+      "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0010_table_001",
+      "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 10,
+      "annotation_status": "HUMAN_APPROVED",
+      "disposition": "NO_MATCHING_EXTRACTED_TABLE_ROW",
+      "reason": "Final v1 nhận diện dòng bảng từ native text. Final v2 chạy OCR thành công ở trang 10 nhưng raw và clean chỉ có ba chunk text, không có dòng bảng và không có dòng bị reject ở trang này.",
+      "matched_subset_eligible": false
+    },
+    {
+      "chunk_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat_p0010_table_002",
+      "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 10,
+      "annotation_status": "HUMAN_APPROVED",
+      "disposition": "NO_MATCHING_EXTRACTED_TABLE_ROW",
+      "reason": "Final v1 nhận diện dòng bảng từ native text. Final v2 chạy OCR thành công ở trang 10 nhưng raw và clean chỉ có ba chunk text, không có dòng bảng và không có dòng bị reject ở trang này.",
+      "matched_subset_eligible": false
+    }
+  ],
+  "three_ocr_pdf_subset": {
+    "pdfs": [
+      "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+      "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf"
+    ],
+    "matched_scoring_pairs": [],
+    "reason": "Không có dòng bảng tương ứng xác định được giữa hai bản trên ba PDF."
+  }
+}

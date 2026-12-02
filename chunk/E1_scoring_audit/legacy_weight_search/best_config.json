@@ -1,0 +1,65 @@
+{
+  "schema_version": "e1_optimization_result_v1",
+  "status": "DEVELOPMENT_FIXED_CANDIDATE_OPTIMIZATION_COMPLETE",
+  "population": {
+    "gold_records": 878,
+    "joined_records": 878,
+    "missing_candidate_records": [],
+    "candidate_recall_count": 862,
+    "candidate_recall_rate": 0.9817767653758542
+  },
+  "baseline": {
+    "weights": {
+      "bbox": 0.25,
+      "row_label": 0.3,
+      "ordered_values": 0.4,
+      "table_title": 0.05
+    },
+    "total_score_min": 0.8,
+    "unique_margin_min": 0.1,
+    "metrics": {
+      "records": 878,
+      "top1_accuracy": 0.9817767653758542,
+      "acceptance_rate": 0.9954441913439636,
+      "correct_accepted_rate": 0.9772209567198178,
+      "accepted_precision": 0.9816933638443935,
+      "wrong_accepted_rate": 0.018223234624145785,
+      "accepted": 874,
+      "correct_accepted": 858,
+      "wrong_accepted": 16,
+      "worst_pdf_correct_accepted_rate": 0.8235294117647058
+    }
+  },
+  "selected": {
+    "weights": {
+      "bbox": 0.29,
+      "row_label": 0.65,
+      "ordered_values": 0.01,
+      "table_title": 0.05
+    },
+    "total_score_min": 0.8,
+    "unique_margin_min": 0.1,
+    "metrics": {
+      "records": 878,
+      "top1_accuracy": 0.9817767653758542,
+      "acceptance_rate": 0.9726651480637813,
+      "correct_accepted_rate": 0.9635535307517085,
+      "accepted_precision": 0.990632318501171,
+      "wrong_accepted_rate": 0.009111617312072893,
+      "accepted": 854,
+      "correct_accepted": 846,
+      "wrong_accepted": 8,
+      "worst_pdf_correct_accepted_rate": 0.8235294117647058
+    }
+  },
+  "search": {
+    "coarse_weight_trials": 1771,
+    "fine_weight_trials": 491,
+    "decision_trials": 25
+  },
+  "limitations": [
+    "All records are first-pass UNIQUE_MATCH; NO_MATCH and AMBIGUOUS abstention are not represented.",
+    "Candidate hypotheses are fixed and baseline-generated; results support scoring/acceptance claims only.",
+    "All PDFs are exposed development data; an unseen final test is still required."
+  ]
+}

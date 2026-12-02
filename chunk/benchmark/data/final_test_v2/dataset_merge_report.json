@@ -1,0 +1,11 @@
+{
+  "pdf_giu_nguyen_ket_qua_trich_xuat": 41,
+  "pdf_thay_ket_qua_trich_xuat": [
+    "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf"
+  ],
+  "dong_ban_goc_duoc_thay": 20,
+  "dong_ocr_duoc_nhap": 85,
+  "ghi_chu": "Chọn theo thống kê đầu vào Final v1 trước khi xem kết quả SG-STR. Chọn PDF dùng lớp chữ gốc trên mọi trang và có dưới 20 dòng bảng thô."
+}

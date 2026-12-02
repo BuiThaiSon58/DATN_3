@@ -1,0 +1,17 @@
+{
+  "Development": [
+    "results\\development\\sgstr_v1_0_official_20261128\\decisions.jsonl",
+    "results\\development\\sgstr_v1_0_official_20261128\\source_evidence.jsonl",
+    "results\\development\\sgstr_v1_0_official_20261128\\evaluation\\candidate_outcomes.csv"
+  ],
+  "Adaptation dev": [
+    "results\\adaptation\\dev\\sgstr_v1_0_recheck_20261126\\decisions.jsonl",
+    "results\\adaptation\\dev\\sgstr_v1_0_recheck_20261126\\source_evidence.jsonl",
+    "results\\adaptation\\dev\\sgstr_c8_contract_verified\\gold_evaluation_records.jsonl"
+  ],
+  "Adaptation test": [
+    "results\\adaptation\\test\\sgstr_main_verified_c8\\decisions.jsonl",
+    "results\\adaptation\\test\\sgstr_main_verified_c8\\source_evidence.jsonl",
+    "results\\adaptation\\test\\sgstr_main_verified_c8\\gold_evaluation_records.jsonl"
+  ]
+}

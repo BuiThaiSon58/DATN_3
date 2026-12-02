@@ -1,0 +1,19 @@
+{
+  "record_id": "R000113",
+  "target_value_index": 0,
+  "stage1_result": {
+    "status": "DETERMINED",
+    "statement_type": "INCOME_STATEMENT",
+    "evidence_token_ids": [
+      "L010_T002",
+      "L010_T003",
+      "L010_T004",
+      "L010_T005",
+      "L010_T006",
+      "L010_T007",
+      "L010_T008"
+    ],
+    "reason_code": null
+  },
+  "prompt_characters": 14281
+}

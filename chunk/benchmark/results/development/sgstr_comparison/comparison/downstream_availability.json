@@ -1,0 +1,11 @@
+{
+  "status": "NOT_AVAILABLE",
+  "reason": "The 812-record dev/test benchmark has no query_id/frozen Top-30 mapping, and its chunk_id intersection with the RQ1 frozen pool is empty.",
+  "benchmark_records": 812,
+  "benchmark_query_ids": 0,
+  "rq1_frozen_pool_unique_candidates": 841,
+  "chunk_id_intersection": 0,
+  "hard_filtering_executed": false,
+  "soft_reranking_executed": false,
+  "per_query_metrics_executed": false
+}

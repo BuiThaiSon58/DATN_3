@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "E:\DATN\Gold provenance\.sgstr_bp11_runtime\chunk\benchmark\src\sgstr\pipeline.py", line 343, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "E:\DATN\Gold provenance\.sgstr_bp11_runtime\chunk\benchmark\src\sgstr\pipeline.py", line 112, in main
+    raise FileExistsError(f"Refusing to overwrite non-empty output: {args.output_dir}")
+FileExistsError: Refusing to overwrite non-empty output: E:\DATN\Gold provenance\chunk\benchmark\results\begin_period_v1_1\phase_2_reopened_20261128\reference_v1_0\adaptation_dev\semantic_v3

@@ -1,0 +1,760 @@
+{
+  "conclusion": "EVIDENCE_INSUFFICIENT",
+  "documents": {
+    "2025": {
+      "pdf": "data/development/pdf/test/ADP_Baocaotaichinh_Q2_2025.pdf",
+      "pdf_pages": 32,
+      "ocr_pages": 32,
+      "pages": {
+        "1": {
+          "native_characters": 429,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0001_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "2": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0002_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "3": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0003_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "4": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0004_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "5": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0005_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 6,
+              "text": "- Bang cân đối kế toán 03 -05"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "6": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0006_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "7": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0007_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "8": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0008_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 4,
+              "text": "BANG CAN DOI KE TOÁN"
+            },
+            {
+              "line": 8,
+              "text": "Chỉ tiêu Mãsế Thuyết Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "9": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0009_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 4,
+              "text": "BANG CAN DOI KE TOÁN"
+            },
+            {
+              "line": 8,
+              "text": "Chỉ tiêu mash Thuyết Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "10": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0010_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 3,
+              "text": "BANG CAN DOI KE TOÁN"
+            },
+            {
+              "line": 7,
+              "text": "Chỉ tiêu Mãsếệ Thuyết Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "11": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0011_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "12": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0012_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "13": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0013_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "14": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0014_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 29,
+              "text": "Niên độ kế toán của Công ty bắt đầu từ ngày 01/01 và kết thúc vào ngày 31/12 hàng năm."
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "15": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0015_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "16": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0016_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 10,
+              "text": "Cuối niên độ kế toán, nếu giá trị hàng tồn kho không thu hồi đủ do bị hư hong, lỗi thời, giá bán bị giảm hoặc chi"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "17": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0017_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 51,
+              "text": "quốc gia thì phản ánh trên Bảng cân đối kế toán và phân bổ dần vào doanh thu / chỉ phí tài chính."
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "18": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0018_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "19": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0019_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "20": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0020_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 9,
+              "text": "Số cuối ky Số đầu kỳ"
+            },
+            {
+              "line": 18,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 27,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 37,
+              "text": "Số cuối ky Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "21": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0021_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 6,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 33,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 41,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "22": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0022_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 9,
+              "text": "Số dư đầu năm 66.370.926.177 54.794.186.991 10.806.957.016 2.845.924.309 6.050.949.697 140.868.944.190"
+            },
+            {
+              "line": 20,
+              "text": "Số dư đầu năm 48.852.952.030 53.446.020.322 9.669.309.340 2.843.216.435 4.904.819.522 119.716.317.649"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "23": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0023_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 9,
+              "text": "Số dư đầu năm 24.248.072.436 - - - - 24.248.072.436"
+            },
+            {
+              "line": 20,
+              "text": "Số dư đầu năm 8.244.344.631 - - - - 8.244.344.631"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "24": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0024_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 7,
+              "text": "Số cuối ky Số đầu kỳ"
+            },
+            {
+              "line": 26,
+              "text": "Số đầu kỳ Số phải nộp Số đã thực nộp Số cuối kỳ"
+            },
+            {
+              "line": 45,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "25": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0025_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 10,
+              "text": "Số dư đầu năm trước 230.398.500.000 - - - 7.235.180.969 49.556.530.919 287.190.211.888"
+            },
+            {
+              "line": 23,
+              "text": "(So dư dau năm nay)"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "26": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0026_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 7,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 24,
+              "text": "Số cuấi kỳ Số đầu kỳ ì"
+            },
+            {
+              "line": 37,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "27": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0027_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "28": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0028_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "29": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0029_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "30": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0030_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "31": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0031_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 36,
+              "text": "Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "32": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2025/p0032_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 8,
+              "text": "Số cuối kỳ Số đầu ky Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 33,
+              "text": "6. SO LIEU SO SANH AA ="
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        }
+      }
+    },
+    "2026": {
+      "pdf": "data/development/pdf/test/ADP_Baocaotaichinh_Q2_2026.pdf",
+      "pdf_pages": 35,
+      "ocr_pages": 34,
+      "pages": {
+        "1": {
+          "native_characters": 2156,
+          "native_matching_lines": [],
+          "retained_ocr_input": null,
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "2": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0002_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "3": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0003_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "4": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0004_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "5": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0005_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "6": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0006_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 6,
+              "text": "Chỉ tiêu Mã Thuyết — cị oudiky Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "7": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0007_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 6,
+              "text": "Chỉ tiêu in \"Ð kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "8": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0008_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "9": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0009_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "10": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0010_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "11": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0011_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 38,
+              "text": "Niên độ kế toán của Công ty bắt đầu từ ngày 01/01 và kết thúc vào ngày 31/12 hàng năm. o>"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "12": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0012_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "13": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0013_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "14": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0014_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 47,
+              "text": "Cuối niên độ kế toán, nếu giá trị hàng tồn kho không thu hồi đủ do bị hư hóng, lỗi thời, giá ban bị giảm"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "15": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0015_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "16": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0016_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "17": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0017_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "18": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0018_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "19": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0019_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "20": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0020_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 42,
+              "text": "trước nhưng năm nay mới phát hiện dẫn đến phải điều chỉnh số du đầu năm phan lợi nhuận sau thuế chưa"
+            },
+            {
+              "line": 43,
+              "text": "phân phối thì doanh nghiệp phải điều chỉnh tăng hoặc giảm số dư đầu năm của TK 4211 - Lợi nhuận sau"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "21": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0021_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "22": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0022_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "23": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0023_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 9,
+              "text": "Các khoản tiền và tương đương tiền doanh nghiệp Số cuối kỳ Số đầu ky"
+            },
+            {
+              "line": 26,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 35,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "24": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0024_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 8,
+              "text": "Số cuối ky Số đầu ky"
+            },
+            {
+              "line": 20,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 31,
+              "text": "Số cuối kỳ Số đầu kỳ 66"
+            },
+            {
+              "line": 40,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "25": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0025_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "26": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0026_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "27": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0027_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 7,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 25,
+              "text": "Số đầu kỳ Số phải nộp Số đã thực nộp Số cuối kỳ"
+            },
+            {
+              "line": 41,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "28": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0028_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "29": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0029_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 7,
+              "text": "_— Số cuối kỳ _ _ Số đầu kỳ _"
+            },
+            {
+              "line": 22,
+              "text": "Số cuối kỳ Số đầu kỳ"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "30": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0030_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "31": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0031_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "32": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0032_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "33": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0033_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [],
+          "ocr_exact_year_end_matches": []
+        },
+        "34": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0034_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 38,
+              "text": "Số đầu ky"
+            }
+          ],
+          "ocr_exact_year_end_matches": []
+        },
+        "35": {
+          "native_characters": 0,
+          "native_matching_lines": [],
+          "retained_ocr_input": "data/development/chunks/test/ocr_cache/ADP_Baocaotaichinh_Q2_2026/p0035_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json",
+          "ocr_matching_lines": [
+            {
+              "line": 9,
+              "text": "Số cuối ky Số đầu kỳ Số cuối kỳ Số đầu kỳ"
+            },
+            {
+              "line": 28,
+              "text": "ngày kết thúc niên độ kế toán."
+            },
+            {
+              "line": 40,
+              "text": "9. Số liệu so sánh"
+            },
+            {
+              "line": 41,
+              "text": "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12"
+            }
+          ],
+          "ocr_exact_year_end_matches": [
+            "31 thang 12\nnam 2025"
+          ]
+        }
+      }
+    }
+  },
+  "checks": {
+    "direct_pdf_image": "Ảnh PDF trang 32 in 31/12/2024. Đây là bằng chứng để người đọc kiểm chứng, nhưng ngày đó không có trong các kênh máy đọc đã khóa.",
+    "direct_machine_readable": "Không thấy ngày đầy đủ 31/12/2024 trong native text hoặc OCR đã khóa trên 32 trang.",
+    "comparative_reporting_year": "Trang 32 xác nhận năm 2024 nhưng chỉ nêu chung báo cáo tài chính. OCR mất ngày.",
+    "fiscal_calendar": "Trang 14 ghi niên độ 01/01 đến 31/12 hằng năm.",
+    "column_link": "Trang 8 và bảng giá trị ghi sổ trang 32 khớp số đầu kỳ tiền (9.757.936.691), đầu tư (102.000.000.000) và phải thu khách hàng (68.285.939.397). Liên kết số dư chưa xác nhận trực tiếp ngày tham chiếu của cột.",
+    "scope_check": "Trang 5 liệt kê bảng cân đối và các báo cáo khác trong cùng tài liệu. Bìa ghi kỳ 01/04–30/06/2025, còn bảng cân đối trang 8–10 ghi 31/03/2025. Không dùng kỳ trên bìa để suy ngày của bảng."
+  },
+  "condition_for_derived_resolution": [
+    "Cột có vai trò số dư đầu kỳ đã xác minh.",
+    "Bằng chứng xác nhận số dư thuộc đúng báo cáo và đúng kỳ so sánh, tách khỏi kỳ so sánh của báo cáo dòng tiền/kết quả.",
+    "Năm so sánh và quy tắc niên độ áp dụng cho báo cáo đối chiếu được xác minh riêng.",
+    "Ngày suy ra khớp cột và không có ngoại lệ điều chỉnh số đầu kỳ chưa giải thích.",
+    "Không còn ngày hợp lệ khác hoặc nguồn chưa xác minh có khả năng thay đổi kết quả."
+  ],
+  "counterexamples": {
+    "quarter_opening": "Header và phạm vi chỉ ngày đầu quý được ưu tiên theo vai trò nguồn. Niên độ kết thúc 31/12 không làm ngày đầu quý thành 31/12.",
+    "non_calendar_fiscal_year": "Chỉ suy ngày từ mốc kết thúc niên độ thực tế của báo cáo đối chiếu và năm xác minh được, không mặc định 31/12.",
+    "restated_opening": "Nếu có điều chỉnh hoặc phân loại lại liên quan đến cột đích, phải xác minh ngày của số đã điều chỉnh. Nếu chưa rõ, UNVERIFIED.",
+    "other_statement": "Ngày báo cáo kết quả kinh doanh hoặc lưu chuyển tiền tệ không cung cấp ngày so sánh cho bảng tình hình tài chính.",
+    "explicit_column_date": "Ngày riêng của cột là bằng chứng trực tiếp. Nếu một bằng chứng khác vẫn áp dụng và đưa ra ngày khác thì ABSTAIN.",
+    "multiple_applicable_dates": "Hai ngày áp dụng hợp lệ gây xung đột. Ngày cạnh tranh chưa đủ phạm vi cũng giữ UNVERIFIED."
+  }
+}

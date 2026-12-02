@@ -1,0 +1,46 @@
+{
+  "status": "PENDING_APPROVAL",
+  "required": [
+    {
+      "id": "A01",
+      "requirement": "Tất cả kiểm thử cũ, mới và fixture nguồn đạt."
+    },
+    {
+      "id": "A02",
+      "requirement": "Không thay đổi hành vi ngoài BEGIN_PERIOD. So sánh từng bản ghi và từng giả thuyết ngoài phạm vi."
+    },
+    {
+      "id": "A03",
+      "requirement": "Không có dòng đúng v1.0 chuyển sai trên PS-EM hoặc VPM-EM ở bất kỳ tập nào."
+    },
+    {
+      "id": "A04",
+      "requirement": "Không có false correction mới so với v1.0."
+    },
+    {
+      "id": "A05",
+      "requirement": "Không có công bố sai mới, kể cả khi dòng đã sai ở v1.0."
+    },
+    {
+      "id": "A06",
+      "requirement": "Ít nhất một dòng sai thành đúng hoặc một công bố đúng mới có đủ bằng chứng."
+    },
+    {
+      "id": "A07",
+      "requirement": "Mọi quyết định BEGIN_PERIOD mới có dấu vết đúng hợp đồng và không công bố khi còn ngày cạnh tranh chưa xác minh."
+    },
+    {
+      "id": "A08",
+      "requirement": "Không dùng ngoại lệ theo doanh nghiệp, PDF, Gold hay truy vấn trong inference."
+    },
+    {
+      "id": "A09",
+      "requirement": "Tái lập được từ snapshot, đầu vào đã ghi nhận và predictions đã khóa."
+    },
+    {
+      "id": "A10",
+      "requirement": "Không truy cập Final trong cả ba phase. Dữ liệu và release v1.0 giữ nguyên."
+    }
+  ],
+  "decision": "Chỉ chấp nhận nếu tất cả tiêu chí bắt buộc đạt."
+}

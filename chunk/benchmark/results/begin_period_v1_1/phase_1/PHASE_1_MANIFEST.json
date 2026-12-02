@@ -1,0 +1,44 @@
+{
+  "status": "PHASE_1_BLOCKED",
+  "method": "SG-STR v1.0",
+  "release_checksums": {
+    "sgstr_source.tar.gz": "07e67021bc87db0a190e5393dba401d0ae6c820200185f00b01b080ac6da8e68",
+    "freeze_manifest.json": "060163718ce602e04c3be6ea207c381ddd2ab1c71208feee90e97703a24d7e82",
+    "regression_report.json": "1328d3ceec1d1a39b103f6cc505a6a4393c7b0a73ae0afd73ab46c75fb3fa73d",
+    "dependencies.txt": "229852a711612540a97e0c5cbc3aaf270725ef495c3d03338102f52d3aacd62c"
+  },
+  "verified_archived_files": 168,
+  "inputs_sha256": {
+    "configs/methods/sgstr.json": "b858c9d22eb698d2caf9dbcbb0ece270a8657297951e41d4aaf3bd766aab289d",
+    "data/adaptation/chunks/chunks_clean.jsonl": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+    "data/adaptation/gold/value_period_gold.jsonl": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86",
+    "data/adaptation/pdf/BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf": "3c3f6c39c9ca9f737c3d8d52893d7320be29dbb1a4bcecfdf062fad2b45106d2",
+    "data/adaptation/pdf/GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": "7f0a956ecd8bd72e30355cd4c5ee41ab9075ea858cad28a2f285536c0dcbaa57",
+    "data/development/chunks/chunks_clean.jsonl": "af921794b58638e78d4d5f71fedfc87cc75a2ebb8b51b5eeb277b623af467066",
+    "data/development/gold/value_period_gold.jsonl": "43933997805ddfcf67969e7ff023068da79532e6895cf2fbbc077aadf1ab0685",
+    "results/adaptation/dev/sgstr_c8_contract_verified/gold_evaluation_records.jsonl": "ac1b431f7491ff00b6fd49323c2a0f273a63c3c305b23fe5bb21fa6581350bbd",
+    "results/adaptation/dev/sgstr_v1_0_recheck_20261126/decisions.jsonl": "2541ebd659edd9ec1cf3dc30c3991bf04d685fe91c28dd96f2bc72da5487c974",
+    "results/adaptation/dev/sgstr_v1_0_recheck_20261126/source_evidence.jsonl": "6999902861a391aefa04c0b11979afdc7f0a9191c1604d23d04f3c90ba5b9cf0",
+    "results/adaptation/test/sgstr_main_verified_c8/decisions.jsonl": "3382bf4d8ad721c4aa5f93aa4acbc1a25553fb8e770aaff42d0c3e5d78d39812",
+    "results/adaptation/test/sgstr_main_verified_c8/gold_evaluation_records.jsonl": "69f07a75cdbe240af002ba7f73a46a158b5498cd16e5119715258c9aa5987fd3",
+    "results/adaptation/test/sgstr_main_verified_c8/source_evidence.jsonl": "6918e7841939fc2a24e6a57472a85a5967f1f186ffd55731cc7aa83b0e4448f8",
+    "results/development/sgstr_v1_0_official_20261128/decisions.jsonl": "8d74a01ff2a7304bb56ec6f609bc860c8d2ce0094a3cfa8bd8651819d2fe38b8",
+    "results/development/sgstr_v1_0_official_20261128/evaluation/candidate_outcomes.csv": "6183788f10327280114e561a98fe9e658f128a3e9cba2c74804af0f10e2ebb78",
+    "results/development/sgstr_v1_0_official_20261128/source_evidence.jsonl": "45cd9189e34512b0907de66386663cd71f9d67e0c627fab38fd3ea8fa0a78120",
+    "results/sgstr_v1_0_analysis_20261128/input_sources.json": "c07dac0994cec403f69fc7349aacad6b32cad3cc8b2a65b99b8538e45c14b409",
+    "results/sgstr_v1_0_analysis_20261128/record_analysis.json": "d2d6e94cf4c738eadd58678fcdde29aac7c277f5716016707a53d5351e406cd2",
+    "results/sgstr_v1_0_analysis_20261128/supplemental_analysis.json": "827b167abd616406969af6925f4abd961b155d5559517cd2103791aef087556b"
+  },
+  "artifacts_sha256": {
+    "ACCEPTANCE_CRITERIA.json": "c8e004d6794ceeabffba001ebab5045bdc3db10f13fcb4b05d7c2ef7375515c4",
+    "BASELINE_VERSION_POLICY.md": "8593bd798b5dfb491dd2c359f270ea96635e30133b663d65d7d8788d7dac799d",
+    "BEGIN_PERIOD_COHORT.jsonl": "ffdec24caed6859418e9dc541d152ca8f76b39aeac42c1fa25c1e2e6a7bef322",
+    "BEGIN_PERIOD_CONTRACT.md": "4d6043460de5dfcb8e8256ff31677a52f5fdb5a81899ca98fe2e3814fb38081f",
+    "BEGIN_PERIOD_DIAGNOSTIC.json": "6be21db7ff10910b2855047ec2fed5b705744665e4ad2cd19efbb556849bfe5e",
+    "BEGIN_PERIOD_TEST_PLAN.md": "8551b49466c96780b2ad42bceb6e3c383578f265bd0e281fe3b0c8bf01da9c11",
+    "diagnose.py": "6752b2deb69e8a8ab96c6f2948fcc9fbc6e8f1c9672f2d2c39b78ddabae7acf7",
+    "PHASE_1_REPORT.md": "4790b0c21505bcc6381b4095b6122b6781bf71c47a9e3e9dda114ed9ecd55c24"
+  },
+  "final_accessed": false,
+  "candidate_inference_run": false
+}

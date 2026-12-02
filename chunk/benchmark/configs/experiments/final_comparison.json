@@ -1,0 +1,11 @@
+{
+  "dataset": "final_test",
+  "methods": [
+    "sgstr",
+    "pre_hsv",
+    "rule_based",
+    "semantic_v3",
+    "extracted"
+  ],
+  "scored_gold_status": "HUMAN_APPROVED"
+}

@@ -1,0 +1,184 @@
+{
+  "development": {
+    "raw": {
+      "text": 2818,
+      "table_row": 954
+    },
+    "clean": {
+      "text": 2785,
+      "table_row": 954
+    },
+    "rejected": {
+      "text": 33
+    },
+    "table_rejection_reasons": {},
+    "raw_to_clean_and_rejected_balance": true,
+    "duplicate_clean_ids": 0,
+    "page_sources": {
+      "ocr": 384,
+      "native": 441
+    },
+    "documents_by_observed_page_modes": {
+      "ocr": 5,
+      "native+ocr": 10,
+      "native": 5
+    },
+    "pages_with_table_rows": 127,
+    "structure_checks": {
+      "structured_flag": 937,
+      "empty_label": 0,
+      "empty_values": 17,
+      "missing_row_bbox": 17,
+      "multi_row_header": 4,
+      "long_10_15": 84,
+      "row_with_missing_value_bbox": 0,
+      "row_with_ordinal_gap_or_reorder": 0,
+      "evidence_count_diff": 0,
+      "values_contain_dash": 176,
+      "values_contain_unknown": 505
+    },
+    "clean_sha256": "af921794b58638e78d4d5f71fedfc87cc75a2ebb8b51b5eeb277b623af467066",
+    "gold_status_counts": {
+      "HUMAN_APPROVED": 812
+    },
+    "raw_records_exactly_preserved_after_filter": true,
+    "emitted_structured_row_value_counts": {
+      "2": 921,
+      "4": 15,
+      "3": 1
+    },
+    "example_structured_row_with_unknown_period": "AAM_Baocaotaichinh_2025_Kiemtoan_p0010_table_001"
+  },
+  "adaptation": {
+    "raw": {
+      "text": 5997,
+      "table_row": 2951
+    },
+    "clean": {
+      "text": 5968,
+      "table_row": 2939
+    },
+    "rejected": {
+      "text": 29,
+      "table_row": 12
+    },
+    "table_rejection_reasons": {
+      "DUPLICATE": 12
+    },
+    "raw_to_clean_and_rejected_balance": true,
+    "duplicate_clean_ids": 0,
+    "page_sources": {
+      "native": 134,
+      "ocr": 1465
+    },
+    "documents_by_observed_page_modes": {
+      "native+ocr": 9,
+      "ocr": 24,
+      "native": 2
+    },
+    "pages_with_table_rows": 347,
+    "structure_checks": {
+      "structured_flag": 2933,
+      "empty_label": 0,
+      "empty_values": 6,
+      "missing_row_bbox": 6,
+      "multi_row_header": 4,
+      "long_10_15": 259,
+      "row_with_missing_value_bbox": 0,
+      "row_with_ordinal_gap_or_reorder": 0,
+      "evidence_count_diff": 0,
+      "values_contain_dash": 157,
+      "values_contain_unknown": 723
+    },
+    "clean_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+    "gold_status_counts": {
+      "HUMAN_APPROVED": 2923,
+      "EXCLUDED": 16
+    },
+    "raw_records_exactly_preserved_after_filter": true,
+    "emitted_structured_row_value_counts": {
+      "2": 2810,
+      "3": 3,
+      "4": 118,
+      "6": 2
+    },
+    "example_structured_row_with_unknown_period": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026_p0042_table_001",
+    "empty_value_gold_status": {
+      "EXCLUDED": 6
+    }
+  },
+  "dpm_native": {
+    "raw": {
+      "text": 138
+    },
+    "clean": {
+      "text": 133
+    },
+    "rejected": {
+      "text": 5
+    },
+    "table_rejection_reasons": {},
+    "raw_to_clean_and_rejected_balance": true,
+    "duplicate_clean_ids": 0,
+    "page_sources": {
+      "native": 41
+    },
+    "documents_by_observed_page_modes": {
+      "native": 1
+    },
+    "pages_with_table_rows": 0,
+    "structure_checks": {},
+    "clean_sha256": "9be28ee144bbe73c62eeb722ef4922373ebe8c044267f204ca7fc58e50bbe3f8",
+    "matches_first_run": {
+      "chunks_clean.jsonl": true,
+      "chunks_raw.jsonl": true,
+      "page_processing.jsonl": true,
+      "processing_errors.jsonl": true,
+      "rejected_chunks.jsonl": true
+    }
+  },
+  "dpm_ocr": {
+    "raw": {
+      "text": 129,
+      "table_row": 44
+    },
+    "clean": {
+      "text": 128,
+      "table_row": 44
+    },
+    "rejected": {
+      "text": 1
+    },
+    "table_rejection_reasons": {},
+    "raw_to_clean_and_rejected_balance": true,
+    "duplicate_clean_ids": 0,
+    "page_sources": {
+      "ocr": 41
+    },
+    "documents_by_observed_page_modes": {
+      "ocr": 1
+    },
+    "pages_with_table_rows": 7,
+    "structure_checks": {
+      "structured_flag": 44,
+      "empty_label": 0,
+      "empty_values": 0,
+      "missing_row_bbox": 0,
+      "multi_row_header": 0,
+      "long_10_15": 4,
+      "row_with_missing_value_bbox": 0,
+      "row_with_ordinal_gap_or_reorder": 0,
+      "evidence_count_diff": 0,
+      "values_contain_dash": 6,
+      "values_contain_unknown": 0
+    },
+    "clean_sha256": "844bd2acbae2a98886dd53d1b5f323e97a7267bc1097a3e37b1fbcbaa89374ef",
+    "matches_first_run": {
+      "chunks_clean.jsonl": true,
+      "chunks_raw.jsonl": true,
+      "page_processing.jsonl": true,
+      "processing_errors.jsonl": true,
+      "rejected_chunks.jsonl": true
+    }
+  }
+}

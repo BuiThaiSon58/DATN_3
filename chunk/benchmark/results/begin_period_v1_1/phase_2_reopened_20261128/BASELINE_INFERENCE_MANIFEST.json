@@ -1,0 +1,20 @@
+{
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "dataset": "adaptation_dev",
+  "method": "semantic_v3_v1_0",
+  "configuration": {
+    "e2_change_level": "SEMANTIC_V3",
+    "semantic_publication_gate": false,
+    "c8_contract": "pre_verified_membership"
+  },
+  "records": 1936,
+  "pages": 220,
+  "artifact_sha256": {
+    "reference_v1_0/adaptation_dev/semantic_v3_predictions/decisions.jsonl": "049c94bf8d87627ef0ccf07f5a2172e2444b12aa4c1eac6c197b71bda65e1996",
+    "reference_v1_0/adaptation_dev/semantic_v3_predictions/manifest.json": "c652f5daf5964d3a530b24c1984061dab1bb896ce3c7e70c6b21611b9358c177",
+    "reference_v1_0/adaptation_dev/semantic_v3_predictions/page_processing.jsonl": "321b5f7a9f4a7d64832e57749cbb0adb99f135558815d1dde5f3f7cd2e793daf",
+    "reference_v1_0/adaptation_dev/semantic_v3_predictions/source_evidence.jsonl": "ac19bca7d75660ac0c1c60fad3bcb262a51d2f47ef48eda31da39f5808315e9c"
+  },
+  "release_sha256": "07e67021bc87db0a190e5393dba401d0ae6c820200185f00b01b080ac6da8e68",
+  "pdf_subset_sha256": "619077819bffd83a0aa98ff9b8fce1682a01b2d24a5c3d03d45b14defe19d3c4"
+}

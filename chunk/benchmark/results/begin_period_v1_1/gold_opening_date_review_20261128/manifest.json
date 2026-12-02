@@ -1,0 +1,20 @@
+{
+  "status": "BẢN HIỆU CHỈNH RIÊNG",
+  "source": "chunk\\benchmark\\data\\adaptation\\gold\\value_period_gold.jsonl",
+  "source_sha256": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86",
+  "source_audit": "chunk\\benchmark\\results\\begin_period_v1_1\\phase_1\\OPENING_DATE_GOLD_AUDIT.json",
+  "source_audit_sha256": "75239d6fe3c36e024b92be049e8c178a9af1c3d2a127bebc5f89e6a5cb53cf22",
+  "corrected_gold_sha256": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+  "change_log_sha256": "765614e0762acdd01aeed9a3736cac4c9cf5df62cc43cce674e2b4d888ecfd36",
+  "record_count": 2939,
+  "annotation_status_counts": {
+    "HUMAN_APPROVED": 2923,
+    "EXCLUDED": 16
+  },
+  "changed_by_pdf": {
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf": 65,
+    "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": 26
+  },
+  "changed_mappings": 91,
+  "note": "Chỉ đổi ngày của 91 ánh xạ có căn cứ rõ ở bảng tình hình tài chính. Dùng nhật ký để truy vết căn cứ mới. Chưa chấm lại và chưa dùng bản này thay thế Gold chính thức."
+}

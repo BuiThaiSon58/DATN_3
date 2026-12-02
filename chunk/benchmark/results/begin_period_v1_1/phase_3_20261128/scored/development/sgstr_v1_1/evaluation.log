@@ -1,0 +1,452 @@
+{
+  "classification": "RQ1C_STYLE_POSTHOC_EVALUATION_ON_INDEPENDENT_BENCHMARK",
+  "inference_completed_before_gold_access": true,
+  "inference_manifest_sha256": "ed44fd71cb178438abc71d6715d7915f920c29f60b942dbaea5dec93f4509a82",
+  "decisions_sha256": "081b2e03e89dea6b24231e1327c654e4cb6aaa6f62d83bd531dfd4cbeb0aa851",
+  "source_evidence_sha256": "d473e9acab39e2e755f7971bc545e6b2bc4fb39ce65f675117a5c78050d79771",
+  "gold_sha256": "43933997805ddfcf67969e7ff023068da79532e6895cf2fbbc077aadf1ab0685",
+  "extracted_provenance_sha256": "318a56271270fe33e73077436c448a15af85d0a27ec6badf97d5baab5909d11f",
+  "gold_status_counts": {
+    "HUMAN_APPROVED": 812,
+    "EXCLUDED": 0
+  },
+  "excluded_record_ids": [],
+  "populations": {
+    "all_approved": {
+      "records": 812,
+      "values": 1655,
+      "decision_counts": {
+        "KEEP_VERIFIED": 237,
+        "RECONCILE": 403,
+        "ABSTAIN": 172
+      },
+      "e1_status_counts": {
+        "PASS": 808,
+        "FAIL": 4
+      },
+      "e2_status_counts": {
+        "FAIL": 170,
+        "PASS": 642
+      },
+      "constraint_details": {
+        "c7_child_parent_conflict": {
+          "NOT_APPLICABLE": 170,
+          "NO_UNSUPPORTED_EXPLICIT_CHILD_RANGE_OVERRIDE": 640,
+          "C8_PRECEDES_C7": 2
+        },
+        "c8_parent_group_coverage": {
+          "NOT_APPLICABLE": 170,
+          "NO_PARENT_DERIVED_PERIOD_USED": 640,
+          "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED": 2
+        }
+      },
+      "constraint_failures": {
+        "c7_child_parent_conflict": 2,
+        "c8_parent_group_coverage": 2
+      },
+      "chunk_set_accuracy_before": 0.401478,
+      "chunk_set_accuracy_after": 0.897783,
+      "chunk_set_correct_before": 326,
+      "chunk_set_correct_after": 729,
+      "chunk_set_mismatches_before": 486,
+      "chunk_set_mismatches_corrected": 403,
+      "chunk_set_mismatches_reconciled_wrong": 0,
+      "chunk_set_mismatches_abstained": 83,
+      "chunk_set_mismatches_kept_unresolved": 0,
+      "correct_chunk_sets_abstained": 89,
+      "correct_chunk_sets_reconciled": 0,
+      "false_corrections_of_correct_sets": 0,
+      "value_mapping_accuracy_before": 0.399396,
+      "value_mapping_accuracy_after": 0.903927,
+      "value_mappings_correct_before": 661,
+      "value_mappings_correct_after": 1496,
+      "value_mappings_fixed": 835,
+      "value_mappings_harmed": 0,
+      "row_mapping_accuracy_before": 0.401478,
+      "row_mapping_accuracy_after": 0.897783,
+      "row_mapping_mismatches_before": 486,
+      "row_mapping_mismatches_corrected": 403,
+      "false_corrections_of_correct_mappings": 0,
+      "source_mapping_emitted_values": 1335,
+      "source_mapping_correct_values": 1335,
+      "source_mapping_precision": 1.0,
+      "abstain_reasons": {
+        "HEADER_CONTEXT_INCOMPLETE": 81,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 29,
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 24,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12,
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 11,
+        "NO_UNIQUE_ROW_MATCH": 4,
+        "OCR_DATE_TOKEN_INVALID": 4,
+        "TABLE_AS_OF_DATE_MISSING": 2,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 2,
+        "CHILD_HEADERS_NOT_ALIGNED": 2,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 1
+      },
+      "failure_group_counts": {
+        "UPSTREAM": 6,
+        "COLLECTION": 4,
+        "SCOPE": 55,
+        "SEMANTIC": 1,
+        "COMPLETION": 83
+      },
+      "failure_group_mapping_status_counts": {
+        "MAPPED": 149,
+        "UNMAPPED": 23
+      },
+      "unmapped_failure_reasons": {
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 11,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12
+      },
+      "mismatch_abstain_reasons": {
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 24,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 22,
+        "HEADER_CONTEXT_INCOMPLETE": 18,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12,
+        "OCR_DATE_TOKEN_INVALID": 4,
+        "TABLE_AS_OF_DATE_MISSING": 2,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 1
+      }
+    },
+    "dev": {
+      "records": 232,
+      "values": 464,
+      "decision_counts": {
+        "KEEP_VERIFIED": 215,
+        "RECONCILE": 0,
+        "ABSTAIN": 17
+      },
+      "e1_status_counts": {
+        "PASS": 230,
+        "FAIL": 2
+      },
+      "e2_status_counts": {
+        "PASS": 215,
+        "FAIL": 17
+      },
+      "constraint_details": {
+        "c7_child_parent_conflict": {
+          "NO_UNSUPPORTED_EXPLICIT_CHILD_RANGE_OVERRIDE": 215,
+          "NOT_APPLICABLE": 17
+        },
+        "c8_parent_group_coverage": {
+          "NO_PARENT_DERIVED_PERIOD_USED": 215,
+          "NOT_APPLICABLE": 17
+        }
+      },
+      "constraint_failures": {
+        "c7_child_parent_conflict": 0,
+        "c8_parent_group_coverage": 0
+      },
+      "chunk_set_accuracy_before": 1.0,
+      "chunk_set_accuracy_after": 1.0,
+      "chunk_set_correct_before": 232,
+      "chunk_set_correct_after": 232,
+      "chunk_set_mismatches_before": 0,
+      "chunk_set_mismatches_corrected": 0,
+      "chunk_set_mismatches_reconciled_wrong": 0,
+      "chunk_set_mismatches_abstained": 0,
+      "chunk_set_mismatches_kept_unresolved": 0,
+      "correct_chunk_sets_abstained": 17,
+      "correct_chunk_sets_reconciled": 0,
+      "false_corrections_of_correct_sets": 0,
+      "value_mapping_accuracy_before": 1.0,
+      "value_mapping_accuracy_after": 1.0,
+      "value_mappings_correct_before": 464,
+      "value_mappings_correct_after": 464,
+      "value_mappings_fixed": 0,
+      "value_mappings_harmed": 0,
+      "row_mapping_accuracy_before": 1.0,
+      "row_mapping_accuracy_after": 1.0,
+      "row_mapping_mismatches_before": 0,
+      "row_mapping_mismatches_corrected": 0,
+      "false_corrections_of_correct_mappings": 0,
+      "source_mapping_emitted_values": 430,
+      "source_mapping_correct_values": 430,
+      "source_mapping_precision": 1.0,
+      "abstain_reasons": {
+        "HEADER_CONTEXT_INCOMPLETE": 15,
+        "NO_UNIQUE_ROW_MATCH": 2
+      },
+      "failure_group_counts": {
+        "UPSTREAM": 2,
+        "COLLECTION": 0,
+        "SCOPE": 0,
+        "SEMANTIC": 0,
+        "COMPLETION": 15
+      },
+      "failure_group_mapping_status_counts": {
+        "MAPPED": 17
+      },
+      "unmapped_failure_reasons": {},
+      "mismatch_abstain_reasons": {}
+    },
+    "test": {
+      "records": 580,
+      "values": 1191,
+      "decision_counts": {
+        "KEEP_VERIFIED": 22,
+        "RECONCILE": 403,
+        "ABSTAIN": 155
+      },
+      "e1_status_counts": {
+        "PASS": 578,
+        "FAIL": 2
+      },
+      "e2_status_counts": {
+        "FAIL": 153,
+        "PASS": 427
+      },
+      "constraint_details": {
+        "c7_child_parent_conflict": {
+          "NOT_APPLICABLE": 153,
+          "NO_UNSUPPORTED_EXPLICIT_CHILD_RANGE_OVERRIDE": 425,
+          "C8_PRECEDES_C7": 2
+        },
+        "c8_parent_group_coverage": {
+          "NOT_APPLICABLE": 153,
+          "NO_PARENT_DERIVED_PERIOD_USED": 425,
+          "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED": 2
+        }
+      },
+      "constraint_failures": {
+        "c7_child_parent_conflict": 2,
+        "c8_parent_group_coverage": 2
+      },
+      "chunk_set_accuracy_before": 0.162069,
+      "chunk_set_accuracy_after": 0.856897,
+      "chunk_set_correct_before": 94,
+      "chunk_set_correct_after": 497,
+      "chunk_set_mismatches_before": 486,
+      "chunk_set_mismatches_corrected": 403,
+      "chunk_set_mismatches_reconciled_wrong": 0,
+      "chunk_set_mismatches_abstained": 83,
+      "chunk_set_mismatches_kept_unresolved": 0,
+      "correct_chunk_sets_abstained": 72,
+      "correct_chunk_sets_reconciled": 0,
+      "false_corrections_of_correct_sets": 0,
+      "value_mapping_accuracy_before": 0.165407,
+      "value_mapping_accuracy_after": 0.866499,
+      "value_mappings_correct_before": 197,
+      "value_mappings_correct_after": 1032,
+      "value_mappings_fixed": 835,
+      "value_mappings_harmed": 0,
+      "row_mapping_accuracy_before": 0.162069,
+      "row_mapping_accuracy_after": 0.856897,
+      "row_mapping_mismatches_before": 486,
+      "row_mapping_mismatches_corrected": 403,
+      "false_corrections_of_correct_mappings": 0,
+      "source_mapping_emitted_values": 905,
+      "source_mapping_correct_values": 905,
+      "source_mapping_precision": 1.0,
+      "abstain_reasons": {
+        "HEADER_CONTEXT_INCOMPLETE": 66,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 29,
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 24,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12,
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 11,
+        "OCR_DATE_TOKEN_INVALID": 4,
+        "NO_UNIQUE_ROW_MATCH": 2,
+        "TABLE_AS_OF_DATE_MISSING": 2,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 2,
+        "CHILD_HEADERS_NOT_ALIGNED": 2,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 1
+      },
+      "failure_group_counts": {
+        "UPSTREAM": 4,
+        "COLLECTION": 4,
+        "SCOPE": 55,
+        "SEMANTIC": 1,
+        "COMPLETION": 68
+      },
+      "failure_group_mapping_status_counts": {
+        "MAPPED": 132,
+        "UNMAPPED": 23
+      },
+      "unmapped_failure_reasons": {
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 11,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12
+      },
+      "mismatch_abstain_reasons": {
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 24,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 22,
+        "HEADER_CONTEXT_INCOMPLETE": 18,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12,
+        "OCR_DATE_TOKEN_INVALID": 4,
+        "TABLE_AS_OF_DATE_MISSING": 2,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 1
+      }
+    },
+    "core_rerun": {
+      "records": 377,
+      "values": 754,
+      "decision_counts": {
+        "KEEP_VERIFIED": 237,
+        "RECONCILE": 6,
+        "ABSTAIN": 134
+      },
+      "e1_status_counts": {
+        "PASS": 373,
+        "FAIL": 4
+      },
+      "e2_status_counts": {
+        "FAIL": 132,
+        "PASS": 245
+      },
+      "constraint_details": {
+        "c7_child_parent_conflict": {
+          "NOT_APPLICABLE": 132,
+          "NO_UNSUPPORTED_EXPLICIT_CHILD_RANGE_OVERRIDE": 243,
+          "C8_PRECEDES_C7": 2
+        },
+        "c8_parent_group_coverage": {
+          "NOT_APPLICABLE": 132,
+          "NO_PARENT_DERIVED_PERIOD_USED": 243,
+          "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED": 2
+        }
+      },
+      "constraint_failures": {
+        "c7_child_parent_conflict": 2,
+        "c8_parent_group_coverage": 2
+      },
+      "chunk_set_accuracy_before": 0.864721,
+      "chunk_set_accuracy_after": 0.880637,
+      "chunk_set_correct_before": 326,
+      "chunk_set_correct_after": 332,
+      "chunk_set_mismatches_before": 51,
+      "chunk_set_mismatches_corrected": 6,
+      "chunk_set_mismatches_reconciled_wrong": 0,
+      "chunk_set_mismatches_abstained": 45,
+      "chunk_set_mismatches_kept_unresolved": 0,
+      "correct_chunk_sets_abstained": 89,
+      "correct_chunk_sets_reconciled": 0,
+      "false_corrections_of_correct_sets": 0,
+      "value_mapping_accuracy_before": 0.876658,
+      "value_mapping_accuracy_after": 0.892573,
+      "value_mappings_correct_before": 661,
+      "value_mappings_correct_after": 673,
+      "value_mappings_fixed": 12,
+      "value_mappings_harmed": 0,
+      "row_mapping_accuracy_before": 0.864721,
+      "row_mapping_accuracy_after": 0.880637,
+      "row_mapping_mismatches_before": 51,
+      "row_mapping_mismatches_corrected": 6,
+      "false_corrections_of_correct_mappings": 0,
+      "source_mapping_emitted_values": 512,
+      "source_mapping_correct_values": 512,
+      "source_mapping_precision": 1.0,
+      "abstain_reasons": {
+        "HEADER_CONTEXT_INCOMPLETE": 80,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 29,
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 11,
+        "NO_UNIQUE_ROW_MATCH": 4,
+        "OCR_DATE_TOKEN_INVALID": 4,
+        "TABLE_AS_OF_DATE_MISSING": 2,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 2,
+        "CHILD_HEADERS_NOT_ALIGNED": 2
+      },
+      "failure_group_counts": {
+        "UPSTREAM": 6,
+        "COLLECTION": 4,
+        "SCOPE": 31,
+        "SEMANTIC": 0,
+        "COMPLETION": 82
+      },
+      "failure_group_mapping_status_counts": {
+        "MAPPED": 123,
+        "UNMAPPED": 11
+      },
+      "unmapped_failure_reasons": {
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 11
+      },
+      "mismatch_abstain_reasons": {
+        "DURATION_CUE_SCOPE_UNVERIFIED": 22,
+        "HEADER_CONTEXT_INCOMPLETE": 17,
+        "OCR_DATE_TOKEN_INVALID": 4,
+        "TABLE_AS_OF_DATE_MISSING": 2
+      }
+    },
+    "relative_header": {
+      "records": 435,
+      "values": 901,
+      "decision_counts": {
+        "KEEP_VERIFIED": 0,
+        "RECONCILE": 397,
+        "ABSTAIN": 38
+      },
+      "e1_status_counts": {
+        "PASS": 435
+      },
+      "e2_status_counts": {
+        "PASS": 397,
+        "FAIL": 38
+      },
+      "constraint_details": {
+        "c7_child_parent_conflict": {
+          "NO_UNSUPPORTED_EXPLICIT_CHILD_RANGE_OVERRIDE": 397,
+          "NOT_APPLICABLE": 38
+        },
+        "c8_parent_group_coverage": {
+          "NO_PARENT_DERIVED_PERIOD_USED": 397,
+          "NOT_APPLICABLE": 38
+        }
+      },
+      "constraint_failures": {
+        "c7_child_parent_conflict": 0,
+        "c8_parent_group_coverage": 0
+      },
+      "chunk_set_accuracy_before": 0.0,
+      "chunk_set_accuracy_after": 0.912644,
+      "chunk_set_correct_before": 0,
+      "chunk_set_correct_after": 397,
+      "chunk_set_mismatches_before": 435,
+      "chunk_set_mismatches_corrected": 397,
+      "chunk_set_mismatches_reconciled_wrong": 0,
+      "chunk_set_mismatches_abstained": 38,
+      "chunk_set_mismatches_kept_unresolved": 0,
+      "correct_chunk_sets_abstained": 0,
+      "correct_chunk_sets_reconciled": 0,
+      "false_corrections_of_correct_sets": 0,
+      "value_mapping_accuracy_before": 0.0,
+      "value_mapping_accuracy_after": 0.91343,
+      "value_mappings_correct_before": 0,
+      "value_mappings_correct_after": 823,
+      "value_mappings_fixed": 823,
+      "value_mappings_harmed": 0,
+      "row_mapping_accuracy_before": 0.0,
+      "row_mapping_accuracy_after": 0.912644,
+      "row_mapping_mismatches_before": 435,
+      "row_mapping_mismatches_corrected": 397,
+      "false_corrections_of_correct_mappings": 0,
+      "source_mapping_emitted_values": 823,
+      "source_mapping_correct_values": 823,
+      "source_mapping_precision": 1.0,
+      "abstain_reasons": {
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 24,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 1,
+        "HEADER_CONTEXT_INCOMPLETE": 1
+      },
+      "failure_group_counts": {
+        "UPSTREAM": 0,
+        "COLLECTION": 0,
+        "SCOPE": 24,
+        "SEMANTIC": 1,
+        "COMPLETION": 1
+      },
+      "failure_group_mapping_status_counts": {
+        "MAPPED": 26,
+        "UNMAPPED": 12
+      },
+      "unmapped_failure_reasons": {
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12
+      },
+      "mismatch_abstain_reasons": {
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 24,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 1,
+        "HEADER_CONTEXT_INCOMPLETE": 1
+      }
+    }
+  }
+}

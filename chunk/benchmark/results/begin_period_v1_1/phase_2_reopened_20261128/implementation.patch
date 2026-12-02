@@ -1,0 +1,63 @@
+--- v1.0/chunk/benchmark/src/sgstr/temporal_pipeline.py
++++ v1.1/chunk/benchmark/src/sgstr/temporal_pipeline.py
+@@ -35,6 +35,10 @@
+ from failure_taxonomy import classify_failure_reason, summarize_failures  # noqa: E402
+ 
+ 
++from begin_period import (
++    amount_pairs, apply_source_scope, build_target, collect_comparative_evidence,
++    direct_column_evidence, primary_statement_text, resolve_begin_period,
++)
+ from sgstr import E2_CONFIGS  # noqa: E402
+ 
+ 
+@@ -1120,6 +1124,11 @@
+         else:
+             base["opening_balance_status"] = "AMBIGUOUS_SOURCE_DATES"
+     base["temporal_evidence_candidates"] = temporal_evidence
++    base["begin_period_candidates"] = collect_comparative_evidence(page_texts, _source_dates)
++    base["begin_period_primary_pairs"] = amount_pairs(
++        line for text in page_texts.values() if primary_statement_text(text)
++        for line in text.splitlines()
++    )
+     return base
+ 
+ 
+@@ -1653,10 +1662,24 @@
+                 "table_period_context": table_period_context,
+                 "strict_relative_relation": True,
+             })
+-            direct_period, resolution_status = resolve_relative_period(
+-                source_header, reporting_period_detail, statement_type,
+-                relative_source_context if config.relative_source_context else source_context,
+-            )
++            begin_period_trace = None
++            if source_header.get("relative_semantic") == "BEGIN_PERIOD":
++                detail = reporting_period_detail or {}
++                path = header_paths[index]
++                target = build_target(
++                    page_number, value_index, path, page_text, table_region,
++                    semantic_context.get("local_lines") or [], detail.get("begin_period_primary_pairs") or set(),
++                )
++                scoped = apply_source_scope(detail.get("begin_period_candidates") or [], target)
++                scoped.extend(direct_column_evidence(path, target, _source_dates))
++                direct_period, resolution_status, begin_period_trace = resolve_begin_period(
++                    scoped, target, path.get("child_header") or {},
++                )
++            else:
++                direct_period, resolution_status = resolve_relative_period(
++                    source_header, reporting_period_detail, statement_type,
++                    relative_source_context if config.relative_source_context else source_context,
++                )
+             hypotheses.append({
+                 "value_index": value_index,
+                 "relative_semantic": source_header.get("relative_semantic"),
+@@ -1664,6 +1687,8 @@
+                 "resolution_status": resolution_status,
+                 "temporal_evidence_context": value_context,
+             })
++            if begin_period_trace is not None:
++                hypotheses[-1]["begin_period_evidence_trace"] = begin_period_trace
+             if direct_period is None:
+                 failed = copy.deepcopy(e2)
+                 failed["status"] = "FAIL"

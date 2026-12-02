@@ -1,0 +1,121 @@
+{
+  "splits": {
+    "dev": {
+      "before": {
+        "original_correct": 1120,
+        "original_accuracy": 0.581516,
+        "initial_mismatches": 806,
+        "corrected_mismatches": 178,
+        "mismatch_recovery_rate": 0.220844,
+        "false_corrections": 0,
+        "final_correct": 1298,
+        "final_accuracy": 0.673936,
+        "final_mismatches": 628,
+        "net_correct_gain": 178
+      },
+      "after": {
+        "original_correct": 1120,
+        "original_accuracy": 0.581516,
+        "initial_mismatches": 806,
+        "corrected_mismatches": 178,
+        "mismatch_recovery_rate": 0.220844,
+        "false_corrections": 0,
+        "final_correct": 1298,
+        "final_accuracy": 0.673936,
+        "final_mismatches": 628,
+        "net_correct_gain": 178
+      },
+      "before_vpm": {
+        "rows_original_value_exact": 1120,
+        "rows_original_value_exact_rate": 0.581516,
+        "rows_final_value_exact": 1298,
+        "rows_final_value_exact_rate": 0.673936
+      },
+      "after_vpm": {
+        "rows_original_value_exact": 1120,
+        "rows_original_value_exact_rate": 0.581516,
+        "rows_final_value_exact": 1298,
+        "rows_final_value_exact_rate": 0.673936
+      },
+      "decision_counts": {
+        "ABSTAIN": 1029,
+        "KEEP_VERIFIED": 691,
+        "RECONCILE": 206
+      },
+      "changed_gold_records": 0,
+      "changed_outcomes": {
+        "original_chunk_exact": 0,
+        "final_chunk_exact": 0,
+        "original_value_exact": 0,
+        "final_value_exact": 0,
+        "decision": 0
+      },
+      "old_results_sha256": "ac1b431f7491ff00b6fd49323c2a0f273a63c3c305b23fe5bb21fa6581350bbd",
+      "same_inference": true
+    },
+    "test": {
+      "before": {
+        "original_correct": 636,
+        "original_accuracy": 0.637914,
+        "initial_mismatches": 361,
+        "corrected_mismatches": 86,
+        "mismatch_recovery_rate": 0.238227,
+        "false_corrections": 6,
+        "final_correct": 716,
+        "final_accuracy": 0.718154,
+        "final_mismatches": 281,
+        "net_correct_gain": 80
+      },
+      "after": {
+        "original_correct": 636,
+        "original_accuracy": 0.637914,
+        "initial_mismatches": 361,
+        "corrected_mismatches": 86,
+        "mismatch_recovery_rate": 0.238227,
+        "false_corrections": 6,
+        "final_correct": 716,
+        "final_accuracy": 0.718154,
+        "final_mismatches": 281,
+        "net_correct_gain": 80
+      },
+      "before_vpm": {
+        "rows_original_value_exact": 636,
+        "rows_original_value_exact_rate": 0.637914,
+        "rows_final_value_exact": 716,
+        "rows_final_value_exact_rate": 0.718154
+      },
+      "after_vpm": {
+        "rows_original_value_exact": 636,
+        "rows_original_value_exact_rate": 0.637914,
+        "rows_final_value_exact": 716,
+        "rows_final_value_exact_rate": 0.718154
+      },
+      "decision_counts": {
+        "ABSTAIN": 682,
+        "RECONCILE": 112,
+        "KEEP_VERIFIED": 203
+      },
+      "changed_gold_records": 91,
+      "changed_outcomes": {
+        "original_chunk_exact": 0,
+        "final_chunk_exact": 0,
+        "original_value_exact": 0,
+        "final_value_exact": 0,
+        "decision": 0
+      },
+      "old_results_sha256": "69f07a75cdbe240af002ba7f73a46a158b5498cd16e5119715258c9aa5987fd3",
+      "same_inference": true
+    }
+  },
+  "combined": {
+    "n": 2923,
+    "original_correct": 1756,
+    "final_correct": 2014,
+    "original_accuracy": 0.6007526513855628,
+    "final_accuracy": 0.6890181320561067,
+    "corrected_mismatches": 264,
+    "false_corrections": 6
+  },
+  "gold_sha256": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+  "final_accessed": false
+}

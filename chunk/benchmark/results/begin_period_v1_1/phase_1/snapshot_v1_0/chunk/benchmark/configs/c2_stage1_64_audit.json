@@ -1,0 +1,30 @@
+{
+  "schema_version": "c2_runtime_config_v1",
+  "prompt_version": "c2_prompt_v1_3_stage1_64_audit",
+  "model": "qwen3:4b-q4_K_M",
+  "ollama_base_url": "http://127.0.0.1:11434",
+  "request_timeout_seconds": 240,
+  "max_transport_retries": 1,
+  "keep_alive": "5m",
+  "stage1": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 20,
+    "repeat_penalty": 1.0,
+    "num_predict": 64,
+    "num_ctx": 32768,
+    "seed": 20261104,
+    "think": false
+  },
+  "stage2": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 20,
+    "repeat_penalty": 1.0,
+    "num_predict": 1024,
+    "num_ctx": 32768,
+    "sample_count": 3,
+    "sample_seeds": [20261104, 20261105, 20261106],
+    "think": false
+  }
+}

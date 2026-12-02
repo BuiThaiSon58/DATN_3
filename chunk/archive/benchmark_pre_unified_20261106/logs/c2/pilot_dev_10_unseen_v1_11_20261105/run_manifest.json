@@ -1,0 +1,162 @@
+{
+  "schema_version": "c2_run_manifest_v1",
+  "run_id": "20261105T011113Z_run_d1fcc73041",
+  "created_at_utc": "2026-11-05T01:11:13.725305+00:00",
+  "status": "INFERENCE_COMPLETE",
+  "mode": "ACTUAL_LOCAL_INFERENCE",
+  "split": "dev",
+  "record_count": 10,
+  "value_count": 20,
+  "model": "qwen3:4b-q4_K_M",
+  "config_fingerprint": "d1fcc73041956c73827d600a51c1734caa0bcff1a3fe387624a3f62fe5c262e0",
+  "config": {
+    "schema_version": "c2_runtime_config_v1",
+    "prompt_version": "c2_prompt_v1_11",
+    "model": "qwen3:4b-q4_K_M",
+    "ollama_base_url": "http://127.0.0.1:11434",
+    "request_timeout_seconds": 240,
+    "max_transport_retries": 1,
+    "keep_alive": "5m",
+    "stage1": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 20,
+      "repeat_penalty": 1.0,
+      "num_predict": 256,
+      "num_ctx": 32768,
+      "seed": 20261104,
+      "think": false
+    },
+    "stage2": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 20,
+      "repeat_penalty": 1.0,
+      "num_predict": 1024,
+      "num_ctx": 32768,
+      "sample_count": 3,
+      "sample_seeds": [
+        20261104,
+        20261105,
+        20261106
+      ],
+      "think": false
+    }
+  },
+  "git_commit": "a393019366978414cf9e2e1f238ff7fb50f7bdc3",
+  "inputs": {
+    "stage1_path": "chunk/benchmark/inputs/qwen_stage1_input.jsonl",
+    "stage1_sha256": "ac51e52d7157480e60a42c1c5a7cf89430bba753936ea53b8dd97e97263a05e9",
+    "stage2_path": "chunk/benchmark/inputs/qwen_stage2_input.jsonl",
+    "stage2_sha256": "9a218482ed0b83e4e3612d4501ce068868b9723e7940c4fb0553e78a62c6c701"
+  },
+  "prompts": {
+    "stage1_sha256": "088e587f140394a87e111080374c2c5f3a867de87a74f1d19fb637b3ad2202a2",
+    "stage2_sha256": "31c06d5f96693cfa544381ff9298b9ce303def684c622bf80ef019bec9b257a5",
+    "version": "c2_prompt_v1_11"
+  },
+  "source_sha256": {
+    "run_c2.py": "2d86710700df057ba75467cce7319063552a2829558412885bdb6663c0860f9b",
+    "c2_core.py": "d1c2dc70a474c055f5ff50941fc3f0e912c71dc8c236de7b60b84a50de3a8140",
+    "ollama_client.py": "e185c98e16aab04cda1bd2a89effbbe721c6c3a7c826cfb66a92fddc4d41efd0"
+  },
+  "access_policy": {
+    "qwen_stage_inputs_only": true,
+    "common_input_opened": false,
+    "reference_labels_opened": false,
+    "initial_parser_provenance_opened": false,
+    "sgstr_output_opened": false
+  },
+  "runtime": {
+    "ollama_version": "0.40.13",
+    "model_info": {
+      "name": "qwen3:4b-q4_K_M",
+      "model": "qwen3:4b-q4_K_M",
+      "modified_at": "2026-10-29T17:16:05.5324656+07:00",
+      "size": 2620788260,
+      "digest": "2bfd38a7daaf4b1037efe517ccb73d1a3bbd4822cf89f1a82be1569050a114e0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 40960,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking"
+      ]
+    },
+    "model_capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "thinking_configuration": {
+      "values": [
+        false,
+        true
+      ],
+      "default": true
+    },
+    "running_models_after_inference": [
+      {
+        "name": "qwen3:4b-q4_K_M",
+        "model": "qwen3:4b-q4_K_M",
+        "size": 8032301873,
+        "digest": "2bfd38a7daaf4b1037efe517ccb73d1a3bbd4822cf89f1a82be1569050a114e0",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-05T08:23:52.0278047+07:00",
+        "size_vram": 6262536273,
+        "context_length": 32768,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "completed_at_utc": "2026-11-05T01:18:52.036483+00:00",
+  "runtime_seconds": 458.0333506000461,
+  "generation_summary": {
+    "request_count": 70,
+    "prompt_eval_count": {
+      "min": 2059,
+      "max": 16656,
+      "total": 286434
+    },
+    "eval_count": {
+      "min": 76,
+      "max": 182,
+      "total": 9826
+    },
+    "done_reason_counts": {
+      "stop": 70
+    },
+    "length_limited_requests": 0,
+    "thinking_present_requests": 0
+  },
+  "output": {
+    "path": "chunk/benchmark/logs/c2/pilot_dev_10_unseen_v1_11_20261105/normalized_output.jsonl",
+    "sha256": "07f0631eb20e766ed8d73a7843aba845da444941d2f9ce35d1ba5b7a1cf90f78",
+    "records": 10,
+    "decision_counts": {
+      "COMPLETE": 1,
+      "ABSTAIN": 9
+    }
+  },
+  "marker": "INFERENCE_COMPLETE_BEFORE_REFERENCE_ACCESS"
+}

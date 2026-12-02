@@ -1,0 +1,67 @@
+["D:\\Python3.12\\python.exe", "-B", "-X", "utf8", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\src\\evaluation\\evaluator.py", "--benchmark-root", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\results\\begin_period_v1_1\\gold_opening_date_revision_124_20261128", "--chunking-root", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\chunks", "--run-dir", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\results\\adaptation\\comparison_20261202_182127_4c429fb0\\test\\pre_hsv", "--include-pdf-manifest", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\splits\\test\\pdf_manifest.jsonl"]
+{
+  "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+  "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+  "benchmark_role": "FINAL_EVALUATION_GOLD",
+  "development_exclusion_note": "DEV_ACTIVE and TEST_HELD_OUT_ACTIVE were used during SG-STR development and are not the final independent evaluation Gold.",
+  "population": {
+    "pdf_files": 15,
+    "pdf_files_with_table_rows": 14,
+    "all_table_rows": 1003,
+    "gold_approved_rows": 997,
+    "gold_excluded_rows": 6
+  },
+  "subset": {
+    "include_pdf_manifest": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\splits\\test\\pdf_manifest.jsonl",
+    "included_source_files": [
+      "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+      "BID_Baocaotaichinh_Q2_2024_Hopnhat.pdf",
+      "BID_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "GAS_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+      "GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "GAS_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf",
+      "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "VTP_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+      "VTP_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "VTP_Baocaotaichinh_Q3_2025_Congtyme.pdf",
+      "VTP_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+      "VTP_Baocaotaichinh_Q4_2024_Congtyme.pdf"
+    ]
+  },
+  "decision_counts_on_approved_gold": {
+    "RECONCILE": 232,
+    "ABSTAIN": 523,
+    "KEEP_VERIFIED": 242
+  },
+  "chunk_level": {
+    "original_correct": 636,
+    "original_accuracy": 0.637914,
+    "initial_mismatches": 361,
+    "corrected_mismatches": 210,
+    "mismatch_recovery_rate": 0.581717,
+    "false_corrections": 6,
+    "final_correct": 840,
+    "final_accuracy": 0.842528,
+    "final_mismatches": 157,
+    "net_correct_gain": 204
+  },
+  "value_mapping_level": {
+    "rows_original_value_exact": 636,
+    "rows_original_value_exact_rate": 0.637914,
+    "rows_final_value_exact": 840,
+    "rows_final_value_exact_rate": 0.842528
+  },
+  "integrity": {
+    "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+    "inference_gold_accessed": false,
+    "inference_query_accessed": false,
+    "gold_sha256": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7",
+    "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+    "decisions_sha256": "5644f16a80338f886cec107b415657093b00b5fe0b099ed248a8e2c01441ed25",
+    "source_evidence_sha256": "24db9a100065e9462d1e0a8014792df242730006548ab695d916c2bc2422c264",
+    "evaluation_records_sha256": "873387c893f41798254f43167ae33885c9ce1bb08cfac9805856315f1e3aee0d"
+  }
+}

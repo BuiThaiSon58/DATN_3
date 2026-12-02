@@ -1,0 +1,14 @@
+{
+  "status": "PHASE_2_BLOCKED",
+  "blocked_at": "BP20_SOURCE_FIXTURE_VERIFICATION",
+  "phase_1_manifest_sha256": "a8361dc0ca9261173090785270b70dd477b2116988c20052207232a68748e566",
+  "verified_phase_1_and_release_hashes": 51,
+  "verified_archived_files": 168,
+  "artifact_sha256": {
+    "ADP_2025_page32.png": "7d8fd3ebee3c76dcd90279e622323b5e97f4d4c2c0aed3c6c07f3abb63c0281e",
+    "ADP_2025_page32_comparative_note.png": "22c9a3f997d75a35fdcd9fe6eafeffe12329c114666425052fd03b0c0096eb5a",
+    "FIXTURE_VERIFICATION_REPORT.json": "e948b04e151bd459ec3d2798b1337a3a89f0987609b0a65d59c009dc134731f5",
+    "PHASE_2_REPORT.md": "f59896e57b1876475f1a5a60cd9fc82aaab4c3b101e0f8a3e8ec2068d37a835e"
+  },
+  "final_accessed": false
+}

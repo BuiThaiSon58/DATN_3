@@ -1,0 +1,34 @@
+{
+  "suites": [
+    {
+      "test_suite": "Lịch sử với snapshot v1.0",
+      "passed": 110,
+      "failed": 0,
+      "skipped": 0,
+      "log": "v1_0_frozen_suite.log",
+      "log_sha256": "941cc3ee43018d0fed2b95fde128a190866195ea2e17a24944cdedff64af981f"
+    },
+    {
+      "test_suite": "BEGIN_PERIOD với snapshot ứng viên",
+      "passed": 22,
+      "failed": 0,
+      "skipped": 0,
+      "log": "v1_1_locked_source_tests.log",
+      "log_sha256": "3ecf0ab389155771afb0701efaa7e9cab1ad8a523b1b2f4345951e63d5ab5407"
+    }
+  ],
+  "total": {
+    "passed": 132,
+    "failed": 0,
+    "skipped": 0
+  },
+  "preliminary_mixed_version_run": {
+    "log": "v1_1_archived_suite.log",
+    "failed": 2,
+    "causes": [
+      "Thiếu prompt fixture trong thư mục thử",
+      "Fixture lịch sử chỉ cấp bằng chứng cho fallback v1.0"
+    ],
+    "disposition": "Bộ cũ được chạy trọn vẹn trên v1.0. Kiểm thử atomic riêng của v1.1 kiểm tra cả nguồn đã xác minh và nguồn thiếu bằng chứng."
+  }
+}

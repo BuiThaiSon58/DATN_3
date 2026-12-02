@@ -1,0 +1,20 @@
+{
+  "schema_version": "c2_predeclared_dev_pilot_v1",
+  "declared_on": "2026-11-05",
+  "purpose": "Independent development check declared before the final child-header grouping and validator correction",
+  "selection_policy": "Ten HUMAN_APPROVED development records absent from all prior ACTUAL_LOCAL_INFERENCE logs at declaration time; fixed-seed stratification across all four dev PDFs and both POINT_IN_TIME and RANGE periods.",
+  "record_ids": [
+    "R000096",
+    "R000136",
+    "R000159",
+    "R000185",
+    "R000240",
+    "R000250",
+    "R000264",
+    "R000268",
+    "R000329",
+    "R000350"
+  ],
+  "gold_access_policy": "Gold may be used only after inference to evaluate this development pilot; it must not be included in model input.",
+  "held_out_access": false
+}

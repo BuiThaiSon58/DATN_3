@@ -1,0 +1,15 @@
+{"company_group": "BID", "source_file": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf", "split": "test"}
+{"company_group": "BID", "source_file": "BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf", "split": "test"}
+{"company_group": "BID", "source_file": "BID_Baocaotaichinh_Q2_2024_Hopnhat.pdf", "split": "test"}
+{"company_group": "BID", "source_file": "BID_Baocaotaichinh_Q3_2026_Congtyme.pdf", "split": "test"}
+{"company_group": "GAS", "source_file": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf", "split": "test"}
+{"company_group": "GAS", "source_file": "GAS_Baocaotaichinh_Q1_2024_Hopnhat.pdf", "split": "test"}
+{"company_group": "GAS", "source_file": "GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf", "split": "test"}
+{"company_group": "GAS", "source_file": "GAS_Baocaotaichinh_Q2_2025_Congtyme.pdf", "split": "test"}
+{"company_group": "VTP", "source_file": "VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf", "split": "test"}
+{"company_group": "VTP", "source_file": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf", "split": "test"}
+{"company_group": "VTP", "source_file": "VTP_Baocaotaichinh_Q1_2024_Congtyme.pdf", "split": "test"}
+{"company_group": "VTP", "source_file": "VTP_Baocaotaichinh_Q2_2026_Hopnhat.pdf", "split": "test"}
+{"company_group": "VTP", "source_file": "VTP_Baocaotaichinh_Q3_2025_Congtyme.pdf", "split": "test"}
+{"company_group": "VTP", "source_file": "VTP_Baocaotaichinh_Q3_2025_Hopnhat.pdf", "split": "test"}
+{"company_group": "VTP", "source_file": "VTP_Baocaotaichinh_Q4_2024_Congtyme.pdf", "split": "test"}

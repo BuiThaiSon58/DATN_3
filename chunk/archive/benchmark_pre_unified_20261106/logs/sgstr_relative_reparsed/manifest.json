@@ -1,0 +1,29 @@
+{
+  "status": "INFERENCE_COMPLETE_BEFORE_GOLD_ACCESS",
+  "implementation": "RQ1C_E1_E2_C8_C7_PLUS_SGSTR_RELATIVE_RESOLVER_V2",
+  "records": 435,
+  "pages": 48,
+  "population_counts": {
+    "REPARSED_GOLD_BLIND_INFERENCE": 435
+  },
+  "decision_counts": {
+    "RECONCILE": 64,
+    "ABSTAIN": 371
+  },
+  "decision_counts_by_population": {
+    "REPARSED_GOLD_BLIND_INFERENCE": {
+      "RECONCILE": 64,
+      "ABSTAIN": 371
+    }
+  },
+  "runtime_seconds": 8.190751699963585,
+  "schema_policy": "UNCHANGED_RQ1C_TABLE_ROW_FIELDS",
+  "value_index_used": false,
+  "query_accessed": false,
+  "gold_accessed": false,
+  "runner_sha256": "2087acae443b042265743aca65569d0845aab480758de72dac04ad1ede31ca22",
+  "legacy_runner_sha256": "bbf9c98d3827b5d1cfa70a4e926bbfbe72aab2bf4f2368d9f358b9c9cbf28072",
+  "decisions_sha256": "14ff508aa10ca0c52a6be103d008df722fad4c77efa0fbe948e5c79c4b638fbe",
+  "source_evidence_sha256": "7d4ae306769371fe7ce3cd37f24e0cd1e87846d1d238e37c5ae18a38e14abb22",
+  "page_processing_sha256": "e0e9e37385393cbeb046ac1f0c4ea11bbe19a6dd5cf61a61f93b82c59e603ecd"
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+  "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+  "benchmark_role": "ADAPTATION_DEVELOPMENT",
+  "development_exclusion_note": "This subset is authorized for SG-STR error analysis and rule development.",
+  "population": {
+    "pdf_files": 20,
+    "pdf_files_with_table_rows": 19,
+    "all_table_rows": 1936,
+    "gold_approved_rows": 1926,
+    "gold_excluded_rows": 10
+  },
+  "subset": {
+    "include_pdf_manifest": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\splits\\dev\\pdf_manifest.jsonl",
+    "included_source_files": [
+      "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.pdf",
+      "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf",
+      "ABI_Baocaotaichinh_Q3_2025.pdf",
+      "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "BCE_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+      "BCE_Baocaotaichinh_Q1_2025_Congtyme.pdf",
+      "BCE_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+      "BCE_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "BCE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "FPT_Baocaotaichinh_6T_2024_Soatxet_Congtyme.pdf",
+      "FPT_Baocaotaichinh_Q2_2023_Congtyme.pdf",
+      "FPT_Baocaotaichinh_Q2_2024_Congtyme.pdf",
+      "FPT_Baocaotaichinh_Q3_2023_Hopnhat.pdf",
+      "FPT_Baocaotaichinh_Q3_2024_Congtyme.pdf",
+      "FPT_Baocaotaichinh_Q3_2024_Hopnhat.pdf",
+      "HPG_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+      "HPG_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "HPG_Baocaotaichinh_Q4_2024_Hopnhat.pdf",
+      "HPG_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+      "vi_baocaotaichinh_q2_2025pdf.pdf"
+    ]
+  },
+  "decision_counts_on_approved_gold": {
+    "ABSTAIN": 1039,
+    "KEEP_VERIFIED": 662,
+    "RECONCILE": 225
+  },
+  "chunk_level": {
+    "original_correct": 1120,
+    "original_accuracy": 0.581516,
+    "initial_mismatches": 806,
+    "corrected_mismatches": 149,
+    "mismatch_recovery_rate": 0.184864,
+    "false_corrections": 71,
+    "final_correct": 1198,
+    "final_accuracy": 0.622015,
+    "final_mismatches": 728,
+    "net_correct_gain": 78
+  },
+  "value_mapping_level": {
+    "rows_original_value_exact": 1120,
+    "rows_original_value_exact_rate": 0.581516,
+    "rows_final_value_exact": 1198,
+    "rows_final_value_exact_rate": 0.622015
+  },
+  "integrity": {
+    "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+    "inference_gold_accessed": false,
+    "inference_query_accessed": false,
+    "gold_sha256": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+    "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+    "decisions_sha256": "fe3117e02a3d8725de9f35fef1f41f553591c5da89702c258cef9df35a6afe31",
+    "source_evidence_sha256": "b330c50921b84a84aad408fa26ef7e2c56a9b2dcf5ca53d8fc635321f5ba039a",
+    "evaluation_records_sha256": "3454882af563da9b2adbde9b608638ec485d035a748c7c390758da63db5e5075"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "status": "AMENDMENT_READY_FOR_APPROVAL",
+  "phase_2_status": "PHASE_2_BLOCKED_PENDING_AMENDMENT_APPROVAL",
+  "amendment_date_local": "2026-11-28",
+  "timezone": "Asia/Saigon",
+  "candidate_implementation_started": false,
+  "candidate_predictions_exist": false,
+  "candidate_evaluation_run": false,
+  "final_accessed": false,
+  "prior_phase_1_manifest": "results/begin_period_v1_1/phase_1/PHASE_1_FINAL_MANIFEST.json",
+  "unchanged_contract": "results/begin_period_v1_1/phase_1/BEGIN_PERIOD_CONTRACT_FINAL.md",
+  "gold_revision_sha256": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+  "inputs_sha256": {
+    "results/begin_period_v1_1/phase_1/PHASE_1_FINAL_MANIFEST.json": "a8361dc0ca9261173090785270b70dd477b2116988c20052207232a68748e566",
+    "results/begin_period_v1_1/phase_1/BEGIN_PERIOD_CONTRACT_FINAL.md": "a033f9e02c9464bf6338ecfa308f5c20326f9606589e3808916c5d21ad188b73",
+    "results/begin_period_v1_1/phase_1/BEGIN_PERIOD_TEST_PLAN.md": "8551b49466c96780b2ad42bceb6e3c383578f265bd0e281fe3b0c8bf01da9c11",
+    "results/begin_period_v1_1/phase_1/BEGIN_PERIOD_TEST_PLAN_FINAL.md": "54cf24cbebc1a6d31cd54ebcc1334c599a98e63d309bb9a8f6d9d81d040dea9d",
+    "results/begin_period_v1_1/phase_1/ACCEPTANCE_CRITERIA_FINAL.json": "ab650e3a03588cf6fb681ad65fd4b7ce417c8675b46abcc9ba168be59bc19463",
+    "results/begin_period_v1_1/phase_1/BEGIN_PERIOD_GOLD_EVALUATION_POLICY.md": "393ddc09863b1671afb2c8adfce9cc974e453a0116e86788327d404749873036",
+    "results/begin_period_v1_1/phase_1/BEGIN_PERIOD_COHORT.jsonl": "ffdec24caed6859418e9dc541d152ca8f76b39aeac42c1fa25c1e2e6a7bef322",
+    "results/begin_period_v1_1/phase_1/BASELINE_VERSION_POLICY_FINAL.md": "913de0aa3e0959d91002246a88de805c526d68d774b00ac2f9b2e55927e2d372",
+    "results/begin_period_v1_1/phase_1_amendment_bp20/PHASE_1_AMENDMENT_MANIFEST.json": "8745f321d9362cca177ff0f83f4b4c874b019207a46f43228a83181278762a54",
+    "results/begin_period_v1_1/phase_1_amendment_bp20/ALL_FIXTURE_BLOCKERS.json": "a86ae7075605558d9f20c1951ecfde94c359f642e3eb9ffa68ec8db54cdf9fd8",
+    "results/begin_period_v1_1/phase_2/PHASE_2_MANIFEST.json": "d559eb8c384cb063c84917ea7a38e9d6bc524d7ece767afc11ac5f92921e5786",
+    "results/begin_period_v1_1/phase_2/FIXTURE_VERIFICATION_REPORT.json": "e948b04e151bd459ec3d2798b1337a3a89f0987609b0a65d59c009dc134731f5",
+    "results/development/sgstr_v1_0_official_20261128/evaluation/candidate_outcomes.csv": "6183788f10327280114e561a98fe9e658f128a3e9cba2c74804af0f10e2ebb78",
+    "results/begin_period_v1_1/gold_opening_date_review_20261128/value_period_gold.jsonl": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+    "data/adaptation/gold/value_period_gold.jsonl": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86",
+    "src/evaluation/evaluator.py": "9338ce8a0de4b7a6ed727db95ade396bf7b0f8d98d0cb64e6d441a40237f3510"
+  },
+  "outputs_sha256": {
+    "ACCEPTANCE_CRITERIA_AMENDED.json": "6aeab3d7a5127e751cd5c3753024f415d00768e916800a97ed537eae9ef37e63",
+    "BEGIN_PERIOD_TEST_PLAN_AMENDED.md": "fe053a0310087f9633dac34fe0d4a79bd531cdb4eded67f2eeb364162ca40ff3",
+    "EXPECTED_EVIDENCE_ABSTENTION_COHORT.jsonl": "3ec3c254b167a09f99823ab892d8c459a970d1c2d534d708b3e5faee125f23aa",
+    "PHASE_1_AMENDMENT_REPORT.md": "02421bf6eea722cbb072d2b20e665c57d8c153ef2344090192eaceb4dccaeea9"
+  },
+  "release_checksums": {
+    "sgstr_source.tar.gz": "07e67021bc87db0a190e5393dba401d0ae6c820200185f00b01b080ac6da8e68",
+    "freeze_manifest.json": "060163718ce602e04c3be6ea207c381ddd2ab1c71208feee90e97703a24d7e82",
+    "regression_report.json": "1328d3ceec1d1a39b103f6cc505a6a4393c7b0a73ae0afd73ab46c75fb3fa73d",
+    "dependencies.txt": "229852a711612540a97e0c5cbc3aaf270725ef495c3d03338102f52d3aacd62c"
+  }
+}

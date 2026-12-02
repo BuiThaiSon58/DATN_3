@@ -1,0 +1,16 @@
+{
+  "schema_version": "c2_validator_replay_manifest_v1",
+  "mode": "VALIDATOR_REPLAY_NO_MODEL_CALLS",
+  "source_run": "chunk/benchmark/logs/c2/pilot_dev_10_unseen_v1_13_20261105",
+  "source_raw_sha256": "17893f9a59322b30e3b181e8f24d877063c2e79a8279216e2d59c182c5ac4c62",
+  "record_count": 10,
+  "output_path": "chunk/benchmark/logs/c2/pilot_dev_10_unseen_v1_13_validator_replay_20261105/normalized_output.jsonl",
+  "output_sha256": "99b8ed69cf7d797418ef2788b5e74ac57bd166ae56c42900c2ffef2394d44e5c",
+  "decision_counts": {
+    "COMPLETE": 2,
+    "ABSTAIN": 8,
+    "FAILED": 0
+  },
+  "held_out_access": false,
+  "canonical_prediction_written": false
+}

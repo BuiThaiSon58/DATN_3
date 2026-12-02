@@ -1,0 +1,20 @@
+{
+  "schema_version": "c2_predeclared_dev_pilot_v1",
+  "declared_on": "2026-11-05",
+  "purpose": "Post-fix development check selected before changing C2 v1.9 source",
+  "selection_policy": "Ten HUMAN_APPROVED development records absent from all prior ACTUAL_LOCAL_INFERENCE logs; stratified across four dev PDFs, POINT_IN_TIME, quarter RANGE, and multiline explicit RANGE tables.",
+  "record_ids": [
+    "R000068",
+    "R000092",
+    "R000102",
+    "R000121",
+    "R000138",
+    "R000160",
+    "R000199",
+    "R000202",
+    "R000231",
+    "R000333"
+  ],
+  "gold_access_policy": "Gold may be used only after inference to evaluate this development pilot; it must not be included in model input.",
+  "held_out_access": false
+}

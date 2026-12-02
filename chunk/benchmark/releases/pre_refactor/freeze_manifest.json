@@ -1,0 +1,303 @@
+{
+  "schema_version": "sgstr_method_freeze_v1",
+  "freeze_date": "2026-11-25",
+  "status": "FROZEN",
+  "base_git_commit": "a393019366978414cf9e2e1f238ff7fb50f7bdc3",
+  "effective_source": "sgstr_source.tar.gz",
+  "snapshot_note": "The archive is authoritative for the working-tree code. The git commit identifies its base only. Path-only support for the final directory layout was added after the regression inference processes started.",
+  "architecture": [
+    "SRL",
+    "TPR",
+    "HSV",
+    "TCC",
+    "SD"
+  ],
+  "srl": {
+    "weights": {
+      "bbox": 0.25,
+      "label": 0.3,
+      "value": 0.4,
+      "table_title": 0.05
+    },
+    "min_total": 0.8,
+    "min_value": 0.75,
+    "min_label": 0.7,
+    "min_bbox": 0.6,
+    "min_margin_if_runner_up": 0.1,
+    "label_or_bbox": true,
+    "table_region_required": true
+  },
+  "configurations": {
+    "Extracted": {
+      "score": "original_period_keys on identical Gold rows"
+    },
+    "RB": {
+      "e2_change_level": "ABC",
+      "semantic_publication_gate": false,
+      "c8_contract": "pre_verified_membership"
+    },
+    "Semantic V3 (current-code replay)": {
+      "e2_change_level": "SEMANTIC_V3",
+      "semantic_publication_gate": false,
+      "c8_contract": "pre_verified_membership"
+    },
+    "SG-STR (Pre-HSV)": {
+      "e2_change_level": "SEMANTIC_V3",
+      "semantic_publication_gate": true,
+      "c8_contract": "pre_verified_membership"
+    },
+    "SG-STR": {
+      "e2_change_level": "SEMANTIC_V3",
+      "semantic_publication_gate": true,
+      "c8_contract": "verified_membership"
+    }
+  },
+  "runner": "chunk/benchmark/scripts/sgstr_relative/run_deferred_35pdf_sgstr.py",
+  "evaluator": "chunk/benchmark/scripts/sgstr_relative/evaluate_deferred_35pdf_sgstr.py",
+  "regression": {
+    "population": "adaptation/test",
+    "pdf_manifest": "chunk/benchmark/deferred/annotated_35pdf_set_not_in_use/adaptation/test/pdf_manifest.jsonl",
+    "common_cli": [
+      "python",
+      "-X",
+      "utf8",
+      "chunk/benchmark/scripts/sgstr_relative/run_deferred_35pdf_sgstr.py",
+      "--include-pdf-manifest",
+      "chunk/benchmark/deferred/annotated_35pdf_set_not_in_use/adaptation/test/pdf_manifest.jsonl",
+      "--e2-change-level",
+      "SEMANTIC_V3",
+      "--semantic-publication-gate"
+    ],
+    "main": {
+      "reference": "chunk/benchmark/deferred/annotated_35pdf_set_not_in_use/adaptation/test/sgstr_main_verified_c8",
+      "args": [
+        "--c8-contract",
+        "verified_membership",
+        "--output-dir",
+        "chunk/benchmark/evaluation/sgstr_freeze_20261125/main"
+      ],
+      "metrics": {
+        "chunk": {
+          "original_correct": 636,
+          "original_accuracy": 0.637914,
+          "initial_mismatches": 361,
+          "corrected_mismatches": 86,
+          "mismatch_recovery_rate": 0.238227,
+          "false_corrections": 6,
+          "final_correct": 716,
+          "final_accuracy": 0.718154,
+          "final_mismatches": 281,
+          "net_correct_gain": 80
+        },
+        "issued": 315,
+        "wrong": 26,
+        "files_sha256": {
+          "decisions.jsonl": "3382bf4d8ad721c4aa5f93aa4acbc1a25553fb8e770aaff42d0c3e5d78d39812",
+          "gold_evaluation_records.jsonl": "69f07a75cdbe240af002ba7f73a46a158b5498cd16e5119715258c9aa5987fd3",
+          "gold_evaluation_summary.json": "45fa6501a3907606690e7c737469ea2f23b2aa3d7242ec1b9bd1d0e7a1717c13",
+          "manifest.json": "9b32343548587f560b616fcf5bdf63f9a517a5675bde422bc935432b70ddf8b2",
+          "page_processing.jsonl": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558",
+          "source_evidence.jsonl": "6918e7841939fc2a24e6a57472a85a5967f1f186ffd55731cc7aa83b0e4448f8"
+        }
+      },
+      "comparison": {
+        "decisions.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        },
+        "source_evidence.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        },
+        "gold_evaluation_records.jsonl": {
+          "reference_records": 997,
+          "replay_records": 997,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      }
+    },
+    "pre_hsv": {
+      "reference": "chunk/benchmark/deferred/annotated_35pdf_set_not_in_use/adaptation/test/sgstr_ablation_pre_verified_c8",
+      "args": [
+        "--c8-contract",
+        "pre_verified_membership",
+        "--output-dir",
+        "chunk/benchmark/evaluation/sgstr_freeze_20261125/pre_hsv"
+      ],
+      "metrics": {
+        "chunk": {
+          "original_correct": 636,
+          "original_accuracy": 0.637914,
+          "initial_mismatches": 361,
+          "corrected_mismatches": 86,
+          "mismatch_recovery_rate": 0.238227,
+          "false_corrections": 6,
+          "final_correct": 716,
+          "final_accuracy": 0.718154,
+          "final_mismatches": 281,
+          "net_correct_gain": 80
+        },
+        "issued": 363,
+        "wrong": 35,
+        "files_sha256": {
+          "decisions.jsonl": "ac38977bb9233a04f7e1c5f4942c58d51e927e7f4ba0f693a98a1ebadd8bb6e8",
+          "gold_evaluation_records.jsonl": "d59d107a8a5a83a5ebc93e32c29b731266121fb918fe18ad3e8d95a54f2cb6f8",
+          "gold_evaluation_summary.json": "3de54842073dc4957f40c22ad51d4a14f0ef7a2769ac7c227468ba8701d309cf",
+          "manifest.json": "a1d787204244b42293aefe0ee968759b7a6f4984809358f1a6a73747f43d1fe1",
+          "page_processing.jsonl": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558",
+          "source_evidence.jsonl": "97f6bbb404066965d9e88e50fd5b3a00ee212d541227f2ff4817f30ddf26f930"
+        }
+      },
+      "comparison": {
+        "decisions.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        },
+        "source_evidence.jsonl": {
+          "reference_records": 1003,
+          "replay_records": 1003,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        },
+        "gold_evaluation_records.jsonl": {
+          "reference_records": 997,
+          "replay_records": 997,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      }
+    }
+  },
+  "final": {
+    "inference_run": false,
+    "pdf_root": "chunk/benchmark/final data",
+    "chunking_root": "chunk/benchmark/final data/gold/chunking",
+    "gold_root": "chunk/benchmark/final data/gold",
+    "pdf_count": 44,
+    "table_row_candidates": 3669,
+    "scored_gold_records": 3635,
+    "excluded_gold_records": 34,
+    "pending_records": 0,
+    "overlap_pdf_sha256_with_benchmark_old_deferred_and_rq1": 0,
+    "table_row_pages": 437,
+    "pages_with_cache": 411,
+    "pages_with_native_text_fallback": 26
+  },
+  "tree_hash_algorithm": "SHA-256 of UTF-8 compact JSON array of [relative POSIX path, file SHA-256] pairs sorted by path using pathlib on Windows.",
+  "files_sha256": {
+    "chunk/benchmark/evaluation/sgstr_freeze_20261125/sgstr_source.tar.gz": "fa21af1d401c361d162ca0a97e5fb96602749b49c54fab26a706651b7ccf50b2",
+    "chunk/benchmark/deferred/annotated_35pdf_set_not_in_use/adaptation/test/pdf_manifest.jsonl": "ce8148810086c659529bbebe9b3e8a0a600bdc281380bf8ae8047a1580b8fe37",
+    "chunk/benchmark/deferred/annotated_35pdf_set_not_in_use/chunking/chunks_clean.jsonl": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+    "chunk/benchmark/deferred/annotated_35pdf_set_not_in_use/value_period_gold.jsonl": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86",
+    "chunk/benchmark/final data/gold/chunking/manifest.json": "0e54406831f4a268e3b13773fe43d7ddcbb620402ce30852b3ab330739ee318c",
+    "chunk/benchmark/final data/gold/chunking/chunks_clean.jsonl": "3a05deebf90d9b2278fa27f853b8d48fb003f1f739ff7f293a725d008680b4a0",
+    "chunk/benchmark/final data/gold/independent_metadata.json": "2250882cacfca70c2e93592c4df5dbf81fe2ee88322675e5981133313a0b78e4",
+    "chunk/benchmark/final data/gold/value_period_gold.jsonl": "a779a23d1107d0ee193c96772884380ea1649794128da5c26ff94e5dc5074602"
+  },
+  "trees": {
+    "chunk/benchmark/deferred/annotated_35pdf_set_not_in_use/chunking/ocr_cache": {
+      "count": 1465,
+      "sha256": "eeea3a3cb0072353a3e9382f43770f3c8418c89a680bd5671a2a9482e6092563"
+    },
+    "chunk/benchmark/final data/gold/chunking/ocr_cache": {
+      "count": 1742,
+      "sha256": "8a1af0a27eb114ca1dd5536fa613c1c3721ce27601581f732cac7830de1ee102"
+    }
+  },
+  "pdf_pins": {
+    "adaptation_test": {
+      "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf": "3c3f6c39c9ca9f737c3d8d52893d7320be29dbb1a4bcecfdf062fad2b45106d2",
+      "BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf": "52b8a37dc84ef8d83fb515a38a931692a71cf1450b99ae5aeb9134f1c4b734d3",
+      "BID_Baocaotaichinh_Q2_2024_Hopnhat.pdf": "9c516a5225816e53e173086c77840f824d727dd01a527e58c24d4f3f5516102d",
+      "BID_Baocaotaichinh_Q3_2026_Congtyme.pdf": "003e57fa950fa8abd933e96db938604ec2baa85a1ac1915794e028c6b8c951eb",
+      "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": "7f0a956ecd8bd72e30355cd4c5ee41ab9075ea858cad28a2f285536c0dcbaa57",
+      "GAS_Baocaotaichinh_Q1_2024_Hopnhat.pdf": "87907c1c11be85dc34704d2ebf13f7e429b654a56fcec9da273086ffd1554aac",
+      "GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "853ad22dfe045d2477d9e027fa3d161a9eb2bed37c2a37bec8942fa815008deb",
+      "GAS_Baocaotaichinh_Q2_2025_Congtyme.pdf": "2a5ecab4a130724f2866c941603d5f8e09b791b92baedf4b332d9d490276f9ad",
+      "VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf": "fa45eb487b2061589056e903f61ba74fda16b169f590cc1cca525bd1ca70c380",
+      "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": "9bea0bdd5a85ee34b6af834b0879368c8a552d0757b35895d4035bbeccbe4104",
+      "VTP_Baocaotaichinh_Q1_2024_Congtyme.pdf": "3f048f7bfdee02c04c063534d7475e64955a227de7062ce88e3886a725b87ad6",
+      "VTP_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "f9a75a03295cc755a7e30203d56e870b3602bb2e13b932ad97da714c666ede66",
+      "VTP_Baocaotaichinh_Q3_2025_Congtyme.pdf": "f9f90c1d8049fbc07f67e9e6721c9027e109a680df0281145ae306b3f41bf452",
+      "VTP_Baocaotaichinh_Q3_2025_Hopnhat.pdf": "0be8f3e37ae1740186d835fb0531acb8c2027369c5ce6af7ddee4c9f76e9c64a",
+      "VTP_Baocaotaichinh_Q4_2024_Congtyme.pdf": "42a24a0f3fd2f1864dbe914069cd90a5897f4dc335fd1ff89da1055fda4c28e9"
+    },
+    "final": {
+      "20260331___dhm___vi_bctc_kiem_toan_2025.pdf": "0eac81da43a4ce3b63c31d0009f411f5fd89eefdc1c8bbed9d42f5f1d0e06fb8",
+      "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf": "817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7",
+      "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026.pdf": "008b19f6e622dc227b525f20e11cb1839916bb0ea2f2a6026faf887324bdcac1",
+      "BMP_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "8677915ef4d5f61b5b5809db688866b8279c50cea467b7b4581e7903a1e8cc72",
+      "BMP_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "8f95fb7175261d808859b19059f4b46d9bed7269726f6f330579c98fec58565b",
+      "BMP_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "3ac8252b6b2eedd2dbf3279f5a3d37094871285c2da50b961834e10775f0a813",
+      "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "cfd947150af9af28647b3faa156582aa902749157f49001f44ab8c1aaba8d078",
+      "CII_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "552ea4d994b3ad22c7182f03e39718cd51076f7a436af4e0261de02612dfe8bf",
+      "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "3c8e9a81d5cdb7006b096968129d259daf9bcdf8e0b9cbe5fc57ffa58961f59f",
+      "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+      "DBC_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "7016e8eb574406979038a73208a83c6b0e0355abee6793200db6166433e0b70f",
+      "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "e5ab7e2a3a73d6e492d8600a4a0ab71cc7d0b11b396ff2cdaa601e6211a14f5b",
+      "DGW_Baocaotaichinh_Q3_2025_Hopnhat.pdf": "4d9598ecc0e164f85a0b45825761ed274151ab27a80a0c95234f67d9e9d71e58",
+      "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf": "e32ebc197e6634b774d0b3f02db9fc83ce1dd5d95277a930e7315f2343cd5f6e",
+      "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "60a648d5f32bc89462580357896740b7aa38bdb279a18d4daeaefc88aeb2f553",
+      "FRT_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "df1b442e39e378a7de9c5906dbe9533cc529dbab7a354eb61112705c04e34160",
+      "FRT_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "68d8c98db3bc3dea9c89c63fe384fcbf8140420d4144fc3be3da9c08db955490",
+      "FRT_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "364439ebee15afd2221d260e1cdb10c010d3da9e30481b411d2afdb3a0e6cae4",
+      "GMD_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "e36bad92065cd3066cb12b4bf52e164d4ee39cf6dd30f846fba8ea2162a88db2",
+      "GMD_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "8c3098527fd484b66d25c352996f5b5cdff06d99a5c6c394c4aa139aa664755b",
+      "GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "200ab4c6d66923bef503b6eb3785aac8179b58959edbb32ca7157e28a13a8c47",
+      "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "d2fe8d8130ad6e4acc6dfd1f23352aba2af0411dcdc245ee9c89c7a9088f93d2",
+      "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "aba42de2731a352e5821a0f27b3714e9b31f7345281b5306e9ddd90fd9ac500c",
+      "MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "1c064ef81be67ebba413596105614837ffeeb343c25ce93530e969ffe794cb7e",
+      "MSN_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "9b12cf1a94d3c39aeab5dbe7238ed868a4442994fe858bd4c22729603743ef2a",
+      "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf": "1e983dcb2ecf26e3409f78c8298f1a4ff6fdf390dab11c10979e80200e43183b",
+      "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf": "a1feb54b0c48e4a7cd5ceb0acc23411c86bbb385918a924072915f43dd697c18",
+      "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "22925e7296393fc60f3cda24487fc326198839f99468662706f212913a23ef36",
+      "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "1f72d36c748400b6c9a208cdd78b5a4854ea42d74074982e138f7342b97d2812",
+      "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "5c7bd5742886747575824de8a7e124a10e7cbffaaf72c8dad2be6fe99d2c1f63",
+      "PC1_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "0b3e15580d69424497b9fc9d8b34e5c5dba1128eff3e0c1b66e721f3e1aa6fc3",
+      "PC1_Baocaotaichinh_Q3_2025_Hopnhat.pdf": "cc7c161b56c2349d451f20f35464d1ea515c2180f4ff60ff6c8c5289412ae7a1",
+      "PVD_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "535967018d6704bca01f0bc19ddce55a6d5b72c091a1bcdcd9129e29274c5c98",
+      "PVD_Baocaotaichinh_Q3_2025_Hopnhat.pdf": "809caa67ca5619d44354fcf75ffca30bd106fa76727b1b23ca8a6006db234b66",
+      "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "c89eafcede0acc47a225a36c4fd294f7feee52ac25b5b422ac2a8f1bdcefae6a",
+      "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf": "887605efd26eabf0875801a29686f15845594918964a95ffe2973a8e231961e9",
+      "SAB_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "1ede6277e18ae1176228d22218daabbfd0997d753445f5ca57ced8532ba7bfb4",
+      "SAB_Baocaotaichinh_Q3_2025_Hopnhat.pdf": "2e3b0efe2818dc3c15227cd55cc40a684de03015474f1d11c08068ec94178226",
+      "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme.pdf": "1617e53d6ce7b23737b2e9def49ef83a8ea8abbf7cd4156e84ac3f02a9be9b4d",
+      "VGC_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "94da2d1724623303bf5e5327466d1c1752bc6a449099911ca45d0691d4904c0c",
+      "VGC_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "4d9e8326bd7a00c44be943c0895ee0123d73067a73a159c90854400b97e65bf9",
+      "VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "c260937c1cb41d33dea6b99be2e1e0ccc55478956c5f2b04ba7ceedb5879b9c2",
+      "VHC_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "c5a6fa1c4be744da0e100681de594d61a29fe47de8953e9a485c9ec4cabef4d4",
+      "VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf": "a9ef6b352897d7b55511b0a1b1c9fd6f08405138ffce11acb816033fe2fa7abc"
+    }
+  },
+  "environment": {
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "PyMuPDF": "1.28.2",
+      "pdfplumber": "0.11.10",
+      "pdfminer.six": "20260107",
+      "pypdfium2": "5.13.0",
+      "pytesseract": "0.3.13",
+      "opencv-python": "5.0.0.93",
+      "numpy": "2.4.3",
+      "pandas": "3.0.2",
+      "Pillow": "12.2.0",
+      "packaging": "24.2",
+      "cryptography": "46.0.5",
+      "matplotlib": "3.10.9"
+    }
+  }
+}

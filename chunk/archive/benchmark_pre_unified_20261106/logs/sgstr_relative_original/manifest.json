@@ -1,0 +1,30 @@
+{
+  "status": "INFERENCE_COMPLETE_BEFORE_GOLD_ACCESS",
+  "implementation": "RQ1C_E1_E2_C8_C7_PLUS_RELATIVE_HEADER_REPARSE_V1",
+  "records": 479,
+  "pages": 69,
+  "population_counts": {
+    "ORIGINAL_GOLD_BENCHMARK": 479
+  },
+  "decision_counts": {
+    "KEEP_VERIFIED": 285,
+    "ABSTAIN": 190,
+    "RECONCILE": 4
+  },
+  "decision_counts_by_population": {
+    "ORIGINAL_GOLD_BENCHMARK": {
+      "KEEP_VERIFIED": 285,
+      "ABSTAIN": 190,
+      "RECONCILE": 4
+    }
+  },
+  "runtime_seconds": 7.323738200007938,
+  "schema_policy": "UNCHANGED_RQ1C_TABLE_ROW_FIELDS",
+  "value_index_used": false,
+  "query_accessed": false,
+  "gold_accessed": false,
+  "legacy_runner_sha256": "bbf9c98d3827b5d1cfa70a4e926bbfbe72aab2bf4f2368d9f358b9c9cbf28072",
+  "decisions_sha256": "b085bfe65364b65fb6eff47ffdb02d88eb8a5b4df7f478a842634dab20bcc631",
+  "source_evidence_sha256": "48cb93d2ca9c8020ba8537a354b807cb27b1db0911d9869b5d0f2a25f4267ef6",
+  "page_processing_sha256": "c4d3645c10b54645ae5273762ade6b0384a0781fe79fe27a3805b8164019f3ff"
+}

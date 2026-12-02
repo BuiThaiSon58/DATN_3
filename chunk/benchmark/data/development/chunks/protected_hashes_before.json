@@ -1,0 +1,8 @@
+{
+  "config.py": "6b2dc793e87ca82afa32632cc0f16f118717e61fa46e61ccbbd6b762fe02d4c5",
+  "data/metadata/documents.json": "60c9b2b97d77435b1ed1d4e5bc03d0e3066bb7b71c46c8f6e6fff285dd5a0740",
+  "data/chunks/chunks.jsonl": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "data/output/rq1/shared/v2/query_candidates_v2.jsonl": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",
+  "data/output/rq1/shared/v2/query_candidates_v2.lock.json": "68e4731663c4bb80f0c582a9312914ec70ee489f5f114991b734daafd4714d2a",
+  "OLD_SOURCE_TREE_SHA256": "e3afa262bcc2b501025a20da753d7ecd4a87c9cb814c17b86d5aba78cc5734fd"
+}

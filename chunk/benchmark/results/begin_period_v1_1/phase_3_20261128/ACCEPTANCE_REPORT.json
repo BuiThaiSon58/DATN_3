@@ -1,0 +1,91 @@
+{
+  "decision": "RETAIN_V1_0",
+  "required_criteria": [
+    {
+      "criterion_id": "A01",
+      "requirement": "Tất cả kiểm thử cũ, mới và fixture nguồn đạt.",
+      "observed": "132 test đạt và 29/29 fixture bắt buộc đạt.",
+      "supporting_artifact": "../phase_2_reopened_20261128/UNIT_TEST_REPORT.json",
+      "result": "PASS"
+    },
+    {
+      "criterion_id": "A02",
+      "requirement": "Không thay đổi hành vi ngoài BEGIN_PERIOD. So sánh từng bản ghi và từng giả thuyết ngoài phạm vi.",
+      "observed": "Không có thay đổi ngoài BEGIN_PERIOD trong đối chiếu từng record và giả thuyết có thể so sánh.",
+      "supporting_artifact": "../phase_2_reopened_20261128/locked_regression/REGRESSION_REPORT.json",
+      "result": "PASS"
+    },
+    {
+      "criterion_id": "A03",
+      "requirement": "Ngoài nhóm ngoại lệ đã khóa, không có dòng v1.0 đúng chuyển sai trên PS-EM hoặc VPM-EM. Trong nhóm ngoại lệ chỉ cho phép mất correctness khi công bố đúng chuyển thành ABSTAIN do giả thuyết BEGIN_PERIOD đã định danh thiếu bằng chứng xác minh. Trace phải chứng minh việc từ chối do contract, các giả thuyết khác ngoài BEGIN_PERIOD giữ nguyên và không có lỗi implementation.",
+      "observed": "6 dòng đúng chuyển sai, cả sáu thuộc ngoại lệ đã khóa và ABSTAIN vì thiếu bằng chứng.",
+      "supporting_artifact": "EXPECTED_ABSTENTION_6_ANALYSIS.jsonl",
+      "result": "PASS"
+    },
+    {
+      "criterion_id": "A04",
+      "requirement": "Không có false correction mới so với v1.0 theo từng chunk_id, trên cả PS-EM và VPM-EM. Không áp dụng ngoại lệ với tiêu chí này.",
+      "observed": "0 false correction mới theo hai chỉ số.",
+      "supporting_artifact": "NEW_FALSE_CORRECTIONS.jsonl",
+      "result": "PASS"
+    },
+    {
+      "criterion_id": "A05",
+      "requirement": "Không có unsafe publication regression mới theo từng chunk_id. Cấm công bố đúng thành công bố sai, ABSTAIN thành công bố sai, và mọi công bố sai mới theo PS-EM hoặc VPM-EM, kể cả dòng vốn đã sai. Không áp dụng ngoại lệ với tiêu chí này.",
+      "observed": "36 record bắt đầu phát hành và sai theo Gold trên PS-EM và VPM-EM. Chính sách áp dụng trên mẫu chính, gồm nhóm Gold chưa xác minh.",
+      "supporting_artifact": "NEW_WRONG_PUBLICATIONS.jsonl",
+      "result": "FAIL"
+    },
+    {
+      "criterion_id": "A06",
+      "requirement": "Ít nhất một dòng sai thành đúng hoặc một công bố đúng mới trên phạm vi có bằng chứng nguồn đã xác minh. Thay đổi chỉ xuất hiện ở nhóm chưa xác minh không đủ để đạt.",
+      "observed": "91 dòng sai chuyển đúng trong nhóm nhãn có căn cứ nguồn.",
+      "supporting_artifact": "GOLD_CORRECTED_91_COMPARISON.json",
+      "result": "PASS"
+    },
+    {
+      "criterion_id": "A07",
+      "requirement": "Mọi quyết định BEGIN_PERIOD mới có dấu vết đúng hợp đồng và không công bố khi còn ngày cạnh tranh chưa xác minh.",
+      "observed": "19 giả thuyết trong 7 bảng được phân giải qua đối sánh cặp số mà bằng chứng lưu chưa xác minh độc lập khoản mục và cột. Đủ trường trace chưa đủ để chứng minh phạm vi.",
+      "supporting_artifact": "SOURCE_EVIDENCE_VALIDATION.json",
+      "result": "FAIL"
+    },
+    {
+      "criterion_id": "A08",
+      "requirement": "Không dùng ngoại lệ theo doanh nghiệp, PDF, Gold hay truy vấn trong inference.",
+      "observed": "Snapshot và manifest inference xác định chỉ dùng bằng chứng nguồn. Danh sách ngoại lệ do bộ kiểm tra sau inference đọc.",
+      "supporting_artifact": "ARTIFACT_CHAIN_VERIFICATION.json",
+      "result": "PASS"
+    },
+    {
+      "criterion_id": "A09",
+      "requirement": "Tái lập được từ snapshot, đầu vào đã ghi nhận và predictions đã khóa.",
+      "observed": "Snapshot ứng viên, khai báo dependencies, đầu vào và 32 hash đầu ra đã kiểm tra. Phase 3 dùng lại byte khớp với prediction freeze.",
+      "supporting_artifact": "ARTIFACT_CHAIN_VERIFICATION.json",
+      "result": "PASS"
+    },
+    {
+      "criterion_id": "A10",
+      "requirement": "Không truy cập Final trong cả ba phase. Dữ liệu và release v1.0 giữ nguyên.",
+      "observed": "Chỉ dùng Development và hai split Adaptation. Hash Gold, release v1.0 và evaluator đối chiếu lại đều khớp.",
+      "supporting_artifact": "ARTIFACT_CHAIN_VERIFICATION.json",
+      "result": "PASS"
+    },
+    {
+      "criterion_id": "A11",
+      "requirement": "Trên hợp của Development, Adaptation dev và Adaptation test, với từng chỉ số PS-EM và VPM-EM, số record sai thành đúng phải lớn hơn số record đúng thành sai. Đếm theo cặp dataset và chunk_id trên mẫu chính. Báo cáo đúng/sai trước–sau, số được và mất theo từng tập, kể cả mọi suy giảm. Kết quả gộp không thay thế các kiểm tra an toàn từng dòng.",
+      "observed": "PS-EM và VPM-EM cùng có 91 sai → đúng, 6 đúng → sai, cải thiện ròng 85 dòng.",
+      "supporting_artifact": "PAIRED_TRANSITION_SUMMARY.json",
+      "result": "PASS"
+    }
+  ],
+  "failed_criteria": [
+    "A05",
+    "A07"
+  ],
+  "acceptance_criteria_sha256": "6aeab3d7a5127e751cd5c3753024f415d00768e916800a97ed537eae9ef37e63",
+  "baseline_version_policy": "PASS",
+  "baseline_support": "BASELINE_COMPARISON.json",
+  "human_final_approval": "PENDING",
+  "method_freeze_manifest_created": false
+}

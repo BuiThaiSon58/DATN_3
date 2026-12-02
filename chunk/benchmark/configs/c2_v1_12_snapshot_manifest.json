@@ -1,0 +1,37 @@
+{
+  "schema_version": "c2_development_snapshot_manifest_v1",
+  "version": "c2_prompt_v1_12",
+  "snapshot_date": "2026-11-05",
+  "unfreeze_date": "2026-11-05",
+  "scope": "HISTORICAL_IMPLEMENTATION_AND_DEVELOPMENT_CONFIGURATION_SNAPSHOT",
+  "git_commit_at_snapshot": "a393019366978414cf9e2e1f238ff7fb50f7bdc3",
+  "working_tree_note": "C2 benchmark files are not represented by the Git commit alone; the SHA-256 entries below identify the historical v1.12 source snapshot. No commit was created by Codex.",
+  "model": {
+    "tag": "qwen3:4b-q4_K_M",
+    "digest": "2bfd38a7daaf4b1037efe517ccb73d1a3bbd4822cf89f1a82be1569050a114e0",
+    "ollama_version": "0.40.13"
+  },
+  "source_sha256": {
+    "chunk/benchmark/scripts/c2/c2_core.py": "41f35b53502ab95bbdf87f24ce5f214a1cbd94b320007e06c4aa71e586ec74eb",
+    "chunk/benchmark/scripts/c2/run_c2.py": "2d86710700df057ba75467cce7319063552a2829558412885bdb6663c0860f9b",
+    "chunk/benchmark/scripts/c2/ollama_client.py": "e185c98e16aab04cda1bd2a89effbbe721c6c3a7c826cfb66a92fddc4d41efd0",
+    "chunk/benchmark/prompts/c2/stage1.txt": "088e587f140394a87e111080374c2c5f3a867de87a74f1d19fb637b3ad2202a2",
+    "chunk/benchmark/prompts/c2/stage2.txt": "efcd3eac9c2b8caee154c346ad202a5487aa02357af9c2e8a8f01537d7dea455",
+    "chunk/benchmark/configs/c2_default.json": "9cfd520035beedd713dd44138a72710a4a0dec234d3681eb3787ed3e90c4520c",
+    "chunk/benchmark/tests/c2/test_c2_core.py": "bf3b5bffd381be0dc76cfc639239afa5a4c60c9baaaed55c92b34d5b2f7df379"
+  },
+  "predeclared_pilot": {
+    "path": "chunk/benchmark/configs/c2_v1_12_unseen_dev_pilot.json",
+    "sha256": "059eac22f324e82f5075ebb630820904e39521be70e3c431d29fe06e999a6ea3"
+  },
+  "verification": {
+    "unit_tests": "25 passed",
+    "held_out_access": false,
+    "canonical_prediction_written": false,
+    "pilot_run_manifest": "chunk/benchmark/logs/c2/pilot_dev_10_unseen_v1_12_20261105/run_manifest.json",
+    "pilot_run_manifest_sha256": "f6cff66f941704fc9130aefe16dcddf9b6db00a67b20a63176fbf99689262d84",
+    "pilot_normalized_output_sha256": "fa663f851461461d1521827858f595f2d33a6817fc477ff72a64f364deaed024"
+  },
+  "status": "DEVELOPMENT_REOPENED",
+  "status_note": "The prior v1.12 development freeze was explicitly revoked by the researcher. This file preserves provenance only and does not prevent further development changes."
+}

@@ -1,0 +1,442 @@
+[
+  {
+    "document_id": "20260331___dhm___vi_bctc_kiem_toan_2025",
+    "source_file": "20260331___dhm___vi_bctc_kiem_toan_2025.pdf",
+    "company": "DHM",
+    "reporting_period": "2025",
+    "scope": "UNKNOWN",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026",
+    "source_file": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf",
+    "company": "LBM",
+    "reporting_period": "2026-Q1",
+    "scope": "UNKNOWN",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026",
+    "source_file": "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026.pdf",
+    "company": "VTD",
+    "reporting_period": "2026-Q3",
+    "scope": "UNKNOWN",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "BMP_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "BMP_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "BMP",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "BMP_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "BMP_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "BMP",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "BMP_Baocaotaichinh_Q3_2026_Hopnhat",
+    "source_file": "BMP_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "company": "BMP",
+    "reporting_period": "2026-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "CII",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "CII_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "CII_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "CII",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat",
+    "source_file": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "company": "CII",
+    "reporting_period": "2026-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "DBC_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "DBC",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "DBC_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "DBC_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "DBC",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "DGW",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "DGW_Baocaotaichinh_Q3_2025_Hopnhat",
+    "source_file": "DGW_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+    "company": "DGW",
+    "reporting_period": "2025-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1",
+    "source_file": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+    "company": "DPM",
+    "reporting_period": "2026-Q1",
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "DPM_Baocaotaichinh_Q3_2026_Hopnhat",
+    "source_file": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "company": "DPM",
+    "reporting_period": "2026-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "FRT_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "FRT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "FRT",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "FRT_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "FRT_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "FRT",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "FRT_Baocaotaichinh_Q3_2026_Hopnhat",
+    "source_file": "FRT_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "company": "FRT",
+    "reporting_period": "2026-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "GMD_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "GMD_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "GMD",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "GMD_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "GMD_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "GMD",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat",
+    "source_file": "GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "company": "GMD",
+    "reporting_period": "2026-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "KDH",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "KDH",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "MSN",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "MSN_Baocaotaichinh_Q3_2026_Hopnhat",
+    "source_file": "MSN_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "company": "MSN",
+    "reporting_period": "2026-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "MWG_Baocaotaichinh_Q2_2025_Congtyme",
+    "source_file": "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+    "company": "MWG",
+    "reporting_period": "2025-Q2",
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "MWG_Baocaotaichinh_Q3_2025_Hopnhat",
+    "source_file": "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+    "company": "MWG",
+    "reporting_period": "2025-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "MWG_Baocaotaichinh_Q3_2026_Hopnhat",
+    "source_file": "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "company": "MWG",
+    "reporting_period": "2026-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "NLG",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat",
+    "source_file": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "company": "NLG",
+    "reporting_period": "2026-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "PC1_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "PC1_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "PC1",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "PC1_Baocaotaichinh_Q3_2025_Hopnhat",
+    "source_file": "PC1_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+    "company": "PC1",
+    "reporting_period": "2025-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "PVD_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "PVD_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "PVD",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "PVD_Baocaotaichinh_Q3_2025_Hopnhat",
+    "source_file": "PVD_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+    "company": "PVD",
+    "reporting_period": "2025-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "REE",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat",
+    "source_file": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+    "company": "REE",
+    "reporting_period": "2026-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "SAB_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "SAB_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "SAB",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "SAB_Baocaotaichinh_Q3_2025_Hopnhat",
+    "source_file": "SAB_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+    "company": "SAB",
+    "reporting_period": "2025-Q3",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme",
+    "source_file": "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme.pdf",
+    "company": "STH",
+    "reporting_period": "2025",
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "VGC_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "VGC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "VGC",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "VGC_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "VGC_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "VGC",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat",
+    "source_file": "VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "company": "VHC",
+    "reporting_period": "2026-Q1",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "VHC_Baocaotaichinh_Q2_2026_Hopnhat",
+    "source_file": "VHC_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "company": "VHC",
+    "reporting_period": "2026-Q2",
+    "scope": "CONSOLIDATED",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  },
+  {
+    "document_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme",
+    "source_file": "VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+    "company": "VIC",
+    "reporting_period": "2026-Q3",
+    "scope": "SEPARATE",
+    "report_type": "FINANCIAL_STATEMENT",
+    "metadata_status": "VERIFIED",
+    "metadata_verification_basis": "CURATED_FILENAME"
+  }
+]

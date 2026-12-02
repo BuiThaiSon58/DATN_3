@@ -1,0 +1,5048 @@
+{
+  "status": "EXCLUSIONS_APPLIED_TEMPORAL_APPROVAL_PENDING",
+  "dataset": "Final v1",
+  "instructions": "Các quyết định loại đã áp dụng trong bản Gold riêng. Để duyệt theo lô các đề xuất sửa thời gian, điền APPROVE ở batch_confirmation.temporal_changes.human_decision.",
+  "gold_revision": {
+    "file": "value_period_gold.jsonl",
+    "sha256": "6c0ff9c4da5ee018d849c4fda1592c4ecdcf2b154177ae4ab2c36ec895dec821",
+    "base_file": "../../../../../../data/final_test/gold/value_period_gold.jsonl",
+    "base_sha256": "8ba0a0b64e8e02ced91fe46e9c125b77bddf5b59b51f19c757e15fcc75388ce9",
+    "records_total": 3669,
+    "original_HUMAN_APPROVED": 3635,
+    "revision_HUMAN_APPROVED": 3629,
+    "original_EXCLUDED": 34,
+    "revision_EXCLUDED": 40,
+    "evaluation_locked": false
+  },
+  "batch_confirmation": {
+    "temporal_changes": {
+      "human_decision": null,
+      "human_note": null,
+      "assistant_recommendation": "APPROVE",
+      "meaning_of_approve": "Duyệt 166 đề xuất ban đầu và 8 ánh xạ RANGE đối ứng VHC, gồm 3 ô in dấu gạch ngang.",
+      "mappings": 174,
+      "records": 166
+    },
+    "ocr_log_only": {
+      "human_decision": null,
+      "human_note": null,
+      "assistant_recommendation": "APPROVE",
+      "meaning_of_approve": "Ghi nhận 90 lỗi OCR đã xác minh, giữ điều kiện chấm hiện hữu.",
+      "mappings": 90,
+      "records": 88
+    },
+    "insufficient_date_default": {
+      "human_decision": null,
+      "human_note": null,
+      "allowed_values": [
+        "KEEP_UNRESOLVED",
+        "REQUEST_SOURCE_CHECK"
+      ],
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "meaning": "Áp dụng cho các ca insufficient_date còn có human_decision là null.",
+      "mappings": 24,
+      "records": 22
+    },
+    "verified_existing_gold": {
+      "human_decision": null,
+      "human_note": null,
+      "assistant_recommendation": "APPROVE",
+      "meaning_of_approve": "Xác nhận 12 nhãn 31/12/2025 hiện tại ở NLG và REE. Không thay đổi nhãn.",
+      "mappings": 12,
+      "records": 12,
+      "case_ids": [
+        "U16",
+        "U17",
+        "U18",
+        "U19",
+        "U29",
+        "U30",
+        "U31",
+        "U32",
+        "U33",
+        "U34",
+        "U35",
+        "U36"
+      ]
+    }
+  },
+  "exclusions_applied": [
+    {
+      "case_id": "U37",
+      "related_ocr_case_id": "O90",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_003",
+      "source_page": 25,
+      "user_decision": "EXCLUDE",
+      "reason": "SPURIOUS_TABLE_ROW_HEADER_FRAGMENT",
+      "previous_status": "HUMAN_APPROVED",
+      "new_status": "EXCLUDED",
+      "precedents": {
+        "final_chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0025_table_004",
+        "adaptation_chunk_id": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026_p0027_table_005"
+      },
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0025.jpg"
+      ],
+      "original_annotation": {
+        "schema_version": "deferred_35pdf_value_period_gold_v1",
+        "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_003",
+        "document_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_file": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+        "source_page": 25,
+        "annotation_status": "HUMAN_APPROVED",
+        "gold_value_period_mappings": [
+          {
+            "value_index": 0,
+            "source_value": "03",
+            "source_value_bbox": {
+              "left": 1477,
+              "top": 886,
+              "right": 1511,
+              "bottom": 911
+            },
+            "source_column_ordinal": 0,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "năm 2026",
+              "bbox": {
+                "left": 1366,
+                "top": 489,
+                "right": 1511,
+                "bottom": 514
+              },
+              "evidence_token_ids": [
+                "p0025_w00065",
+                "p0025_w00066"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2026-03-31",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_HEADER_AND_ROW_SEMANTICS"
+          },
+          {
+            "value_index": 1,
+            "source_value": "12",
+            "source_value_bbox": {
+              "left": 1770,
+              "top": 885,
+              "right": 1801,
+              "bottom": 909
+            },
+            "source_column_ordinal": 1,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "năm 2025",
+              "bbox": {
+                "left": 1657,
+                "top": 487,
+                "right": 1800,
+                "bottom": 512
+              },
+              "evidence_token_ids": [
+                "p0025_w00067",
+                "p0025_w00068"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2025-12-31",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_HEADER_AND_ROW_SEMANTICS"
+          }
+        ],
+        "annotation_provenance": {
+          "annotator": "NGUOI_GAN_NHAN",
+          "verified_against_pdf": true,
+          "source_basis": "USER_PROVIDED_PDF_PAGE_IMAGE_CHUNK_ROW_JOIN_AND_PDF_REPORTING_CONTEXT",
+          "prediction_blind": true,
+          "sgstr_output_accessed": false,
+          "query_accessed": false,
+          "notes": "Đã đối chiếu ánh xạ giá trị, cột và kỳ với trang 25 của PDF nguồn. Nhãn chỉ xác nhận ánh xạ thời gian."
+        },
+        "review_details": []
+      }
+    },
+    {
+      "case_id": "U38",
+      "related_ocr_case_id": "O91",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_008",
+      "source_page": 26,
+      "user_decision": "EXCLUDE",
+      "reason": "SPURIOUS_TABLE_ROW_HEADER_FRAGMENT",
+      "previous_status": "HUMAN_APPROVED",
+      "new_status": "EXCLUDED",
+      "precedents": {
+        "final_chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0025_table_004",
+        "adaptation_chunk_id": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026_p0027_table_005"
+      },
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026.jpg"
+      ],
+      "original_annotation": {
+        "schema_version": "deferred_35pdf_value_period_gold_v1",
+        "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_008",
+        "document_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_file": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+        "source_page": 26,
+        "annotation_status": "HUMAN_APPROVED",
+        "gold_value_period_mappings": [
+          {
+            "value_index": 0,
+            "source_value": "03",
+            "source_value_bbox": {
+              "left": 1485,
+              "top": 1308,
+              "right": 1519,
+              "bottom": 1333
+            },
+            "source_column_ordinal": 0,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "năm 2026",
+              "bbox": {
+                "left": 1374,
+                "top": 521,
+                "right": 1518,
+                "bottom": 546
+              },
+              "evidence_token_ids": [
+                "p0026_w00056",
+                "p0026_w00057"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2026-03-31",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_HEADER_AND_ROW_SEMANTICS"
+          },
+          {
+            "value_index": 1,
+            "source_value": "12",
+            "source_value_bbox": {
+              "left": 1770,
+              "top": 1307,
+              "right": 1802,
+              "bottom": 1331
+            },
+            "source_column_ordinal": 1,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "năm 2025",
+              "bbox": {
+                "left": 1657,
+                "top": 519,
+                "right": 1800,
+                "bottom": 544
+              },
+              "evidence_token_ids": [
+                "p0026_w00058",
+                "p0026_w00059"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2025-12-31",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_HEADER_AND_ROW_SEMANTICS"
+          }
+        ],
+        "annotation_provenance": {
+          "annotator": "NGUOI_GAN_NHAN",
+          "verified_against_pdf": true,
+          "source_basis": "USER_PROVIDED_PDF_PAGE_IMAGE_CHUNK_ROW_JOIN_AND_PDF_REPORTING_CONTEXT",
+          "prediction_blind": true,
+          "sgstr_output_accessed": false,
+          "query_accessed": false,
+          "notes": "Đã đối chiếu ánh xạ giá trị, cột và kỳ với trang 26 của PDF nguồn. Nhãn chỉ xác nhận ánh xạ thời gian."
+        },
+        "review_details": []
+      }
+    },
+    {
+      "case_id": "U39",
+      "related_ocr_case_id": "O92",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0027_table_004",
+      "source_page": 27,
+      "user_decision": "EXCLUDE",
+      "reason": "SPURIOUS_TABLE_ROW_HEADER_FRAGMENT",
+      "previous_status": "HUMAN_APPROVED",
+      "new_status": "EXCLUDED",
+      "precedents": {
+        "final_chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0025_table_004",
+        "adaptation_chunk_id": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026_p0027_table_005"
+      },
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0027.jpg"
+      ],
+      "original_annotation": {
+        "schema_version": "deferred_35pdf_value_period_gold_v1",
+        "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0027_table_004",
+        "document_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_file": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+        "source_page": 27,
+        "annotation_status": "HUMAN_APPROVED",
+        "gold_value_period_mappings": [
+          {
+            "value_index": 0,
+            "source_value": "03",
+            "source_value_bbox": {
+              "left": 1455,
+              "top": 1169,
+              "right": 1489,
+              "bottom": 1194
+            },
+            "source_column_ordinal": 0,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "năm 2026",
+              "bbox": {
+                "left": 1350,
+                "top": 810,
+                "right": 1495,
+                "bottom": 834
+              },
+              "evidence_token_ids": [
+                "p0027_w00134",
+                "p0027_w00135"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2026-03-31",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_HEADER_AND_ROW_SEMANTICS"
+          },
+          {
+            "value_index": 1,
+            "source_value": "12",
+            "source_value_bbox": {
+              "left": 1769,
+              "top": 1168,
+              "right": 1800,
+              "bottom": 1192
+            },
+            "source_column_ordinal": 1,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "năm 2025",
+              "bbox": {
+                "left": 1655,
+                "top": 808,
+                "right": 1799,
+                "bottom": 833
+              },
+              "evidence_token_ids": [
+                "p0027_w00136",
+                "p0027_w00137"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2025-12-31",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_HEADER_AND_ROW_SEMANTICS"
+          }
+        ],
+        "annotation_provenance": {
+          "annotator": "NGUOI_GAN_NHAN",
+          "verified_against_pdf": true,
+          "source_basis": "USER_PROVIDED_PDF_PAGE_IMAGE_CHUNK_ROW_JOIN_AND_PDF_REPORTING_CONTEXT",
+          "prediction_blind": true,
+          "sgstr_output_accessed": false,
+          "query_accessed": false,
+          "notes": "Đã đối chiếu ánh xạ giá trị, cột và kỳ với trang 27 của PDF nguồn. Nhãn chỉ xác nhận ánh xạ thời gian."
+        },
+        "review_details": []
+      }
+    },
+    {
+      "case_id": "U40",
+      "related_ocr_case_id": "O93",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0030_table_008",
+      "source_page": 30,
+      "user_decision": "EXCLUDE",
+      "reason": "SPURIOUS_TABLE_ROW_HEADER_FRAGMENT",
+      "previous_status": "HUMAN_APPROVED",
+      "new_status": "EXCLUDED",
+      "precedents": {
+        "final_chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0025_table_004",
+        "adaptation_chunk_id": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026_p0027_table_005"
+      },
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0030.jpg"
+      ],
+      "original_annotation": {
+        "schema_version": "deferred_35pdf_value_period_gold_v1",
+        "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0030_table_008",
+        "document_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_file": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+        "source_page": 30,
+        "annotation_status": "HUMAN_APPROVED",
+        "gold_value_period_mappings": [
+          {
+            "value_index": 0,
+            "source_value": "03",
+            "source_value_bbox": {
+              "left": 1462,
+              "top": 1790,
+              "right": 1497,
+              "bottom": 1815
+            },
+            "source_column_ordinal": 0,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "năm 2026",
+              "bbox": {
+                "left": 1357,
+                "top": 1291,
+                "right": 1503,
+                "bottom": 1316
+              },
+              "evidence_token_ids": [
+                "p0030_w00189",
+                "p0030_w00190"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2026-03-31",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_HEADER_AND_ROW_SEMANTICS"
+          },
+          {
+            "value_index": 1,
+            "source_value": "12",
+            "source_value_bbox": {
+              "left": 1770,
+              "top": 1790,
+              "right": 1802,
+              "bottom": 1814
+            },
+            "source_column_ordinal": 1,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "năm 2025",
+              "bbox": {
+                "left": 1654,
+                "top": 1291,
+                "right": 1798,
+                "bottom": 1315
+              },
+              "evidence_token_ids": [
+                "p0030_w00191",
+                "p0030_w00192"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2025-12-31",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_HEADER_AND_ROW_SEMANTICS"
+          }
+        ],
+        "annotation_provenance": {
+          "annotator": "NGUOI_GAN_NHAN",
+          "verified_against_pdf": true,
+          "source_basis": "USER_PROVIDED_PDF_PAGE_IMAGE_CHUNK_ROW_JOIN_AND_PDF_REPORTING_CONTEXT",
+          "prediction_blind": true,
+          "sgstr_output_accessed": false,
+          "query_accessed": false,
+          "notes": "Đã đối chiếu ánh xạ giá trị, cột và kỳ với trang 30 của PDF nguồn. Nhãn chỉ xác nhận ánh xạ thời gian."
+        },
+        "review_details": []
+      }
+    },
+    {
+      "case_id": "U41",
+      "related_ocr_case_id": "O94",
+      "chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0033_table_005",
+      "source_page": 33,
+      "user_decision": "EXCLUDE",
+      "reason": "SPURIOUS_TABLE_ROW_HEADER_FRAGMENT",
+      "previous_status": "HUMAN_APPROVED",
+      "new_status": "EXCLUDED",
+      "precedents": {
+        "final_chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0025_table_004",
+        "adaptation_chunk_id": "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026_p0027_table_005"
+      },
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0033.jpg"
+      ],
+      "original_annotation": {
+        "schema_version": "deferred_35pdf_value_period_gold_v1",
+        "chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0033_table_005",
+        "document_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat",
+        "source_file": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+        "source_page": 33,
+        "annotation_status": "HUMAN_APPROVED",
+        "gold_value_period_mappings": [
+          {
+            "value_index": 0,
+            "source_value": "30",
+            "source_value_bbox": {
+              "left": 1336,
+              "top": 1254,
+              "right": 1372,
+              "bottom": 1279
+            },
+            "source_column_ordinal": 0,
+            "parent_header": {
+              "raw_text": "Ngày 30 tháng 6",
+              "bbox": {
+                "left": 1247,
+                "top": 679,
+                "right": 1486,
+                "bottom": 710
+              },
+              "evidence_token_ids": [
+                "ocr_w00083",
+                "ocr_w00084",
+                "ocr_w00085",
+                "ocr_w00086"
+              ]
+            },
+            "child_header": {
+              "raw_text": "năm 2028",
+              "bbox": {
+                "left": 1342,
+                "top": 716,
+                "right": 1487,
+                "bottom": 742
+              },
+              "evidence_token_ids": [
+                "p0033_w00091",
+                "p0033_w00092"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2028-06-30"
+            },
+            "resolution_basis": "PDF_EXPLICIT_MULTILINE_DATE_POINT"
+          },
+          {
+            "value_index": 1,
+            "source_value": "12",
+            "source_value_bbox": {
+              "left": 1788,
+              "top": 1253,
+              "right": 1820,
+              "bottom": 1278
+            },
+            "source_column_ordinal": 1,
+            "parent_header": {
+              "raw_text": "Ngày 31 tháng 12",
+              "bbox": {
+                "left": 1558,
+                "top": 678,
+                "right": 1817,
+                "bottom": 710
+              },
+              "evidence_token_ids": [
+                "ocr_w00087",
+                "ocr_w00088",
+                "ocr_w00089",
+                "ocr_w00090"
+              ]
+            },
+            "child_header": {
+              "raw_text": "năm 2025",
+              "bbox": {
+                "left": 1671,
+                "top": 715,
+                "right": 1817,
+                "bottom": 740
+              },
+              "evidence_token_ids": [
+                "p0033_w00093",
+                "p0033_w00094"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2025-12-31"
+            },
+            "resolution_basis": "PDF_EXPLICIT_MULTILINE_DATE_POINT"
+          }
+        ],
+        "annotation_provenance": {
+          "annotator": "NGUOI_GAN_NHAN",
+          "verified_against_pdf": true,
+          "source_basis": "PDF_DERIVED_OCR_WORDS_AND_EXPLICIT_TEMPORAL_HEADER_PATH",
+          "prediction_blind": true,
+          "sgstr_output_accessed": false,
+          "query_accessed": false,
+          "notes": "Đã đối chiếu ánh xạ giá trị, cột và kỳ với trang 33 của PDF nguồn. Nhãn chỉ xác nhận ánh xạ thời gian."
+        },
+        "review_details": []
+      }
+    },
+    {
+      "case_id": "O89",
+      "related_ocr_case_id": null,
+      "chunk_id": "BMP_Baocaotaichinh_Q1_2026_Hopnhat_p0020_table_002",
+      "source_page": 20,
+      "user_decision": "EXCLUDE",
+      "reason": "INVALID_STRUCTURED_ROW_OCR_ARTIFACT",
+      "previous_status": "HUMAN_APPROVED",
+      "new_status": "EXCLUDED",
+      "precedents": {
+        "final_chunk_id": "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0018_table_001",
+        "adaptation_analog_chunk_id": "BCE_Baocaotaichinh_Q1_2025_Congtyme_p0008_table_001"
+      },
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/BMP_Baocaotaichinh_Q1_2026_Hopnhat_p0020.jpg"
+      ],
+      "original_annotation": {
+        "schema_version": "deferred_35pdf_value_period_gold_v1",
+        "chunk_id": "BMP_Baocaotaichinh_Q1_2026_Hopnhat_p0020_table_002",
+        "document_id": "BMP_Baocaotaichinh_Q1_2026_Hopnhat",
+        "source_file": "BMP_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+        "source_page": 20,
+        "annotation_status": "HUMAN_APPROVED",
+        "gold_value_period_mappings": [
+          {
+            "value_index": 0,
+            "source_value": "11.461.076.640",
+            "source_value_bbox": {
+              "left": 1408,
+              "top": 1040,
+              "right": 1644,
+              "bottom": 1068
+            },
+            "source_column_ordinal": 0,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "31/03/2026",
+              "bbox": {
+                "left": 1483,
+                "top": 890,
+                "right": 1659,
+                "bottom": 918
+              },
+              "evidence_token_ids": [
+                "p0020_w00123"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2026-03-31",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_AS_OF_DATE_TEMPORAL_ONLY"
+          },
+          {
+            "value_index": 1,
+            "source_value": "3",
+            "source_value_bbox": {
+              "left": 1956,
+              "top": 1056,
+              "right": 1967,
+              "bottom": 1060
+            },
+            "source_column_ordinal": 1,
+            "parent_header": null,
+            "child_header": {
+              "raw_text": "01/01/2026",
+              "bbox": {
+                "left": 1844,
+                "top": 890,
+                "right": 2020,
+                "bottom": 918
+              },
+              "evidence_token_ids": [
+                "p0020_w00124"
+              ]
+            },
+            "canonical_period": {
+              "type": "POINT_IN_TIME",
+              "date": "2026-01-01",
+              "start": null,
+              "end": null
+            },
+            "resolution_basis": "PDF_EXPLICIT_AS_OF_DATE_TEMPORAL_ONLY"
+          }
+        ],
+        "annotation_provenance": {
+          "annotator": "NGUOI_GAN_NHAN",
+          "verified_against_pdf": true,
+          "source_basis": "USER_PROVIDED_PDF_PAGE_IMAGE_AND_CHUNK_ROW_JOIN",
+          "prediction_blind": true,
+          "sgstr_output_accessed": false,
+          "query_accessed": false,
+          "notes": "Đã đối chiếu ánh xạ giá trị, cột và kỳ với trang 20 của PDF nguồn. Nhãn chỉ xác nhận ánh xạ thời gian."
+        },
+        "review_details": []
+      }
+    }
+  ],
+  "temporal_summary": {
+    "mappings_pending": 174,
+    "records_pending": 166,
+    "mappings_applied": 0,
+    "new_range_dash_proposals": [
+      "R03",
+      "R05",
+      "R07"
+    ],
+    "removed_due_to_exclusion": []
+  },
+  "remaining_missing_date": {
+    "mappings": 24,
+    "records": 22,
+    "cases": [
+      {
+        "id": "U01",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf",
+        "physical_page": 17,
+        "chunk_id": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017_table_002",
+        "value_index": 0,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017.jpg"
+        ],
+        "reason": "Định vị dòng dưới mục Cổ phiếu phổ thông, sau các dòng biến động. Hai cột chỉ ghi năm, dòng đích không ghi ngày. Bảng vốn và bảng quỹ kề bên ghi cặp 31/03/2026 và 01/01/2026 nhưng có phạm vi riêng. Chưa đủ căn cứ xác định ngày duy nhất của dòng đích; giữ nhãn hiện có.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nMục II.1 trang 6 xác định niên độ chung 01/01–31/12. Dòng này cần phân biệt với hai ô “cổ phiếu lưu hành đầu năm” đã xác minh riêng.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "+ S6 hrçmg c6 phiêu dang liru hành · 40,000,000"
+      },
+      {
+        "id": "U02",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf",
+        "physical_page": 17,
+        "chunk_id": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017_table_002",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017.jpg"
+        ],
+        "reason": "Định vị dòng dưới mục Cổ phiếu phổ thông, sau các dòng biến động. Hai cột chỉ ghi năm, dòng đích không ghi ngày. Bảng vốn và bảng quỹ kề bên ghi cặp 31/03/2026 và 01/01/2026 nhưng có phạm vi riêng. Chưa đủ căn cứ xác định ngày duy nhất của dòng đích; giữ nhãn hiện có.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nMục II.1 trang 6 xác định niên độ chung 01/01–31/12. Dòng này cần phân biệt với hai ô “cổ phiếu lưu hành đầu năm” đã xác minh riêng.",
+        "current_period": "POINT_IN_TIME 2024-12-31",
+        "source_value_and_label": "+ S6 hrçmg c6 phiêu dang liru hành · 40,000,000"
+      },
+      {
+        "id": "U03",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+        "physical_page": 43,
+        "chunk_id": "CII_Baocaotaichinh_Q2_2026_Hopnhat_p0043_table_001",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q2_2026_Hopnhat_p0043.jpg",
+          "../evidence/CII_Baocaotaichinh_Q2_2026_Hopnhat_p0019.jpg",
+          "../evidence/CII_Baocaotaichinh_Q2_2026_Hopnhat_p0042.jpg"
+        ],
+        "reason": "Cột Kỳ trước có số mở đầu (270.431.891.753); trang 19 xác định kỳ so sánh sáu tháng đến 30/06/2025. Trang 42 neo số so sánh BCTHTC 31/12/2025 cho đầu kỳ của kỳ này; không xác định ngày tham chiếu duy nhất của số dư kỳ trước.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+        "current_period": "POINT_IN_TIME 2025-01-01",
+        "source_value_and_label": "S4 du đầu ky · (270.431.891.753)"
+      },
+      {
+        "id": "U04",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 11,
+        "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0011_table_003",
+        "value_index": 0,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0011.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0010.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0019.jpg",
+          "../evidence/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0005.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+        ],
+        "reason": "Trang 19 giới hạn kỳ lưu chuyển tiền tệ là chín tháng. Mã 110 BCTHTC trang 5 bằng số dư này và phần VIII.4 xác nhận ngày của số BCTHTC trình bày lại. Mục VIII.4 không ghi ngày của dòng 60 LCTT. Căn cứ hiện tại chưa phân biệt duy nhất ngày tham chiếu cuối năm với mốc bắt đầu kỳ LCTT.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+        "current_period": "POINT_IN_TIME 2026-01-01",
+        "source_value_and_label": "Tiền và tương đương tiền đầu kỳ · 775.255.690.185"
+      },
+      {
+        "id": "U05",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 11,
+        "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0011_table_003",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0011.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0010.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0019.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+        ],
+        "reason": "Cột kỳ so sánh của LCTT là chín tháng kết thúc ngày 30/09/2025. Không thấy ngày cụ thể cho số dư đầu kỳ của kỳ so sánh; bảng VIII.4 là BCTHTC 31/12/2025.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+        "current_period": "POINT_IN_TIME 2025-01-01",
+        "source_value_and_label": "Tiền và tương đương tiền đầu kỳ · 1.351.810.461.900"
+      },
+      {
+        "id": "U06",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 41,
+        "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0041_table_001",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0041.jpg",
+          "../evidence/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0005.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+        ],
+        "reason": "Cột kỳ trước trong bảng biến động là kỳ so sánh riêng. BCTHTC cuối 2025 và cột Số đầu kỳ của bảng phía trên chỉ neo đầu kỳ của kỳ này.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+        "current_period": "POINT_IN_TIME 2025-01-01",
+        "source_value_and_label": "Số dư đầu kỳ · (61.897.927.638)"
+      },
+      {
+        "id": "U07",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 45,
+        "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0045_table_001",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0045.jpg",
+          "../evidence/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0006.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+        ],
+        "reason": "Số đầu kỳ trước trùng với kỳ này, nhưng bảng theo dõi hai kỳ khác nhau và không ghi ngày mở kỳ trước. VIII.4 chỉ định ngày so sánh của BCTHTC.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+        "current_period": "POINT_IN_TIME 2025-01-01",
+        "source_value_and_label": "Số dư đầu kỳ · (24.688.430.000)"
+      },
+      {
+        "id": "U08",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 58,
+        "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0058_table_003",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0058.jpg",
+          "../evidence/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0006.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+        ],
+        "reason": "Kỳ trước trong bảng biến động không có ngày mở kỳ rõ ràng. Mã 252 và phần VIII.4 chỉ neo số dư đầu kỳ của kỳ này.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+        "current_period": "POINT_IN_TIME 2025-01-01",
+        "source_value_and_label": "Số dư đầu kỳ · 2.716.021.811.146"
+      },
+      {
+        "id": "U09",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 85,
+        "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_001",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+        ],
+        "reason": "Bảng cam kết cho thuê và bảng trình bày lại BCTHTC ở VIII.4 là hai phạm vi riêng. Không thấy ngày duy nhất cho cột Số đầu kỳ của VIII.2.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+        "current_period": "POINT_IN_TIME 2026-01-01",
+        "source_value_and_label": "Trong vòng một năm · 79.378.686.100"
+      },
+      {
+        "id": "U10",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 85,
+        "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_002",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+        ],
+        "reason": "Bảng cam kết cho thuê và bảng trình bày lại BCTHTC ở VIII.4 là hai phạm vi riêng. Không thấy ngày duy nhất cho cột Số đầu kỳ của VIII.2.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+        "current_period": "POINT_IN_TIME 2026-01-01",
+        "source_value_and_label": "Từ năm thứ hai đến năm thứ năm · 210.434.821.829"
+      },
+      {
+        "id": "U11",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 85,
+        "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_003",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+        ],
+        "reason": "Bảng cam kết cho thuê và bảng trình bày lại BCTHTC ở VIII.4 là hai phạm vi riêng. Không thấy ngày duy nhất cho cột Số đầu kỳ của VIII.2.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+        "current_period": "POINT_IN_TIME 2026-01-01",
+        "source_value_and_label": "Sau năm năm · 111.091.207.791"
+      },
+      {
+        "id": "U12",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 85,
+        "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_004",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+        ],
+        "reason": "Bảng cam kết cho thuê và bảng trình bày lại BCTHTC ở VIII.4 là hai phạm vi riêng. Không thấy ngày duy nhất cho cột Số đầu kỳ của VIII.2.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+        "current_period": "POINT_IN_TIME 2026-01-01",
+        "source_value_and_label": "Tổng cộng các khoản phải thu tối thiểu · 400.904.715.720"
+      },
+      {
+        "id": "U13",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+        "physical_page": 25,
+        "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_005",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025.jpg",
+          "../evidence/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0013.jpg"
+        ],
+        "reason": "Bảng biến động có cột Số đầu năm, lặp số liệu cột Số cuối kỳ cho cả số mở, phát sinh và số đóng. Hai ánh xạ là phát sinh trong kỳ và một ánh xạ là số cuối kỳ. Nhãn cột, ngữ nghĩa dòng và số lặp chưa đủ căn cứ để chọn ngày hoặc khoảng thời gian duy nhất cho các ô. Số cắt OCR ghi riêng.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+        "current_period": "POINT_IN_TIME 2026-01-01",
+        "source_value_and_label": "Cộng: Dự phòng trích lập trong kỳ · 201,539,484,"
+      },
+      {
+        "id": "U14",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+        "physical_page": 25,
+        "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_006",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025.jpg",
+          "../evidence/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0013.jpg"
+        ],
+        "reason": "Bảng biến động có cột Số đầu năm, lặp số liệu cột Số cuối kỳ cho cả số mở, phát sinh và số đóng. Hai ánh xạ là phát sinh trong kỳ và một ánh xạ là số cuối kỳ. Nhãn cột, ngữ nghĩa dòng và số lặp chưa đủ căn cứ để chọn ngày hoặc khoảng thời gian duy nhất cho các ô. Số cắt OCR ghi riêng.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+        "current_period": "POINT_IN_TIME 2026-01-01",
+        "source_value_and_label": "Trừ: Hoan nhập dự phòng trong ky · (193,779,122,259)"
+      },
+      {
+        "id": "U15",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+        "physical_page": 25,
+        "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_007",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025.jpg",
+          "../evidence/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0013.jpg"
+        ],
+        "reason": "Bảng biến động có cột Số đầu năm, lặp số liệu cột Số cuối kỳ cho cả số mở, phát sinh và số đóng. Hai ánh xạ là phát sinh trong kỳ và một ánh xạ là số cuối kỳ. Nhãn cột, ngữ nghĩa dòng và số lặp chưa đủ căn cứ để chọn ngày hoặc khoảng thời gian duy nhất cho các ô. Số cắt OCR ghi riêng.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+        "current_period": "POINT_IN_TIME 2026-01-01",
+        "source_value_and_label": "Số cuối kỳ · 135,402,260,128"
+      },
+      {
+        "id": "U20",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 18,
+        "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_001",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+          "../evidence/pdf_recheck/ree_q1_opening.jpg",
+          "../evidence/pdf_recheck/ree_q3_opening.jpg"
+        ],
+        "reason": "TM4, tiền và tương đương tiền. Mã 110–112 BCTHTC p2 dẫn TM4; tổng và các cấu phần khớp.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 nhưng tổng tiền và khoản tương đương tiền ở TM4 thay đổi giữa hai bản. Hai ô tiền mặt và tiền gửi có cùng số, trong khi khoản tương đương tiền và tổng khác. Chưa có nguồn giải thích chênh lệch để xác nhận cả cột Q3.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "Tien m~t · 2.912.699.122"
+      },
+      {
+        "id": "U21",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 18,
+        "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_002",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+          "../evidence/pdf_recheck/ree_q1_opening.jpg",
+          "../evidence/pdf_recheck/ree_q3_opening.jpg"
+        ],
+        "reason": "TM4, tiền và tương đương tiền. Mã 110–112 BCTHTC p2 dẫn TM4; tổng và các cấu phần khớp.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 nhưng tổng tiền và khoản tương đương tiền ở TM4 thay đổi giữa hai bản. Hai ô tiền mặt và tiền gửi có cùng số, trong khi khoản tương đương tiền và tổng khác. Chưa có nguồn giải thích chênh lệch để xác nhận cả cột Q3.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "Tien gLJ'i ngan hang · 368.276.172.291"
+      },
+      {
+        "id": "U22",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 18,
+        "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_003",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+          "../evidence/pdf_recheck/ree_q1_opening.jpg",
+          "../evidence/pdf_recheck/ree_q3_opening.jpg"
+        ],
+        "reason": "TM4, tiền và tương đương tiền. Mã 110–112 BCTHTC p2 dẫn TM4; tổng và các cấu phần khớp.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 nhưng tổng tiền và khoản tương đương tiền ở TM4 thay đổi giữa hai bản. Hai ô tiền mặt và tiền gửi có cùng số, trong khi khoản tương đương tiền và tổng khác. Chưa có nguồn giải thích chênh lệch để xác nhận cả cột Q3.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "Cac khofm tU'O'ng dU'O'ng tien (*) · 2.679.971.761.659"
+      },
+      {
+        "id": "U23",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 18,
+        "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_004",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+          "../evidence/pdf_recheck/ree_q1_opening.jpg",
+          "../evidence/pdf_recheck/ree_q3_opening.jpg"
+        ],
+        "reason": "TM4, tiền và tương đương tiền. Mã 110–112 BCTHTC p2 dẫn TM4; tổng và các cấu phần khớp.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 nhưng tổng tiền và khoản tương đương tiền ở TM4 thay đổi giữa hai bản. Hai ô tiền mặt và tiền gửi có cùng số, trong khi khoản tương đương tiền và tổng khác. Chưa có nguồn giải thích chênh lệch để xác nhận cả cột Q3.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "TONG CQNG · 3.051.160.633.072"
+      },
+      {
+        "id": "U24",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 18,
+        "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_005",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+          "../evidence/pdf_recheck/ree_q1_opening.jpg",
+          "../evidence/pdf_recheck/ree_q3_opening.jpg"
+        ],
+        "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "Von g6p cua hQ'p dong hQ'p tac kinh doanh · 160.754.706.360"
+      },
+      {
+        "id": "U25",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 18,
+        "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_006",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+          "../evidence/pdf_recheck/ree_q1_opening.jpg",
+          "../evidence/pdf_recheck/ree_q3_opening.jpg"
+        ],
+        "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "Tc;~m ting dau tU' dt! an · 145.923.740.666"
+      },
+      {
+        "id": "U26",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 18,
+        "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_007",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+          "../evidence/pdf_recheck/ree_q1_opening.jpg",
+          "../evidence/pdf_recheck/ree_q3_opening.jpg"
+        ],
+        "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "Phai thu co ttic · 45.866.402.000"
+      },
+      {
+        "id": "U27",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 18,
+        "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_008",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+          "../evidence/pdf_recheck/ree_q1_opening.jpg",
+          "../evidence/pdf_recheck/ree_q3_opening.jpg"
+        ],
+        "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "Tc;~m Lmg nhan vien · 15.827.969.947"
+      },
+      {
+        "id": "U28",
+        "human_decision": null,
+        "human_note": null,
+        "assistant_recommendation": "KEEP_UNRESOLVED",
+        "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+        "physical_page": 18,
+        "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_009",
+        "value_index": 1,
+        "source_images": [
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+          "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+          "../evidence/pdf_recheck/ree_q1_opening.jpg",
+          "../evidence/pdf_recheck/ree_q3_opening.jpg"
+        ],
+        "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+        "current_period": "POINT_IN_TIME 2025-12-31",
+        "source_value_and_label": "Phai thu ngan hc;~n khac · 25.398.891.827"
+      }
+    ]
+  },
+  "temporal_proposals": [
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 1
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 2
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 3
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 4
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 5
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 6
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 7
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 8
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_009",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 9
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 10
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_011",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 11
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_012",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 12
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_013",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 13
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_014",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 14
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_015",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 15
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_016",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 16
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_017",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 17
+    },
+    {
+      "proposal_id": "G18",
+      "chunk_id": "CII_Baocaotaichinh_Q1_2026_Hopnhat_p0042_table_018",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 42,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 18
+    },
+    {
+      "proposal_id": "G19",
+      "chunk_id": "CII_Baocaotaichinh_Q2_2026_Hopnhat_p0043_table_001",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 43,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 19
+    },
+    {
+      "proposal_id": "G20",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0041_table_001",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 41,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 20
+    },
+    {
+      "proposal_id": "G21",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0045_table_001",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 45,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 21
+    },
+    {
+      "proposal_id": "G22",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0050_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 50,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 22
+    },
+    {
+      "proposal_id": "G22",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0050_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 50,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 23
+    },
+    {
+      "proposal_id": "G22",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0050_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 50,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 24
+    },
+    {
+      "proposal_id": "G23",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0058_table_003",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 58,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 25
+    },
+    {
+      "proposal_id": "G24",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0062_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 62,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 26
+    },
+    {
+      "proposal_id": "G24",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0062_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 62,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 27
+    },
+    {
+      "proposal_id": "G24",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0062_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 62,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 28
+    },
+    {
+      "proposal_id": "G25",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0067_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 67,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 29
+    },
+    {
+      "proposal_id": "G25",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0067_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 67,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T1.jpg",
+      "image_tile": 30
+    },
+    {
+      "proposal_id": "G25",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0067_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 67,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 1
+    },
+    {
+      "proposal_id": "G25",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0067_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 67,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 2
+    },
+    {
+      "proposal_id": "G26",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0074_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 74,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 3
+    },
+    {
+      "proposal_id": "G26",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0074_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 74,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 4
+    },
+    {
+      "proposal_id": "G26",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0074_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 74,
+      "source_pdf": "../../../../../../data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 5
+    },
+    {
+      "proposal_id": "G27",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 9,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 6
+    },
+    {
+      "proposal_id": "G28",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-09-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 9,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 7
+    },
+    {
+      "proposal_id": "G29",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0028_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 28,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 8
+    },
+    {
+      "proposal_id": "G30",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0033_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 33,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 9
+    },
+    {
+      "proposal_id": "G31",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0033_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-09-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 33,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 10
+    },
+    {
+      "proposal_id": "G32",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 35,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 11
+    },
+    {
+      "proposal_id": "G33",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-09-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 35,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 12
+    },
+    {
+      "proposal_id": "G34",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 13
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_001",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 14
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_002",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 15
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_003",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 16
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_004",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 17
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_005",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 18
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_006",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 19
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_007",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 20
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_008",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 21
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_009",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 22
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_010",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 23
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_011",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 24
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_012",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 25
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_013",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 26
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_014",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 27
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_015",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 28
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_016",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 29
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_017",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 30
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_018",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 1
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 2
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 3
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 4
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 5
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 6
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 7
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 8
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 9
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_009",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 10
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 11
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_011",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 12
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_012",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 13
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_013",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 14
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_014",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 15
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_015",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 16
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_016",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 17
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_017",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 18
+    },
+    {
+      "proposal_id": "G37",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 26,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 19
+    },
+    {
+      "proposal_id": "R01",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_002",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 26,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 20
+    },
+    {
+      "proposal_id": "G38",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 26,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 21
+    },
+    {
+      "proposal_id": "R02",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_004",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 22
+    },
+    {
+      "proposal_id": "G39",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 23
+    },
+    {
+      "proposal_id": "R03",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_005",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 24,
+      "rationale": "PDF in dấu gạch ngang ở dòng phát sinh trong kỳ. Giữ dấu gạch ngang và gán RANGE theo cột kỳ hiện tại, nhất quán với Gold Adaptation."
+    },
+    {
+      "proposal_id": "G39",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 25
+    },
+    {
+      "proposal_id": "R04",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_006",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 26
+    },
+    {
+      "proposal_id": "G39",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 27
+    },
+    {
+      "proposal_id": "G40",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 28
+    },
+    {
+      "proposal_id": "R05",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_004",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 29,
+      "rationale": "PDF in dấu gạch ngang ở dòng phát sinh trong kỳ. Giữ dấu gạch ngang và gán RANGE theo cột kỳ hiện tại, nhất quán với Gold Adaptation."
+    },
+    {
+      "proposal_id": "G41",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 30
+    },
+    {
+      "proposal_id": "R06",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_005",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 1
+    },
+    {
+      "proposal_id": "G41",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 2
+    },
+    {
+      "proposal_id": "G42",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 3
+    },
+    {
+      "proposal_id": "R07",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_002",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 4,
+      "rationale": "PDF in dấu gạch ngang ở dòng phát sinh trong kỳ. Giữ dấu gạch ngang và gán RANGE theo cột kỳ hiện tại, nhất quán với Gold Adaptation."
+    },
+    {
+      "proposal_id": "G43",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 5
+    },
+    {
+      "proposal_id": "R08",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_003",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 6
+    },
+    {
+      "proposal_id": "G43",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 7
+    },
+    {
+      "proposal_id": "G01",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0022_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 22,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 8
+    },
+    {
+      "proposal_id": "G01",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0022_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 22,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 9
+    },
+    {
+      "proposal_id": "G01",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0022_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 22,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 10
+    },
+    {
+      "proposal_id": "G02",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 11
+    },
+    {
+      "proposal_id": "G02",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 12
+    },
+    {
+      "proposal_id": "G02",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 13
+    },
+    {
+      "proposal_id": "G02",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 14
+    },
+    {
+      "proposal_id": "G02",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 15
+    },
+    {
+      "proposal_id": "G03",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 16
+    },
+    {
+      "proposal_id": "G03",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 17
+    },
+    {
+      "proposal_id": "G03",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 18
+    },
+    {
+      "proposal_id": "G03",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_009",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 19
+    },
+    {
+      "proposal_id": "G03",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 20
+    },
+    {
+      "proposal_id": "G03",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_011",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 21
+    },
+    {
+      "proposal_id": "G03",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_012",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 22
+    },
+    {
+      "proposal_id": "G04",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_013",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 23
+    },
+    {
+      "proposal_id": "G04",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0023_table_014",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 23,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 24
+    },
+    {
+      "proposal_id": "G05",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 25
+    },
+    {
+      "proposal_id": "G05",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 26
+    },
+    {
+      "proposal_id": "G05",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 27
+    },
+    {
+      "proposal_id": "G05",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 28
+    },
+    {
+      "proposal_id": "G06",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 29
+    },
+    {
+      "proposal_id": "G06",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 30
+    },
+    {
+      "proposal_id": "G06",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 1
+    },
+    {
+      "proposal_id": "G07",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 2
+    },
+    {
+      "proposal_id": "G07",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_009",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 3
+    },
+    {
+      "proposal_id": "G07",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 4
+    },
+    {
+      "proposal_id": "G07",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_011",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 5
+    },
+    {
+      "proposal_id": "G07",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_012",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 6
+    },
+    {
+      "proposal_id": "G07",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_013",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 7
+    },
+    {
+      "proposal_id": "G08",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_014",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 8
+    },
+    {
+      "proposal_id": "G08",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_015",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 9
+    },
+    {
+      "proposal_id": "G08",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_016",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 10
+    },
+    {
+      "proposal_id": "G09",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_017",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 11
+    },
+    {
+      "proposal_id": "G09",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_018",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 12
+    },
+    {
+      "proposal_id": "G09",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_019",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 13
+    },
+    {
+      "proposal_id": "G09",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0024_table_020",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 24,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 14
+    },
+    {
+      "proposal_id": "G10",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0027_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 27,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 15
+    },
+    {
+      "proposal_id": "G10",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0027_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 27,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 16
+    },
+    {
+      "proposal_id": "G10",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0027_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 27,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 17
+    },
+    {
+      "proposal_id": "G10",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0027_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 27,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 18
+    },
+    {
+      "proposal_id": "G10",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0027_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 27,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 19
+    },
+    {
+      "proposal_id": "G11",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0029_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 29,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 20
+    },
+    {
+      "proposal_id": "G11",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0029_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 29,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 21
+    },
+    {
+      "proposal_id": "G11",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0029_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 29,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 22
+    },
+    {
+      "proposal_id": "G11",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0029_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 29,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 23
+    },
+    {
+      "proposal_id": "G11",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0029_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 29,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 24
+    },
+    {
+      "proposal_id": "G11",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0029_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 29,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 25
+    },
+    {
+      "proposal_id": "G11",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0029_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 29,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 26
+    },
+    {
+      "proposal_id": "G12",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 27
+    },
+    {
+      "proposal_id": "G12",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 28
+    },
+    {
+      "proposal_id": "G12",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 29
+    },
+    {
+      "proposal_id": "G12",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T5.jpg",
+      "image_tile": 30
+    },
+    {
+      "proposal_id": "G13",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 1
+    },
+    {
+      "proposal_id": "G13",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 2
+    },
+    {
+      "proposal_id": "G13",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 3
+    },
+    {
+      "proposal_id": "G13",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 4
+    },
+    {
+      "proposal_id": "G13",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_009",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 5
+    },
+    {
+      "proposal_id": "G14",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 6
+    },
+    {
+      "proposal_id": "G14",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_011",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 7
+    },
+    {
+      "proposal_id": "G14",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_012",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 8
+    },
+    {
+      "proposal_id": "G15",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_013",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 9
+    },
+    {
+      "proposal_id": "G15",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_014",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 10
+    },
+    {
+      "proposal_id": "G16",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_015",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 11
+    },
+    {
+      "proposal_id": "G16",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_016",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 12
+    },
+    {
+      "proposal_id": "G16",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_017",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 13
+    },
+    {
+      "proposal_id": "G16",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_018",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 14
+    },
+    {
+      "proposal_id": "G16",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0030_table_019",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 30,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 15
+    },
+    {
+      "proposal_id": "G17",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0031_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 16
+    },
+    {
+      "proposal_id": "G17",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0031_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 17
+    },
+    {
+      "proposal_id": "G17",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0031_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 18
+    },
+    {
+      "proposal_id": "G17",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0031_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 19
+    },
+    {
+      "proposal_id": "G17",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0031_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 20
+    },
+    {
+      "proposal_id": "G17",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0031_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 21
+    },
+    {
+      "proposal_id": "G17",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0031_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 22
+    },
+    {
+      "proposal_id": "G17",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0031_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 23
+    },
+    {
+      "proposal_id": "G17",
+      "chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0031_table_009",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "human_decision": null,
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T6.jpg",
+      "image_tile": 24
+    }
+  ],
+  "source_review": {
+    "file": "../FINAL_GOLD_PDF_RECHECK.json",
+    "sha256": "516471228bffb82d731711d5020d9c4ea506019b7065dbc6614ca06cd45db8e8"
+  }
+}

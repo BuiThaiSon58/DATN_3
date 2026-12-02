@@ -1,0 +1,24 @@
+{
+  "run_manifest_sha256": "2143ea5073bc6a6da45709eda2865dadfc3797ed6636345494a61b5d8c032497",
+  "chunks_sha256": "af921794b58638e78d4d5f71fedfc87cc75a2ebb8b51b5eeb277b623af467066",
+  "audit_manifest_sha256": null,
+  "approved_rows": 812,
+  "outputs_sha256": {
+    "../../thesis_results/figures/development/fig01_dataset_distribution.pdf": "41b2ebc7f9b61b142fba36570e727373337f433397f9651155dea79a7bcfd69c",
+    "../../thesis_results/figures/development/fig01_dataset_distribution.png": "37c5d40424b695551a01b35a87066043f7c9279f626a37fbe11e1252070d9fa7",
+    "../../thesis_results/figures/development/fig02_temporal_distribution.pdf": "ec16b029b6a05f912229cb0d274d6070f32263f5aa96cc7e935829039b557cd4",
+    "../../thesis_results/figures/development/fig02_temporal_distribution.png": "24b74da02579c848c0838f3cd07e31d0d18e7a7e3b16eaf6c6b09e1593549e01",
+    "../../thesis_results/figures/development/fig04_baseline_comparison.pdf": "97e6af8a5d780b9c3903ec635d90ddf3df7c508395ef0b53b36ce270b4de671d",
+    "../../thesis_results/figures/development/fig04_baseline_comparison.png": "21e7069d1b17b3523c468ed91f288cb10b2e63bdfc889d605b2a88830a97c5ed",
+    "../../thesis_results/figures/development/fig05_correction_safety.pdf": "70c28bef82eb15f2ce29eedd879de6b3cdcc0e1a72ac7baec9e8b00f46ce30fe",
+    "../../thesis_results/figures/development/fig05_correction_safety.png": "2e63335ac5ce96971d292b2a1f86451d41fc48c5644751379ff87b947754d180",
+    "../../thesis_results/figures/development/fig06_precision_coverage.pdf": "2190a038e4ca58c4a694e340f0c958e17ee4fc327516bb5fcee5c6b0be585442",
+    "../../thesis_results/figures/development/fig06_precision_coverage.png": "6bb33e3933b118db03b9d681ddd284d4dbc0dc668839cee3963775cf7e3a972b",
+    "../../thesis_results/figures/development/fig07_ablation.pdf": "b0b4e9f65d1dc20a860bf2ad41c2d9767aa3d169189c5d3501d421cac134d8a5",
+    "../../thesis_results/figures/development/fig07_ablation.png": "0fb384d245b04922bb2833692ff89a985fdf80976607061d8f87f836d42a480e",
+    "../../thesis_results/figures/development/fig09_header_category_heatmap.pdf": "8bfd2d69ff5d70f9f0886b9992d704b39bdf600d43cd79313ccf1871127ac108",
+    "../../thesis_results/figures/development/fig09_header_category_heatmap.png": "a6e74ebdbf9cb763423327ff11c37eb7e6aa52af970c6c32d716b0e7b8f0b790",
+    "metrics.csv": "80a2ad9a75e43c4b201ab9253bd709904907ccf39be8a6feba7e9532c42744df",
+    "analysis_report.md": "f1be855398fb9179ecef9325ab1a682a0c2cc6b12f580ca5b7a13efcd25b412c"
+  }
+}

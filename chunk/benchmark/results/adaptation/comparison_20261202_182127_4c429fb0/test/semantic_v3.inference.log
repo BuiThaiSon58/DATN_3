@@ -1,0 +1,92 @@
+["D:\\Python3.12\\python.exe", "-B", "-X", "utf8", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\results\\sgstr-research-q0ufkuv3\\v1.1\\chunk\\benchmark\\src\\sgstr\\pipeline.py", "--output-dir", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\results\\adaptation\\comparison_20261202_182127_4c429fb0\\test\\semantic_v3", "--e2-change-level", "SEMANTIC_V3", "--c8-contract", "pre_verified_membership", "--deferred-root", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\pdf", "--chunking-root", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\chunks", "--include-pdf-manifest", "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\splits\\test\\pdf_manifest.jsonl"]
+SGSTR_INDEPENDENT_PAGE 25/127
+SGSTR_INDEPENDENT_PAGE 50/127
+SGSTR_INDEPENDENT_PAGE 75/127
+SGSTR_INDEPENDENT_PAGE 100/127
+SGSTR_INDEPENDENT_PAGE 125/127
+SGSTR_INDEPENDENT_PAGE 127/127
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\pdf",
+  "chunking_root": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\chunks",
+  "semantic_publication_gate": false,
+  "c8_contract": "pre_verified_membership",
+  "publication_lifecycle": "LEGACY_EARLY_PUBLICATION",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 1003,
+  "pages": 127,
+  "documents": 14,
+  "include_pdf_manifest": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\splits\\test\\pdf_manifest.jsonl",
+  "included_source_files": [
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+    "BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+    "BID_Baocaotaichinh_Q2_2024_Hopnhat.pdf",
+    "BID_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+    "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+    "GAS_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+    "GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "GAS_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+    "VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf",
+    "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+    "VTP_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+    "VTP_Baocaotaichinh_Q3_2025_Congtyme.pdf",
+    "VTP_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+    "VTP_Baocaotaichinh_Q4_2024_Congtyme.pdf"
+  ],
+  "decision_counts": {
+    "RECONCILE": 232,
+    "ABSTAIN": 321,
+    "KEEP_VERIFIED": 450
+  },
+  "decision_reason_counts": {
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 232,
+    "NO_UNIQUE_ROW_MATCH": 11,
+    "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 63,
+    "RANGE_START_UNVERIFIED": 35,
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 450,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 54,
+    "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 22,
+    "HEADER_CONTEXT_INCOMPLETE": 103,
+    "COMPARATIVE_AS_OF_DATE_MISSING": 26,
+    "OCR_DATE_TOKEN_INVALID": 7
+  },
+  "e1_status_counts": {
+    "PASS": 992,
+    "FAIL": 11
+  },
+  "e2_status_counts": {
+    "PASS": 682,
+    "FAIL": 321
+  },
+  "e2_failure_reasons": {
+    "E1_NOT_SUCCESSFUL": 11,
+    "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 63,
+    "RANGE_START_UNVERIFIED": 35,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 54,
+    "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 22,
+    "HEADER_CONTEXT_INCOMPLETE": 103,
+    "COMPARATIVE_AS_OF_DATE_MISSING": 26,
+    "OCR_DATE_TOKEN_INVALID": 7
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 1003
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 276.9662306000246,
+  "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+  "decisions_sha256": "59f6de9d7477e4f7ab2fb0c9c2ca260bfc13bf5859600d68be15fc316e4d8cf9",
+  "source_evidence_sha256": "948ec21d5f63bb3024e01f390f188b61db535d679d7a99846a8e78a949ee3a84",
+  "page_processing_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER"
+}

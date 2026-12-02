@@ -1,0 +1,20 @@
+{
+  "schema_version": "e1_optimization_run_manifest_v1",
+  "created_at_utc": "2026-11-14T10:03:08.003980+00:00",
+  "status": "DEVELOPMENT_FIXED_CANDIDATE_OPTIMIZATION_COMPLETE",
+  "inputs": {
+    "gold_worklist.jsonl": "1db40d0a6dac4a90f374d508ab397bfa71ec16d7fd70f265334aa52341906fc6",
+    "candidates.jsonl": "0571a44ead2e18468aba99e7c5c016b5eaf2c10fd62939f238a5331604ef4458",
+    "config.json": "162b8fde5ef6c8fdeb304d212fc345e5ab47fb1d7597a432954cf8cd4e38fbb4"
+  },
+  "outputs": {
+    "optimization_results.csv": "aef4a8b2649606d0944fa0393feed66e8e8b08621b6403b051d1c608cfda35ee",
+    "best_config.json": "4966a279982ae3dfc30dd1fce8e0ea3e090603fc2be34a74fe06d6e25541ab26",
+    "E1_OPTIMIZATION_REPORT.md": "c836516208b5a948a7750d65f9083a761bfad7f356a70b351f52dc9601448ba1",
+    "e1_optimization_history.png": "d9f1994bd8b74e9ac841f048d7ac984562fa6306d0c98252e139ee2dbb2c8b6e",
+    "e1_risk_coverage_curve.png": "c61d7cd79794f65e32cb6d7b4b89be93586793f580191cd77a06ea9ef8f9696d",
+    "e1_threshold_margin_heatmap.png": "1ad53090f568df1a27f356690a8c854ddf124b632c47ba30ad4ac5be1eb2ad59"
+  },
+  "aam_candidate_pools_added": 66,
+  "no_commit_created": true
+}

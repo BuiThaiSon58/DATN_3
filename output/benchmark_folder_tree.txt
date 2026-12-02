@@ -1,0 +1,410 @@
+﻿chunk/benchmark/  # Gốc benchmark temporal provenance cho SG-STR và C2.
+├── archive/                                                   # Tài liệu lịch sử phát triển Stage A/B/C.
+│   └── development_stages/                                    # Báo cáo từng bước Stage A, B và C.
+├── chunking/                                                  # Đường dẫn development lịch sử, gồm chunk sạch, chunk thô, manifest và OCR cache.
+│   ├── dev/                                                   # Phần dev của nhóm hoặc tập cha.
+│   │   └── ocr_cache/                                         # Cache OCR phân theo PDF và trang.
+│   │       ├── AAT_Baocaotaichinh_Q1_2026_Congtyme/           # Cache OCR theo trang của PDF AAT_Baocaotaichinh_Q1_2026_Congtyme.
+│   │       ├── AAT_Baocaotaichinh_Q2_2025_Hopnhat/            # Cache OCR theo trang của PDF AAT_Baocaotaichinh_Q2_2025_Hopnhat.
+│   │       ├── AAT_Baocaotaichinh_Q2_2026_Hopnhat/            # Cache OCR theo trang của PDF AAT_Baocaotaichinh_Q2_2026_Hopnhat.
+│   │       └── AAT_Baocaotaichinh_Q3_2025_Congtyme/           # Cache OCR theo trang của PDF AAT_Baocaotaichinh_Q3_2025_Congtyme.
+│   └── test/                                                  # Phần test của nhóm hoặc tập cha.
+│       └── ocr_cache/                                         # Cache OCR phân theo PDF và trang.
+│           ├── AAA_Baocaotaichinh_Q1_2025_Hopnhat/            # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q1_2025_Hopnhat.
+│           ├── AAA_Baocaotaichinh_Q1_2026_Congtyme/           # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q1_2026_Congtyme.
+│           ├── AAA_Baocaotaichinh_Q1_2026_Hopnhat/            # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q1_2026_Hopnhat.
+│           ├── AAA_Baocaotaichinh_Q2_2025_Congtyme/           # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q2_2025_Congtyme.
+│           ├── AAA_Baocaotaichinh_Q3_2025_Hopnhat/            # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q3_2025_Hopnhat.
+│           ├── AAM_Baocaotaichinh_2025_Kiemtoan/              # Cache OCR theo trang của PDF AAM_Baocaotaichinh_2025_Kiemtoan.
+│           ├── AAM_Baocaotaichinh_6T_2026_Soatxet/            # Cache OCR theo trang của PDF AAM_Baocaotaichinh_6T_2026_Soatxet.
+│           ├── AAM_Baocaotaichinh_Q4_2025/                    # Cache OCR theo trang của PDF AAM_Baocaotaichinh_Q4_2025.
+│           ├── ADP_Baocaotaichinh_6T_2025_Soatxet/            # Cache OCR theo trang của PDF ADP_Baocaotaichinh_6T_2025_Soatxet.
+│           ├── ADP_Baocaotaichinh_Q2_2025/                    # Cache OCR theo trang của PDF ADP_Baocaotaichinh_Q2_2025.
+│           └── ADP_Baocaotaichinh_Q2_2026/                    # Cache OCR theo trang của PDF ADP_Baocaotaichinh_Q2_2026.
+├── configs/                                                   # Cấu hình phương pháp, tập dữ liệu, thực nghiệm và tài nguyên prompt C2.
+│   ├── datasets/                                              # Đường dẫn đầu vào, Gold, split và kết quả của từng tập.
+│   ├── experiments/                                           # Khai báo các phương pháp và tập dùng trong so sánh.
+│   ├── methods/                                               # Các preset SG-STR, Pre-HSV, RB, Semantic V3 và mốc Extracted.
+│   └── prompts/                                               # Tài nguyên văn bản dùng để dựng prompt.
+│       └── c2/                                                # Prompt C2 cho hai giai đoạn.
+├── data/                                                      # Cây dữ liệu hiện hành theo tập, gồm PDF, chunk, Gold và nguồn đối chiếu.
+│   ├── adaptation/                                            # Tập adaptation 35 PDF, gồm các split dev và test.
+│   │   ├── annotation/                                        # Danh sách annotation, PDF cần đối chiếu và bản nháp rà soát.
+│   │   ├── chunks/                                            # Chunk đã trích xuất, thông tin xử lý trang và cache nếu có.
+│   │   │   └── ocr_cache/                                     # Cache OCR phân theo PDF và trang.
+│   │   │       ├── 2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026/ # Cache OCR theo trang của PDF 2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.
+│   │   │       ├── 4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025/ # Cache OCR theo trang của PDF 4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.
+│   │   │       ├── ABI_Baocaotaichinh_Q3_2025/                # Cache OCR theo trang của PDF ABI_Baocaotaichinh_Q3_2025.
+│   │   │       ├── BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme/ # Cache OCR theo trang của PDF BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.
+│   │   │       ├── BCE_Baocaotaichinh_Q1_2024_Congtyme/       # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q1_2024_Congtyme.
+│   │   │       ├── BCE_Baocaotaichinh_Q1_2025_Congtyme/       # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q1_2025_Congtyme.
+│   │   │       ├── BCE_Baocaotaichinh_Q1_2025_Hopnhat/        # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q1_2025_Hopnhat.
+│   │   │       ├── BCE_Baocaotaichinh_Q2_2025_Congtyme/       # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q2_2025_Congtyme.
+│   │   │       ├── BCE_Baocaotaichinh_Q3_2026_Hopnhat/        # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q3_2026_Hopnhat.
+│   │   │       ├── BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat/ # Cache OCR theo trang của PDF BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.
+│   │   │       ├── BID_Baocaotaichinh_Q1_2025_Hopnhat/        # Cache OCR theo trang của PDF BID_Baocaotaichinh_Q1_2025_Hopnhat.
+│   │   │       ├── BID_Baocaotaichinh_Q2_2024_Hopnhat/        # Cache OCR theo trang của PDF BID_Baocaotaichinh_Q2_2024_Hopnhat.
+│   │   │       ├── BID_Baocaotaichinh_Q3_2026_Congtyme/       # Cache OCR theo trang của PDF BID_Baocaotaichinh_Q3_2026_Congtyme.
+│   │   │       ├── FPT_Baocaotaichinh_6T_2024_Soatxet_Congtyme/ # Cache OCR theo trang của PDF FPT_Baocaotaichinh_6T_2024_Soatxet_Congtyme.
+│   │   │       ├── FPT_Baocaotaichinh_Q2_2023_Congtyme/       # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q2_2023_Congtyme.
+│   │   │       ├── FPT_Baocaotaichinh_Q2_2024_Congtyme/       # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q2_2024_Congtyme.
+│   │   │       ├── FPT_Baocaotaichinh_Q3_2023_Hopnhat/        # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q3_2023_Hopnhat.
+│   │   │       ├── FPT_Baocaotaichinh_Q3_2024_Congtyme/       # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q3_2024_Congtyme.
+│   │   │       ├── FPT_Baocaotaichinh_Q3_2024_Hopnhat/        # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q3_2024_Hopnhat.
+│   │   │       ├── GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme/ # Cache OCR theo trang của PDF GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.
+│   │   │       ├── GAS_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF GAS_Baocaotaichinh_Q1_2026_Hopnhat.
+│   │   │       ├── GAS_Baocaotaichinh_Q2_2025_Congtyme/       # Cache OCR theo trang của PDF GAS_Baocaotaichinh_Q2_2025_Congtyme.
+│   │   │       ├── HPG_Baocaotaichinh_Q1_2024_Hopnhat/        # Cache OCR theo trang của PDF HPG_Baocaotaichinh_Q1_2024_Hopnhat.
+│   │   │       ├── HPG_Baocaotaichinh_Q3_2026_Congtyme/       # Cache OCR theo trang của PDF HPG_Baocaotaichinh_Q3_2026_Congtyme.
+│   │   │       ├── HPG_Baocaotaichinh_Q4_2024_Hopnhat/        # Cache OCR theo trang của PDF HPG_Baocaotaichinh_Q4_2024_Hopnhat.
+│   │   │       ├── HPG_Baocaotaichinh_Q4_2025_Congtyme/       # Cache OCR theo trang của PDF HPG_Baocaotaichinh_Q4_2025_Congtyme.
+│   │   │       ├── vi_baocaotaichinh_q2_2025pdf/              # Cache OCR theo trang của PDF vi_baocaotaichinh_q2_2025pdf.
+│   │   │       ├── VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat/  # Cache OCR theo trang của PDF VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.
+│   │   │       ├── VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme/ # Cache OCR theo trang của PDF VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.
+│   │   │       ├── VTP_Baocaotaichinh_Q1_2024_Congtyme/       # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q1_2024_Congtyme.
+│   │   │       ├── VTP_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q2_2026_Hopnhat.
+│   │   │       ├── VTP_Baocaotaichinh_Q3_2025_Congtyme/       # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q3_2025_Congtyme.
+│   │   │       └── VTP_Baocaotaichinh_Q3_2025_Hopnhat/        # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q3_2025_Hopnhat.
+│   │   ├── gold/                                              # Nhãn thời gian chuẩn để chấm kết quả.
+│   │   ├── pdf/                                               # Tài liệu PDF đầu vào.
+│   │   └── splits/                                            # Manifest phân tập và các tệp của từng split.
+│   │       ├── dev/                                           # Phần dev của nhóm hoặc tập cha.
+│   │       └── test/                                          # Phần test của nhóm hoặc tập cha.
+│   ├── development/                                           # Tập development cũ với 20 PDF và 812 bản ghi Gold.
+│   │   ├── chunks/                                            # Chunk đã trích xuất, thông tin xử lý trang và cache nếu có.
+│   │   │   ├── dev/                                           # Phần dev của nhóm hoặc tập cha.
+│   │   │   │   └── ocr_cache/                                 # Cache OCR phân theo PDF và trang.
+│   │   │   │       ├── AAT_Baocaotaichinh_Q1_2026_Congtyme/   # Cache OCR theo trang của PDF AAT_Baocaotaichinh_Q1_2026_Congtyme.
+│   │   │   │       ├── AAT_Baocaotaichinh_Q2_2025_Hopnhat/    # Cache OCR theo trang của PDF AAT_Baocaotaichinh_Q2_2025_Hopnhat.
+│   │   │   │       ├── AAT_Baocaotaichinh_Q2_2026_Hopnhat/    # Cache OCR theo trang của PDF AAT_Baocaotaichinh_Q2_2026_Hopnhat.
+│   │   │   │       └── AAT_Baocaotaichinh_Q3_2025_Congtyme/   # Cache OCR theo trang của PDF AAT_Baocaotaichinh_Q3_2025_Congtyme.
+│   │   │   └── test/                                          # Phần test của nhóm hoặc tập cha.
+│   │   │       └── ocr_cache/                                 # Cache OCR phân theo PDF và trang.
+│   │   │           ├── AAA_Baocaotaichinh_Q1_2025_Hopnhat/    # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q1_2025_Hopnhat.
+│   │   │           ├── AAA_Baocaotaichinh_Q1_2026_Congtyme/   # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q1_2026_Congtyme.
+│   │   │           ├── AAA_Baocaotaichinh_Q1_2026_Hopnhat/    # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q1_2026_Hopnhat.
+│   │   │           ├── AAA_Baocaotaichinh_Q2_2025_Congtyme/   # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q2_2025_Congtyme.
+│   │   │           ├── AAA_Baocaotaichinh_Q3_2025_Hopnhat/    # Cache OCR theo trang của PDF AAA_Baocaotaichinh_Q3_2025_Hopnhat.
+│   │   │           ├── AAM_Baocaotaichinh_2025_Kiemtoan/      # Cache OCR theo trang của PDF AAM_Baocaotaichinh_2025_Kiemtoan.
+│   │   │           ├── AAM_Baocaotaichinh_6T_2026_Soatxet/    # Cache OCR theo trang của PDF AAM_Baocaotaichinh_6T_2026_Soatxet.
+│   │   │           ├── AAM_Baocaotaichinh_Q4_2025/            # Cache OCR theo trang của PDF AAM_Baocaotaichinh_Q4_2025.
+│   │   │           ├── ADP_Baocaotaichinh_6T_2025_Soatxet/    # Cache OCR theo trang của PDF ADP_Baocaotaichinh_6T_2025_Soatxet.
+│   │   │           ├── ADP_Baocaotaichinh_Q2_2025/            # Cache OCR theo trang của PDF ADP_Baocaotaichinh_Q2_2025.
+│   │   │           └── ADP_Baocaotaichinh_Q2_2026/            # Cache OCR theo trang của PDF ADP_Baocaotaichinh_Q2_2026.
+│   │   ├── extracted/                                         # Provenance thời gian ban đầu trước reconciliation.
+│   │   ├── gold/                                              # Nhãn thời gian chuẩn để chấm kết quả.
+│   │   ├── pdf/                                               # Tài liệu PDF đầu vào.
+│   │   │   ├── dev/                                           # Phần dev của nhóm hoặc tập cha.
+│   │   │   └── test/                                          # Phần test của nhóm hoặc tập cha.
+│   │   └── source/                                            # Registry cùng dữ liệu nguồn để truy vết tài liệu và trang.
+│   │       └── page_geometry/                                 # Hình học trang dùng để định vị và căn chỉnh giá trị.
+│   │           ├── AAA_Baocaotaichinh_Q1_2026_Hopnhat/        # Bằng chứng hình học theo trang của PDF AAA_Baocaotaichinh_Q1_2026_Hopnhat.
+│   │           ├── AAA_Baocaotaichinh_Q2_2025_Congtyme/       # Bằng chứng hình học theo trang của PDF AAA_Baocaotaichinh_Q2_2025_Congtyme.
+│   │           ├── AAA_Baocaotaichinh_Q3_2025_Hopnhat/        # Bằng chứng hình học theo trang của PDF AAA_Baocaotaichinh_Q3_2025_Hopnhat.
+│   │           ├── AAM_Baocaotaichinh_2025_Kiemtoan/          # Bằng chứng hình học theo trang của PDF AAM_Baocaotaichinh_2025_Kiemtoan.
+│   │           ├── AAM_Baocaotaichinh_6T_2026_Soatxet/        # Bằng chứng hình học theo trang của PDF AAM_Baocaotaichinh_6T_2026_Soatxet.
+│   │           ├── AAM_Baocaotaichinh_Q2_2026/                # Bằng chứng hình học theo trang của PDF AAM_Baocaotaichinh_Q2_2026.
+│   │           ├── AAM_Baocaotaichinh_Q4_2025/                # Bằng chứng hình học theo trang của PDF AAM_Baocaotaichinh_Q4_2025.
+│   │           ├── AAT_Baocaotaichinh_Q1_2026_Congtyme/       # Bằng chứng hình học theo trang của PDF AAT_Baocaotaichinh_Q1_2026_Congtyme.
+│   │           ├── AAT_Baocaotaichinh_Q2_2025_Hopnhat/        # Bằng chứng hình học theo trang của PDF AAT_Baocaotaichinh_Q2_2025_Hopnhat.
+│   │           ├── AAT_Baocaotaichinh_Q2_2026_Hopnhat/        # Bằng chứng hình học theo trang của PDF AAT_Baocaotaichinh_Q2_2026_Hopnhat.
+│   │           ├── AAT_Baocaotaichinh_Q3_2025_Congtyme/       # Bằng chứng hình học theo trang của PDF AAT_Baocaotaichinh_Q3_2025_Congtyme.
+│   │           ├── ACG_Baocaotaichinh_Q1_2025_Hopnhat/        # Bằng chứng hình học theo trang của PDF ACG_Baocaotaichinh_Q1_2025_Hopnhat.
+│   │           ├── ACG_Baocaotaichinh_Q1_2026_Congtyme/       # Bằng chứng hình học theo trang của PDF ACG_Baocaotaichinh_Q1_2026_Congtyme.
+│   │           ├── ACG_Baocaotaichinh_Q2_2026_Hopnhat/        # Bằng chứng hình học theo trang của PDF ACG_Baocaotaichinh_Q2_2026_Hopnhat.
+│   │           ├── ACG_Baocaotaichinh_Q3_2025_Hopnhat/        # Bằng chứng hình học theo trang của PDF ACG_Baocaotaichinh_Q3_2025_Hopnhat.
+│   │           ├── ADP_Baocaotaichinh_6T_2025_Soatxet/        # Bằng chứng hình học theo trang của PDF ADP_Baocaotaichinh_6T_2025_Soatxet.
+│   │           ├── ADP_Baocaotaichinh_Q2_2025/                # Bằng chứng hình học theo trang của PDF ADP_Baocaotaichinh_Q2_2025.
+│   │           └── ADP_Baocaotaichinh_Q2_2026/                # Bằng chứng hình học theo trang của PDF ADP_Baocaotaichinh_Q2_2026.
+│   └── final_test/                                            # Tập final độc lập 44 PDF, có Gold và worklist lưu riêng.
+│       ├── annotation/                                        # Danh sách annotation, PDF cần đối chiếu và bản nháp rà soát.
+│       ├── chunks/                                            # Chunk đã trích xuất, thông tin xử lý trang và cache nếu có.
+│       │   └── ocr_cache/                                     # Cache OCR phân theo PDF và trang.
+│       │       ├── 20260331___dhm___vi_bctc_kiem_toan_2025/   # Cache OCR theo trang của PDF 20260331___dhm___vi_bctc_kiem_toan_2025.
+│       │       ├── 2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026/ # Cache OCR theo trang của PDF 2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026.
+│       │       ├── BMP_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF BMP_Baocaotaichinh_Q1_2026_Hopnhat.
+│       │       ├── BMP_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF BMP_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── BMP_Baocaotaichinh_Q3_2026_Hopnhat/        # Cache OCR theo trang của PDF BMP_Baocaotaichinh_Q3_2026_Hopnhat.
+│       │       ├── CII_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF CII_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── CII_Baocaotaichinh_Q3_2026_Hopnhat/        # Cache OCR theo trang của PDF CII_Baocaotaichinh_Q3_2026_Hopnhat.
+│       │       ├── DBC_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF DBC_Baocaotaichinh_Q1_2026_Hopnhat.
+│       │       ├── DBC_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF DBC_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── DGW_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF DGW_Baocaotaichinh_Q1_2026_Hopnhat.
+│       │       ├── DGW_Baocaotaichinh_Q3_2025_Hopnhat/        # Cache OCR theo trang của PDF DGW_Baocaotaichinh_Q3_2025_Hopnhat.
+│       │       ├── FRT_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF FRT_Baocaotaichinh_Q1_2026_Hopnhat.
+│       │       ├── FRT_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF FRT_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── FRT_Baocaotaichinh_Q3_2026_Hopnhat/        # Cache OCR theo trang của PDF FRT_Baocaotaichinh_Q3_2026_Hopnhat.
+│       │       ├── GMD_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF GMD_Baocaotaichinh_Q1_2026_Hopnhat.
+│       │       ├── GMD_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF GMD_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── GMD_Baocaotaichinh_Q3_2026_Hopnhat/        # Cache OCR theo trang của PDF GMD_Baocaotaichinh_Q3_2026_Hopnhat.
+│       │       ├── KDH_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF KDH_Baocaotaichinh_Q1_2026_Hopnhat.
+│       │       ├── KDH_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF KDH_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── MSN_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF MSN_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── MSN_Baocaotaichinh_Q3_2026_Hopnhat/        # Cache OCR theo trang của PDF MSN_Baocaotaichinh_Q3_2026_Hopnhat.
+│       │       ├── MWG_Baocaotaichinh_Q2_2025_Congtyme/       # Cache OCR theo trang của PDF MWG_Baocaotaichinh_Q2_2025_Congtyme.
+│       │       ├── MWG_Baocaotaichinh_Q3_2025_Hopnhat/        # Cache OCR theo trang của PDF MWG_Baocaotaichinh_Q3_2025_Hopnhat.
+│       │       ├── MWG_Baocaotaichinh_Q3_2026_Hopnhat/        # Cache OCR theo trang của PDF MWG_Baocaotaichinh_Q3_2026_Hopnhat.
+│       │       ├── NLG_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF NLG_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── NLG_Baocaotaichinh_Q3_2026_Hopnhat/        # Cache OCR theo trang của PDF NLG_Baocaotaichinh_Q3_2026_Hopnhat.
+│       │       ├── PC1_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF PC1_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── PC1_Baocaotaichinh_Q3_2025_Hopnhat/        # Cache OCR theo trang của PDF PC1_Baocaotaichinh_Q3_2025_Hopnhat.
+│       │       ├── PVD_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF PVD_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── PVD_Baocaotaichinh_Q3_2025_Hopnhat/        # Cache OCR theo trang của PDF PVD_Baocaotaichinh_Q3_2025_Hopnhat.
+│       │       ├── SAB_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF SAB_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── SAB_Baocaotaichinh_Q3_2025_Hopnhat/        # Cache OCR theo trang của PDF SAB_Baocaotaichinh_Q3_2025_Hopnhat.
+│       │       ├── STH_Baocaotaichinh_2025_Kiemtoan_Congtyme/ # Cache OCR theo trang của PDF STH_Baocaotaichinh_2025_Kiemtoan_Congtyme.
+│       │       ├── VGC_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF VGC_Baocaotaichinh_Q1_2026_Hopnhat.
+│       │       ├── VGC_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF VGC_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       ├── VHC_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF VHC_Baocaotaichinh_Q1_2026_Hopnhat.
+│       │       ├── VHC_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF VHC_Baocaotaichinh_Q2_2026_Hopnhat.
+│       │       └── VIC_Baocaotaichinh_Q3_2026_Congtyme/       # Cache OCR theo trang của PDF VIC_Baocaotaichinh_Q3_2026_Congtyme.
+│       ├── gold/                                              # Nhãn thời gian chuẩn để chấm kết quả.
+│       └── pdf/                                               # Tài liệu PDF đầu vào.
+├── deferred/                                                  # Cây adaptation lịch sử, gồm dữ liệu 35 PDF, worklist và kết quả trong quá trình phát triển.
+│   └── annotated_35pdf_set_not_in_use/                        # Đường dẫn lịch sử của tập adaptation 35 PDF.
+│       ├── adaptation/                                        # Nhóm adaptation trong annotated_35pdf_set_not_in_use.
+│       │   ├── dev/                                           # Phần dev của nhóm hoặc tập cha.
+│       │   │   ├── sgstr_ablation_replay_validation/          # Artifact của lượt sgstr ablation replay validation trong nhóm dev.
+│       │   │   ├── sgstr_c8_contract_final/                   # Artifact của lượt sgstr c8 contract final trong nhóm dev.
+│       │   │   ├── sgstr_c8_contract_verified/                # Artifact của lượt sgstr c8 contract verified trong nhóm dev.
+│       │   │   ├── sgstr_c8_final/                            # Artifact của lượt sgstr c8 final trong nhóm dev.
+│       │   │   ├── sgstr_c8_final_candidate/                  # Artifact của lượt sgstr c8 final candidate trong nhóm dev.
+│       │   │   ├── sgstr_semantic/                            # Artifact của lượt sgstr semantic trong nhóm dev.
+│       │   │   ├── sgstr_stage_a/                             # Artifact của lượt sgstr stage a trong nhóm dev.
+│       │   │   ├── sgstr_stage_b/                             # Artifact của lượt sgstr stage b trong nhóm dev.
+│       │   │   └── sgstr_stage_c/                             # Artifact của lượt sgstr stage c trong nhóm dev.
+│       │   └── test/                                          # Phần test của nhóm hoặc tập cha.
+│       │       ├── sgstr_ablation_pre_verified_c8/            # Artifact của lượt sgstr ablation pre verified c8 trong nhóm test.
+│       │       └── sgstr_main_verified_c8/                    # Artifact của lượt sgstr main verified c8 trong nhóm test.
+│       └── chunking/                                          # Đầu ra chunking cùng manifest xử lý và OCR cache.
+│           └── ocr_cache/                                     # Cache OCR phân theo PDF và trang.
+│               ├── 2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026/ # Cache OCR theo trang của PDF 2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.
+│               ├── 4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025/ # Cache OCR theo trang của PDF 4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.
+│               ├── ABI_Baocaotaichinh_Q3_2025/                # Cache OCR theo trang của PDF ABI_Baocaotaichinh_Q3_2025.
+│               ├── BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme/ # Cache OCR theo trang của PDF BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.
+│               ├── BCE_Baocaotaichinh_Q1_2024_Congtyme/       # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q1_2024_Congtyme.
+│               ├── BCE_Baocaotaichinh_Q1_2025_Congtyme/       # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q1_2025_Congtyme.
+│               ├── BCE_Baocaotaichinh_Q1_2025_Hopnhat/        # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q1_2025_Hopnhat.
+│               ├── BCE_Baocaotaichinh_Q2_2025_Congtyme/       # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q2_2025_Congtyme.
+│               ├── BCE_Baocaotaichinh_Q3_2026_Hopnhat/        # Cache OCR theo trang của PDF BCE_Baocaotaichinh_Q3_2026_Hopnhat.
+│               ├── BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat/ # Cache OCR theo trang của PDF BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.
+│               ├── BID_Baocaotaichinh_Q1_2025_Hopnhat/        # Cache OCR theo trang của PDF BID_Baocaotaichinh_Q1_2025_Hopnhat.
+│               ├── BID_Baocaotaichinh_Q2_2024_Hopnhat/        # Cache OCR theo trang của PDF BID_Baocaotaichinh_Q2_2024_Hopnhat.
+│               ├── BID_Baocaotaichinh_Q3_2026_Congtyme/       # Cache OCR theo trang của PDF BID_Baocaotaichinh_Q3_2026_Congtyme.
+│               ├── FPT_Baocaotaichinh_6T_2024_Soatxet_Congtyme/ # Cache OCR theo trang của PDF FPT_Baocaotaichinh_6T_2024_Soatxet_Congtyme.
+│               ├── FPT_Baocaotaichinh_Q2_2023_Congtyme/       # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q2_2023_Congtyme.
+│               ├── FPT_Baocaotaichinh_Q2_2024_Congtyme/       # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q2_2024_Congtyme.
+│               ├── FPT_Baocaotaichinh_Q3_2023_Hopnhat/        # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q3_2023_Hopnhat.
+│               ├── FPT_Baocaotaichinh_Q3_2024_Congtyme/       # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q3_2024_Congtyme.
+│               ├── FPT_Baocaotaichinh_Q3_2024_Hopnhat/        # Cache OCR theo trang của PDF FPT_Baocaotaichinh_Q3_2024_Hopnhat.
+│               ├── GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme/ # Cache OCR theo trang của PDF GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.
+│               ├── GAS_Baocaotaichinh_Q1_2026_Hopnhat/        # Cache OCR theo trang của PDF GAS_Baocaotaichinh_Q1_2026_Hopnhat.
+│               ├── GAS_Baocaotaichinh_Q2_2025_Congtyme/       # Cache OCR theo trang của PDF GAS_Baocaotaichinh_Q2_2025_Congtyme.
+│               ├── HPG_Baocaotaichinh_Q1_2024_Hopnhat/        # Cache OCR theo trang của PDF HPG_Baocaotaichinh_Q1_2024_Hopnhat.
+│               ├── HPG_Baocaotaichinh_Q3_2026_Congtyme/       # Cache OCR theo trang của PDF HPG_Baocaotaichinh_Q3_2026_Congtyme.
+│               ├── HPG_Baocaotaichinh_Q4_2024_Hopnhat/        # Cache OCR theo trang của PDF HPG_Baocaotaichinh_Q4_2024_Hopnhat.
+│               ├── HPG_Baocaotaichinh_Q4_2025_Congtyme/       # Cache OCR theo trang của PDF HPG_Baocaotaichinh_Q4_2025_Congtyme.
+│               ├── vi_baocaotaichinh_q2_2025pdf/              # Cache OCR theo trang của PDF vi_baocaotaichinh_q2_2025pdf.
+│               ├── VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat/  # Cache OCR theo trang của PDF VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.
+│               ├── VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme/ # Cache OCR theo trang của PDF VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.
+│               ├── VTP_Baocaotaichinh_Q1_2024_Congtyme/       # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q1_2024_Congtyme.
+│               ├── VTP_Baocaotaichinh_Q2_2026_Hopnhat/        # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q2_2026_Hopnhat.
+│               ├── VTP_Baocaotaichinh_Q3_2025_Congtyme/       # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q3_2025_Congtyme.
+│               └── VTP_Baocaotaichinh_Q3_2025_Hopnhat/        # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q3_2025_Hopnhat.
+├── docs/                                                      # Đặc tả thiết kế SG-STR và bộ phân giải thời gian E2.
+├── evaluation/                                                # Artifact tham chiếu lịch sử, kết quả so sánh và hồ sơ kiểm tra freeze.
+│   ├── sgstr_accuracy_supplement_20261125/                    # Các lượt chạy bổ sung RB, Semantic và biến thể HSV.
+│   │   ├── dev_abc/                                           # Artifact của lượt dev abc trong nhóm sgstr accuracy supplement 20261125.
+│   │   ├── old_pre_verified_membership/                       # Artifact của lượt old pre verified membership trong nhóm sgstr accuracy supplement 20261125.
+│   │   │   └── evaluation/                                    # Bản ghi đã chấm và thống kê đánh giá.
+│   │   ├── old_verified_membership/                           # Artifact của lượt old verified membership trong nhóm sgstr accuracy supplement 20261125.
+│   │   │   └── evaluation/                                    # Bản ghi đã chấm và thống kê đánh giá.
+│   │   ├── test_abc/                                          # Artifact của lượt test abc trong nhóm sgstr accuracy supplement 20261125.
+│   │   └── test_semantic_replay/                              # Artifact của lượt test semantic replay trong nhóm sgstr accuracy supplement 20261125.
+│   ├── sgstr_comparison/                                      # So sánh RB/ABC với Semantic trên development.
+│   │   ├── abc/                                               # Artifact của lượt abc trong nhóm sgstr comparison.
+│   │   │   ├── evaluation/                                    # Bản ghi đã chấm và thống kê đánh giá.
+│   │   │   └── inference/                                     # Quyết định inference và bằng chứng nguồn.
+│   │   ├── comparison/                                        # Báo cáo và bảng so sánh các cấu hình.
+│   │   └── semantic/                                          # Artifact của lượt semantic trong nhóm sgstr comparison.
+│   │       ├── evaluation/                                    # Bản ghi đã chấm và thống kê đánh giá.
+│   │       └── inference/                                     # Quyết định inference và bằng chứng nguồn.
+│   └── sgstr_freeze_20261125/                                 # Artifact freeze gốc và các lượt kiểm tra tham chiếu.
+│       ├── main/                                              # Lượt chạy cấu hình SG-STR chính.
+│       ├── pre_hsv/                                           # Lượt chạy ablation Pre-HSV.
+│       └── sgstr-freeze-audit-mqv5d7wa/                       # Workspace audit freeze chứa đầu vào, bản giải nén và artifact kiểm tra.
+│           ├── inference_inputs/                              # Không gian đầu vào riêng để kiểm tra cách ly Gold.
+│           │   ├── chunking/                                  # Đầu ra chunking cùng manifest xử lý và OCR cache.
+│           │   │   └── ocr_cache/                             # Cache OCR phân theo PDF và trang.
+│           │   │       ├── BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat/ # Cache OCR theo trang của PDF BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.
+│           │   │       ├── BID_Baocaotaichinh_Q1_2025_Hopnhat/ # Cache OCR theo trang của PDF BID_Baocaotaichinh_Q1_2025_Hopnhat.
+│           │   │       ├── BID_Baocaotaichinh_Q2_2024_Hopnhat/ # Cache OCR theo trang của PDF BID_Baocaotaichinh_Q2_2024_Hopnhat.
+│           │   │       ├── BID_Baocaotaichinh_Q3_2026_Congtyme/ # Cache OCR theo trang của PDF BID_Baocaotaichinh_Q3_2026_Congtyme.
+│           │   │       ├── GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme/ # Cache OCR theo trang của PDF GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.
+│           │   │       ├── GAS_Baocaotaichinh_Q1_2026_Hopnhat/ # Cache OCR theo trang của PDF GAS_Baocaotaichinh_Q1_2026_Hopnhat.
+│           │   │       ├── GAS_Baocaotaichinh_Q2_2025_Congtyme/ # Cache OCR theo trang của PDF GAS_Baocaotaichinh_Q2_2025_Congtyme.
+│           │   │       ├── VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat/ # Cache OCR theo trang của PDF VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.
+│           │   │       ├── VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme/ # Cache OCR theo trang của PDF VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.
+│           │   │       ├── VTP_Baocaotaichinh_Q1_2024_Congtyme/ # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q1_2024_Congtyme.
+│           │   │       ├── VTP_Baocaotaichinh_Q2_2026_Hopnhat/ # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q2_2026_Hopnhat.
+│           │   │       ├── VTP_Baocaotaichinh_Q3_2025_Congtyme/ # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q3_2025_Congtyme.
+│           │   │       └── VTP_Baocaotaichinh_Q3_2025_Hopnhat/ # Cache OCR theo trang của PDF VTP_Baocaotaichinh_Q3_2025_Hopnhat.
+│           │   └── pdfs/                                      # Bản sao PDF dùng làm đầu vào kiểm tra.
+│           ├── runs/                                          # Kết quả các lượt chạy kiểm tra.
+│           │   ├── main/                                      # Lượt chạy cấu hình SG-STR chính.
+│           │   └── pre_hsv/                                   # Lượt chạy ablation Pre-HSV.
+│           ├── scoring_input/                                 # Đầu vào tách riêng cho bước chấm Gold.
+│           │   └── chunking/                                  # Đầu ra chunking cùng manifest xử lý và OCR cache.
+│           ├── snapshot/                                      # Bản mã nguồn lịch sử đã giải nén để kiểm tra.
+│           │   ├── chunk/                                     # Thành phần chunk của cây mã nguồn snapshot.
+│           │   │   ├── benchmark/                             # Thành phần benchmark của cây mã nguồn snapshot.
+│           │   │   │   ├── configs/                           # Thành phần configs của cây mã nguồn snapshot.
+│           │   │   │   ├── prompts/                           # Thành phần prompts của cây mã nguồn snapshot.
+│           │   │   │   │   └── c2/                            # Thành phần c2 của cây mã nguồn snapshot.
+│           │   │   │   ├── schemas/                           # Thành phần schemas của cây mã nguồn snapshot.
+│           │   │   │   ├── scripts/                           # Thành phần scripts của cây mã nguồn snapshot.
+│           │   │   │   │   ├── c2/                            # Thành phần c2 của cây mã nguồn snapshot.
+│           │   │   │   │   ├── sgstr/                         # Thành phần sgstr của cây mã nguồn snapshot.
+│           │   │   │   │   ├── sgstr_exact/                   # Artifact của lượt sgstr exact trong nhóm scripts.
+│           │   │   │   │   └── sgstr_relative/                # Artifact của lượt sgstr relative trong nhóm scripts.
+│           │   │   │   └── tests/                             # Thành phần tests của cây mã nguồn snapshot.
+│           │   │   │       ├── c2/                            # Thành phần c2 của cây mã nguồn snapshot.
+│           │   │   │       └── sgstr/                         # Thành phần sgstr của cây mã nguồn snapshot.
+│           │   │   └── pipeline_v2/                           # Thành phần pipeline v2 của cây mã nguồn snapshot.
+│           │   │       └── src/                               # Thành phần src của cây mã nguồn snapshot.
+│           │   │           ├── chunking/                      # Đầu ra chunking cùng manifest xử lý và OCR cache.
+│           │   │           ├── parsing/                       # Thành phần parsing của cây mã nguồn snapshot.
+│           │   │           ├── schemas/                       # Thành phần schemas của cây mã nguồn snapshot.
+│           │   │           └── utils/                         # Thành phần utils của cây mã nguồn snapshot.
+│           │   ├── data/                                      # Thành phần data của cây mã nguồn snapshot.
+│           │   │   └── gold/                                  # Nhãn thời gian chuẩn để chấm kết quả.
+│           │   │       └── rq1/                               # Thành phần rq1 của cây mã nguồn snapshot.
+│           │   │           └── rq1c_audit/                    # Thành phần rq1c audit của cây mã nguồn snapshot.
+│           │   │               └── experiment/                # Thành phần experiment của cây mã nguồn snapshot.
+│           │   └── src/                                       # Thành phần src của cây mã nguồn snapshot.
+│           │       ├── chunking/                              # Đầu ra chunking cùng manifest xử lý và OCR cache.
+│           │       ├── evaluation/                            # Bản ghi đã chấm và thống kê đánh giá.
+│           │       ├── hard_filtering/                        # Thành phần hard filtering của cây mã nguồn snapshot.
+│           │       ├── parsing/                               # Thành phần parsing của cây mã nguồn snapshot.
+│           │       ├── provenance/                            # Thành phần provenance của cây mã nguồn snapshot.
+│           │       ├── retrieval/                             # Thành phần retrieval của cây mã nguồn snapshot.
+│           │       ├── rq1a/                                  # Thành phần rq1a của cây mã nguồn snapshot.
+│           │       ├── schemas/                               # Thành phần schemas của cây mã nguồn snapshot.
+│           │       ├── soft_reranking/                        # Thành phần soft reranking của cây mã nguồn snapshot.
+│           │       └── utils/                                 # Thành phần utils của cây mã nguồn snapshot.
+│           └── test_snapshot/                                 # Bản mã nguồn đã giải nén cùng fixture development để chạy test.
+│               ├── chunk/                                     # Thành phần chunk của cây mã nguồn snapshot.
+│               │   ├── benchmark/                             # Thành phần benchmark của cây mã nguồn snapshot.
+│               │   │   ├── chunking/                          # Đầu ra chunking cùng manifest xử lý và OCR cache.
+│               │   │   ├── configs/                           # Thành phần configs của cây mã nguồn snapshot.
+│               │   │   ├── prompts/                           # Thành phần prompts của cây mã nguồn snapshot.
+│               │   │   │   └── c2/                            # Thành phần c2 của cây mã nguồn snapshot.
+│               │   │   ├── schemas/                           # Thành phần schemas của cây mã nguồn snapshot.
+│               │   │   ├── scripts/                           # Thành phần scripts của cây mã nguồn snapshot.
+│               │   │   │   ├── c2/                            # Thành phần c2 của cây mã nguồn snapshot.
+│               │   │   │   ├── sgstr/                         # Thành phần sgstr của cây mã nguồn snapshot.
+│               │   │   │   ├── sgstr_exact/                   # Artifact của lượt sgstr exact trong nhóm scripts.
+│               │   │   │   └── sgstr_relative/                # Artifact của lượt sgstr relative trong nhóm scripts.
+│               │   │   ├── source/                            # Registry cùng dữ liệu nguồn để truy vết tài liệu và trang.
+│               │   │   └── tests/                             # Thành phần tests của cây mã nguồn snapshot.
+│               │   │       ├── c2/                            # Thành phần c2 của cây mã nguồn snapshot.
+│               │   │       └── sgstr/                         # Thành phần sgstr của cây mã nguồn snapshot.
+│               │   └── pipeline_v2/                           # Thành phần pipeline v2 của cây mã nguồn snapshot.
+│               │       └── src/                               # Thành phần src của cây mã nguồn snapshot.
+│               │           ├── chunking/                      # Đầu ra chunking cùng manifest xử lý và OCR cache.
+│               │           ├── parsing/                       # Thành phần parsing của cây mã nguồn snapshot.
+│               │           ├── schemas/                       # Thành phần schemas của cây mã nguồn snapshot.
+│               │           └── utils/                         # Thành phần utils của cây mã nguồn snapshot.
+│               ├── data/                                      # Thành phần data của cây mã nguồn snapshot.
+│               │   └── gold/                                  # Nhãn thời gian chuẩn để chấm kết quả.
+│               │       └── rq1/                               # Thành phần rq1 của cây mã nguồn snapshot.
+│               │           └── rq1c_audit/                    # Thành phần rq1c audit của cây mã nguồn snapshot.
+│               │               └── experiment/                # Thành phần experiment của cây mã nguồn snapshot.
+│               └── src/                                       # Thành phần src của cây mã nguồn snapshot.
+│                   ├── chunking/                              # Đầu ra chunking cùng manifest xử lý và OCR cache.
+│                   ├── evaluation/                            # Bản ghi đã chấm và thống kê đánh giá.
+│                   ├── hard_filtering/                        # Thành phần hard filtering của cây mã nguồn snapshot.
+│                   ├── parsing/                               # Thành phần parsing của cây mã nguồn snapshot.
+│                   ├── provenance/                            # Thành phần provenance của cây mã nguồn snapshot.
+│                   ├── retrieval/                             # Thành phần retrieval của cây mã nguồn snapshot.
+│                   ├── rq1a/                                  # Thành phần rq1a của cây mã nguồn snapshot.
+│                   ├── schemas/                               # Thành phần schemas của cây mã nguồn snapshot.
+│                   ├── soft_reranking/                        # Thành phần soft reranking của cây mã nguồn snapshot.
+│                   └── utils/                                 # Thành phần utils của cây mã nguồn snapshot.
+├── releases/                                                  # Các gói mã nguồn và manifest đã khóa.
+│   ├── pre_refactor/                                          # Bản freeze phương pháp ngày 25/11/2026 trước refactor.
+│   └── v1.0/                                                  # Bản freeze kỹ thuật sau refactor, gồm checksum và bằng chứng hồi quy.
+├── results/                                                   # Kết quả thực nghiệm được nhóm theo tập dữ liệu.
+│   ├── adaptation/                                            # Nhóm adaptation trong results.
+│   │   ├── dev/                                               # Phần dev của nhóm hoặc tập cha.
+│   │   │   ├── dev_abc/                                       # Artifact của lượt dev abc trong nhóm dev.
+│   │   │   ├── sgstr_ablation_replay_validation/              # Artifact của lượt sgstr ablation replay validation trong nhóm dev.
+│   │   │   ├── sgstr_c8_contract_final/                       # Artifact của lượt sgstr c8 contract final trong nhóm dev.
+│   │   │   ├── sgstr_c8_contract_verified/                    # Artifact của lượt sgstr c8 contract verified trong nhóm dev.
+│   │   │   ├── sgstr_c8_final/                                # Artifact của lượt sgstr c8 final trong nhóm dev.
+│   │   │   ├── sgstr_c8_final_candidate/                      # Artifact của lượt sgstr c8 final candidate trong nhóm dev.
+│   │   │   ├── sgstr_semantic/                                # Artifact của lượt sgstr semantic trong nhóm dev.
+│   │   │   ├── sgstr_stage_a/                                 # Artifact của lượt sgstr stage a trong nhóm dev.
+│   │   │   ├── sgstr_stage_b/                                 # Artifact của lượt sgstr stage b trong nhóm dev.
+│   │   │   └── sgstr_stage_c/                                 # Artifact của lượt sgstr stage c trong nhóm dev.
+│   │   └── test/                                              # Phần test của nhóm hoặc tập cha.
+│   │       ├── refactor_regression/                           # Lượt chạy đối chiếu từng record sau refactor.
+│   │       │   ├── isolation/                                 # Artifact của lượt isolation trong nhóm refactor regression.
+│   │       │   ├── pre_hsv/                                   # Lượt chạy ablation Pre-HSV.
+│   │       │   ├── rule_based/                                # Artifact của lượt rule based trong nhóm refactor regression.
+│   │       │   ├── semantic_v3/                               # Nhóm semantic v3 trong refactor_regression.
+│   │       │   └── sgstr/                                     # Nhóm sgstr trong refactor_regression.
+│   │       ├── sgstr_ablation_pre_verified_c8/                # Artifact của lượt sgstr ablation pre verified c8 trong nhóm test.
+│   │       ├── sgstr_main_verified_c8/                        # Artifact của lượt sgstr main verified c8 trong nhóm test.
+│   │       ├── test_abc/                                      # Artifact của lượt test abc trong nhóm test.
+│   │       └── test_semantic_replay/                          # Artifact của lượt test semantic replay trong nhóm test.
+│   ├── development/                                           # Nhóm development trong results.
+│   │   ├── sgstr_accuracy_supplement_20261125/                # Các lượt chạy bổ sung RB, Semantic và biến thể HSV.
+│   │   │   ├── old_pre_verified_membership/                   # Artifact của lượt old pre verified membership trong nhóm sgstr accuracy supplement 20261125.
+│   │   │   │   └── evaluation/                                # Bản ghi đã chấm và thống kê đánh giá.
+│   │   │   └── old_verified_membership/                       # Artifact của lượt old verified membership trong nhóm sgstr accuracy supplement 20261125.
+│   │   │       └── evaluation/                                # Bản ghi đã chấm và thống kê đánh giá.
+│   │   └── sgstr_comparison/                                  # So sánh RB/ABC với Semantic trên development.
+│   │       ├── abc/                                           # Artifact của lượt abc trong nhóm sgstr comparison.
+│   │       │   ├── evaluation/                                # Bản ghi đã chấm và thống kê đánh giá.
+│   │       │   └── inference/                                 # Quyết định inference và bằng chứng nguồn.
+│   │       ├── comparison/                                    # Báo cáo và bảng so sánh các cấu hình.
+│   │       └── semantic/                                      # Artifact của lượt semantic trong nhóm sgstr comparison.
+│   │           ├── evaluation/                                # Bản ghi đã chấm và thống kê đánh giá.
+│   │           └── inference/                                 # Quyết định inference và bằng chứng nguồn.
+│   └── final_test/                                            # Đích lưu kết quả final. Hiện trống.
+├── schemas/                                                   # JSON Schema cho đầu vào, provenance, Gold và đầu ra thực nghiệm.
+├── scripts/                                                   # Lệnh chạy, chấm, so sánh, xây dựng và kiểm tra benchmark.
+│   ├── c2/                                                    # Entry point C2, xuất prompt và replay validator.
+│   ├── sgstr/                                                 # Registry và preset E2 lịch sử, gồm Semantic V1/V2/V3 và Stage A/B/C.
+│   ├── sgstr_exact/                                           # Runner và evaluator exact cho development theo contract RQ1c.
+│   └── sgstr_relative/                                        # Runner tương thích, công cụ tái phân tích và phân loại lỗi thời gian.
+├── source/                                                    # Registry và bằng chứng hình học development tại đường dẫn lịch sử.
+│   └── page_geometry/                                         # Hình học trang dùng để định vị và căn chỉnh giá trị.
+│       ├── AAA_Baocaotaichinh_Q1_2026_Hopnhat/                # Bằng chứng hình học theo trang của PDF AAA_Baocaotaichinh_Q1_2026_Hopnhat.
+│       ├── AAA_Baocaotaichinh_Q2_2025_Congtyme/               # Bằng chứng hình học theo trang của PDF AAA_Baocaotaichinh_Q2_2025_Congtyme.
+│       ├── AAA_Baocaotaichinh_Q3_2025_Hopnhat/                # Bằng chứng hình học theo trang của PDF AAA_Baocaotaichinh_Q3_2025_Hopnhat.
+│       ├── AAM_Baocaotaichinh_2025_Kiemtoan/                  # Bằng chứng hình học theo trang của PDF AAM_Baocaotaichinh_2025_Kiemtoan.
+│       ├── AAM_Baocaotaichinh_6T_2026_Soatxet/                # Bằng chứng hình học theo trang của PDF AAM_Baocaotaichinh_6T_2026_Soatxet.
+│       ├── AAM_Baocaotaichinh_Q2_2026/                        # Bằng chứng hình học theo trang của PDF AAM_Baocaotaichinh_Q2_2026.
+│       ├── AAM_Baocaotaichinh_Q4_2025/                        # Bằng chứng hình học theo trang của PDF AAM_Baocaotaichinh_Q4_2025.
+│       ├── AAT_Baocaotaichinh_Q1_2026_Congtyme/               # Bằng chứng hình học theo trang của PDF AAT_Baocaotaichinh_Q1_2026_Congtyme.
+│       ├── AAT_Baocaotaichinh_Q2_2025_Hopnhat/                # Bằng chứng hình học theo trang của PDF AAT_Baocaotaichinh_Q2_2025_Hopnhat.
+│       ├── AAT_Baocaotaichinh_Q2_2026_Hopnhat/                # Bằng chứng hình học theo trang của PDF AAT_Baocaotaichinh_Q2_2026_Hopnhat.
+│       ├── AAT_Baocaotaichinh_Q3_2025_Congtyme/               # Bằng chứng hình học theo trang của PDF AAT_Baocaotaichinh_Q3_2025_Congtyme.
+│       ├── ACG_Baocaotaichinh_Q1_2025_Hopnhat/                # Bằng chứng hình học theo trang của PDF ACG_Baocaotaichinh_Q1_2025_Hopnhat.
+│       ├── ACG_Baocaotaichinh_Q1_2026_Congtyme/               # Bằng chứng hình học theo trang của PDF ACG_Baocaotaichinh_Q1_2026_Congtyme.
+│       ├── ACG_Baocaotaichinh_Q2_2026_Hopnhat/                # Bằng chứng hình học theo trang của PDF ACG_Baocaotaichinh_Q2_2026_Hopnhat.
+│       ├── ACG_Baocaotaichinh_Q3_2025_Hopnhat/                # Bằng chứng hình học theo trang của PDF ACG_Baocaotaichinh_Q3_2025_Hopnhat.
+│       ├── ADP_Baocaotaichinh_6T_2025_Soatxet/                # Bằng chứng hình học theo trang của PDF ADP_Baocaotaichinh_6T_2025_Soatxet.
+│       ├── ADP_Baocaotaichinh_Q2_2025/                        # Bằng chứng hình học theo trang của PDF ADP_Baocaotaichinh_Q2_2025.
+│       └── ADP_Baocaotaichinh_Q2_2026/                        # Bằng chứng hình học theo trang của PDF ADP_Baocaotaichinh_Q2_2026.
+├── src/                                                       # Mã thực thi SG-STR, evaluator, ablation và baseline C2.
+│   ├── ablations/                                             # Contract so sánh Pre-HSV.
+│   ├── baselines/                                             # Mã triển khai phương pháp đối chứng.
+│   │   └── c2/                                                # Logic C2 và client Ollama.
+│   ├── evaluation/                                            # Evaluator adaptation và final.
+│   └── sgstr/                                                 # Pipeline SG-STR, phân giải thời gian và điều phối kiểm tra nguồn.
+└── tests/                                                     # Kiểm thử SG-STR, contract benchmark và C2.
+    ├── c2/                                                    # Nhóm c2 trong tests.
+    └── sgstr/                                                 # Nhóm sgstr trong tests.

@@ -1,0 +1,26 @@
+{
+  "run_manifest_sha256": "26f9b619e6ca7d6489517a832021c067696ffb959c31c42736802e99b7933769",
+  "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+  "audit_manifest_sha256": "d00c3b469528147d71a1a7ca9426f5588a32711f4244e9c0493050294fa27ed8",
+  "approved_rows": 2923,
+  "outputs_sha256": {
+    "../../thesis_results/figures/adaptation/fig01_dataset_distribution.pdf": "b030632b8be1f113456995503567ab435a58dfd2905fa439fda0465b2d2daf49",
+    "../../thesis_results/figures/adaptation/fig01_dataset_distribution.png": "45282853999723d9e869c7fcfd4ac92a75cdbe91af5398f9cd4cdd041c6774fd",
+    "../../thesis_results/figures/adaptation/fig02_temporal_distribution.pdf": "97abeda33603e1ca3e7c520ac6f42bbc972690c24f09e67a4a6d2c382b5bac73",
+    "../../thesis_results/figures/adaptation/fig02_temporal_distribution.png": "d10ededdbdd491c952fe0901557413007872fedc134d88ef6e56bd23e190cc7f",
+    "../../thesis_results/figures/adaptation/fig03_gold_audit.pdf": "1d62a87a6cb5fbe199a8a8d030ad2cc252be7c82e741bd12257b891ce27d018f",
+    "../../thesis_results/figures/adaptation/fig03_gold_audit.png": "c34e1837eee86b359c8cc4485c2d2e6fc888c670107259f575e78249a4bee21a",
+    "../../thesis_results/figures/adaptation/fig04_baseline_comparison.pdf": "1ed29081a776bb99f028353bf6fc1673c4b61c5d09cde3eca63277bcc0cf6482",
+    "../../thesis_results/figures/adaptation/fig04_baseline_comparison.png": "fff80baf96b5aa63839c85b4fbc0d83aa438ae5e2fd2d9f0e8f6c1bf1634ceea",
+    "../../thesis_results/figures/adaptation/fig05_correction_safety.pdf": "a158cd43a8b4e6a18f5487f1ff34ec52048cc470f8780787c2f99fd31ce5cf56",
+    "../../thesis_results/figures/adaptation/fig05_correction_safety.png": "61aa3882dd6bfe6bf2d1d217f905bebc28e6c4c2dfadc65af9ba7db883ac55a5",
+    "../../thesis_results/figures/adaptation/fig06_precision_coverage.pdf": "108c452050c619e6e66ae1a5dfd3fa76bd3309d577a1ddf822d35d3618bf778b",
+    "../../thesis_results/figures/adaptation/fig06_precision_coverage.png": "71a72b09437ad96892f047ed7b3baa3eeb670d6408587b19a84f4739c76cb42b",
+    "../../thesis_results/figures/adaptation/fig07_ablation.pdf": "2403a57dd97782ee8ebc04d08a7e9b1f61875c4f9f7ad54affc2e36769c73fd3",
+    "../../thesis_results/figures/adaptation/fig07_ablation.png": "e4223cb2a2a11b4cd5ab8ae30f27f45c797d0401c9ed9a7bc01827abdaaf6f86",
+    "../../thesis_results/figures/adaptation/fig09_header_category_heatmap.pdf": "71840721e4880c0a1168f0ec17beb7aa79a7e2c6a8d146290cef4943c25fc5d7",
+    "../../thesis_results/figures/adaptation/fig09_header_category_heatmap.png": "35ea317ef5bba8c0fda3860a9b64cb02f0572eb1ecd245c4a4cc7754d9fac535",
+    "metrics.csv": "2b9f96c58d9378cc427dc0626ca998a9aab4eea7bf3f4de127c21a882e337dd8",
+    "analysis_report.md": "e732a6f7deaa4d8afb5aa843fa5d2209dd31aa9cb0f0fe2c4e008afaf5c74813"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "e1_scoring_audit_manifest_v1",
+  "created_at_utc": "2026-11-14T14:04:04.801749+00:00",
+  "inputs": {
+    "gold_worklist.jsonl": "1db40d0a6dac4a90f374d508ab397bfa71ec16d7fd70f265334aa52341906fc6",
+    "candidates.jsonl": "0571a44ead2e18468aba99e7c5c016b5eaf2c10fd62939f238a5331604ef4458"
+  },
+  "outputs": {
+    "e1_selective_decision_audit.csv": "abaef6906629cb6149e406ccf334f11bc914d40394fa5636aeae75067af2e92e",
+    "audit_summary.json": "50a9e5850e265f41142bc0ec50d7d10180ee9c52595ec13e81ad3f519be5a799",
+    "E1_SCORING_AUDIT_REPORT.md": "77c96d06fd634cbb5389789879f30217755e496671528183f09b3ba9a0c2e3a2",
+    "e1_risk_coverage_curve.png": "2c7afab96a9404f08dcc6fe842563758c81248d108ccc405afb43e78233c26a1",
+    "e1_threshold_margin_heatmap.png": "0697ee8f3774f24a0f3beebbaee2a370fdfe2d5312e2928bd4de07bef275a17d"
+  },
+  "no_commit_created": true
+}

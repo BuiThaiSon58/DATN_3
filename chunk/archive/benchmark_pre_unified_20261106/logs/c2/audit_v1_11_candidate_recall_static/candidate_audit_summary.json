@@ -1,0 +1,19 @@
+{
+  "schema_version": "c2_candidate_audit_summary_v1",
+  "record_count": 15,
+  "value_count": 30,
+  "header_present_in_ocr": 30,
+  "header_in_stage2_context": 30,
+  "header_in_candidates_exact": 16,
+  "gold_period_supported_by_child_candidates": 30,
+  "failure_owner_counts": {
+    "MODEL_OR_VALIDATOR_REJECT": 9,
+    "NONE": 15,
+    "NOT_RUN": 6
+  },
+  "issued_mapping_count": 11,
+  "issued_mapping_column_correct": 11,
+  "issued_mapping_period_correct": 11,
+  "issued_mapping_header_supports_gold": 11,
+  "issued_mapping_pdf_verified": 11
+}

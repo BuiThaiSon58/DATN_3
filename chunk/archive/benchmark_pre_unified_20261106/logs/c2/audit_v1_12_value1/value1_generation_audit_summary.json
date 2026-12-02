@@ -1,0 +1,14 @@
+{
+  "schema_version": "c2_value1_generation_audit_v1",
+  "generation_count": 30,
+  "record_count": 10,
+  "diagnosis_counts": {
+    "WRONG_HEADER_SELECTION": 12,
+    "CORRECT_HEADER_WRONG_PERIOD": 18
+  },
+  "validator_failure_counts": {
+    "TEMPORAL_NORMALIZATION_UNSUPPORTED": 24,
+    "OTHER_SEMANTIC_INVALID": 6
+  },
+  "validator_false_reject_count": 0
+}

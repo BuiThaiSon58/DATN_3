@@ -1,0 +1,2195 @@
+{
+  "scope": "All resolved hypotheses where frozen candidate accepted a comparative note via the amount-pair rule",
+  "source_basis": "Frozen inference trace, existing OCR cache and native PDF text when the cache was unavailable",
+  "resolved_matched_pair_hypotheses": 55,
+  "distinct_target_tables": 13,
+  "table_findings": {
+    "AMOUNT_PAIR_WITHOUT_VERIFIED_ITEM_LINK": 7,
+    "AMOUNT_PAIR_WITH_LABEL_CORROBORATION": 6
+  },
+  "contract_assessment": "An ordered digit-string match alone does not certify the accounting line, units, column semantics, or adjusted presentation. Some matches have independent lexical support, recorded separately. Missing support is not verified by a score against Gold.",
+  "tables": [
+    {
+      "split": "development",
+      "source_file": "ADP_Baocaotaichinh_Q2_2026.pdf",
+      "page": 24,
+      "table_bbox": {
+        "bottom": 2001,
+        "left": 361,
+        "right": 2061,
+        "top": 1564
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 1645,
+          "left": 1449,
+          "right": 1556,
+          "top": 1605
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "COST",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "132863712650",
+          "120531526392"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_35_2425_1",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12\nnăm 2025 và",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 35,
+          "source_span": [
+            2425,
+            2541
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": null,
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0024_table_001",
+          "value_index": 2,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 2,
+          "source_row_label": "Cộng"
+        }
+      ],
+      "primary_pages": [
+        6,
+        7
+      ],
+      "target_excerpt": "l\n| CÔNG TY CO PHAN SƠN A ĐÔNG Báo cáo tài chính Quy 2 năm 2026\n| 1387 Bến Binh Đông, Phường Phú Dinh, Thanh phố Hồ Chí Minh Tir 01/04/2026 đến 30/06/2026\n| BẢN THUYÉT MINH BÁO CÁO TÀI CHÍNH GIỮA NIÊN ĐỘ\nQuý 2 năm 2026\nĐơn vị tính: VND\n5. CÁC KHOẢN PHAI THU KHAC\nSố cuối ky Số đầu ky\n.. Giá trị ist ai 15054 Giá trị\nGiá trị ghi số tự phông Giá trị ghi số dự phòng\n| 4.1. Ngắn hạn\n| - Tạm ứng - - 10.000.000 -\n- Phải thu khác 2.043.868.293 - 1.762.119.039 :\n| + Lai tiền gởi tiết kiệm 1.537.761.644 - 1.734.643.836 :",
+      "target_reference_date_lines": [
+        "| 1387 Bến Binh Đông, Phường Phú Dinh, Thanh phố Hồ Chí Minh Tir 01/04/2026 đến 30/06/2026"
+      ],
+      "target_relative_headers": [
+        "Số cuối ky Số đầu ky",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ 66",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "132863712650",
+            "120531526392"
+          ],
+          "target_rows": [
+            {
+              "line": 8,
+              "text": "Cộng 132.863.712.650 - 120.531.526.392 HỆ",
+              "signed_tokens": [
+                "132.863.712.650",
+                "120.531.526.392"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 6,
+              "line": 27,
+              "text": "1V. Hàng tồn kho 140 V.7 132.863.712.650 120.531.526.392",
+              "signed_tokens": [
+                "132.863.712.650",
+                "120.531.526.392"
+              ]
+            },
+            {
+              "page": 6,
+              "line": 28,
+              "text": "|. Hàng tồn kho 141 132.863.712.650 120.531.526.392",
+              "signed_tokens": [
+                "132.863.712.650",
+                "120.531.526.392"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": false,
+          "unique_primary_match": false,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITHOUT_VERIFIED_ITEM_LINK",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "development",
+      "source_file": "ADP_Baocaotaichinh_Q2_2026.pdf",
+      "page": 27,
+      "table_bbox": {
+        "bottom": 2453,
+        "left": 466,
+        "right": 1868,
+        "top": 2025
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 2065,
+          "left": 1693,
+          "right": 1829,
+          "top": 2025
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "17102670498",
+          "19353157732"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_35_2425_1",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12\nnăm 2025 và",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 35,
+          "source_span": [
+            2425,
+            2541
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": null,
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0027_table_001",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "+ Các déi trọng khác"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0027_table_002",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Cộng"
+        }
+      ],
+      "primary_pages": [
+        6,
+        7
+      ],
+      "target_excerpt": "CONG TY CO PHAN SƠN A DONG Bao cáo tài chính Quy 2 năm 2026\n1387 Bến Bình Đông. Phường Phú Định, Thành phố Hồ Chí Minh Tir 01/04/2026 đến 30/06/2026\n| BẢN THUYET MINH BAO CÁO TÀI CHÍNH GIỮA NIÊN ĐỘ\nl Quý 2 năm 2026\nDon vị tính: VND\n12, PHẢI TRA NGƯỜI BAN\nSố cuối kỳ Số đầu kỳ\n| Giá trị Số có khả năng Giá trị Số có khả năng\ntra nợ trả nợ\n17.1. Ngắn hạn\nCông ty Arkema Coating Resin 13.386.180.960 13.386.180.960 12.510.643.200 12.510.643.200\nCông ty CP Vật liệu CN Sáng 341.560.800 341.560.800 1.066.363.920 1.066.363.920\nCông ty CP He Ma Ha 871.344.000 871.344.000 812.376.000 812.376.000\nDNTN TM DV Binh Phú 1.042.457.850 1.042.457.850 197.302.392 197.302.392",
+      "target_reference_date_lines": [
+        "1387 Bến Bình Đông. Phường Phú Định, Thành phố Hồ Chí Minh Tir 01/04/2026 đến 30/06/2026"
+      ],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số đầu kỳ Số phải nộp Số đã thực nộp Số cuối kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "17102670498",
+            "19353157732"
+          ],
+          "target_rows": [
+            {
+              "line": 8,
+              "text": "Cộng 17.102.670.498 19.353.157.732",
+              "signed_tokens": [
+                "17.102.670.498",
+                "19.353.157.732"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 7,
+              "line": 24,
+              "text": "10. Phải trả ngắn hạn khác 320 V.2I 17.102.670.498 19.353.157.732",
+              "signed_tokens": [
+                "17.102.670.498",
+                "19.353.157.732"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [
+            {
+              "page": 35,
+              "line": 22,
+              "text": "Các khoản phải trả khác 17.102.670.498 19.353.157732 17.102.670.498 19.353.157.732",
+              "signed_tokens": [
+                "17.102.670.498",
+                "19.353.157.732"
+              ]
+            }
+          ],
+          "some_row_label_overlap": false,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITHOUT_VERIFIED_ITEM_LINK",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "development",
+      "source_file": "ADP_Baocaotaichinh_Q2_2026.pdf",
+      "page": 35,
+      "table_bbox": {
+        "bottom": 1390,
+        "left": 4,
+        "right": 1832,
+        "top": 544
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 588,
+          "left": 1143,
+          "right": 1280,
+          "top": 548
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "139451115",
+          "137234995"
+        ],
+        [
+          "2043868293",
+          "1772119039"
+        ],
+        [
+          "42434847107",
+          "43178851016"
+        ],
+        [
+          "7868543368",
+          "15506633073"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_35_2425_1",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh là số liệu trên Báo cáo tình hình tài chính cho năm tài chính kết thúc ngày 31 tháng 12\nnăm 2025 và",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 35,
+          "source_span": [
+            2425,
+            2541
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": null,
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_001",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền và các khoản tương"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_001",
+          "value_index": 3,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 3,
+          "source_row_label": "Tiền và các khoản tương"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_002",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Phải thu khách hàng"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_002",
+          "value_index": 3,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 3,
+          "source_row_label": "Phải thu khách hàng"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_003",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tra trước cho người bán"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_003",
+          "value_index": 3,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 3,
+          "source_row_label": "Tra trước cho người bán"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_004",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Các khoản phải thu khác"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_004",
+          "value_index": 3,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 3,
+          "source_row_label": "Các khoản phải thu khác"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_005",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Phải trả cho người bán"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_005",
+          "value_index": 3,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 3,
+          "source_row_label": "Phải trả cho người bán"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_006",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Người mua trả tiền trước"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_006",
+          "value_index": 3,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 3,
+          "source_row_label": "Người mua trả tiền trước"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_007",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Phải trả người lao động"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_007",
+          "value_index": 3,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 3,
+          "source_row_label": "Phải trả người lao động"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_008",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Các khoản phải trả khác"
+        },
+        {
+          "chunk_id": "ADP_Baocaotaichinh_Q2_2026_p0035_table_008",
+          "value_index": 3,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 3,
+          "source_row_label": "Các khoản phải trả khác"
+        }
+      ],
+      "primary_pages": [
+        6,
+        7
+      ],
+      "target_excerpt": "CONG TY CO PHAN SƠN A ĐÔNG Báo cáo tài chính Quy 2 năm 2026\n1387 Bến Bình Đông, Phường Phú Dịnh, Thành phố Hồ Chí Minh Từ 01/04/2026 dén 30/06/2026\nBẢN THUYÉT MINH BÁO CÁO TÀI CHÍNH GIỮA NIÊN ĐỘ\nQuý 2 năm 2026\n6. Tài sắn tài chính và nợ phải trả tài chính\n|\nGiá trị hợp lý của tài sản và nợ phải tra tài chính như sau:\nGiá trị số sách Giá trị hợp lý\nSố cuối ky Số đầu kỳ Số cuối kỳ Số đầu kỳ\nTài san tài chính\nTiền và các khoản tương 7.868.543.368 15.506.633.073 7.868.543.368 15.506.633.073\n| đương tiền\nPhải thu khách hàng 50.078.061254 45.767.180.177 50.078.061.254 45.767.180.177\nTra trước cho người bán 399.980 399,980 399,980 399.980",
+      "target_reference_date_lines": [
+        "1387 Bến Bình Đông, Phường Phú Dịnh, Thành phố Hồ Chí Minh Từ 01/04/2026 dén 30/06/2026"
+      ],
+      "target_relative_headers": [
+        "Số cuối ky Số đầu kỳ Số cuối kỳ Số đầu kỳ",
+        "niên độ cho kỳ kê toán 06 tháng dau nam 2025 ket thúc tại n rớt ñ/082023)đã được Công ty TNHH"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "139451115",
+            "137234995"
+          ],
+          "target_rows": [
+            {
+              "line": 10,
+              "text": "Người mua trả tiền trước 139.451.115 137.234.995 139.451.115 137.234.995",
+              "signed_tokens": [
+                "139.451.115",
+                "137.234.995"
+              ]
+            },
+            {
+              "line": 10,
+              "text": "Người mua trả tiền trước 139.451.115 137.234.995 139.451.115 137.234.995",
+              "signed_tokens": [
+                "139.451.115",
+                "137.234.995"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 7,
+              "line": 16,
+              "text": "2. Người mua trả tiền trước ngắn hạn 312 139.451.115 137.234.995",
+              "signed_tokens": [
+                "139.451.115",
+                "137.234.995"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "2043868293",
+            "1772119039"
+          ],
+          "target_rows": [
+            {
+              "line": 7,
+              "text": "Các khoản phải thu khác 2.043.868.293 1.772.119.039 2.043.868.293 1.772.119.039",
+              "signed_tokens": [
+                "2.043.868.293",
+                "1.772.119.039"
+              ]
+            },
+            {
+              "line": 7,
+              "text": "Các khoản phải thu khác 2.043.868.293 1.772.119.039 2.043.868.293 1.772.119.039",
+              "signed_tokens": [
+                "2.043.868.293",
+                "1.772.119.039"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 6,
+              "line": 24,
+              "text": "5. Phải thu ngắn hạn khác 135 V.5 2.043.868.293 1.772.119.039",
+              "signed_tokens": [
+                "2.043.868.293",
+                "1.772.119.039"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [
+            {
+              "page": 24,
+              "line": 18,
+              "text": "Cong 2.043,868.293 - 1.772.119.039",
+              "signed_tokens": [
+                "2.043,868.293",
+                "1.772.119.039"
+              ]
+            }
+          ],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "42434847107",
+            "43178851016"
+          ],
+          "target_rows": [
+            {
+              "line": 9,
+              "text": "Phải trả cho người bán 42.434.847.107 43.178.851.016 42.434.847.107 43.178.851.016",
+              "signed_tokens": [
+                "42.434.847.107",
+                "43.178.851.016"
+              ]
+            },
+            {
+              "line": 9,
+              "text": "Phải trả cho người bán 42.434.847.107 43.178.851.016 42.434.847.107 43.178.851.016",
+              "signed_tokens": [
+                "42.434.847.107",
+                "43.178.851.016"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 7,
+              "line": 15,
+              "text": "1. Phải trả người bán ngắn han 311 V.I2 42.434.847.107 — 43.178.851.016",
+              "signed_tokens": [
+                "42.434.847.107",
+                "43.178.851.016"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [
+            {
+              "page": 27,
+              "line": 23,
+              "text": "| Cộng 42.434.847.107 42.434.847.107 43.178.851.016 43.178.851.016",
+              "signed_tokens": [
+                "42.434.847.107",
+                "43.178.851.016"
+              ]
+            }
+          ],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "7868543368",
+            "15506633073"
+          ],
+          "target_rows": [
+            {
+              "line": 3,
+              "text": "Tiền và các khoản tương 7.868.543.368 15.506.633.073 7.868.543.368 15.506.633.073",
+              "signed_tokens": [
+                "7.868.543.368",
+                "15.506.633.073"
+              ]
+            },
+            {
+              "line": 3,
+              "text": "Tiền và các khoản tương 7.868.543.368 15.506.633.073 7.868.543.368 15.506.633.073",
+              "signed_tokens": [
+                "7.868.543.368",
+                "15.506.633.073"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 6,
+              "line": 9,
+              "text": "1. Tiền và các khoản tương đương tiền 110 V.I 7.868.543.368 — 15.506.633.073",
+              "signed_tokens": [
+                "7.868.543.368",
+                "15.506.633.073"
+              ]
+            },
+            {
+              "page": 6,
+              "line": 10,
+              "text": "1. Tiền 111 7.868.543.368 15.506.633.073",
+              "signed_tokens": [
+                "7.868.543.368",
+                "15.506.633.073"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [
+            {
+              "page": 23,
+              "line": 17,
+              "text": "| Cong 7.868.543.368 15.506.633.073",
+              "signed_tokens": [
+                "7.868.543.368",
+                "15.506.633.073"
+              ]
+            }
+          ],
+          "some_row_label_overlap": true,
+          "unique_primary_match": false,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITH_LABEL_CORROBORATION",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "page": 36,
+      "table_bbox": {
+        "bottom": 1735,
+        "left": 450,
+        "right": 2046,
+        "top": 1389
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 1424,
+          "left": 1764,
+          "right": 1912,
+          "top": 1390
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "2501807043",
+          "2372955074"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_1852_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị\nlà số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng\n12 năm 2025.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            1852,
+            2066
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "CONSOLIDATED",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0036_table_001",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Nợ ngắn hạn (Dưới 1 năm)"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0036_table_002",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Nợ trung hạn (Từ 1 tới 5 năm)"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0036_table_003",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Nợ dài hạn (Trên 5 năm)"
+        }
+      ],
+      "primary_pages": [
+        8,
+        9,
+        10
+      ],
+      "target_excerpt": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM\nTHUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT GIỮA NIÊN ĐỘ (Tiếp theo) MẪU B05a/TCTD-HN\nVÀ CHO VAY KHÁCH HÀNG\nSố cuối kỳ Số đầu kỳ\nTriệu VND Triệu VND\nCho vay các tổ chức kinh tế, cá nhân trong nước 2.457.759.308 2.329.351.018\nCho vay chiết khấu công cụ chuyển nhượng và các 9.545 13.143\ngiấy tờ có giá\nCác khoản phải thu từ cho thuê tài chính 7.368.278 6.688.903\nCác khoản phải trả thay khách hàng 1.061.030 1.071.855\nCho vay đối với các tổ chức, cá nhân nước ngoài 35.608.882 35.830.155\n2.501.807.043 2.372.955.074\nPhân tích chất Lượng nợ cho vay\nSố cuối kỳ Số đầu kỳ",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "2501807043",
+            "2372955074"
+          ],
+          "target_rows": [
+            {
+              "line": 6,
+              "text": "2.501.807.043 2.372.955.074 h",
+              "signed_tokens": [
+                "2.501.807.043",
+                "2.372.955.074"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 23,
+              "text": "+: Cho vay khách hàng 7 2.501.807.043 2.372.955.074",
+              "signed_tokens": [
+                "2.501.807.043",
+                "2.372.955.074"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": false,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITHOUT_VERIFIED_ITEM_LINK",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "page": 38,
+      "table_bbox": {
+        "bottom": 1347,
+        "left": 327,
+        "right": 2048,
+        "top": 920
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 956,
+          "left": 1770,
+          "right": 1919,
+          "top": 921
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "1179542",
+          "1211083"
+        ],
+        [
+          "3423613",
+          "3083714"
+        ],
+        [
+          "4681899",
+          "4373644"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_1852_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị\nlà số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng\n12 năm 2025.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            1852,
+            2066
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "CONSOLIDATED",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_001",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Các khoản đầu tư vào công ty tiên doanh"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_002",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Các khoản đầu tư vào công ty liên kết"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_003",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Các khoản đầu tu dài hạn khác"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0038_table_004",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Dự phòng giảm giá đầu tư dài hạn khác"
+        }
+      ],
+      "primary_pages": [
+        8,
+        9,
+        10
+      ],
+      "target_excerpt": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM\nTHUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT GIỮA NIÊN ĐỘ (Tiếp theo) MẪU B05a/TCTD-HN\n9.2 Chứng khoán đầu tư giữ đến ngày đáo hạn\nSố cuối kỳ Số đầu kỳ\nTriệu VND Triệu VND\nChứng khoán Nợ 100.956.425 113.629.492\nChứng khoán Chính phủ 84.781.142 98.925.286\nChứng khoán Nợ do các TCTD khác trong nước phát hành 11.182.283 11.238.206\nChứng khoán Nợ do các TCKT trong nước phát hành 4.993.000 3.466.000\nDự phòng rủi ro chứng khoán nợ đầu tư giữ đến ngày đáo (37.448) (25.995)\nhạn\nDự phòng chung (37.448) (25.995)\n100.918.977 113.603.497\n10. GÓP VỐN, ĐẦU TƯ DAI HAN",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "1179542",
+            "1211083"
+          ],
+          "target_rows": [
+            {
+              "line": 4,
+              "text": "Các khoản đầu tư vào công ty liên kết 1.179.542 1.211.083 6",
+              "signed_tokens": [
+                "1.179.542",
+                "1.211.083"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 31,
+              "text": "2; Đầu tư vào công ty liên kết 10.2 1.179.542 1.211.083",
+              "signed_tokens": [
+                "1.179.542",
+                "1.211.083"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [
+            {
+              "page": 39,
+              "line": 10,
+              "text": "Công ty Cổ phần Cho 244.207 1.179.542 18,52 244.207 1.211.083 18,52",
+              "signed_tokens": [
+                "1.179.542",
+                "1.211.083"
+              ]
+            },
+            {
+              "page": 39,
+              "line": 16,
+              "text": "244.207 1.179.542 244207 1.211.083",
+              "signed_tokens": [
+                "1.179.542",
+                "1.211.083"
+              ]
+            }
+          ],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "3423613",
+            "3083714"
+          ],
+          "target_rows": [
+            {
+              "line": 3,
+              "text": "Các khoản đầu tư vào công ty tiên doanh 3.423.613 3.083.714 x",
+              "signed_tokens": [
+                "3.423.613",
+                "3.083.714"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 30,
+              "text": "b Vốn góp liên doanh 10.1 3.423.613 3.083.714",
+              "signed_tokens": [
+                "3.423.613",
+                "3.083.714"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "4681899",
+            "4373644"
+          ],
+          "target_rows": [
+            {
+              "line": 7,
+              "text": "«4.681.899 4.373.644 L",
+              "signed_tokens": [
+                "4.681.899",
+                "4.373.644"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 29,
+              "text": "Vill. Góp vốn, đầu tư dài hạn 10 4.681.899 4.373.644",
+              "signed_tokens": [
+                "4.681.899",
+                "4.373.644"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": false,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITH_LABEL_CORROBORATION",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "page": 39,
+      "table_bbox": {
+        "bottom": 1669,
+        "left": 446,
+        "right": 2048,
+        "top": 1114
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 1148,
+          "left": 1765,
+          "right": 1913,
+          "top": 1114
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "29323484",
+          "28145159"
+        ],
+        [
+          "32756625",
+          "32944317"
+        ],
+        [
+          "5939459",
+          "4736845"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_1852_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị\nlà số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng\n12 năm 2025.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            1852,
+            2066
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "CONSOLIDATED",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_001",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Các khoản phải thu"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_002",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Các khoản lãi, phí phải thu"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_003",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tài sản thuế thu nhập doanh nghiệp hoãn lại"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0039_table_004",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tài sản Có khác"
+        }
+      ],
+      "primary_pages": [
+        8,
+        9,
+        10
+      ],
+      "target_excerpt": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM\nTHUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT GIỮA NIÊN ĐỘ (Tiếp theo) MẪU B05a/TCTD-HN\n10.2 Đầu tư vào công ty liên kết\nSố cuối kỳ Số đầu kỳ\nTỷ lệ sở\nhữu của Tỷ lệ sở\nGiá trị Ngân Giátrjị hữu của\nGiá gốc hiện tại hàng Giá gốc hiện tại Ngân hàng\nTriệuVND Triệu VND % TriệuVND Triệu VND %\nCông ty Cổ phần Cho 244.207 1.179.542 18,52 244.207 1.211.083 18,52\nthuê máy bay Việt\nNam (\"VALC\")\nCéng ty TNHH Luong = ” 32,51 a : 32,51\nthực Campuchia -",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ 1"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "29323484",
+            "28145159"
+          ],
+          "target_rows": [
+            {
+              "line": 7,
+              "text": "Các khoản lãi, phí phải thu 29.323.484 28.145.159",
+              "signed_tokens": [
+                "29.323.484",
+                "28.145.159"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 43,
+              "text": "lễ Các khoản Lai, phí phải thu 29.323.484 28.145.159 2",
+              "signed_tokens": [
+                "29.323.484",
+                "28.145.159"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "32756625",
+            "32944317"
+          ],
+          "target_rows": [
+            {
+              "line": 3,
+              "text": "Các khoản phải thu 32.756.625 32.944.317 {",
+              "signed_tokens": [
+                "32.756.625",
+                "32.944.317"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 42,
+              "text": "1. Các khoản phải thu 32.756.625 32.944.317 :",
+              "signed_tokens": [
+                "32.756.625",
+                "32.944.317"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "5939459",
+            "4736845"
+          ],
+          "target_rows": [
+            {
+              "line": 9,
+              "text": "Tài sản Có khác 5.939.459 4.736.845",
+              "signed_tokens": [
+                "5.939.459",
+                "4.736.845"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 45,
+              "text": "4. Tài sản Có khác 5.939.459 4.736.845",
+              "signed_tokens": [
+                "5.939.459",
+                "4.736.845"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITH_LABEL_CORROBORATION",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "page": 40,
+      "table_bbox": {
+        "bottom": 1974,
+        "left": 328,
+        "right": 2046,
+        "top": 1307
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 1345,
+          "left": 1766,
+          "right": 1915,
+          "top": 1311
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "372325267",
+          "417965201"
+        ],
+        [
+          "40067852",
+          "25491764"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_1852_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị\nlà số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng\n12 năm 2025.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            1852,
+            2066
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "CONSOLIDATED",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_001",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền gửi không ky han của các TCTD khác"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_002",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền gửi có kỳ hạn của các TCTD khác"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_003",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Vay các TCTD khác"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_004",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Trong đó: Vay chiết khấu, tái chiết khấu 5.608."
+        }
+      ],
+      "primary_pages": [
+        8,
+        9,
+        10
+      ],
+      "target_excerpt": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM :\nTHUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT GIỮA NIÊN ĐỘ (Tiếp theo) MẪU B05a/TCTD-HN\n12. CÁC KHOẢN NỢ CHÍNH PHỦ VÀ NGÂN HÀNG TRUNG ƯƠNG\nSố cuối kỳ Số đầu kỳ\nTriệu VND Triệu VND\n1. Vay từ Ngân hàng Trung ương 41.660.040 76.126.007\n- Nhận vốn từ NHNN để tam ứng cho Ban Xử ly nợ 149.500 149.500\ncho vay đặc biệt Ngân hàng TMCP Nam Đô\n- Vay theo hồ sơ tín dụng 26.017.851 1.567.354\n- Vay chiết khấu các giấy tờ có giá NHNN 15.492.689 74.409.153\n2. Tiền gửi của Bộ Tài chính 8.763.329 6.834.201\n- Bằng VND 5.603.252 3.673.637\n- Bằng ngoại tệ 3.160.077 3.160.564\n3. Tiền gửi thanh toán của Kho bạc Nhà nước 1.688.901 1.240.317",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối ky Số đầu kỳ &",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "372325267",
+            "417965201"
+          ],
+          "target_rows": [
+            {
+              "line": 13,
+              "text": "372.325.267 417.965.201",
+              "signed_tokens": [
+                "372.325.267",
+                "417.965.201"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 9,
+              "line": 12,
+              "text": "HH. Tiền gửi và vay các TCTD khác 13 372.325.267 417.965.201 b",
+              "signed_tokens": [
+                "372.325.267",
+                "417.965.201"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": false,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "40067852",
+            "25491764"
+          ],
+          "target_rows": [
+            {
+              "line": 9,
+              "text": "Vay các TCTD khác 40.067.852 25.491.764",
+              "signed_tokens": [
+                "40.067.852",
+                "25.491.764"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 9,
+              "line": 14,
+              "text": "2. Vay các TCTD khác 40.067.852 25.491.764 :",
+              "signed_tokens": [
+                "40.067.852",
+                "25.491.764"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITH_LABEL_CORROBORATION",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "page": 40,
+      "table_bbox": {
+        "bottom": 2686,
+        "left": 451,
+        "right": 1916,
+        "top": 2038
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 2073,
+          "left": 1766,
+          "right": 1916,
+          "top": 2039
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "2261489130",
+          "2222991628"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_1852_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị\nlà số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng\n12 năm 2025.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            1852,
+            2066
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "CONSOLIDATED",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_005",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền gửi không kỳ hạn"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_006",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền gửi có kỳ hạn"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_007",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền gửi vốn chuyên dụng"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0040_table_008",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền gửi ký quỹ"
+        }
+      ],
+      "primary_pages": [
+        8,
+        9,
+        10
+      ],
+      "target_excerpt": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM :\nTHUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT GIỮA NIÊN ĐỘ (Tiếp theo) MẪU B05a/TCTD-HN\n12. CÁC KHOẢN NỢ CHÍNH PHỦ VÀ NGÂN HÀNG TRUNG ƯƠNG\nSố cuối kỳ Số đầu kỳ\nTriệu VND Triệu VND\n1. Vay từ Ngân hàng Trung ương 41.660.040 76.126.007\n- Nhận vốn từ NHNN để tam ứng cho Ban Xử ly nợ 149.500 149.500\ncho vay đặc biệt Ngân hàng TMCP Nam Đô\n- Vay theo hồ sơ tín dụng 26.017.851 1.567.354\n- Vay chiết khấu các giấy tờ có giá NHNN 15.492.689 74.409.153\n2. Tiền gửi của Bộ Tài chính 8.763.329 6.834.201\n- Bằng VND 5.603.252 3.673.637\n- Bằng ngoại tệ 3.160.077 3.160.564\n3. Tiền gửi thanh toán của Kho bạc Nhà nước 1.688.901 1.240.317",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối ky Số đầu kỳ &",
+        "Số cuối kỳ Số đầu kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "2261489130",
+            "2222991628"
+          ],
+          "target_rows": [
+            {
+              "line": 15,
+              "text": "2.261.489.130 2.222.991.628",
+              "signed_tokens": [
+                "2.261.489.130",
+                "2.222.991.628"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 9,
+              "line": 15,
+              "text": "II. — Tiền gửi của khách hàng 14 2.261.489.130 2.222.991.628",
+              "signed_tokens": [
+                "2.261.489.130",
+                "2.222.991.628"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": false,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITHOUT_VERIFIED_ITEM_LINK",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "page": 41,
+      "table_bbox": {
+        "bottom": 1521,
+        "left": 327,
+        "right": 1972,
+        "top": 740
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 772,
+          "left": 1751,
+          "right": 1899,
+          "top": 740
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "301731655",
+          "225407774"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_1852_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị\nlà số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng\n12 năm 2025.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            1852,
+            2066
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "CONSOLIDATED",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_002",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Từ 05 năm trở lên"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_003",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Trái phiếu tăng vốn BIDV"
+        }
+      ],
+      "primary_pages": [
+        8,
+        9,
+        10
+      ],
+      "target_excerpt": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM\nTHUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT GIỮA NIÊN ĐỘ (Tiếp theo) MẪU B05a/TCTD-HN\n15. VỐN TÀI TRỢ, ỦY THÁC ĐẦU TƯ, CHO VAY TCTD CHỊU RỦI RO\nSố cuối kỳ Số đầu kỳ\nTriệu VND Triệu VND\nVốn nhận tài trợ, ủy thác đầu tư, cho vay băng VND 7.829.199 7.968.760\nVốn nhận tài trợ, ủy thác đầu tư, cho vay bằng vàng 3.759.652 4.074.309\nvà ngoại tệ\n11.588.851 12.043.069\n16. PHÁT HÀNH GIẤY TỜ CÓ GIÁ\nSố cuối kỳ Số đầu kỳ\nTriệu VND Triệu VND\nChứng chỉ tiền gửi 223.543.332 153.360.747\nDưới 12 tháng 156.756.150 109.732.844",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số dư đầu kỳ Số phải nộp Số đãnộp Số dư cuối kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "301731655",
+            "225407774"
+          ],
+          "target_rows": [
+            {
+              "line": 14,
+              "text": "301.731.655 225.407.774",
+              "signed_tokens": [
+                "301.731.655",
+                "225.407.774"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 9,
+              "line": 20,
+              "text": "VI. Phát hành giấy tờ có giá 16 301.731.655 225.407.774",
+              "signed_tokens": [
+                "301.731.655",
+                "225.407.774"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": false,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITHOUT_VERIFIED_ITEM_LINK",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "page": 41,
+      "table_bbox": {
+        "bottom": 2111,
+        "left": 335,
+        "right": 2044,
+        "top": 1552
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 1585,
+          "left": 1765,
+          "right": 1914,
+          "top": 1552
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "18841838",
+          "25940546"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_1852_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị\nlà số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng\n12 năm 2025.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            1852,
+            2066
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "CONSOLIDATED",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_004",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Các khoản phải trả nội bộ"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_005",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Các khoản phải trả bên ngoài"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_006",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Quỹ khen thưởng, phúc lợi"
+        }
+      ],
+      "primary_pages": [
+        8,
+        9,
+        10
+      ],
+      "target_excerpt": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM\nTHUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT GIỮA NIÊN ĐỘ (Tiếp theo) MẪU B05a/TCTD-HN\n15. VỐN TÀI TRỢ, ỦY THÁC ĐẦU TƯ, CHO VAY TCTD CHỊU RỦI RO\nSố cuối kỳ Số đầu kỳ\nTriệu VND Triệu VND\nVốn nhận tài trợ, ủy thác đầu tư, cho vay băng VND 7.829.199 7.968.760\nVốn nhận tài trợ, ủy thác đầu tư, cho vay bằng vàng 3.759.652 4.074.309\nvà ngoại tệ\n11.588.851 12.043.069\n16. PHÁT HÀNH GIẤY TỜ CÓ GIÁ\nSố cuối kỳ Số đầu kỳ\nTriệu VND Triệu VND\nChứng chỉ tiền gửi 223.543.332 153.360.747\nDưới 12 tháng 156.756.150 109.732.844",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số cuối kỳ Số đầu kỳ",
+        "Số dư đầu kỳ Số phải nộp Số đãnộp Số dư cuối kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "18841838",
+            "25940546"
+          ],
+          "target_rows": [
+            {
+              "line": 6,
+              "text": "18.841.838 25.940.546",
+              "signed_tokens": [
+                "18.841.838",
+                "25.940.546"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 9,
+              "line": 24,
+              "text": "3: Các khoản phải tra và công nợ khác 17 18.841.838 25.940.546",
+              "signed_tokens": [
+                "18.841.838",
+                "25.940.546"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": false,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITHOUT_VERIFIED_ITEM_LINK",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "page": 45,
+      "table_bbox": {
+        "bottom": 2296,
+        "left": 440,
+        "right": 2048,
+        "top": 1950
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 1985,
+          "left": 1771,
+          "right": 1920,
+          "top": 1951
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "117294507",
+          "123629833"
+        ],
+        [
+          "12509838",
+          "13075066"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_1852_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh của báo cáo tinh hình tài chính hợp nhất giữa niên độ và các thuyết minh tương ứng ị\nlà số liéu của báo cáo tài chính hợp nhất đã được kiểm toán cho năm tài chính kết thúc ngày 31 tháng\n12 năm 2025.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            1852,
+            2066
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "CONSOLIDATED",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_010",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền mặt, vàng bạc, đá quý"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_011",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền gửi tại Ngân hàng Trung ương"
+        },
+        {
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_012",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Tiền gửi tại các TCTD khác"
+        }
+      ],
+      "primary_pages": [
+        8,
+        9,
+        10
+      ],
+      "target_excerpt": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM\nTHUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT GIỮA NIÊN ĐỘ (Tiếp theo) MẪU B05a/TCTD-HN\n25. CHI PHÍ THUẾ THU NHẬP DOANH NGHIỆP (“TNDN”)\nKỳ này Kỳ trước\nTriệu VND Triệu VND\nTổng lợi nhuận kế toán trước thuế 18.904.589 16.038.625\n- Lợi nhuận trước thuế của các công ty con 620.252 (784.679)\n- Các khoản điều chỉnh hợp nhất (1.442.926) 5.453\nLợi nhuận trước thuế của Ngân hàng mẹ 18.081.915 15.259.399\n- Thu nhập từ cổ tức không chịu thuế (150.542) (102.473)\n- Các chỉ phí không được khấu trừ 6.879 23.607\nThu nhập chịu thuế ước tính của Ngân hàng mẹ 17.938.252 15.180.533\nChi phí thuế TNDN hiện hành ước tính của Ngân 3.587.650 3.036.107\n; hang me",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Thuế TNDN phải trả đầu kỳ 3.591.694 2.973.756 20",
+        "Thuế TNDN phải trả thuần cuối kỳ 2.048.465 1.751.541 jo",
+        "Số cuối kỳ Số đầu kỳ ệ"
+      ],
+      "adjustment_or_reclassification_lines": [
+        "- Các khoản điều chỉnh hợp nhất (1.442.926) 5.453"
+      ],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "117294507",
+            "123629833"
+          ],
+          "target_rows": [
+            {
+              "line": 4,
+              "text": "Tiền gửi tại Ngân hàng Trung ương 117.294.507 123.629.833",
+              "signed_tokens": [
+                "117.294.507",
+                "123.629.833"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 11,
+              "text": "II. Tiền gửi tại Ngân hàng Trung ương 117.294.507 123.629.833 rs",
+              "signed_tokens": [
+                "117.294.507",
+                "123.629.833"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "12509838",
+            "13075066"
+          ],
+          "target_rows": [
+            {
+              "line": 3,
+              "text": "Tiền mặt, vàng bạc, đá quý 12.509.838 13.075.066",
+              "signed_tokens": [
+                "12.509.838",
+                "13.075.066"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 10,
+              "text": "I. Tiền mặt, vàng bac, đá quý 12.509.838 13.075.066 K",
+              "signed_tokens": [
+                "12.509.838",
+                "13.075.066"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITH_LABEL_CORROBORATION",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "page": 36,
+      "table_bbox": {
+        "bottom": 1963,
+        "left": 55,
+        "right": 2067,
+        "top": 1357
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 1389,
+          "left": 1750,
+          "right": 1898,
+          "top": 1357
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "11798754947",
+          "26909177977"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_209_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương\nứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày\n31 tháng 12 năm 2025 đã được kiểm toán.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            209,
+            433
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "SEPARATE",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_001",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Chỉ phí quảng cáo, truyền thông"
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_002",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Chi phí mua bảo hiểm"
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_003",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Ệ Khác"
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0036_table_004",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Chi phí mua khí bao tiêu (*)"
+        }
+      ],
+      "primary_pages": [
+        8,
+        9
+      ],
+      "target_excerpt": "TỔNG CÔNG TY KHÍ VIỆT NAM - CÔNG TY CỔ PHẦN MẪU SỐ B 09a-DN |\n. THUYẾT MINH BÁO CÁO TÀI CHÍNH RIÊNG GIỮA NIÊN ĐỘ (Tiếp theo) |\n11. HÀNGTỒN KHO |\nSố cuối kỳ Số đầu kỳ |\nGiá gốc Dự phòng Giá gốc Dự phòng |\nVND VND VND VND\n| Hang mua dang 828.231.032.072 - 770.303.957.871 -\ndi đường\nNguyên vật liệu 880.453.086.876 (157.333.891.897) 813.630.491.844 (157.333.891.897)\nCông cụ, dụng cụ 1.466.703.666 - 1.077.276.671 -\n: Chi phi sản xuất 14.068.254.487 - 5.023.502.087 -\nkinh doanh dở\n: dang\nThành phẩm 135.679.849.142 - 109.746.968.536 - ]",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ |",
+        "Số cuối ky Số đầu kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "11798754947",
+            "26909177977"
+          ],
+          "target_rows": [
+            {
+              "line": 7,
+              "text": "11.798.754.947 26.909.177.977",
+              "signed_tokens": [
+                "11.798.754.947",
+                "26.909.177.977"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 8,
+              "line": 25,
+              "text": "1. Chi phí chờ phân bổ ngắn han 161 12 11.798.754.947 26.909.177.977 Xà",
+              "signed_tokens": [
+                "11.798.754.947",
+                "26.909.177.977"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": false,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITHOUT_VERIFIED_ITEM_LINK",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    },
+    {
+      "split": "adaptation_test",
+      "source_file": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+      "page": 41,
+      "table_bbox": {
+        "bottom": 1791,
+        "left": 49,
+        "right": 2066,
+        "top": 693
+      },
+      "source_header": {
+        "bbox": {
+          "bottom": 727,
+          "left": 1734,
+          "right": 1890,
+          "top": 693
+        },
+        "normalized": "RELATIVE:BEGIN_PERIOD",
+        "raw_text": "Số đầu kỳ",
+        "relative_semantic": "BEGIN_PERIOD",
+        "scope_status": "VERIFIED"
+      },
+      "matched_pairs": [
+        [
+          "137660884963",
+          "122145261002"
+        ],
+        [
+          "17420345278",
+          "15113055912"
+        ]
+      ],
+      "accepted_clauses": [
+        {
+          "applicability_reason": "MATCHED_COMPARATIVE_BALANCE_PAIR",
+          "applicability_status": "APPLICABLE",
+          "date": "2025-12-31",
+          "evidence_id": "bp_clause_16_209_0",
+          "semantic_role": "COMPARATIVE_AS_OF_DATE",
+          "semantic_role_status": "VERIFIED",
+          "source_bbox": null,
+          "source_clause": "Số liệu so sánh trên Báo cáo tình hình tài chính riêng giữa niên độ và các thuyết minh tương\nứng tà số liệu của báo cáo tài chính riêng của Tổng Công ty cho năm tài chính kết thúc ngày\n31 tháng 12 năm 2025 đã được kiểm toán.",
+          "source_level": "DOCUMENT_NOTE",
+          "source_page": 16,
+          "source_span": [
+            209,
+            433
+          ],
+          "statement_family": "FINANCIAL_POSITION",
+          "statement_scope": "SEPARATE",
+          "token_ids": []
+        }
+      ],
+      "selected_date": "2025-12-31",
+      "records": [
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_001",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Ký quỹ, ký cược ngắn hạn"
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_002",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Khac"
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_003",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Trong đó, phải trả ngắn hạn khác tà các bên"
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_004",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Ký quỹ, ký cược dài hạn"
+        },
+        {
+          "chunk_id": "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_005",
+          "value_index": 1,
+          "decision": "RECONCILE",
+          "source_column_ordinal": 1,
+          "source_row_label": "Trong đó, phải trả dài hạn khác la các bên liên"
+        }
+      ],
+      "primary_pages": [
+        8,
+        9
+      ],
+      "target_excerpt": "\\ TỔNG CÔNG TY KHÍ VIỆT NAM - CÔNG TY CỔ PHẦN MẪU SỐ B 09a-DN |\nTHUYET MINH BAO CÁO TAI CHÍNH RIENG GIỮA NIÊN ĐỘ (Tiếp theo) ị\n(ii) Phản ánh khoản phải trả về chi phí vận hành liên quan đến Dự án đường ống dẫn khí Nam |\nị Côn Sơn theo Hợp đồng hợp tác ngày 28 tháng 3 năm 1995 và các sửa đổi, bổ sung giữa |\nTổng Công ty Khí Việt Nam - Công ty Cổ phần, ZN Asia Ltd. và Perenco Vietnam. Theo thỏa ị\nthuận giữa các bên, BCC này theo hình thức tài sản đồng kiểm soát với tỷ lệ lợi ích của Tổng |\nCông ty tà 51%. Tại ngày báo cáo tai chính riêng giữa niên độ này, Dự án đang trong giai |\n‘ đoạn van hành thương mại theo các thỏa thuận của Hợp đồng. |\n20. PHẢI TRẢ KHÁC\nSố cuối kỳ Số đầu kỳ\nVND VND\n: a. Phải trả ngắn hạn khác\n- Phải trả các bên trong hợp đồng hợp tác kinh 84.852.197.637 83.162.714.695\n| doanh (\"BCC\") (*)",
+      "target_reference_date_lines": [],
+      "target_relative_headers": [
+        "Số cuối kỳ Số đầu kỳ",
+        "i Giá trị tài san cố định của BCC tại cuối kỳ hoạt động như sau: =",
+        "i Số cuối ky Số đầu kỳ"
+      ],
+      "adjustment_or_reclassification_lines": [],
+      "support": [
+        {
+          "ordered_amount_pair": [
+            "137660884963",
+            "122145261002"
+          ],
+          "target_rows": [
+            {
+              "line": 8,
+              "text": "137.660.884.963 122.145.261.002 ý",
+              "signed_tokens": [
+                "137.660.884.963",
+                "122.145.261.002"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 9,
+              "line": 19,
+              "text": "8. Phải trả ngắn hạn khác 320 20 137.660.884.963 122.145.261.002",
+              "signed_tokens": [
+                "137.660.884.963",
+                "122.145.261.002"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": false,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        },
+        {
+          "ordered_amount_pair": [
+            "17420345278",
+            "15113055912"
+          ],
+          "target_rows": [
+            {
+              "line": 12,
+              "text": "Ký quỹ, ký cược dài hạn 17.420.345.278 15.113.055.912 t",
+              "signed_tokens": [
+                "17.420.345.278",
+                "15.113.055.912"
+              ]
+            },
+            {
+              "line": 13,
+              "text": "17.420.345.278 15.113.055.912",
+              "signed_tokens": [
+                "17.420.345.278",
+                "15.113.055.912"
+              ]
+            }
+          ],
+          "primary_matches": [
+            {
+              "page": 9,
+              "line": 23,
+              "text": "i 1. Phải trả dài hạn khác 338 20 17.420.345.278 15.113.055.912",
+              "signed_tokens": [
+                "17.420.345.278",
+                "15.113.055.912"
+              ]
+            }
+          ],
+          "other_matches_in_same_pdf": [],
+          "some_row_label_overlap": true,
+          "unique_primary_match": true,
+          "same_signed_printed_amounts": true
+        }
+      ],
+      "verified_comparative_role_in_trace": true,
+      "evaluation": "AMOUNT_PAIR_WITH_LABEL_CORROBORATION",
+      "column_role_trace_limit": "Trace gives ordered digit strings and target ordinal. It does not bind the matched numbers to the two source date columns in the primary statement."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "c2_run_manifest_v1",
+  "run_id": "20261105T143146Z_dry_be192a6e82",
+  "created_at_utc": "2026-11-05T14:31:47.378255+00:00",
+  "status": "DRY_RUN_COMPLETE",
+  "mode": "DRY_RUN",
+  "split": "test",
+  "record_count": 435,
+  "value_count": 901,
+  "model": "qwen3:4b-q4_K_M",
+  "config_fingerprint": "be192a6e82d0f25a97be9b276c4be363a1e457a26132952abe61e76ac58c9e9a",
+  "config": {
+    "schema_version": "c2_runtime_config_v1",
+    "prompt_version": "c2_prompt_v1_13",
+    "model": "qwen3:4b-q4_K_M",
+    "ollama_base_url": "http://127.0.0.1:11434",
+    "request_timeout_seconds": 240,
+    "max_transport_retries": 1,
+    "keep_alive": "5m",
+    "stage1": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 20,
+      "repeat_penalty": 1.0,
+      "num_predict": 256,
+      "num_ctx": 32768,
+      "seed": 20261104,
+      "think": false
+    },
+    "stage2": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 20,
+      "repeat_penalty": 1.0,
+      "num_predict": 1024,
+      "num_ctx": 32768,
+      "sample_count": 3,
+      "sample_seeds": [
+        20261104,
+        20261105,
+        20261106
+      ],
+      "think": false
+    }
+  },
+  "git_commit": "a393019366978414cf9e2e1f238ff7fb50f7bdc3",
+  "inputs": {
+    "stage1_path": "chunk/benchmark/inputs/independent_method_comparison/c2_stage1_input.jsonl",
+    "stage1_sha256": "f0a437b5039a17c2aca2976836f25b6a454fbb8f02ecebd75d254837031b165e",
+    "stage2_path": "chunk/benchmark/inputs/independent_method_comparison/c2_stage2_input.jsonl",
+    "stage2_sha256": "58e38a6df36d5901c3c86a990c6092aa2b5d82a4614cb975ad054e3a5b2008ca"
+  },
+  "prompts": {
+    "stage1_sha256": "088e587f140394a87e111080374c2c5f3a867de87a74f1d19fb637b3ad2202a2",
+    "stage2_sha256": "ebe21a1c1412c1417a46ed1f55dbc0606d941cda730a4491d8b86c3439cf8a84",
+    "version": "c2_prompt_v1_13"
+  },
+  "source_sha256": {
+    "run_c2.py": "2d86710700df057ba75467cce7319063552a2829558412885bdb6663c0860f9b",
+    "c2_core.py": "4dbc7f7a11d743c008c6800c45ce14bb950ee2ee561a5c8bff67a949aacf1a91",
+    "ollama_client.py": "e185c98e16aab04cda1bd2a89effbbe721c6c3a7c826cfb66a92fddc4d41efd0"
+  },
+  "access_policy": {
+    "qwen_stage_inputs_only": true,
+    "common_input_opened": false,
+    "reference_labels_opened": false,
+    "initial_parser_provenance_opened": false,
+    "sgstr_output_opened": false
+  },
+  "completed_at_utc": "2026-11-05T14:31:50.680410+00:00",
+  "prompt_statistics": {
+    "stage1_max_characters": 63667,
+    "stage2_max_characters": 43397
+  },
+  "ollama_called": false
+}

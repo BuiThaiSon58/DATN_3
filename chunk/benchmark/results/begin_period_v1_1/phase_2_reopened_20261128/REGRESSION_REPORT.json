@@ -1,0 +1,25 @@
+{
+  "runs": {
+    "development": {
+      "input_and_output_records": 812,
+      "begin_period_rows": 27,
+      "changed_rows": 27
+    },
+    "adaptation_dev": {
+      "input_and_output_records": 1936,
+      "begin_period_rows": 0,
+      "changed_rows": 0
+    },
+    "adaptation_test": {
+      "input_and_output_records": 1003,
+      "begin_period_rows": 175,
+      "changed_rows": 175
+    }
+  },
+  "changed_records": 202,
+  "unexpected_changes": 0,
+  "begin_period_traces": 210,
+  "atomic_abstentions_checked": 187,
+  "fixture_failures": 0,
+  "allowed_cohort_not_used_in_inference": true
+}

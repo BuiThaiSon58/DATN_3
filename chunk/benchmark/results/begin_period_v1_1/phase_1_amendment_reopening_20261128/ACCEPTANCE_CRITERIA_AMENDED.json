@@ -1,0 +1,74 @@
+{
+  "status": "AMENDED_PENDING_USER_APPROVAL",
+  "required": [
+    {
+      "id": "A01",
+      "requirement": "Tất cả kiểm thử cũ, mới và fixture nguồn đạt."
+    },
+    {
+      "id": "A02",
+      "requirement": "Không thay đổi hành vi ngoài BEGIN_PERIOD. So sánh từng bản ghi và từng giả thuyết ngoài phạm vi."
+    },
+    {
+      "id": "A03",
+      "requirement": "Ngoài nhóm ngoại lệ đã khóa, không có dòng v1.0 đúng chuyển sai trên PS-EM hoặc VPM-EM. Trong nhóm ngoại lệ chỉ cho phép mất correctness khi công bố đúng chuyển thành ABSTAIN do giả thuyết BEGIN_PERIOD đã định danh thiếu bằng chứng xác minh. Trace phải chứng minh việc từ chối do contract, các giả thuyết khác ngoài BEGIN_PERIOD giữ nguyên và không có lỗi implementation."
+    },
+    {
+      "id": "A04",
+      "requirement": "Không có false correction mới so với v1.0 theo từng chunk_id, trên cả PS-EM và VPM-EM. Không áp dụng ngoại lệ với tiêu chí này."
+    },
+    {
+      "id": "A05",
+      "requirement": "Không có unsafe publication regression mới theo từng chunk_id. Cấm công bố đúng thành công bố sai, ABSTAIN thành công bố sai, và mọi công bố sai mới theo PS-EM hoặc VPM-EM, kể cả dòng vốn đã sai. Không áp dụng ngoại lệ với tiêu chí này."
+    },
+    {
+      "id": "A06",
+      "requirement": "Ít nhất một dòng sai thành đúng hoặc một công bố đúng mới trên phạm vi có bằng chứng nguồn đã xác minh. Thay đổi chỉ xuất hiện ở nhóm chưa xác minh không đủ để đạt."
+    },
+    {
+      "id": "A07",
+      "requirement": "Mọi quyết định BEGIN_PERIOD mới có dấu vết đúng hợp đồng và không công bố khi còn ngày cạnh tranh chưa xác minh."
+    },
+    {
+      "id": "A08",
+      "requirement": "Không dùng ngoại lệ theo doanh nghiệp, PDF, Gold hay truy vấn trong inference."
+    },
+    {
+      "id": "A09",
+      "requirement": "Tái lập được từ snapshot, đầu vào đã ghi nhận và predictions đã khóa."
+    },
+    {
+      "id": "A10",
+      "requirement": "Không truy cập Final trong cả ba phase. Dữ liệu và release v1.0 giữ nguyên."
+    },
+    {
+      "id": "A11",
+      "requirement": "Trên hợp của Development, Adaptation dev và Adaptation test, với từng chỉ số PS-EM và VPM-EM, số record sai thành đúng phải lớn hơn số record đúng thành sai. Đếm theo cặp dataset và chunk_id trên mẫu chính. Báo cáo đúng/sai trước–sau, số được và mất theo từng tập, kể cả mọi suy giảm. Kết quả gộp không thay thế các kiểm tra an toàn từng dòng."
+    }
+  ],
+  "decision": "Chỉ chấp nhận nếu tất cả tiêu chí bắt buộc đạt.",
+  "reference": {
+    "adaptation_gold_sha256": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+    "adaptation_v1_0_comparison_sha256": "49bd3edb10359cb34e2e6afe5fd8241d81a747c32a80e22e28339b748414c209",
+    "development_gold_sha256": "43933997805ddfcf67969e7ff023068da79532e6895cf2fbbc077aadf1ab0685",
+    "development_v1_0_evaluation_sha256": "1824b7592604e41a01a3387378202bcfe12708f0de4ce6843a83b26d14b63491",
+    "benchmark_policy": "BEGIN_PERIOD_GOLD_EVALUATION_POLICY.md"
+  },
+  "mandatory_comparator": "So sánh từng chunk với SG-STR v1.0 chấm trên cùng Gold đã định danh, cho cả PS-EM và VPM-EM. Thay đổi tại nhóm chưa xác minh tách báo cáo và vẫn kiểm tra an toàn trên mẫu chính.",
+  "amendment_date_local": "2026-11-28",
+  "timezone": "Asia/Saigon",
+  "candidate_predictions_existed_at_amendment": false,
+  "exception_cohort": {
+    "path": "EXPECTED_EVIDENCE_ABSTENTION_COHORT.jsonl",
+    "sha256": "3ec3c254b167a09f99823ab892d8c459a970d1c2d534d708b3e5faee125f23aa",
+    "hypotheses": 6,
+    "records": 6,
+    "inference_allowed": false
+  },
+  "group_b_trace_requirements": [
+    "Đúng dataset, chunk_id và value_index đã khóa, v1.0 công bố đúng theo chỉ số đang xét.",
+    "v1.1 UNRESOLVED vì thiếu bằng chứng nguồn đã xác minh, và quyết định cuối ABSTAIN toàn dòng.",
+    "Log chỉ rõ bước xác minh và bằng chứng còn thiếu. Không được lấy ngoại lệ để bỏ qua lỗi triển khai.",
+    "Giữ nguyên Gold và mẫu số. Chấm ABSTAIN theo Extracted như evaluator hiện hành. Không mở rộng cohort sau inference hoặc evaluation."
+  ]
+}

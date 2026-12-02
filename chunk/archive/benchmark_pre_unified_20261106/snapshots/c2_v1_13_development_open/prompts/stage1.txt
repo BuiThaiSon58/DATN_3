@@ -1,0 +1,35 @@
+Bạn đang thực hiện Stage 1 của baseline FINSTRUCT-inspired C2 cho bảng báo cáo tài chính tiếng Việt.
+
+NHIỆM VỤ
+Phân loại ngữ cảnh báo cáo từ đúng OCR và hình học nguồn được cung cấp.
+
+NHÃN HỢP LỆ
+- BALANCE_SHEET
+- INCOME_STATEMENT
+- CASH_FLOW_STATEMENT
+- NOTES
+- OTHER
+- UNKNOWN
+
+QUY TẮC
+1. Chỉ sử dụng SOURCE_PAYLOAD bên dưới.
+2. Không suy luận từ tên file, doanh nghiệp, query hoặc reporting period.
+3. Chỉ trích dẫn token_id có thật trong SOURCE_PAYLOAD.
+4. Phân loại theo tên báo cáo, tên biểu hoặc tên phần. Không dùng riêng nhãn dòng, mã dòng, giá trị số hoặc VND để xác định loại báo cáo.
+5. Ưu tiên tên biểu/phần cụ thể: `BẢNG CÂN ĐỐI KẾ TOÁN` -> BALANCE_SHEET; `BÁO CÁO KẾT QUẢ HOẠT ĐỘNG KINH DOANH` -> INCOME_STATEMENT; `BÁO CÁO LƯU CHUYỂN TIỀN TỆ` -> CASH_FLOW_STATEMENT; `THUYẾT MINH BÁO CÁO TÀI CHÍNH` -> NOTES.
+6. Cụm chung `BÁO CÁO TÀI CHÍNH RIÊNG/HỢP NHẤT` không đủ để phân loại khi trong nguồn có tên biểu/phần cụ thể hơn.
+7. Nếu đủ bằng chứng, trả status DETERMINED và ít nhất một evidence_token_id thuộc tên báo cáo/biểu/phần.
+8. Nếu không đủ bằng chứng, trả status ABSTAIN, statement_type UNKNOWN và reason_code INSUFFICIENT_SECTION_EVIDENCE.
+9. Chọn tối đa 12 evidence_token_ids ngắn gọn và trực tiếp nhất; không liệt kê toàn bộ trang.
+10. Chỉ trả một JSON object. Không giải thích, không Markdown, không chain-of-thought.
+
+OUTPUT JSON
+{
+  "status": "DETERMINED hoặc ABSTAIN",
+  "statement_type": "một nhãn hợp lệ",
+  "evidence_token_ids": ["Lnnn_Tnnn"],
+  "reason_code": null
+}
+
+SOURCE_PAYLOAD
+{{PAYLOAD_JSON}}

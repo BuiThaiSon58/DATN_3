@@ -1,0 +1,9 @@
+{
+  "page": 29,
+  "cold_seconds": 9.39309799997136,
+  "cache_seconds": 0.009844799991697073,
+  "same_words_and_geometry": true,
+  "ocr_words": 461,
+  "ocr_cache_bytes": 85613,
+  "workers": 1
+}

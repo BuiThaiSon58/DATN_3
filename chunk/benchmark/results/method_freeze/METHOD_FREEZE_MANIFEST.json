@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "status": "METHOD_FREEZE_VERIFIED",
+  "date_local": "2026-11-30",
+  "timezone": "Asia/Saigon",
+  "approval": {
+    "source": "explicit user approval in current conversation",
+    "pre_freeze_approved": true,
+    "method_selection": "SG-STR v1.1",
+    "basis": "POST_HOC_MULTI_OBJECTIVE_RESEARCH_DECISION_ON_ADAPTATION",
+    "initial_method_and_comparator": "SG-STR v1.0"
+  },
+  "historical": {
+    "phase_3_decision": "RETAIN_V1_0",
+    "failed_criteria": [
+      "A05",
+      "A07"
+    ],
+    "criteria_role": "PRESERVED_HISTORICAL_NOT_MANDATORY_FOR_POST_HOC_SELECTION"
+  },
+  "pre_freeze_manifest": {
+    "path": "chunk/benchmark/results/pre_freeze_verification/PRE_FREEZE_MANIFEST.json",
+    "sha256": "c51caed28eb36a6e0ef648cc8406ae7f9cf874583ab0cf344b8601b080c86417"
+  },
+  "source_snapshots": {
+    "v1_0": {
+      "path": "chunk/benchmark/releases/v1.0/sgstr_source.tar.gz",
+      "sha256": "07e67021bc87db0a190e5393dba401d0ae6c820200185f00b01b080ac6da8e68"
+    },
+    "v1_1": {
+      "path": "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/sgstr_v1_1_candidate_locked_source.tar.gz",
+      "sha256": "c4ce4195b54dd51a823c3c7eaa2839a5e3b5fb6634bd19ce90b8bfe078342fec"
+    }
+  },
+  "verification": {
+    "pre_freeze_inputs_rehashed": 294,
+    "pre_freeze_outputs_rehashed": 6,
+    "rule_based_missing_historical_artifacts": [
+      "decisions.jsonl",
+      "source_evidence.jsonl",
+      "page_processing.jsonl"
+    ]
+  },
+  "locked_references_sha256": {
+    "chunk/benchmark/results/pre_freeze_verification/PRE_FREEZE_MANIFEST.json": "c51caed28eb36a6e0ef648cc8406ae7f9cf874583ab0cf344b8601b080c86417",
+    "chunk/benchmark/results/pre_freeze_verification/METHOD_CONFIGURATION_MATRIX.json": "92e7b88d020a103f610ce698b1fa88fbba9a0bc2b8d9723aafeb8a248bfcc02a",
+    "chunk/benchmark/results/pre_freeze_verification/BASELINE_ABLATION_VALIDITY_REPORT.md": "81eeaa710fac58b1fa38ebba806fee2657885703e300707042bd8178474639a9",
+    "chunk/benchmark/results/pre_freeze_verification/KNOWN_LIMITATIONS.md": "fc4b33ad2e8eb2ed8cd4c9b5fcdfdce6f3dbd8d51e17677667b938ffe296472f",
+    "chunk/benchmark/results/pre_freeze_verification/FINAL_EVALUATION_PROTOCOL.md": "c34901e5f2feff2e2ac909e01603755727bc69918fe696450b7d84f89dded56f",
+    "chunk/benchmark/results/pre_freeze_verification/FINAL_METHOD_SELECTION_REPORT.md": "98c1b48c6f43a581ed8586324d94c9658bd26e57ee44811a3d2d7acbbc0bfa1d",
+    "chunk/benchmark/releases/v1.0/sgstr_source.tar.gz": "07e67021bc87db0a190e5393dba401d0ae6c820200185f00b01b080ac6da8e68",
+    "chunk/benchmark/releases/v1.0/freeze_manifest.json": "060163718ce602e04c3be6ea207c381ddd2ab1c71208feee90e97703a24d7e82",
+    "chunk/benchmark/releases/v1.0/dependencies.txt": "229852a711612540a97e0c5cbc3aaf270725ef495c3d03338102f52d3aacd62c",
+    "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/sgstr_v1_1_candidate_locked_source.tar.gz": "c4ce4195b54dd51a823c3c7eaa2839a5e3b5fb6634bd19ce90b8bfe078342fec",
+    "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/dependencies.json": "97de113c997da0a96fb4bc3632c3a026c8f8e42a0aea80009fb8ed7fbedbb289",
+    "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/environment_inventory.json": "786302ab1c3066dbb751cb04e7ed4634a966ddbae9d6b6f423aef46c570bce0a",
+    "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/PREDICTION_FREEZE_MANIFEST.json": "c8781ab40869172e536bb75398c4f439b295e0bfe215a22f47348488f4616297",
+    "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/INFERENCE_MANIFEST.json": "f389392950216da46d05fe584a3c1bc85ca75cefd3050d593b9bc9497462d61e",
+    "chunk/benchmark/src/evaluation/evaluator.py": "9338ce8a0de4b7a6ed727db95ade396bf7b0f8d98d0cb64e6d441a40237f3510",
+    "chunk/benchmark/results/begin_period_v1_1/phase_1/BEGIN_PERIOD_GOLD_EVALUATION_POLICY.md": "393ddc09863b1671afb2c8adfce9cc974e453a0116e86788327d404749873036",
+    "chunk/benchmark/configs/methods/rule_based.json": "654f02424f09ae28dc97ab3040378c00f752528551f61f9fceaf603c887caccf"
+  },
+  "additional_historical_rule_based_references_sha256": {
+    "chunk/benchmark/results/adaptation/test/refactor_regression/rule_based/manifest.json": "e6a3fd3cf2cd15e5585dcf57eacf80d9fb50e10941c2125612396e5aff3620c3",
+    "chunk/benchmark/results/adaptation/test/refactor_regression/rule_based/gold_evaluation_summary.json": "06d34190e01ff1fa5480e09b567bf42d6bbb9b1d5d3f81f397374a4123cf0c0b"
+  },
+  "outputs_sha256": {
+    "METHOD_FREEZE_REPORT.md": "9b636958c5603f2390cb4fd5b07955a182b4373f8530623df9d84742b82c079b",
+    "FINAL_EVALUATION_CONFIG_MANIFEST.json": "5d0cc3ee31efda9f9d5428c5594c7d943c6ae2d6ca8d8a56c9686b001c0cc5d9",
+    "FINAL_EVALUATION_PROTOCOL.md": "81a11b6f6bc8f5474e4f25f28165b91550e1b34528e2857a2020c1160d774303"
+  },
+  "final_policy": {
+    "primary": "Final v1",
+    "optional_ocr_sensitivity": "Final v2",
+    "reselection_or_tuning": false
+  },
+  "final_data_accessed": false,
+  "final_inference_run": false,
+  "next_stage": "FINAL_DATASET_VERIFICATION",
+  "next_stage_approval": "PENDING",
+  "manifest_self_hash_omitted": true
+}

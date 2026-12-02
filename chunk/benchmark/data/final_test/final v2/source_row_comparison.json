@@ -1,0 +1,91 @@
+{
+  "stage": 1,
+  "source_population": {
+    "pdfs": 44,
+    "companies": 22
+  },
+  "selection_basis": "fewer than 20 raw table rows and native text selected on every page",
+  "matching_rule": "Same source PDF and physical page are required. Page sets are disjoint for every selected PDF. Counts are emitted candidates pending PDF verification.",
+  "pdfs": [
+    {
+      "pdf": "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "pages": 82,
+      "ocr_selected_pages": 82,
+      "processing_errors": 0,
+      "raw_v1": 18,
+      "raw_ocr": 15,
+      "raw_delta": -3,
+      "clean_v1": 18,
+      "clean_ocr": 15,
+      "clean_delta": -3,
+      "shared": 0,
+      "ocr_only": 15,
+      "native_only": 18,
+      "native_table_pages": [
+        42
+      ],
+      "ocr_table_pages": [
+        8,
+        9,
+        76,
+        77,
+        80
+      ]
+    },
+    {
+      "pdf": "DPM_Baocaotaichinh_Q1_2026_Congtyme_1.pdf",
+      "pages": 40,
+      "ocr_selected_pages": 40,
+      "processing_errors": 0,
+      "raw_v1": 0,
+      "raw_ocr": 50,
+      "raw_delta": 50,
+      "clean_v1": 0,
+      "clean_ocr": 50,
+      "clean_delta": 50,
+      "shared": 0,
+      "ocr_only": 50,
+      "native_only": 0,
+      "native_table_pages": [],
+      "ocr_table_pages": [
+        17,
+        23,
+        26,
+        31,
+        32,
+        36,
+        38,
+        40
+      ]
+    },
+    {
+      "pdf": "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pages": 51,
+      "ocr_selected_pages": 51,
+      "processing_errors": 0,
+      "raw_v1": 2,
+      "raw_ocr": 20,
+      "raw_delta": 18,
+      "clean_v1": 2,
+      "clean_ocr": 20,
+      "clean_delta": 18,
+      "shared": 0,
+      "ocr_only": 20,
+      "native_only": 2,
+      "native_table_pages": [
+        10
+      ],
+      "ocr_table_pages": [
+        27,
+        30,
+        32,
+        33,
+        46
+      ]
+    }
+  ],
+  "ocr_worklist_pending": 85,
+  "value_checks": 170,
+  "ocr_rows_flagged_vertical_overlap": 0,
+  "worklist_sha256": "424fa405fa86a0d5aa069be32b1d31a7c29b5d7f959fb605198f546322e6eb65"
+}

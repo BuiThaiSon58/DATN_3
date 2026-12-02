@@ -1,0 +1,7 @@
+# Chính sách đánh giá BEGIN_PERIOD
+
+Mẫu chính Development giữ nguyên 812 dòng. Adaptation dùng bản hiệu chỉnh ngày đầu kỳ ngày 28/11/2026 với cùng 2.923 dòng được duyệt (1.926 dev và 997 test). 16 record EXCLUDED lịch sử giữ nguyên. PS-EM dùng tập kỳ suy từ các ánh xạ đã sắp theo value_index. VPM-EM kiểm tra dãy kỳ theo đúng thứ tự giá trị. Gold revision và SG-STR v1.0 chấm lại là tham chiếu bắt buộc ở cả trước và sau.
+
+Các nhãn chưa có đủ căn cứ ở cấp bảng giữ trong mẫu chính theo lịch sử. Công bố rõ trạng thái chưa xác minh. Cố định danh sách 84 dòng Adaptation test từ kiểm toán nguồn, gồm thuyết minh BID/GAS, VTP và hai dòng GAS có header nhóm. Development có 29 ánh xạ ADP thuyết minh cần kiểm tra phạm vi ở cấp bảng. Dùng chunk_id để tách nhóm báo cáo độ nhạy và ghi rõ mẫu số. Báo cáo độ nhạy đứng cạnh, không thay thế mẫu chính. Không sử dụng thay đổi chỉ xuất hiện trên nhóm chưa xác minh làm bằng chứng cho tiêu chí có cải thiện. Mọi regression hoặc công bố sai mới trên mẫu chính vẫn phải báo cáo và được áp dụng tiêu chí dừng.
+
+Nếu tiếp tục xác minh nhãn, căn cứ từ PDF, OCR và phạm vi bảng. Người gán nhãn không xem predictions khi quyết định. Thay nhãn phải tạo revision riêng trước khi mở predictions để chấm, giữ nhật ký và chấm cả hai phiên bản phương pháp trên cùng revision. Giao thức vòng này cố định bản ngày 28/11. Việc có revision khác cần phê duyệt thành vòng đánh giá riêng.

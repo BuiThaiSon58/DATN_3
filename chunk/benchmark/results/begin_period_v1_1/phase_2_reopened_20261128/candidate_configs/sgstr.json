@@ -1,0 +1,6 @@
+{
+  "e2_change_level": "SEMANTIC_V3",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "begin_period_implementation": "source_scoped_v1_1_candidate"
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "e1_source_row_gold_v1",
+  "title": "Independent E1 Source-Row Alignment Gold",
+  "type": "object",
+  "required": [
+    "record_id",
+    "chunk_id",
+    "source_file",
+    "page",
+    "candidate_row_label",
+    "candidate_values",
+    "gold_status",
+    "annotation_basis",
+    "review_status"
+  ],
+  "properties": {
+    "record_id": {"type": "string"},
+    "chunk_id": {"type": "string"},
+    "source_file": {"type": "string"},
+    "page": {"type": "integer", "minimum": 1},
+    "candidate_row_label": {"type": ["string", "null"]},
+    "candidate_values": {"type": "array", "items": {"type": "string"}},
+    "candidate_bbox": {"type": ["object", "null"]},
+    "gold_source_row_id": {"type": ["string", "null"]},
+    "gold_source_bbox": {"type": ["object", "null"]},
+    "gold_source_row_text": {"type": ["string", "null"]},
+    "gold_alternative_rows": {"type": "array", "items": {"type": "object"}},
+    "gold_status": {
+      "type": ["string", "null"],
+      "enum": ["UNIQUE_MATCH", "NO_MATCH", "AMBIGUOUS", "UNRESOLVED", null]
+    },
+    "candidate_pool_contains_gold": {"type": ["boolean", "null"]},
+    "annotation_basis": {
+      "type": ["string", "null"],
+      "enum": [
+        "PDF_DIRECT_VISUAL_VERIFICATION",
+        "PDF_DIRECT_SOURCE_GEOMETRY_VERIFICATION",
+        null
+      ]
+    },
+    "review_status": {
+      "type": "string",
+      "enum": ["NOT_ANNOTATED", "FIRST_PASS", "SECOND_REVIEW", "RESOLVED"]
+    },
+    "annotator": {"type": ["string", "null"]},
+    "reviewer": {"type": ["string", "null"]},
+    "annotation_note": {"type": ["string", "null"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"gold_status": {"const": "UNIQUE_MATCH"}}},
+      "then": {"required": ["gold_source_row_id", "gold_source_bbox", "gold_source_row_text"]}
+    }
+  ]
+}
+
