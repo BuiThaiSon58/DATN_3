@@ -16,13 +16,20 @@ venv/
 /output/sgstr_dpm_q2_2026_test/
 /output/sgstr_dpm_page29_20261126/
 
-# Local credentials; do not ignore benchmark data or experiment outputs.
+# Generated SG-STR inference traces.
+source_evidence.jsonl
+
+# Local Final v1 research archive.
+/chunk/benchmark/results/analysis/FINAL_V1_RESEARCH_ARCHIVE.tar.gz
+
+# Local credentials.
 .env
 .env.*
 !.env.example
 
 # Microsoft Office temporary lock files.
 ~$*.docx
+~$*.pptx
 
 # Microsoft Office temporary lock files.
 ~$*.docx
