@@ -287,6 +287,17 @@ def _run_provenance_stages(
         print()
 
     if config.RUN_EVALUATION:
+        assessments = read_jsonl(config.CANDIDATE_ANNOTATIONS_PATH)
+        expected = sum(len(row["candidates"]) for row in frozen_pool)
+        if len(assessments) != expected or any(row["annotation_status"] != "ANNOTATED" for row in assessments):
+            print("Official evaluation requires complete relevance annotations for the frozen pool.")
+            return
+        build_gold_evidence(
+            config.QUERY_FILE,
+            config.OUTPUT_FILE,
+            config.CANDIDATE_ANNOTATIONS_PATH,
+            config.GOLD_EVIDENCE_FILE,
+        )
         metrics = evaluate_rankings(
             frozen_pool_path=config.OUTPUT_FILE,
             gold_evidence_path=config.GOLD_EVIDENCE_FILE,

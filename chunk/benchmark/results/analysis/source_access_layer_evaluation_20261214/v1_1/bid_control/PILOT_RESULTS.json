@@ -1,0 +1,97 @@
+{
+  "native_only": {
+    "runtime_seconds": 0.013851199997588992,
+    "cases": {
+      "SCAN_RECONCILE_CONTROL_BID": {
+        "rows": 30,
+        "geometry": "NATIVE_PDF_TEXT",
+        "e1_pass": 0,
+        "e2_pass": 0,
+        "decisions": {
+          "ABSTAIN": 30
+        },
+        "reasons": {
+          "NO_UNIQUE_ROW_MATCH": 30
+        },
+        "source_access": null
+      }
+    }
+  },
+  "current_cached": {
+    "runtime_seconds": 1.3115657000162173,
+    "cases": {
+      "SCAN_RECONCILE_CONTROL_BID": {
+        "rows": 30,
+        "geometry": "OCR_CACHE",
+        "e1_pass": 30,
+        "e2_pass": 30,
+        "decisions": {
+          "RECONCILE": 30
+        },
+        "reasons": {
+          "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 30
+        },
+        "source_access": null
+      }
+    }
+  },
+  "cache_free_ocr": {
+    "runtime_seconds": 5.7340988000214566,
+    "cases": {
+      "SCAN_RECONCILE_CONTROL_BID": {
+        "rows": 30,
+        "geometry": "OCR_FALLBACK",
+        "e1_pass": 30,
+        "e2_pass": 30,
+        "decisions": {
+          "RECONCILE": 30
+        },
+        "reasons": {
+          "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 30
+        },
+        "source_access": {
+          "document_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat",
+          "geometry_source": "OCR_FALLBACK",
+          "native_targets_covered": 0,
+          "numeric_targets": 30,
+          "ocr_height": 2925,
+          "ocr_reason": "NATIVE_TEXT_INADEQUATE",
+          "ocr_rotation": 0,
+          "ocr_status": "USED",
+          "ocr_targets_covered": 30,
+          "ocr_width": 2068,
+          "page": 1,
+          "rejected_sources": [],
+          "table_rows": 30,
+          "word_count": 470
+        }
+      }
+    }
+  },
+  "cached_with_ocr": {
+    "runtime_seconds": 1.4252594000136014,
+    "cases": {
+      "SCAN_RECONCILE_CONTROL_BID": {
+        "rows": 30,
+        "geometry": "OCR_CACHE",
+        "e1_pass": 30,
+        "e2_pass": 30,
+        "decisions": {
+          "RECONCILE": 30
+        },
+        "reasons": {
+          "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 30
+        },
+        "source_access": {
+          "document_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat",
+          "geometry_source": "OCR_CACHE",
+          "ocr_status": "REUSED_SOURCE",
+          "page": 1,
+          "rejected_sources": [],
+          "table_rows": 30,
+          "word_count": 470
+        }
+      }
+    }
+  }
+}

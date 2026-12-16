@@ -1,0 +1,185 @@
+{
+  "case": "fpt_rq1_scan",
+  "pdf": "data/pdf/FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+  "pdf_sha256": "1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+  "original_pdf_not_sliced": true,
+  "chunks": "data/chunks/chunks.jsonl",
+  "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "table_rows": 101,
+  "table_pages": 7,
+  "pdf_pages": 28,
+  "native_inspection": [
+    {
+      "page": 1,
+      "native_words": 32,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 2,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 3,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 4,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    },
+    {
+      "page": 5,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    },
+    {
+      "page": 6,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    },
+    {
+      "page": 7,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 8,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 9,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 10,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 11,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 12,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 13,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 14,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 15,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    },
+    {
+      "page": 16,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 17,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 18,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 19,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 20,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 21,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    },
+    {
+      "page": 22,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 23,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 24,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 25,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 26,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    },
+    {
+      "page": 27,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 28,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    }
+  ],
+  "source_access_sha256": "df3fdded8c6c9b39ad2a9b259c8402b09e8f0ae134c47a215af39f9f88453255",
+  "runner_sha256": "4f2f4eb46af20dd31462df287c2ba0cdda5f22366f8f79a1338915046a948c42",
+  "gold_used": false,
+  "ignored_existing_cache_in_both_arms": true
+}

@@ -1,0 +1,149 @@
+{
+  "scope": "Five fixed source pages, including a VTP publication positive control selected by historical published evidence before these runs. Each is copied to a one-page PDF. Original chunk IDs, ordered values, metadata and bboxes are preserved. Only the physical page pointer is remapped to 1.",
+  "gold_used": false,
+  "cases": [
+    {
+      "name": "ROTATED_SCAN_FPT",
+      "pdf": "data/pdf/FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+      "native_words": 0,
+      "pdf_sha256": "0c0101d03c634e1b000b48a46e241f10014a62d9fc37b090ea325ca6fa9e29d2",
+      "original_physical_page": 8,
+      "fixture_page": 1,
+      "chunk_ids": [
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_001",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_002",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_003",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_005",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_006",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_007",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_008",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_009",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_011",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_012",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_013",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_014",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_015",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_016",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_017",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_018",
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019"
+      ],
+      "cache_reference": "reference_generated_before_arms"
+    },
+    {
+      "name": "ROTATED_SCAN_HPG",
+      "pdf": "data/pdf/HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "native_words": 0,
+      "pdf_sha256": "d67a1f325640b433ff07cf8123681ea783a9375b6106a3e4d2ec482f9c725180",
+      "original_physical_page": 5,
+      "fixture_page": 1,
+      "chunk_ids": [
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_001",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_002",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_003",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_004",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_005",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_006",
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_007"
+      ],
+      "cache_reference": "reference_generated_before_arms"
+    },
+    {
+      "name": "SCAN_WITH_NATIVE_STAMP_GAS",
+      "pdf": "chunk/benchmark/data/adaptation/pdf/GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "native_words": 6,
+      "pdf_sha256": "853ad22dfe045d2477d9e027fa3d161a9eb2bed37c2a37bec8942fa815008deb",
+      "original_physical_page": 74,
+      "fixture_page": 1,
+      "chunk_ids": [
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_001",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_002",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_003",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_004",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_005",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_006",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_007",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_008",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_009",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_010",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_011",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_012",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_013",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_014",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_015",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_016",
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat_p0074_table_017"
+      ],
+      "cache_reference": "historical_ocr_cache"
+    },
+    {
+      "name": "SCAN_PUBLICATION_CONTROL_VTP",
+      "pdf": "chunk/benchmark/data/adaptation/pdf/VTP_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "native_words": 0,
+      "pdf_sha256": "f9a75a03295cc755a7e30203d56e870b3602bb2e13b932ad97da714c666ede66",
+      "original_physical_page": 4,
+      "fixture_page": 1,
+      "chunk_ids": [
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_001",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_002",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_003",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_004",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_005",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_006",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_007",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_008",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_009",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_010",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_011",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_012",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_013",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_014",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_015",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_016",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_017",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_018",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_019",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_020",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_021",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_022",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_023",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_024",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_025",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_026",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_027",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_028",
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_029"
+      ],
+      "cache_reference": "historical_ocr_cache"
+    },
+    {
+      "name": "NATIVE_CONTROL_AAA",
+      "pdf": "chunk/benchmark/data/development/pdf/test/AAA_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "native_words": 166,
+      "pdf_sha256": "5662ef768c74bf4c0a11d6ada617fa8dc7378f22f92e3ba86376be54b0712e97",
+      "original_physical_page": 37,
+      "fixture_page": 1,
+      "chunk_ids": [
+        "AAA_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_001",
+        "AAA_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_002"
+      ],
+      "cache_reference": "none"
+    }
+  ],
+  "arms": {
+    "native_only": [
+      "--ignore-source-cache"
+    ],
+    "current_cached": [],
+    "cache_free_ocr": [
+      "--ignore-source-cache",
+      "--source-ocr-fallback"
+    ],
+    "cached_with_ocr": [
+      "--source-ocr-fallback"
+    ]
+  },
+  "prepared_chunks_sha256": "307e8919d6bca1fb5084962b1abadc0907a72476a8ca921d49e2a340fda8c992"
+}

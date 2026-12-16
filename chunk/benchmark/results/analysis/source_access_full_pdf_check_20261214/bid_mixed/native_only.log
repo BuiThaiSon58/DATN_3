@@ -1,0 +1,56 @@
+SGSTR_INDEPENDENT_PAGE 3/3
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\pdf",
+  "chunking_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-full-pdf-check-wpofthtx",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 13,
+  "pages": 3,
+  "documents": 1,
+  "include_pdf_manifest": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-full-pdf-check-wpofthtx\\selected_pdf.jsonl",
+  "included_source_files": [
+    "BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf"
+  ],
+  "decision_counts": {
+    "ABSTAIN": 13
+  },
+  "decision_reason_counts": {
+    "NO_UNIQUE_ROW_MATCH": 13
+  },
+  "e1_status_counts": {
+    "FAIL": 13
+  },
+  "e2_status_counts": {
+    "FAIL": 13
+  },
+  "e2_failure_reasons": {
+    "E1_NOT_SUCCESSFUL": 13
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 13
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 0.04962889998569153,
+  "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+  "decisions_sha256": "38d49dd3262d7e4a927b23ff707d0cc855a51b78bd111bdaf670634311b100c3",
+  "source_evidence_sha256": "768a9168ab235938d9993fd3c2d4058b0ca4623a4c8ffb6376ba5197ad005459",
+  "page_processing_sha256": "87281945caa7a95d4717932942276aef61af0810675e67fb6c3c3a61d56139b3",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": false,
+    "ignore_saved_geometry": true
+  }
+}

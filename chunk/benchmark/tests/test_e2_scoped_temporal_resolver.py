@@ -329,13 +329,19 @@ def test_atomic_failure_publishes_no_partial_periods() -> None:
 def test_atomic_success_publishes_all_periods() -> None:
     detail = {
         **DETAIL,
-        "temporal_evidence_candidates": [{
-            "date": "2025-12-31", "semantic_role": "COMPARATIVE_AS_OF_DATE",
-            "scope_status": "STATEMENT_SCOPED",
-            "applies_to_statement_section": "FINANCIAL_POSITION",
-        }],
+        "begin_period_candidates": MODULE.collect_comparative_evidence(
+            {2: "So lieu so sanh tren bao cao tinh hinh tai chinh tai ngay 31/12/2025."},
+            MODULE._source_dates,
+        ),
     }
-    region = {"period_candidates": [relative("END_PERIOD"), relative("BEGIN_PERIOD")]}
+    region = {
+        "bbox": {"left": 10, "top": 80, "right": 500, "bottom": 300},
+        "period_candidates": [
+            {**relative(semantic), "center_x": x,
+             "bbox": {"left": x - 20, "right": x + 20, "top": 100, "bottom": 120}}
+            for semantic, x in (("END_PERIOD", 300), ("BEGIN_PERIOD", 400))
+        ],
+    }
     result = MODULE.enrich_relative_parent_evidence(
         base_e2(), region, Legacy(), detail, "CASH_FLOW",
         "BÁO CÁO TÌNH HÌNH TÀI CHÍNH",

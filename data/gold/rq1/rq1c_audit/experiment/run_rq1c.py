@@ -41,6 +41,9 @@ import sys
 
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+BENCHMARK_SRC = ROOT / "chunk" / "benchmark" / "src"
+if str(BENCHMARK_SRC) not in sys.path:
+    sys.path.append(str(BENCHMARK_SRC))
 
 import config as repo_config
 from src.parsing.evidence_period_parser import evidence_period_from_label
@@ -55,6 +58,25 @@ from src.parsing.table_layout_parser import detect_financial_table
 from src.parsing.table_region_detector import _numeric_words
 from src.schemas.models import PipelineConfig
 from src.utils.provenance_matching import period_key
+
+from sgstr_checks.decision import (
+    constraint_defaults as constraint_defaults,
+    make_final_decision as _make_final_decision,
+    self_check_constraints as self_check_constraints,
+)
+from sgstr_checks.hsv import (
+    c8_parent_group_coverage,
+    parent_signature as parent_signature,
+)
+from sgstr_checks.period_keys import (
+    canonical_keys,
+    direct_child_range as direct_child_range,
+    emitted_period_key as emitted_period_key,
+)
+from sgstr_checks.tcc import (
+    c7_child_parent_conflict,
+    strong_parent_scope_evidence as strong_parent_scope_evidence,
+)
 
 
 POOL = ROOT / "data/output/rq1/shared/v2/query_candidates_v2.jsonl"
@@ -710,11 +732,6 @@ FINAL_SUMMARY = OUT / "rq1c_final_summary.json"
 FINAL_INTEGRITY_PRE = OUT / "rq1c_final_integrity_pre.json"
 FINAL_INTEGRITY_POST = OUT / "rq1c_final_integrity_post.json"
 
-def canonical_keys(periods: list[dict[str, Any]]) -> list[tuple[str, ...]]:
-    keys = {period_key(period) for period in periods}
-    return sorted(key for key in keys if key is not None)
-
-
 def load_unique_candidates() -> tuple[dict[str, dict[str, Any]], int]:
     candidates: dict[str, dict[str, Any]] = {}
     signatures: dict[str, str] = {}
@@ -738,354 +755,14 @@ def load_unique_candidates() -> tuple[dict[str, dict[str, Any]], int]:
     return candidates, conflicts
 
 
-def parent_signature(parent: dict[str, Any] | None) -> tuple[Any, ...] | None:
-    if not parent:
-        return None
-    return tuple(parent.get(key) for key in (
-        "semantic", "quarter", "raw", "left", "right", "top", "bottom"
-    ))
-
-
-def direct_child_range(header: dict[str, Any]) -> tuple[str, ...] | None:
-    if header.get("period_type") not in {"QUARTER", "PERIOD_RANGE"}:
-        return None
-    label = str(header.get("normalized") or "")
-    period = evidence_period_from_label(
-        label,
-        raw_text=str(header.get("raw") or label),
-        role="TABLE_PERIOD",
-        source="PDF_TABLE_CHILD_HEADER",
-    ).to_dict()
-    key = period_key(period)
-    return key if key and key[0] == "RANGE" else None
-
-
-def emitted_period_key(item: dict[str, Any]) -> tuple[str, ...] | None:
-    period = item.get("period")
-    return period_key(period) if period else None
-
-
-def strong_parent_scope_evidence(item: dict[str, Any]) -> bool:
-    parent = item.get("parent_header") or {}
-    child = item.get("child_header") or {}
-    scope = parent.get("scope_bbox") or {}
-    if parent.get("scope_verified") is not True:
-        return False
-    if parent.get("scope_source") not in {
-        "PDF_RULED_CELL_GEOMETRY", "PDF_MERGED_CELL_GEOMETRY"
-    }:
-        return False
-    if scope.get("left") is None or scope.get("right") is None:
-        return False
-    center = child.get("center_x")
-    if center is None:
-        box = child.get("bbox") or {}
-        if box.get("left") is None or box.get("right") is None:
-            return False
-        center = (float(box["left"]) + float(box["right"])) / 2
-    return float(scope["left"]) <= float(center) <= float(scope["right"])
-
-
-def c8_parent_group_coverage(e2: dict[str, Any]) -> dict[str, Any]:
-    evidence = e2.get("alignment_evidence") or []
-    if not evidence or not any(item.get("parent_header") for item in evidence):
-        return {
-            "passed": True, "status": "C8_NOT_APPLICABLE",
-            "reason": None, "details": "NO_PARENT_DERIVED_PERIOD_USED",
-            "parent_group_checks": [],
-        }
-    explicit_dependency_flags = [
-        item.get("parent_membership_required")
-        for item in evidence if item.get("parent_header")
-    ]
-    if explicit_dependency_flags and all(flag is False for flag in explicit_dependency_flags):
-        return {
-            "passed": True, "status": "C8_NOT_APPLICABLE",
-            "reason": None, "details": "ALL_PERIODS_HAVE_INDEPENDENT_DIRECT_CHILD_EVIDENCE",
-            "parent_group_checks": [],
-        }
-    signatures = [parent_signature(item.get("parent_header")) for item in evidence]
-    scoped_membership_available = any(
-        (item.get("parent_header") or {}).get(
-            "expected_membership_verification_status"
-        ) is not None
-        or (item.get("parent_header") or {}).get("expected_child_ordinals") is not None
-        for item in evidence
-    )
-    if any(signature is None for signature in signatures) and not scoped_membership_available:
-        return {
-            "passed": False,
-            "status": "C8_BLOCKED",
-            "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
-            "details": "SOME_CHILD_COLUMNS_HAVE_NO_PARENT_ASSIGNMENT",
-            "parent_group_checks": [],
-        }
-    positions: dict[tuple[Any, ...], list[int]] = {}
-    for index, signature in enumerate(signatures):
-        if signature is None:
-            child = evidence[index].get("child_header") or {}
-            if not (
-                evidence[index].get("period")
-                and child.get("bbox")
-                and (child.get("normalized") or child.get("relative_semantic"))
-            ):
-                return {
-                    "passed": False,
-                    "status": "C8_BLOCKED",
-                    "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
-                    "details": "UNPARENTED_COLUMN_HAS_NO_COMPLETE_DIRECT_CHILD_HEADER",
-                    "column_index": index,
-                    "parent_group_checks": [],
-                }
-            continue
-        positions.setdefault(signature, []).append(index)
-    membership_checks = []
-    for signature, indices in positions.items():
-        parent = evidence[indices[0]].get("parent_header") or {}
-        dependency_required = any(
-            evidence[index].get("parent_membership_required") is not False
-            for index in indices
-        )
-        if not dependency_required:
-            continue
-        expected_raw = parent.get("expected_child_ordinals")
-        covered_raw = parent.get("covered_column_ordinals")
-        verification_status = parent.get("expected_membership_verification_status")
-        # Backward-compatible fixtures with an explicit expected set are
-        # treated as verified. New inference producers must emit the status.
-        if verification_status is None and expected_raw is not None:
-            verification_status = "VERIFIED"
-        assigned = sorted(indices)
-        assigned_path_ids = sorted({
-            str(evidence[index].get("header_path_id"))
-            for index in indices if evidence[index].get("header_path_id")
-        })
-        if verification_status != "VERIFIED" or expected_raw is None:
-            check = {
-                "parent_signature": list(signature),
-                "expected_membership": {
-                    "ordinals": None,
-                    "source": parent.get("expected_membership_source"),
-                    "evidence_ids": parent.get("expected_membership_evidence_ids") or [],
-                    "verification_status": verification_status or "UNVERIFIED",
-                },
-                "observed_coverage": {
-                    "ordinals": sorted({int(value) for value in (covered_raw or [])}),
-                    "evidence_ids": parent.get("coverage_evidence_ids") or [],
-                },
-                "assigned_membership": {
-                    "ordinals": assigned,
-                    "header_path_ids": assigned_path_ids,
-                },
-                "c8_status": "C8_UNVERIFIED",
-            }
-            membership_checks.append(check)
-            return {
-                "passed": False,
-                "status": "C8_UNVERIFIED",
-                "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
-                "details": "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED",
-                "parent_group_checks": membership_checks,
-                "membership_checks": membership_checks,
-            }
-        expected = sorted({int(value) for value in expected_raw})
-        covered = sorted({int(value) for value in (covered_raw or [])})
-        check = {
-            "parent_signature": list(signature),
-            "expected_membership": {
-                "ordinals": expected,
-                "source": parent.get("expected_membership_source"),
-                "evidence_ids": parent.get("expected_membership_evidence_ids") or [],
-                "verification_status": "VERIFIED",
-            },
-            "observed_coverage": {
-                "ordinals": covered,
-                "evidence_ids": parent.get("coverage_evidence_ids") or [],
-            },
-            "assigned_membership": {
-                "ordinals": assigned,
-                "header_path_ids": assigned_path_ids,
-            },
-            "c8_status": "C8_PASSED" if expected == covered == assigned else "C8_BLOCKED",
-        }
-        membership_checks.append(check)
-        if not expected or expected != covered or expected != assigned:
-            return {
-                "passed": False,
-                "status": "C8_BLOCKED",
-                "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
-                "details": "PARENT_EXPECTED_COVERED_ASSIGNED_MEMBERSHIP_MISMATCH",
-                "parent_group_checks": membership_checks,
-                "membership_checks": membership_checks,
-            }
-    for indices in positions.values():
-        if indices != list(range(min(indices), max(indices) + 1)):
-            return {
-                "passed": False,
-                "status": "C8_BLOCKED",
-                "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
-                "details": "PARENT_GROUP_IS_NOT_CONTIGUOUS",
-                "parent_group_checks": membership_checks,
-            }
-    if len(positions) == 1 and len(evidence) > 1:
-        relations = []
-        for item in evidence:
-            direct = direct_child_range(item.get("child_header") or {})
-            emitted = emitted_period_key(item)
-            relations.append(None if direct is None else direct == emitted)
-        explicit = [relation for relation in relations if relation is not None]
-        if explicit and any(explicit) and not all(explicit):
-            return {
-                "passed": False,
-                "status": "C8_BLOCKED",
-                "reason": "INCOMPLETE_PARENT_GROUP_COVERAGE",
-                "details": "SINGLE_PARENT_PARTLY_MATCHES_MULTIPLE_EXPLICIT_CHILD_GROUPS",
-                "direct_parent_agreement_by_column": relations,
-                "parent_group_checks": membership_checks,
-            }
-    return {
-        "passed": True,
-        "status": "C8_PASSED" if membership_checks else "C8_NOT_APPLICABLE",
-        "reason": None,
-        "details": (
-            "ALL_REQUIRED_PARENT_GROUP_MEMBERSHIPS_ARE_VERIFIED_AND_COMPLETE"
-            if membership_checks else "NO_PARENT_DERIVED_PERIOD_REQUIRES_MEMBERSHIP_CHECK"
-        ),
-        "parent_group_count": len(positions),
-        "parent_group_checks": membership_checks,
-        "membership_checks": membership_checks,
-    }
-
-
-def c7_child_parent_conflict(e2: dict[str, Any]) -> dict[str, Any]:
-    conflicts = []
-    for index, item in enumerate(e2.get("alignment_evidence") or []):
-        if not item.get("parent_header"):
-            continue
-        direct = direct_child_range(item.get("child_header") or {})
-        emitted = emitted_period_key(item)
-        if direct is None or emitted is None or direct == emitted:
-            continue
-        strong_scope = strong_parent_scope_evidence(item)
-        conflicts.append({
-            "column_index": index,
-            "child_header": item.get("child_header"),
-            "parent_header": item.get("parent_header"),
-            "direct_child_period_key": direct,
-            "parent_derived_period_key": emitted,
-            "strong_parent_scope_evidence": strong_scope,
-        })
-    if any(not item["strong_parent_scope_evidence"] for item in conflicts):
-        return {
-            "passed": False,
-            "reason": "CHILD_PARENT_PERIOD_CONFLICT",
-            "details": "EXPLICIT_CHILD_RANGE_CONFLICT_WITHOUT_VERIFIED_PARENT_SCOPE",
-            "conflicts": conflicts,
-        }
-    return {
-        "passed": True,
-        "reason": None,
-        "details": "NO_UNSUPPORTED_EXPLICIT_CHILD_RANGE_OVERRIDE",
-        "conflicts": conflicts,
-    }
-
-
-def self_check_constraints() -> None:
-    child_q2 = {
-        "period_type": "QUARTER", "normalized": "2025-Q2",
-        "raw": "Quy II nam 2025", "center_x": 100,
-    }
-    child_h1 = {
-        "period_type": "PERIOD_RANGE", "normalized": "2025-H1",
-        "raw": "6 thang dau nam 2025", "center_x": 200,
-    }
-    parent = {
-        "semantic": "QUARTER", "quarter": 2, "raw": "Quy II",
-        "left": 50, "right": 80, "top": 10, "bottom": 20,
-        "expected_child_ordinals": [0, 1],
-        "covered_column_ordinals": [0, 1],
-        "expected_membership_source": "SYNTHETIC_VERIFIED_PARENT_GROUP",
-        "expected_membership_verification_status": "VERIFIED",
-    }
-    q2_period = {"type": "RANGE", "start": "2025-04-01", "end": "2025-06-30"}
-    mixed = {"alignment_evidence": [
-        {"child_header": child_q2, "parent_header": parent, "period": q2_period},
-        {"child_header": child_h1, "parent_header": parent, "period": q2_period},
-    ]}
-    assert c8_parent_group_coverage(mixed)["passed"] is False
-    parent = dict(
-        parent,
-        expected_child_ordinals=[0],
-        covered_column_ordinals=[0],
-    )
-    parent_2 = dict(
-        parent,
-        raw="Quy II group 2", left=150, right=180,
-        expected_child_ordinals=[1], covered_column_ordinals=[1],
-    )
-    complete_but_conflicting = {"alignment_evidence": [
-        {"child_header": child_q2, "parent_header": parent, "period": q2_period},
-        {"child_header": child_h1, "parent_header": parent_2, "period": q2_period},
-    ]}
-    assert c8_parent_group_coverage(complete_but_conflicting)["passed"] is True
-    assert c7_child_parent_conflict(complete_but_conflicting)["passed"] is False
-
-
-def constraint_defaults(detail: str) -> dict[str, Any]:
-    return {"passed": True, "reason": None, "details": detail}
-
-
 def make_final_decision(candidate: dict[str, Any], e1: dict[str, Any] | None,
                         e2: dict[str, Any] | None) -> dict[str, Any]:
-    context = candidate.get("context") or {}
-    original = canonical_keys(context.get("evidence_periods") or [])
-    predicted = sorted(tuple(item) for item in (e2 or {}).get("canonical_period_keys") or [])
-    c8 = {
-        **constraint_defaults("NOT_APPLICABLE"),
-        "status": "C8_NOT_APPLICABLE",
-        "parent_group_checks": [],
-    }
-    c7 = constraint_defaults("NOT_APPLICABLE")
-    if candidate.get("chunk_type") != "table_row":
-        decision, reason = "SKIP", "UNSUPPORTED_NON_TABLE_CHUNK"
-    elif e1 is None or e2 is None:
-        decision, reason = "ABSTAIN", "MISSING_SOURCE_FILE_OR_PAGE"
-    elif e1.get("status") != "PASS":
-        decision, reason = "ABSTAIN", e1.get("failure_reason") or "E1_FAILED"
-    elif e2.get("status") != "PASS" or not predicted:
-        decision, reason = "ABSTAIN", e2.get("failure_reason") or "E2_EMPTY_RESULT"
-    else:
-        c8 = c8_parent_group_coverage(e2)
-        if not c8["passed"]:
-            c7 = {
-                "passed": False,
-                "reason": "NOT_EVALUATED_AFTER_C8_FAILURE",
-                "details": "C8_PRECEDES_C7",
-            }
-            decision, reason = "ABSTAIN", str(c8["reason"])
-        else:
-            c7 = c7_child_parent_conflict(e2)
-            if not c7["passed"]:
-                decision, reason = "ABSTAIN", str(c7["reason"])
-            elif predicted == original:
-                decision, reason = "KEEP_VERIFIED", "SOURCE_PERIODS_AGREE_WITH_EXTRACTED"
-            else:
-                decision, reason = "RECONCILE", "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED"
-    final = predicted if decision == "RECONCILE" else original
-    return {
-        "chunk_id": str(candidate.get("chunk_id")),
-        "document_id": candidate.get("document_id"),
-        "source_file": candidate.get("source_file"),
-        "source_page": (candidate.get("source_location") or {}).get("page"),
-        "chunk_type": candidate.get("chunk_type"),
-        "method_version": "SG_STR_C1_C8_FINAL_V1",
-        "decision": decision,
-        "reason": reason,
-        "original_period_keys": original,
-        "predicted_source_period_keys": predicted,
-        "final_period_keys": final,
-        "constraints": {"c8_parent_group_coverage": c8, "c7_child_parent_conflict": c7},
-    }
+    """Keep the legacy entry point and its overridable checks."""
+    return _make_final_decision(
+        candidate, e1, e2,
+        hsv_check=c8_parent_group_coverage,
+        tcc_check=c7_child_parent_conflict,
+    )
 
 
 def integrity_snapshot(label: str) -> dict[str, Any]:

@@ -1,0 +1,231 @@
+{
+  "positive_control": "SCAN_PUBLICATION_CONTROL_VTP",
+  "gold_revision": "124",
+  "full_gold_sha256": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7",
+  "evaluator_sha256": "9338ce8a0de4b7a6ed727db95ade396bf7b0f8d98d0cb64e6d441a40237f3510",
+  "candidate_ids": [
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_001",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_002",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_003",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_004",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_005",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_006",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_007",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_008",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_009",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_010",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_011",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_012",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_013",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_014",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_015",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_016",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_017",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_018",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_019",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_020",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_021",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_022",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_023",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_024",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_025",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_026",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_027",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_028",
+    "VTP_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_029"
+  ],
+  "results": {
+    "native_only": {
+      "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+      "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+      "benchmark_role": "FINAL_INDEPENDENT_GOLD",
+      "development_exclusion_note": "Independent final evaluation on PDF-disjoint inputs.",
+      "population": {
+        "pdf_files": 35,
+        "pdf_files_with_table_rows": 1,
+        "all_table_rows": 29,
+        "gold_approved_rows": 29,
+        "gold_excluded_rows": 0
+      },
+      "subset": {
+        "include_pdf_manifest": null,
+        "included_source_files": []
+      },
+      "decision_counts_on_approved_gold": {
+        "ABSTAIN": 29
+      },
+      "chunk_level": {
+        "original_correct": 29,
+        "original_accuracy": 1.0,
+        "initial_mismatches": 0,
+        "corrected_mismatches": 0,
+        "mismatch_recovery_rate": null,
+        "false_corrections": 0,
+        "final_correct": 29,
+        "final_accuracy": 1.0,
+        "final_mismatches": 0,
+        "net_correct_gain": 0
+      },
+      "value_mapping_level": {
+        "rows_original_value_exact": 29,
+        "rows_original_value_exact_rate": 1.0,
+        "rows_final_value_exact": 29,
+        "rows_final_value_exact_rate": 1.0
+      },
+      "integrity": {
+        "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+        "inference_gold_accessed": false,
+        "inference_query_accessed": false,
+        "gold_sha256": "fe4121b83d274c3a9df433dfde49d384264e829b69196f5dce52654372fe0d26",
+        "chunks_sha256": "48dd805ab53a1a7eac26f10a7d5726528a9b0bc665eb11c4c00b8bb195a1d7e4",
+        "decisions_sha256": "75cca3b43ef78306ed52446e4e0ebf5fc14516c7452f4d6465da59652b054b22",
+        "source_evidence_sha256": "d907701d9630424ca75b72d4c64297ae2424bbc77417f18f1ddcbd3e70918ddf",
+        "evaluation_records_sha256": "aaf8035963bbc0cb89e2643d033e02c57d0be386e1c2421135761ff9c39ebdb7"
+      }
+    },
+    "current_cached": {
+      "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+      "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+      "benchmark_role": "FINAL_INDEPENDENT_GOLD",
+      "development_exclusion_note": "Independent final evaluation on PDF-disjoint inputs.",
+      "population": {
+        "pdf_files": 35,
+        "pdf_files_with_table_rows": 1,
+        "all_table_rows": 29,
+        "gold_approved_rows": 29,
+        "gold_excluded_rows": 0
+      },
+      "subset": {
+        "include_pdf_manifest": null,
+        "included_source_files": []
+      },
+      "decision_counts_on_approved_gold": {
+        "KEEP_VERIFIED": 29
+      },
+      "chunk_level": {
+        "original_correct": 29,
+        "original_accuracy": 1.0,
+        "initial_mismatches": 0,
+        "corrected_mismatches": 0,
+        "mismatch_recovery_rate": null,
+        "false_corrections": 0,
+        "final_correct": 29,
+        "final_accuracy": 1.0,
+        "final_mismatches": 0,
+        "net_correct_gain": 0
+      },
+      "value_mapping_level": {
+        "rows_original_value_exact": 29,
+        "rows_original_value_exact_rate": 1.0,
+        "rows_final_value_exact": 29,
+        "rows_final_value_exact_rate": 1.0
+      },
+      "integrity": {
+        "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+        "inference_gold_accessed": false,
+        "inference_query_accessed": false,
+        "gold_sha256": "fe4121b83d274c3a9df433dfde49d384264e829b69196f5dce52654372fe0d26",
+        "chunks_sha256": "48dd805ab53a1a7eac26f10a7d5726528a9b0bc665eb11c4c00b8bb195a1d7e4",
+        "decisions_sha256": "982d47906870a70c436766cb292ec385cc9f9ea5a300b222582e9198ba7eac8d",
+        "source_evidence_sha256": "146b93e670d092f370904ee3d8171d8b601f3e9c1d321eeb6ff7fa9c5a79aedd",
+        "evaluation_records_sha256": "34874892561a8e4bbd7992763bda6a40f23e28f46b28dbdfd62fb259714e93fd"
+      }
+    },
+    "cache_free_ocr": {
+      "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+      "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+      "benchmark_role": "FINAL_INDEPENDENT_GOLD",
+      "development_exclusion_note": "Independent final evaluation on PDF-disjoint inputs.",
+      "population": {
+        "pdf_files": 35,
+        "pdf_files_with_table_rows": 1,
+        "all_table_rows": 29,
+        "gold_approved_rows": 29,
+        "gold_excluded_rows": 0
+      },
+      "subset": {
+        "include_pdf_manifest": null,
+        "included_source_files": []
+      },
+      "decision_counts_on_approved_gold": {
+        "KEEP_VERIFIED": 29
+      },
+      "chunk_level": {
+        "original_correct": 29,
+        "original_accuracy": 1.0,
+        "initial_mismatches": 0,
+        "corrected_mismatches": 0,
+        "mismatch_recovery_rate": null,
+        "false_corrections": 0,
+        "final_correct": 29,
+        "final_accuracy": 1.0,
+        "final_mismatches": 0,
+        "net_correct_gain": 0
+      },
+      "value_mapping_level": {
+        "rows_original_value_exact": 29,
+        "rows_original_value_exact_rate": 1.0,
+        "rows_final_value_exact": 29,
+        "rows_final_value_exact_rate": 1.0
+      },
+      "integrity": {
+        "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+        "inference_gold_accessed": false,
+        "inference_query_accessed": false,
+        "gold_sha256": "fe4121b83d274c3a9df433dfde49d384264e829b69196f5dce52654372fe0d26",
+        "chunks_sha256": "48dd805ab53a1a7eac26f10a7d5726528a9b0bc665eb11c4c00b8bb195a1d7e4",
+        "decisions_sha256": "982d47906870a70c436766cb292ec385cc9f9ea5a300b222582e9198ba7eac8d",
+        "source_evidence_sha256": "1b2e30c9fe5ffd23cd24576906d7f3af850e64d46803b69557b2caf8bb8e2c53",
+        "evaluation_records_sha256": "34874892561a8e4bbd7992763bda6a40f23e28f46b28dbdfd62fb259714e93fd"
+      }
+    },
+    "cached_with_ocr": {
+      "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+      "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+      "benchmark_role": "FINAL_INDEPENDENT_GOLD",
+      "development_exclusion_note": "Independent final evaluation on PDF-disjoint inputs.",
+      "population": {
+        "pdf_files": 35,
+        "pdf_files_with_table_rows": 1,
+        "all_table_rows": 29,
+        "gold_approved_rows": 29,
+        "gold_excluded_rows": 0
+      },
+      "subset": {
+        "include_pdf_manifest": null,
+        "included_source_files": []
+      },
+      "decision_counts_on_approved_gold": {
+        "KEEP_VERIFIED": 29
+      },
+      "chunk_level": {
+        "original_correct": 29,
+        "original_accuracy": 1.0,
+        "initial_mismatches": 0,
+        "corrected_mismatches": 0,
+        "mismatch_recovery_rate": null,
+        "false_corrections": 0,
+        "final_correct": 29,
+        "final_accuracy": 1.0,
+        "final_mismatches": 0,
+        "net_correct_gain": 0
+      },
+      "value_mapping_level": {
+        "rows_original_value_exact": 29,
+        "rows_original_value_exact_rate": 1.0,
+        "rows_final_value_exact": 29,
+        "rows_final_value_exact_rate": 1.0
+      },
+      "integrity": {
+        "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+        "inference_gold_accessed": false,
+        "inference_query_accessed": false,
+        "gold_sha256": "fe4121b83d274c3a9df433dfde49d384264e829b69196f5dce52654372fe0d26",
+        "chunks_sha256": "48dd805ab53a1a7eac26f10a7d5726528a9b0bc665eb11c4c00b8bb195a1d7e4",
+        "decisions_sha256": "982d47906870a70c436766cb292ec385cc9f9ea5a300b222582e9198ba7eac8d",
+        "source_evidence_sha256": "146b93e670d092f370904ee3d8171d8b601f3e9c1d321eeb6ff7fa9c5a79aedd",
+        "evaluation_records_sha256": "34874892561a8e4bbd7992763bda6a40f23e28f46b28dbdfd62fb259714e93fd"
+      }
+    }
+  }
+}

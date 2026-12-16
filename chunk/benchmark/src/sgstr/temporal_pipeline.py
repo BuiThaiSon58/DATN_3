@@ -15,6 +15,7 @@ import time
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, timedelta
+from functools import partial
 from pathlib import Path
 
 
@@ -27,16 +28,25 @@ sys.path.insert(0, str(BENCH / "scripts"))
 sys.path.insert(0, str(BENCH / "scripts" / "sgstr_relative"))
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(PIPELINE))
+if str(BENCH / "src") not in sys.path:
+    sys.path.append(str(BENCH / "src"))
 
 from src.parsing.layout_parser import group_words_into_lines  # noqa: E402
-from src.parsing.pdf_parser import native_words_from_page  # noqa: E402
 from src.parsing.table_layout_parser import detect_financial_table  # noqa: E402
 from src.schemas.models import OCRWord, PipelineConfig  # noqa: E402
 from failure_taxonomy import classify_failure_reason, summarize_failures  # noqa: E402
 
 
 from _input_paths import benchmark_input_path  # noqa: E402
+from begin_period import (
+    amount_pairs, apply_source_scope, build_target, collect_comparative_evidence,
+    direct_column_evidence, primary_statement_text, resolve_begin_period,
+)
 from sgstr import E2_CONFIGS  # noqa: E402
+from ablations.pre_hsv import c8_pre_verified_membership_contract
+from sgstr_checks.decision import make_final_decision, self_check_constraints
+from sgstr_checks.hsv import c8_parent_group_coverage
+from source_access import add_source_access_arguments, load_native_geometry, read_cached_page, read_document_source, source_ocr_config
 
 
 E2_LEVELS = set(E2_CONFIGS)
@@ -939,16 +949,6 @@ def adapt_chunk(chunk: dict) -> dict:
     }
 
 
-def load_native_geometry(pdf_path: Path, page_number: int) -> dict:
-    import pymupdf
-
-    with pymupdf.open(pdf_path) as document:
-        page = document.load_page(page_number - 1)
-        text = page.get_text("text")
-        words, width, height = native_words_from_page(page, 250)
-    return {"text": text, "words": [word.to_dict() for word in words], "width": width, "height": height}
-
-
 def load_page_geometry(
     document_id: str,
     page_number: int,
@@ -956,15 +956,8 @@ def load_page_geometry(
     pdf_path: Path,
     registered_geometry: Path | None,
 ) -> tuple[dict, str]:
-    if registered_geometry is not None and registered_geometry.exists():
-        return json.loads(registered_geometry.read_text(encoding="utf-8")), "REGISTERED_PAGE_GEOMETRY"
     cache_dir = BENCH / "data/development/chunks" / split / "ocr_cache" / document_id
-    matches = sorted(cache_dir.glob(f"p{page_number:04d}_*.json")) if cache_dir.exists() else []
-    if len(matches) == 1:
-        return json.loads(matches[0].read_text(encoding="utf-8")), "OCR_CACHE"
-    if len(matches) > 1:
-        raise RuntimeError(f"Ambiguous OCR cache for {document_id} p{page_number}")
-    return load_native_geometry(pdf_path, page_number), "NATIVE_PDF_TEXT"
+    return read_cached_page(pdf_path, cache_dir, page_number, registered_geometry)
 
 
 SOURCE_DATE_RE = re.compile(
@@ -998,24 +991,15 @@ def load_document_temporal_context(
     document_id: str,
     reporting_period_detail: dict | None,
     ocr_cache_dir: Path | None = None,
+    *,
+    page_texts: dict[int, str] | None = None,
 ) -> dict:
     """Extract an opening/comparative balance date from PDF/OCR source only."""
-    import pymupdf
-
     base = dict(reporting_period_detail or {})
     report_end = str(base.get("end") or "")
-    page_texts: dict[int, str] = {}
-    cache_dir = ocr_cache_dir or (BENCH / "data/development/chunks" / split / "ocr_cache" / document_id)
-    if cache_dir.exists():
-        for path in sorted(cache_dir.glob("p[0-9][0-9][0-9][0-9]_*.json")):
-            match = re.match(r"p(\d{4})_", path.name)
-            if match:
-                page_texts[int(match.group(1))] = str(
-                    json.loads(path.read_text(encoding="utf-8")).get("text") or ""
-                )
-    with pymupdf.open(pdf_path) as document:
-        for page_index, page in enumerate(document, 1):
-            page_texts.setdefault(page_index, page.get_text("text"))
+    if page_texts is None:
+        cache_dir = ocr_cache_dir or (BENCH / "data/development/chunks" / split / "ocr_cache" / document_id)
+        page_texts = read_document_source(pdf_path, document_id, cache_dir, {}).page_texts
 
     candidates: list[tuple[int, str, int, str, str]] = []
     temporal_evidence: list[dict] = []
@@ -1121,6 +1105,12 @@ def load_document_temporal_context(
         else:
             base["opening_balance_status"] = "AMBIGUOUS_SOURCE_DATES"
     base["temporal_evidence_candidates"] = temporal_evidence
+    base["begin_period_source_file"] = pdf_path.name
+    base["begin_period_candidates"] = collect_comparative_evidence(page_texts, _source_dates)
+    base["begin_period_primary_pairs"] = amount_pairs(
+        line for text in page_texts.values() if primary_statement_text(text)
+        for line in text.splitlines()
+    )
     return base
 
 
@@ -1654,10 +1644,25 @@ def enrich_relative_parent_evidence(
                 "table_period_context": table_period_context,
                 "strict_relative_relation": True,
             })
-            direct_period, resolution_status = resolve_relative_period(
-                source_header, reporting_period_detail, statement_type,
-                relative_source_context if config.relative_source_context else source_context,
-            )
+            begin_period_trace = None
+            if source_header.get("relative_semantic") == "BEGIN_PERIOD":
+                detail = reporting_period_detail or {}
+                path = header_paths[index]
+                target = build_target(
+                    page_number, value_index, path, page_text, table_region,
+                    semantic_context.get("local_lines") or [], detail.get("begin_period_primary_pairs") or set(),
+                )
+                target["source_file"] = detail.get("begin_period_source_file")
+                scoped = apply_source_scope(detail.get("begin_period_candidates") or [], target)
+                scoped.extend(direct_column_evidence(path, target, _source_dates))
+                direct_period, resolution_status, begin_period_trace = resolve_begin_period(
+                    scoped, target, path.get("child_header") or {},
+                )
+            else:
+                direct_period, resolution_status = resolve_relative_period(
+                    source_header, reporting_period_detail, statement_type,
+                    relative_source_context if config.relative_source_context else source_context,
+                )
             hypotheses.append({
                 "value_index": value_index,
                 "relative_semantic": source_header.get("relative_semantic"),
@@ -1665,6 +1670,8 @@ def enrich_relative_parent_evidence(
                 "resolution_status": resolution_status,
                 "temporal_evidence_context": value_context,
             })
+            if begin_period_trace is not None:
+                hypotheses[-1]["begin_period_evidence_trace"] = begin_period_trace
             if direct_period is None:
                 failed = copy.deepcopy(e2)
                 failed["status"] = "FAIL"
@@ -2088,14 +2095,14 @@ def main() -> int:
         "--c8-contract", choices=("verified_membership", "pre_verified_membership"),
         default="verified_membership",
     )
+    add_source_access_arguments(parser)
     args = parser.parse_args()
 
     legacy = load_legacy()
-    legacy.self_check_constraints()
+    self_check_constraints()
+    hsv_check = c8_parent_group_coverage
     if args.c8_contract == "pre_verified_membership":
-        from run_deferred_35pdf_sgstr import c8_pre_verified_membership_contract
-
-        legacy.c8_parent_group_coverage = lambda e2: c8_pre_verified_membership_contract(legacy, e2)
+        hsv_check = partial(c8_pre_verified_membership_contract, legacy)
     registry_rows = read_jsonl(BENCH / "data/development/source" / "benchmark_records.jsonl")
     original_chunks_all = {
         row["chunk_id"]: row
@@ -2119,39 +2126,46 @@ def main() -> int:
         Path(row["relative_path"]).stem: (row["dataset_split"], benchmark_input_path(ROOT, row["relative_path"]))
         for row in split_rows
     }
-    document_temporal_contexts: dict[str, dict] = {}
-    for document_id in sorted({candidate["document_id"] for candidate in candidates.values()}):
-        split, pdf_path = pdf_index[document_id]
-        sample = next(
-            candidate for candidate in candidates.values()
-            if candidate["document_id"] == document_id
-        )
-        detail = (sample.get("document_metadata") or {}).get("reporting_period_detail")
-        document_temporal_contexts[document_id] = load_document_temporal_context(
-            pdf_path, split, document_id, detail,
-        )
     grouped: dict[tuple[str, int], list[str]] = defaultdict(list)
+    source_candidates: dict[str, dict[int, list[dict]]] = defaultdict(lambda: defaultdict(list))
+    registered_paths: dict[str, dict[int, Path]] = defaultdict(dict)
     for chunk_id, candidate in candidates.items():
-        grouped[(candidate["document_id"], int(candidate["source_location"]["page"]))].append(chunk_id)
+        document_id = candidate["document_id"]
+        page_number = int(candidate["source_location"]["page"])
+        grouped[(document_id, page_number)].append(chunk_id)
+        source_candidates[document_id][page_number].append(candidate)
+        registered_path = registry_by_chunk[chunk_id].get("page_geometry_path")
+        if registered_path and page_number not in registered_paths[document_id]:
+            registered_paths[document_id][page_number] = benchmark_input_path(ROOT, registered_path)
 
     config = PipelineConfig(table_allow_single_row=True)
+    ocr_config = source_ocr_config(legacy.repo_config) if args.source_ocr_fallback else None
+    document_temporal_contexts: dict[str, dict] = {}
+    source_documents = {}
+    source_audit: list[dict] = []
     decisions: list[dict] = []
     evidence_rows: list[dict] = []
     page_rows: list[dict] = []
     started = time.perf_counter()
     for page_index, ((document_id, page_number), chunk_ids) in enumerate(sorted(grouped.items()), 1):
         split, pdf_path = pdf_index[document_id]
-        registered_geometry = None
-        for chunk_id in chunk_ids:
-            registry = registry_by_chunk.get(chunk_id)
-            if registry and registry.get("page_geometry_path"):
-                registered_geometry = ROOT / registry["page_geometry_path"]
-                break
-        geometry, geometry_source = load_page_geometry(
-            document_id, page_number, split, pdf_path, registered_geometry,
-        )
-        words = [OCRWord.from_dict(row) for row in geometry.get("words") or []]
         metadata = candidates[chunk_ids[0]].get("document_metadata") or {}
+        if document_id not in document_temporal_contexts:
+            source = read_document_source(
+                pdf_path, document_id, BENCH / "data/development/chunks" / split / "ocr_cache" / document_id,
+                source_candidates[document_id], registered=registered_paths[document_id],
+                ocr_config=ocr_config, ignore_saved=args.ignore_source_cache,
+            )
+            source_documents[document_id] = source
+            source_audit.extend(source.audit)
+            document_temporal_contexts[document_id] = load_document_temporal_context(
+                pdf_path, split, document_id, metadata.get("reporting_period_detail"), page_texts=source.page_texts,
+            )
+        source = source_documents[document_id]
+        geometry, geometry_source = source.table_pages.pop(page_number)
+        if not source.table_pages:
+            del source_documents[document_id]
+        words = [OCRWord.from_dict(row) for row in geometry.get("words") or []]
         temporal_context = document_temporal_contexts[document_id]
         layout = detect_financial_table(
             str(geometry.get("text") or ""),
@@ -2235,7 +2249,7 @@ def main() -> int:
                 e2["temporal_resolution_audit"][
                     "failure_group_mapping_status"
                 ] = e2_mapping_status
-            decision = legacy.make_final_decision(candidate, e1, e2)
+            decision = make_final_decision(candidate, e1, e2, hsv_check=hsv_check)
             if args.semantic_publication_gate:
                 e2 = finalize_temporal_publication(e2, decision)
             decision_failure_reason = (
@@ -2314,6 +2328,12 @@ def main() -> int:
         "source_evidence_sha256": sha256(evidence_path),
         "page_processing_sha256": sha256(pages_path),
     }
+    if args.source_ocr_fallback or args.ignore_source_cache:
+        manifest["source_access"] = {"ocr_fallback": args.source_ocr_fallback, "ignore_saved_geometry": args.ignore_source_cache}
+    if source_audit:
+        source_path = args.output_dir / "source_access.jsonl"
+        write_jsonl(source_path, source_audit)
+        manifest["source_access_sha256"] = sha256(source_path)
     (args.output_dir / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8",
     )

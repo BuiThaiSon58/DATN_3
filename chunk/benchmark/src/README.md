@@ -4,6 +4,21 @@
 - `baselines/` và `ablations/` chứa mã cho cấu hình đối chứng và ablation.
 - `evaluation/` chứa evaluator đã khóa checksum trong Method Freeze.
 
+Trong `sgstr_checks/`, [hsv.py](sgstr_checks/hsv.py) chứa kiểm tra phạm vi tiêu đề cha (C8),
+[tcc.py](sgstr_checks/tcc.py) chứa kiểm tra xung đột kỳ (C7), và
+[decision.py](sgstr_checks/decision.py) thực hiện quyết định cho cả dòng.
+[period_keys.py](sgstr_checks/period_keys.py) chuẩn hóa khóa kỳ dùng chung. Runner workspace
+gọi các module này trực tiếp. Runner RQ1c giữ giao diện tương thích cho SRL,
+căn chỉnh ban đầu và các lệnh cũ.
+
+`sgstr/source_access.py` quản lý dữ liệu nguồn theo tài liệu và trang. Runner
+độc lập và runner Development cùng dùng module này cho hình học bảng và văn
+bản ngữ cảnh. Thêm `--source-ocr-fallback` để OCR khi hình học có sẵn không đáp
+ứng dữ liệu đầu vào và lớp chữ PDF chưa đủ cho bảng. Kết quả OCR được dùng lại
+trong bộ nhớ của lượt chạy. Nhật ký cấp trang nằm ở `source_access.jsonl`.
+Thêm `--ignore-source-cache` khi cần thử nghiệm bỏ cả OCR cache và hình học đã
+đăng ký. Mặc định giữ chế độ đọc nguồn của cấu hình đã khóa.
+
 **SG-STR v1.1 là bản Final.** Dùng snapshot có SHA-256 trong [release v1.1](../releases/v1.1/RELEASE_INDEX.json) và cấu hình trong [Method Freeze](../results/method_freeze/FINAL_EVALUATION_CONFIG_MANIFEST.json) khi thực hiện Final. Các đường dẫn import và evaluator ở đây được giữ để duy trì tương thích với cấu hình đã khóa.
 
 ## Chạy thủ công từng cấu hình

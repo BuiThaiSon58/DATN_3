@@ -1,0 +1,56 @@
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-source-pilot-lh5j095d\\pdf",
+  "chunking_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-source-pilot-lh5j095d\\chunks",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 45,
+  "pages": 4,
+  "documents": 4,
+  "include_pdf_manifest": null,
+  "included_source_files": [],
+  "decision_counts": {
+    "ABSTAIN": 45
+  },
+  "decision_reason_counts": {
+    "DURATION_CUE_SCOPE_UNVERIFIED": 2,
+    "NO_UNIQUE_ROW_MATCH": 43
+  },
+  "e1_status_counts": {
+    "PASS": 2,
+    "FAIL": 43
+  },
+  "e2_status_counts": {
+    "FAIL": 45
+  },
+  "e2_failure_reasons": {
+    "DURATION_CUE_SCOPE_UNVERIFIED": 2,
+    "E1_NOT_SUCCESSFUL": 43
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 45
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 0.08764469999005087,
+  "chunks_sha256": "f0d1c9e7271a61e733f98cf872415eeb12de3570c9336887aa22ae4ddf8ee9f3",
+  "decisions_sha256": "09867549fd793735183a2dbfd11bcb203a1649fcad9a1b6f3f50c755da9718df",
+  "source_evidence_sha256": "2ca81267854d82ad27879d0a374ed6326bd750f4060f5456b6fb9e1669aad8cd",
+  "page_processing_sha256": "43d860483bd128a3ab398546b377a94bf82c8031eeb14680495507f042b64462",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": false,
+    "ignore_saved_geometry": true
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\data\\pdf",
+  "chunking_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\rq-sgstr-input-38nf4mdp",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 58,
+  "pages": 7,
+  "documents": 1,
+  "include_pdf_manifest": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\results\\rq1_rq2_sgstr_ablation_20261216\\sgstr_inference\\document_04.jsonl",
+  "included_source_files": [
+    "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf"
+  ],
+  "decision_counts": {
+    "KEEP_VERIFIED": 49,
+    "ABSTAIN": 9
+  },
+  "decision_reason_counts": {
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 49,
+    "TABLE_REGION_NOT_LOCALIZED": 7,
+    "HEADER_CONTEXT_INCOMPLETE": 2
+  },
+  "e1_status_counts": {
+    "PASS": 51,
+    "FAIL": 7
+  },
+  "e2_status_counts": {
+    "PASS": 49,
+    "FAIL": 9
+  },
+  "e2_failure_reasons": {
+    "E1_NOT_SUCCESSFUL": 7,
+    "HEADER_CONTEXT_INCOMPLETE": 2
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 58
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 168.70924710005056,
+  "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "decisions_sha256": "44f18440cb809abf841c23f4391d5a3ce0ba92982ae9d583bb6be35b874bd7dc",
+  "source_evidence_sha256": "44f08a1f5b18b81427af22946147f225cfe4e8a5a3677c44117d226fdba61f3c",
+  "page_processing_sha256": "37b4a8c4ad432921651a244ddb976736f2d2741bb670fb1275ffe6cb0c837f7c",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": true,
+    "ignore_saved_geometry": false
+  },
+  "source_access_sha256": "5be751bd71c3ed9939e41b1f870bc2214e4f59cf3c3b87d330977874643118a5"
+}

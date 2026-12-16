@@ -1,0 +1,2217 @@
+{
+  "status": "TOP100_PARTIAL_PENDING_HUMAN_REVIEW",
+  "created_at": "2026-12-16T10:03:17.067605+00:00",
+  "query_count": 87,
+  "candidate_depth": 100,
+  "pair_count": 8700,
+  "previously_annotated": 2610,
+  "new_pairs": 6090,
+  "total_status": {
+    "ANNOTATED": 8696,
+    "NEEDS_HUMAN_REVIEW": 4
+  },
+  "new_labels": {
+    "0": 6066,
+    "1": 20,
+    "HUMAN_REVIEW": 4
+  },
+  "relevance_counts": {
+    "1": 117,
+    "0": 8579,
+    "HUMAN_REVIEW": 4
+  },
+  "source_pages_in_cohort": 339,
+  "pdf_count": 8,
+  "annotation_basis": {
+    "PDF_COVER_VERIFIED": 4597,
+    "LOCALIZED_PDF_ROW_DISJOINT_ROLE": 321,
+    "DIRECT_PDF_AND_CHUNK_REVIEW": 171,
+    "PDF_PAGE_SECTION_VERIFIED": 693,
+    "LOCALIZED_PDF_PASSAGE_DISJOINT_ROLE": 308
+  },
+  "review_issues": {
+    "SOURCE_OR_ELIGIBILITY_AMBIGUITY": 4
+  },
+  "files_sha256": {
+    "query_candidates_top100.jsonl": "b400039ea55ad3d94f42af4b109588b90edcefaccf518649ef5a00b8bf68b36a",
+    "query_candidates_top100.lock.json": "57fb8e7261efb486ca7844c6d16e7e098023354cb76d9d6a371d3bcc6bcf14b4",
+    "candidate_annotations.jsonl": "151821400de8b544522d33237470a10629057bc7df681a0a4e4e8eb519173adf",
+    "gold_evidence.jsonl": "629818f9d43fe43666f93011e03d34ad57ca8856a382e5dadf9d7de3a81c8310",
+    "human_review_top100.jsonl": "4fa5e4e6d2bfb539901e0a8baa4e01344299e8b2b6e77884a74e2cec5f2adaa1"
+  },
+  "pdfs": [
+    {
+      "pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "cover_physical_page": 2,
+      "cover_quote": "Công ty Cổ phần FPT — Báo cáo tài chính hợp nhất, quý I năm 2026",
+      "sha256": "5adaee07d5aa1c5a16b2992ac20db480dc03dd9c02e61d0f361e6df479ec7012",
+      "pages": [
+        {
+          "physical_page": 1,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 3,
+          "counts": {
+            "0": 51
+          }
+        },
+        {
+          "physical_page": 4,
+          "counts": {
+            "0": 38
+          }
+        },
+        {
+          "physical_page": 5,
+          "counts": {
+            "0": 44
+          }
+        },
+        {
+          "physical_page": 6,
+          "counts": {
+            "0": 14
+          }
+        },
+        {
+          "physical_page": 7,
+          "counts": {
+            "0": 79,
+            "1": 3
+          }
+        },
+        {
+          "physical_page": 8,
+          "counts": {
+            "0": 34,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 9,
+          "counts": {
+            "0": 39
+          }
+        },
+        {
+          "physical_page": 10,
+          "counts": {
+            "0": 28,
+            "HUMAN_REVIEW": 1
+          }
+        },
+        {
+          "physical_page": 11,
+          "counts": {
+            "0": 59
+          }
+        },
+        {
+          "physical_page": 12,
+          "counts": {
+            "0": 64
+          }
+        },
+        {
+          "physical_page": 13,
+          "counts": {
+            "0": 80
+          }
+        },
+        {
+          "physical_page": 14,
+          "counts": {
+            "0": 42
+          }
+        },
+        {
+          "physical_page": 15,
+          "counts": {
+            "0": 16
+          }
+        },
+        {
+          "physical_page": 16,
+          "counts": {
+            "0": 44
+          }
+        },
+        {
+          "physical_page": 17,
+          "counts": {
+            "0": 31,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 18,
+          "counts": {
+            "0": 46
+          }
+        },
+        {
+          "physical_page": 19,
+          "counts": {
+            "0": 39
+          }
+        },
+        {
+          "physical_page": 20,
+          "counts": {
+            "0": 30
+          }
+        },
+        {
+          "physical_page": 21,
+          "counts": {
+            "0": 15
+          }
+        },
+        {
+          "physical_page": 22,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 23,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 24,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 25,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 26,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 27,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 28,
+          "counts": {
+            "0": 13
+          }
+        },
+        {
+          "physical_page": 29,
+          "counts": {
+            "0": 34
+          }
+        },
+        {
+          "physical_page": 30,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 31,
+          "counts": {
+            "0": 25
+          }
+        },
+        {
+          "physical_page": 32,
+          "counts": {
+            "0": 11
+          }
+        },
+        {
+          "physical_page": 33,
+          "counts": {
+            "0": 10
+          }
+        },
+        {
+          "physical_page": 34,
+          "counts": {
+            "0": 12
+          }
+        },
+        {
+          "physical_page": 35,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 36,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 37,
+          "counts": {
+            "0": 10
+          }
+        },
+        {
+          "physical_page": 38,
+          "counts": {
+            "0": 40
+          }
+        },
+        {
+          "physical_page": 39,
+          "counts": {
+            "0": 15
+          }
+        },
+        {
+          "physical_page": 40,
+          "counts": {
+            "0": 10
+          }
+        },
+        {
+          "physical_page": 41,
+          "counts": {
+            "0": 27
+          }
+        },
+        {
+          "physical_page": 42,
+          "counts": {
+            "0": 14
+          }
+        },
+        {
+          "physical_page": 43,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 44,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 45,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 46,
+          "counts": {
+            "0": 8
+          }
+        }
+      ]
+    },
+    {
+      "pdf": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+      "cover_physical_page": 3,
+      "cover_quote": "Công ty Cổ phần FPT — Báo cáo tài chính hợp nhất, quý II năm 2025",
+      "sha256": "0c0101d03c634e1b000b48a46e241f10014a62d9fc37b090ea325ca6fa9e29d2",
+      "pages": [
+        {
+          "physical_page": 4,
+          "counts": {
+            "0": 20,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 5,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 6,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 7,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 8,
+          "counts": {
+            "0": 81
+          }
+        },
+        {
+          "physical_page": 9,
+          "counts": {
+            "0": 23
+          }
+        },
+        {
+          "physical_page": 10,
+          "counts": {
+            "0": 16,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 11,
+          "counts": {
+            "0": 11,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 12,
+          "counts": {
+            "0": 46
+          }
+        },
+        {
+          "physical_page": 13,
+          "counts": {
+            "0": 75
+          }
+        },
+        {
+          "physical_page": 14,
+          "counts": {
+            "0": 69
+          }
+        },
+        {
+          "physical_page": 15,
+          "counts": {
+            "0": 39
+          }
+        },
+        {
+          "physical_page": 16,
+          "counts": {
+            "0": 12
+          }
+        },
+        {
+          "physical_page": 17,
+          "counts": {
+            "0": 36
+          }
+        },
+        {
+          "physical_page": 18,
+          "counts": {
+            "0": 30
+          }
+        },
+        {
+          "physical_page": 19,
+          "counts": {
+            "HUMAN_REVIEW": 1,
+            "0": 73
+          }
+        },
+        {
+          "physical_page": 21,
+          "counts": {
+            "0": 22
+          }
+        },
+        {
+          "physical_page": 22,
+          "counts": {
+            "HUMAN_REVIEW": 1,
+            "0": 17
+          }
+        },
+        {
+          "physical_page": 23,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 24,
+          "counts": {
+            "0": 11
+          }
+        },
+        {
+          "physical_page": 25,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 26,
+          "counts": {
+            "0": 14
+          }
+        },
+        {
+          "physical_page": 27,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 28,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 29,
+          "counts": {
+            "0": 13
+          }
+        },
+        {
+          "physical_page": 30,
+          "counts": {
+            "0": 20
+          }
+        },
+        {
+          "physical_page": 31,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 32,
+          "counts": {
+            "0": 12
+          }
+        },
+        {
+          "physical_page": 33,
+          "counts": {
+            "0": 15
+          }
+        },
+        {
+          "physical_page": 34,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 35,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 36,
+          "counts": {
+            "0": 18
+          }
+        },
+        {
+          "physical_page": 37,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 38,
+          "counts": {
+            "0": 12
+          }
+        },
+        {
+          "physical_page": 39,
+          "counts": {
+            "0": 60
+          }
+        },
+        {
+          "physical_page": 40,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 41,
+          "counts": {
+            "0": 21
+          }
+        },
+        {
+          "physical_page": 42,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 43,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 44,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 45,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 46,
+          "counts": {
+            "0": 6
+          }
+        }
+      ]
+    },
+    {
+      "pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+      "cover_physical_page": 2,
+      "cover_quote": "Công ty Cổ phần FPT — Báo cáo tài chính công ty mẹ, quý II năm 2026",
+      "sha256": "1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+      "pages": [
+        {
+          "physical_page": 3,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 4,
+          "counts": {
+            "0": 33
+          }
+        },
+        {
+          "physical_page": 5,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 6,
+          "counts": {
+            "0": 67,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 7,
+          "counts": {
+            "0": 25
+          }
+        },
+        {
+          "physical_page": 8,
+          "counts": {
+            "0": 20,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 9,
+          "counts": {
+            "0": 15
+          }
+        },
+        {
+          "physical_page": 10,
+          "counts": {
+            "0": 39
+          }
+        },
+        {
+          "physical_page": 11,
+          "counts": {
+            "0": 43
+          }
+        },
+        {
+          "physical_page": 12,
+          "counts": {
+            "0": 52
+          }
+        },
+        {
+          "physical_page": 13,
+          "counts": {
+            "0": 60
+          }
+        },
+        {
+          "physical_page": 15,
+          "counts": {
+            "0": 36,
+            "HUMAN_REVIEW": 1,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 16,
+          "counts": {
+            "0": 11
+          }
+        },
+        {
+          "physical_page": 17,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 18,
+          "counts": {
+            "0": 18
+          }
+        },
+        {
+          "physical_page": 19,
+          "counts": {
+            "0": 15
+          }
+        },
+        {
+          "physical_page": 20,
+          "counts": {
+            "0": 14
+          }
+        },
+        {
+          "physical_page": 21,
+          "counts": {
+            "0": 23
+          }
+        },
+        {
+          "physical_page": 22,
+          "counts": {
+            "0": 12
+          }
+        },
+        {
+          "physical_page": 23,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 24,
+          "counts": {
+            "0": 20
+          }
+        },
+        {
+          "physical_page": 25,
+          "counts": {
+            "0": 23
+          }
+        },
+        {
+          "physical_page": 26,
+          "counts": {
+            "0": 94
+          }
+        },
+        {
+          "physical_page": 27,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 28,
+          "counts": {
+            "0": 46
+          }
+        }
+      ]
+    },
+    {
+      "pdf": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "cover_physical_page": 1,
+      "cover_quote": "Công ty Cổ phần Tập đoàn Hòa Phát — Báo cáo tài chính riêng, quý II/2025",
+      "sha256": "d67a1f325640b433ff07cf8123681ea783a9375b6106a3e4d2ec482f9c725180",
+      "pages": [
+        {
+          "physical_page": 2,
+          "counts": {
+            "0": 32
+          }
+        },
+        {
+          "physical_page": 3,
+          "counts": {
+            "0": 22
+          }
+        },
+        {
+          "physical_page": 4,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 5,
+          "counts": {
+            "0": 17
+          }
+        },
+        {
+          "physical_page": 6,
+          "counts": {
+            "0": 23
+          }
+        },
+        {
+          "physical_page": 7,
+          "counts": {
+            "0": 17
+          }
+        },
+        {
+          "physical_page": 8,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 9,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 10,
+          "counts": {
+            "0": 41
+          }
+        },
+        {
+          "physical_page": 11,
+          "counts": {
+            "0": 16
+          }
+        },
+        {
+          "physical_page": 12,
+          "counts": {
+            "0": 35
+          }
+        },
+        {
+          "physical_page": 14,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 15,
+          "counts": {
+            "0": 13
+          }
+        },
+        {
+          "physical_page": 16,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 17,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 18,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 19,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 20,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 21,
+          "counts": {
+            "0": 3,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 22,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 24,
+          "counts": {
+            "0": 5
+          }
+        }
+      ]
+    },
+    {
+      "pdf": "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "cover_physical_page": 1,
+      "cover_quote": "Công ty Cổ phần Tập đoàn Hòa Phát — Báo cáo tài chính hợp nhất, quý II/2026",
+      "sha256": "8a02ac8e297c3d7d11af70dc43468fc57a62a422bc003548e3c81d02b7833031",
+      "pages": [
+        {
+          "physical_page": 2,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 3,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 4,
+          "counts": {
+            "0": 10
+          }
+        },
+        {
+          "physical_page": 5,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 6,
+          "counts": {
+            "0": 13
+          }
+        },
+        {
+          "physical_page": 7,
+          "counts": {
+            "0": 46
+          }
+        },
+        {
+          "physical_page": 8,
+          "counts": {
+            "0": 16
+          }
+        },
+        {
+          "physical_page": 9,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 10,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 11,
+          "counts": {
+            "0": 40
+          }
+        },
+        {
+          "physical_page": 12,
+          "counts": {
+            "0": 24
+          }
+        },
+        {
+          "physical_page": 13,
+          "counts": {
+            "0": 21
+          }
+        },
+        {
+          "physical_page": 14,
+          "counts": {
+            "0": 50
+          }
+        },
+        {
+          "physical_page": 15,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 16,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 17,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 18,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 20,
+          "counts": {
+            "0": 25
+          }
+        },
+        {
+          "physical_page": 22,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 23,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 25,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 26,
+          "counts": {
+            "0": 14
+          }
+        },
+        {
+          "physical_page": 27,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 28,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 29,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 30,
+          "counts": {
+            "0": 18
+          }
+        },
+        {
+          "physical_page": 31,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 32,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 33,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 34,
+          "counts": {
+            "0": 15
+          }
+        },
+        {
+          "physical_page": 35,
+          "counts": {
+            "0": 11
+          }
+        },
+        {
+          "physical_page": 36,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 37,
+          "counts": {
+            "0": 12
+          }
+        }
+      ]
+    },
+    {
+      "pdf": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme.pdf",
+      "cover_physical_page": 1,
+      "cover_quote": "Công ty Cổ phần Sữa Việt Nam — Báo cáo tài chính riêng giữa niên độ, ba tháng kết thúc ngày 31/03/2025",
+      "sha256": "64c3a4de0f2032e0a76ee61ab3bd5cbbc9e031099ac17d5c1e6c1fa2de00cb83",
+      "pages": [
+        {
+          "physical_page": 2,
+          "counts": {
+            "0": 10
+          }
+        },
+        {
+          "physical_page": 3,
+          "counts": {
+            "0": 19
+          }
+        },
+        {
+          "physical_page": 4,
+          "counts": {
+            "0": 57
+          }
+        },
+        {
+          "physical_page": 5,
+          "counts": {
+            "0": 24
+          }
+        },
+        {
+          "physical_page": 6,
+          "counts": {
+            "0": 24
+          }
+        },
+        {
+          "physical_page": 7,
+          "counts": {
+            "0": 5,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 8,
+          "counts": {
+            "0": 16
+          }
+        },
+        {
+          "physical_page": 9,
+          "counts": {
+            "0": 6,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 10,
+          "counts": {
+            "0": 31
+          }
+        },
+        {
+          "physical_page": 11,
+          "counts": {
+            "0": 45
+          }
+        },
+        {
+          "physical_page": 12,
+          "counts": {
+            "0": 17
+          }
+        },
+        {
+          "physical_page": 13,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 14,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 15,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 17,
+          "counts": {
+            "0": 32
+          }
+        },
+        {
+          "physical_page": 18,
+          "counts": {
+            "0": 38
+          }
+        },
+        {
+          "physical_page": 19,
+          "counts": {
+            "0": 26
+          }
+        },
+        {
+          "physical_page": 20,
+          "counts": {
+            "0": 26,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 21,
+          "counts": {
+            "0": 32
+          }
+        },
+        {
+          "physical_page": 22,
+          "counts": {
+            "0": 27
+          }
+        },
+        {
+          "physical_page": 23,
+          "counts": {
+            "0": 25
+          }
+        },
+        {
+          "physical_page": 24,
+          "counts": {
+            "0": 47
+          }
+        },
+        {
+          "physical_page": 25,
+          "counts": {
+            "0": 51
+          }
+        },
+        {
+          "physical_page": 26,
+          "counts": {
+            "0": 61
+          }
+        },
+        {
+          "physical_page": 27,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 28,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 29,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 30,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 31,
+          "counts": {
+            "0": 11
+          }
+        },
+        {
+          "physical_page": 35,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 36,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 37,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 38,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 40,
+          "counts": {
+            "0": 11
+          }
+        },
+        {
+          "physical_page": 41,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 42,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 43,
+          "counts": {
+            "0": 16
+          }
+        },
+        {
+          "physical_page": 44,
+          "counts": {
+            "0": 18
+          }
+        },
+        {
+          "physical_page": 45,
+          "counts": {
+            "0": 10
+          }
+        },
+        {
+          "physical_page": 46,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 47,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 48,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 49,
+          "counts": {
+            "0": 33
+          }
+        },
+        {
+          "physical_page": 50,
+          "counts": {
+            "0": 12
+          }
+        },
+        {
+          "physical_page": 51,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 52,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 53,
+          "counts": {
+            "0": 20
+          }
+        }
+      ]
+    },
+    {
+      "pdf": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf",
+      "cover_physical_page": 1,
+      "cover_quote": "Công ty Cổ phần Sữa Việt Nam và các công ty con — Báo cáo tài chính hợp nhất giữa niên độ, quý II và sáu tháng kết thúc ngày 30/06/2025",
+      "sha256": "e546f23691b8d5d4048823d8202c658d9bf638c7076c98ba2fe95e7fc472d6b3",
+      "pages": [
+        {
+          "physical_page": 2,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 3,
+          "counts": {
+            "0": 17
+          }
+        },
+        {
+          "physical_page": 4,
+          "counts": {
+            "0": 39
+          }
+        },
+        {
+          "physical_page": 5,
+          "counts": {
+            "0": 20
+          }
+        },
+        {
+          "physical_page": 6,
+          "counts": {
+            "0": 22
+          }
+        },
+        {
+          "physical_page": 7,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 8,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 9,
+          "counts": {
+            "0": 12
+          }
+        },
+        {
+          "physical_page": 10,
+          "counts": {
+            "0": 19,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 11,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 12,
+          "counts": {
+            "0": 51
+          }
+        },
+        {
+          "physical_page": 13,
+          "counts": {
+            "0": 12
+          }
+        },
+        {
+          "physical_page": 14,
+          "counts": {
+            "0": 25
+          }
+        },
+        {
+          "physical_page": 15,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 16,
+          "counts": {
+            "0": 37
+          }
+        },
+        {
+          "physical_page": 17,
+          "counts": {
+            "0": 16
+          }
+        },
+        {
+          "physical_page": 18,
+          "counts": {
+            "0": 18
+          }
+        },
+        {
+          "physical_page": 19,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 22,
+          "counts": {
+            "0": 25
+          }
+        },
+        {
+          "physical_page": 23,
+          "counts": {
+            "0": 32
+          }
+        },
+        {
+          "physical_page": 24,
+          "counts": {
+            "0": 30
+          }
+        },
+        {
+          "physical_page": 25,
+          "counts": {
+            "0": 13
+          }
+        },
+        {
+          "physical_page": 26,
+          "counts": {
+            "0": 27
+          }
+        },
+        {
+          "physical_page": 27,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 28,
+          "counts": {
+            "0": 30
+          }
+        },
+        {
+          "physical_page": 29,
+          "counts": {
+            "0": 28
+          }
+        },
+        {
+          "physical_page": 30,
+          "counts": {
+            "0": 23
+          }
+        },
+        {
+          "physical_page": 31,
+          "counts": {
+            "0": 42
+          }
+        },
+        {
+          "physical_page": 32,
+          "counts": {
+            "0": 38
+          }
+        },
+        {
+          "physical_page": 33,
+          "counts": {
+            "0": 27
+          }
+        },
+        {
+          "physical_page": 34,
+          "counts": {
+            "0": 36
+          }
+        },
+        {
+          "physical_page": 35,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 36,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 37,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 38,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 39,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 41,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 42,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 43,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 44,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 45,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 46,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 47,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 48,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 50,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 51,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 52,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 53,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 54,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 55,
+          "counts": {
+            "0": 18
+          }
+        },
+        {
+          "physical_page": 56,
+          "counts": {
+            "0": 23
+          }
+        },
+        {
+          "physical_page": 57,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 58,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 59,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 60,
+          "counts": {
+            "0": 25
+          }
+        },
+        {
+          "physical_page": 61,
+          "counts": {
+            "0": 11
+          }
+        },
+        {
+          "physical_page": 62,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 63,
+          "counts": {
+            "0": 9
+          }
+        }
+      ]
+    },
+    {
+      "pdf": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf",
+      "cover_physical_page": 1,
+      "cover_quote": "Công ty Cổ phần Sữa Việt Nam và các công ty con — Báo cáo tài chính hợp nhất giữa niên độ, quý II và sáu tháng kết thúc ngày 30/06/2026",
+      "sha256": "a6155aa757b320b893a78093b0454473f4a581aead225af4eb4ef1fbd6628561",
+      "pages": [
+        {
+          "physical_page": 2,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 3,
+          "counts": {
+            "0": 17
+          }
+        },
+        {
+          "physical_page": 4,
+          "counts": {
+            "0": 49
+          }
+        },
+        {
+          "physical_page": 5,
+          "counts": {
+            "0": 19
+          }
+        },
+        {
+          "physical_page": 6,
+          "counts": {
+            "0": 27
+          }
+        },
+        {
+          "physical_page": 7,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 8,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 9,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 10,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 11,
+          "counts": {
+            "0": 28
+          }
+        },
+        {
+          "physical_page": 12,
+          "counts": {
+            "0": 9
+          }
+        },
+        {
+          "physical_page": 13,
+          "counts": {
+            "0": 54
+          }
+        },
+        {
+          "physical_page": 14,
+          "counts": {
+            "0": 8,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 15,
+          "counts": {
+            "0": 20
+          }
+        },
+        {
+          "physical_page": 16,
+          "counts": {
+            "0": 10
+          }
+        },
+        {
+          "physical_page": 17,
+          "counts": {
+            "0": 34
+          }
+        },
+        {
+          "physical_page": 18,
+          "counts": {
+            "0": 19
+          }
+        },
+        {
+          "physical_page": 19,
+          "counts": {
+            "0": 16
+          }
+        },
+        {
+          "physical_page": 20,
+          "counts": {
+            "0": 6
+          }
+        },
+        {
+          "physical_page": 23,
+          "counts": {
+            "0": 16
+          }
+        },
+        {
+          "physical_page": 24,
+          "counts": {
+            "0": 27
+          }
+        },
+        {
+          "physical_page": 25,
+          "counts": {
+            "0": 34
+          }
+        },
+        {
+          "physical_page": 26,
+          "counts": {
+            "0": 36
+          }
+        },
+        {
+          "physical_page": 27,
+          "counts": {
+            "0": 20
+          }
+        },
+        {
+          "physical_page": 28,
+          "counts": {
+            "0": 19,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 29,
+          "counts": {
+            "0": 13
+          }
+        },
+        {
+          "physical_page": 30,
+          "counts": {
+            "0": 17
+          }
+        },
+        {
+          "physical_page": 31,
+          "counts": {
+            "0": 38
+          }
+        },
+        {
+          "physical_page": 32,
+          "counts": {
+            "0": 30
+          }
+        },
+        {
+          "physical_page": 33,
+          "counts": {
+            "0": 59
+          }
+        },
+        {
+          "physical_page": 34,
+          "counts": {
+            "0": 48
+          }
+        },
+        {
+          "physical_page": 35,
+          "counts": {
+            "0": 47
+          }
+        },
+        {
+          "physical_page": 36,
+          "counts": {
+            "0": 30
+          }
+        },
+        {
+          "physical_page": 37,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 38,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 39,
+          "counts": {
+            "0": 12
+          }
+        },
+        {
+          "physical_page": 40,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 41,
+          "counts": {
+            "0": 7
+          }
+        },
+        {
+          "physical_page": 42,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 43,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 44,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 45,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 46,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 47,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 48,
+          "counts": {
+            "1": 1,
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 49,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 50,
+          "counts": {
+            "0": 8
+          }
+        },
+        {
+          "physical_page": 51,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 52,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 53,
+          "counts": {
+            "0": 2
+          }
+        },
+        {
+          "physical_page": 55,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 56,
+          "counts": {
+            "0": 1
+          }
+        },
+        {
+          "physical_page": 57,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 58,
+          "counts": {
+            "0": 5
+          }
+        },
+        {
+          "physical_page": 59,
+          "counts": {
+            "0": 3
+          }
+        },
+        {
+          "physical_page": 60,
+          "counts": {
+            "0": 21
+          }
+        },
+        {
+          "physical_page": 61,
+          "counts": {
+            "0": 27
+          }
+        },
+        {
+          "physical_page": 62,
+          "counts": {
+            "0": 16
+          }
+        },
+        {
+          "physical_page": 63,
+          "counts": {
+            "0": 7,
+            "1": 1
+          }
+        },
+        {
+          "physical_page": 64,
+          "counts": {
+            "0": 10
+          }
+        },
+        {
+          "physical_page": 65,
+          "counts": {
+            "0": 21
+          }
+        },
+        {
+          "physical_page": 66,
+          "counts": {
+            "0": 20
+          }
+        },
+        {
+          "physical_page": 67,
+          "counts": {
+            "0": 25
+          }
+        },
+        {
+          "physical_page": 68,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 69,
+          "counts": {
+            "0": 13
+          }
+        },
+        {
+          "physical_page": 70,
+          "counts": {
+            "0": 11
+          }
+        },
+        {
+          "physical_page": 71,
+          "counts": {
+            "0": 4
+          }
+        },
+        {
+          "physical_page": 72,
+          "counts": {
+            "0": 9
+          }
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "checks": [
+      "unique_pool_annotation_pair_keys",
+      "locked_top100_87_queries",
+      "all_2610_legacy_label_objects_preserved",
+      "source_pages_and_document_sha256",
+      "positive_sets_and_unknown_counts",
+      "official_gold_builder_refuses_unresolved_labels",
+      "paired_experiment_87_queries_exact_pool_match"
+    ],
+    "legacy_relevance_sha256": "d28e61c623a8920ca6d9c9e742f148d8afa436c5e2c6b0133ac7704a615cf05c",
+    "unresolved_in_hard_or_soft_top30": 3,
+    "unresolved_in_rankings": [
+      {
+        "query_id": "Q007",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0022_text_001",
+        "bm25_rank": 99,
+        "selected_by": []
+      },
+      {
+        "query_id": "Q008",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0019_text_001",
+        "bm25_rank": 81,
+        "selected_by": [
+          "hard_off",
+          "soft_off",
+          "hard_on",
+          "soft_on"
+        ]
+      },
+      {
+        "query_id": "Q030",
+        "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0010_text_002",
+        "bm25_rank": 32,
+        "selected_by": [
+          "soft_off",
+          "soft_on"
+        ]
+      },
+      {
+        "query_id": "Q051",
+        "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_table_002",
+        "bm25_rank": 44,
+        "selected_by": [
+          "hard_off",
+          "soft_off",
+          "hard_on",
+          "soft_on"
+        ]
+      }
+    ]
+  }
+}

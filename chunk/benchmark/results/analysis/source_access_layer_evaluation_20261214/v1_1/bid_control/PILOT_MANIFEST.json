@@ -1,0 +1,61 @@
+{
+  "scope": "BID positive control chosen from archived successful RECONCILE with a documented comparative note. Page 8 maps to fixture page 1 and note page 16 maps to fixture page 2. IDs, ordered values, metadata and bboxes are preserved. No other pages are used.",
+  "gold_used": false,
+  "cases": [
+    {
+      "name": "SCAN_RECONCILE_CONTROL_BID",
+      "pdf": "chunk/benchmark/data/adaptation/pdf/BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+      "native_words": 0,
+      "pdf_sha256": "3c3f6c39c9ca9f737c3d8d52893d7320be29dbb1a4bcecfdf062fad2b45106d2",
+      "original_physical_page": 8,
+      "fixture_page": 1,
+      "chunk_ids": [
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_001",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_002",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_003",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_004",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_005",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_006",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_007",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_008",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_009",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_010",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_011",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_012",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_013",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_014",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_015",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_016",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_017",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_018",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_019",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_020",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_021",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_022",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_023",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_024",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_025",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_026",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_027",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_028",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_029",
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0008_table_030"
+      ],
+      "cache_reference": "historical_ocr_cache_pages_8_and_16"
+    }
+  ],
+  "arms": {
+    "native_only": [
+      "--ignore-source-cache"
+    ],
+    "current_cached": [],
+    "cache_free_ocr": [
+      "--ignore-source-cache",
+      "--source-ocr-fallback"
+    ],
+    "cached_with_ocr": [
+      "--source-ocr-fallback"
+    ]
+  },
+  "prepared_chunks_sha256": "db3c0447d75c4c75c4603641635f5a195e6b238f3b4cc8a94ac3570e518a26e4"
+}

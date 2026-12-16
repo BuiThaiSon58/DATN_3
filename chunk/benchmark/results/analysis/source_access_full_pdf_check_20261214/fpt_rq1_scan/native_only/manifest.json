@@ -1,0 +1,55 @@
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\data\\pdf",
+  "chunking_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-full-pdf-check-41f5tww_",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 101,
+  "pages": 7,
+  "documents": 1,
+  "include_pdf_manifest": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-full-pdf-check-41f5tww_\\selected_pdf.jsonl",
+  "included_source_files": [
+    "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf"
+  ],
+  "decision_counts": {
+    "ABSTAIN": 101
+  },
+  "decision_reason_counts": {
+    "NO_UNIQUE_ROW_MATCH": 101
+  },
+  "e1_status_counts": {
+    "FAIL": 101
+  },
+  "e2_status_counts": {
+    "FAIL": 101
+  },
+  "e2_failure_reasons": {
+    "E1_NOT_SUCCESSFUL": 101
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 101
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 0.02563940000254661,
+  "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "decisions_sha256": "9e3d632ec58bb47c414dc1394ed28de5236b64abbd72a8dafdbc447f97481813",
+  "source_evidence_sha256": "ad6224a762e00e68fe7c01b4068fdff1bfdd062c715f5ab4d8a7910e1df77e6e",
+  "page_processing_sha256": "a7c2aa5eb2fbd9efa1d6b7fc4d08904a0c679ee4141804a5e10214d79d1c5ecd",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": false,
+    "ignore_saved_geometry": true
+  }
+}

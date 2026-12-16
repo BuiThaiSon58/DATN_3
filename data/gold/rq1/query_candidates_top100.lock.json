@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "state": "LOCKED",
+  "retrieval": "bm25-v1",
+  "top_n": 100,
+  "query_count": 87,
+  "chunk_count": 2383,
+  "query_fingerprint": "0a65e68cc8c6dd3f6cdb1e67ca8382b226c708bfbb3c8bc961130359c4557dad",
+  "corpus_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "output_sha256": "b400039ea55ad3d94f42af4b109588b90edcefaccf518649ef5a00b8bf68b36a",
+  "candidate_file": "data/gold/rq1/query_candidates_top100.jsonl",
+  "migrated_annotations_from_top30": 2610
+}

@@ -1,0 +1,68 @@
+{
+  "off": {
+    "page_2_text": "",
+    "opening_balance_date": null,
+    "opening_balance_source": null,
+    "begin_period_candidates": [],
+    "source_access": []
+  },
+  "on": {
+    "page_2_text": "SO LIEU SO SANH CUA BANG CAN DOI KE TOAN\nTai ngay 31/12/2025 duoc trinh bay de doi chieu.",
+    "opening_balance_date": "2025-12-31",
+    "opening_balance_source": {
+      "source": "COMPARATIVE_BALANCE_NOTE",
+      "source_page": 2,
+      "candidate_count": 1,
+      "scope_evidence_text": "so lieu so sanh cua bang can doi ke toan\ntai ngay 31/12/2025 duoc trinh bay de doi chieu."
+    },
+    "begin_period_candidates": [
+      {
+        "evidence_id": "bp_clause_2_0_0",
+        "date": "2025-12-31",
+        "source_level": "DOCUMENT_NOTE",
+        "source_page": 2,
+        "source_bbox": null,
+        "token_ids": [],
+        "source_span": [
+          0,
+          89
+        ],
+        "source_clause": "SO LIEU SO SANH CUA BANG CAN DOI KE TOAN\nTai ngay 31/12/2025 duoc trinh bay de doi chieu.",
+        "statement_family": "FINANCIAL_POSITION",
+        "semantic_role": "COMPARATIVE_AS_OF_DATE",
+        "semantic_role_status": "VERIFIED",
+        "statement_scope": null
+      }
+    ],
+    "source_access": [
+      {
+        "document_id": "context-control",
+        "page": 1,
+        "table_rows": 0,
+        "geometry_source": "NATIVE_PDF_TEXT",
+        "word_count": 25,
+        "rejected_sources": [],
+        "numeric_targets": 0,
+        "native_targets_covered": 0,
+        "ocr_status": "NOT_NEEDED"
+      },
+      {
+        "document_id": "context-control",
+        "page": 2,
+        "table_rows": 0,
+        "geometry_source": "OCR_FALLBACK",
+        "word_count": 19,
+        "rejected_sources": [],
+        "numeric_targets": 0,
+        "native_targets_covered": 0,
+        "ocr_status": "USED",
+        "ocr_reason": "NATIVE_TEXT_INADEQUATE",
+        "ocr_targets_covered": 0,
+        "ocr_rotation": 0,
+        "ocr_width": 2066,
+        "ocr_height": 2924
+      }
+    ]
+  },
+  "scope": "Synthetic two-page control, scanned comparative note on page 2. No candidate label or Gold."
+}

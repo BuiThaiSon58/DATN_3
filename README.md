@@ -1,15 +1,15 @@
 # Vietnamese Financial Report Candidate Retrieval
 
-Pipeline tối giản chuẩn bị fixed candidate pool cho RQ1/RQ2:
+Pipeline truy hồi sử dụng một pool BM25 Top-100 đã khóa cho RQ1 và RQ2.
 
 ```text
-PDF/chunk corpus → BM25 Top-N đã khóa
-                         ├── Hard Provenance Filtering
-                         └── Soft Provenance Reranking
+PDF → Chunking → SG-STR OFF/ON → BM25 Top-100 chung
+                                      ├── Hard Filtering → tối đa Top-30 → RQ2
+                                      └── Soft Reranking → Top-30 → RQ2
 ```
 
-BM25 không dùng Gold. Hai stage provenance chỉ chạy sau khi candidate pool và lock
-được kiểm tra; chúng không chạy retrieval lại và không đọc relevance/Gold Evidence.
+BM25 chỉ đọc văn bản của chunk và câu hỏi. Hai nhánh Hard/Soft của phép đối chiếu
+sử dụng cùng câu hỏi, ID ứng viên và điểm BM25. Pipeline đọc nhãn relevance sau khi ghi ranking.
 
 ## Chạy chương trình
 
@@ -20,7 +20,8 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Chương trình không nhận command-line argument. Mọi cấu hình nằm trong `config.py`.
+Lệnh trên dùng pool Top-100 đã khóa và provenance trích xuất. Thêm
+`--sgstr-ablation` để chạy hai nhánh bật/tắt SG-STR.
 
 ## Input và output
 
@@ -29,10 +30,10 @@ Chương trình không nhận command-line argument. Mọi cấu hình nằm tro
 - Chunk corpus: `data/chunks/chunks.jsonl`
 - Query: `data/queries/queries.jsonl`
 - Gold lưu trữ, không dùng khi retrieval: `data/gold/`
-- Frozen pool: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`
-- Khóa candidate pool: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`
-- Gold outputs: `data/output/rq1/rq1a/v2/{hard_filtering,soft_reranking}_gold.jsonl`
-- Extracted outputs: `data/output/rq1/rq1b/v2/{hard_filtering,soft_reranking}_extracted.jsonl`
+- Frozen pool: `data/gold/rq1/query_candidates_top100.jsonl`
+- Khóa candidate pool: `data/gold/rq1/query_candidates_top100.lock.json`
+- Gold-provenance outputs: `data/output/rq1/rq1a/top100/{hard_filtering,soft_reranking}_gold.jsonl`
+- Extracted outputs: `data/output/rq1/rq1b/top100/{hard_filtering,soft_reranking}_extracted.jsonl`
 - Cấu trúc output và ánh xạ đường dẫn lịch sử: [data/output/README.md](data/output/README.md).
 
 Mỗi dòng query tối thiểu:
@@ -47,7 +48,7 @@ Mỗi record output gồm query gốc, provenance được trích trực tiếp 
 
 Trong `config.py`:
 
-- `TOP_N`: số candidate cho mỗi query.
+- `TOP_N`: số ứng viên trong pool BM25, hiện là 100.
 - `REBUILD_CHUNKS=False`: dùng corpus hiện có để chạy nhanh.
 - `REBUILD_CHUNKS=True`: chạy lại OCR/table/chunking từ `data/pdf/`.
 - `CANDIDATE_POOL_BUILD_ONCE=True`: lần đầu tạo và khóa pool; các lần sau chỉ đọc.
@@ -55,8 +56,8 @@ Trong `config.py`:
   các stage provenance; không load chunk corpus và không chạy retrieval.
 - `RUN_HARD_FILTERING`, `RUN_SOFT_RERANKING`: bật/tắt độc lập hai stage provenance.
 - `RERANK_PROVENANCE_MODES`: chọn `gold`, `extracted`, hoặc cả hai.
-- `RUN_EVALUATION=True`: đánh giá các ranking đã hoàn tất bằng Gold Evidence; relevance
-  chỉ được đọc sau ranking và không tham gia tính `final_rank`.
+- `RUN_EVALUATION=True`: chấm chính thức khi toàn bộ pool có nhãn relevance. Pipeline
+  đọc nhãn sau khi hoàn tất ranking.
 - `SOFT_LAMBDA`: trọng số provenance trong Soft reranking.
 - `PROVENANCE_FIELD_WEIGHTS`: trọng số từng field, mặc định bằng nhau.
 - Các cấu hình OCR/Tesseract được khai báo tập trung cùng file.
@@ -72,18 +73,17 @@ Pipeline build corpus tiếp tục tái sử dụng:
 
 Retrieval vẫn là baseline BM25 deterministic tại `src/retrieval/`. Hard filtering nằm
 trong `src/hard_filtering/`, Soft reranking nằm trong `src/soft_reranking/`; cả hai dùng
-chung `src/utils/provenance_matching.py`. Evaluation chưa thuộc pipeline này.
+chung `src/utils/provenance_matching.py`.
 
 ## Khóa candidate pool
 
-Candidate pool hiện tại là `query_candidates_v2.jsonl`, fingerprint nằm trong
-`query_candidates_v2.lock.json` dưới `data/output/rq1/shared/v2/`. Chương trình kiểm tra fingerprint
-của corpus, `query_id`/`query`, Top-N, retrieval version và output rồi chỉ đọc pool đã
-khóa. Thay đổi các field annotation như `gold_evidence` không làm thay đổi fingerprint.
-Nếu dữ liệu retrieval thay đổi, chương trình dừng và không tự tìm candidate lại.
+Candidate pool `query_candidates_top100.jsonl` và lock nằm trong `data/gold/rq1/`.
+Lock ràng buộc corpus, câu hỏi, cấu hình BM25 và thứ tự ứng viên. Việc cập nhật
+nhãn relevance chỉ tác động đến các tệp gán nhãn. Các tệp Top-30 dưới
+`data/output/rq1/shared/v2/` là dữ liệu đối chiếu của thực nghiệm lịch sử.
 
 Gold mode chỉ chạy khi mọi frozen `chunk_id` đã có `annotation_status=ANNOTATED` trong
-`data/gold/candidate_provenance.jsonl`. Nếu chưa đủ, stage Gold dừng với thông báo rõ;
+`data/gold/rq1/candidate_provenance.jsonl`. Nếu chưa đủ, stage Gold dừng với thông báo rõ.
 extracted mode vẫn chạy độc lập từ provenance machine đã có trong frozen candidate.
 
 ## Taxonomy `statement_type`
@@ -102,37 +102,54 @@ Gold candidate provenance sử dụng tám giá trị `statement_type` chính th
 Taxonomy tám nhãn này được đóng băng cho các thí nghiệm RQ1a/RQ1b. Việc đồng bộ taxonomy
 không rebuild chunk, không chạy retrieval lại và không thay đổi frozen candidate pool.
 
-Thiết lập hiện tại dùng `RERANK_PROVENANCE_MODES=("gold",)` để chỉ sinh output Gold. Khi
-cần chạy thêm baseline provenance do máy trích xuất, đổi thành
-`RERANK_PROVENANCE_MODES=("gold", "extracted")`; frozen pool và lock vẫn chỉ được đọc.
+Thiết lập `RERANK_PROVENANCE_MODES=("extracted",)` dùng provenance đã trích xuất.
+Chế độ `gold` yêu cầu nhãn provenance theo chunk của toàn bộ pool.
 
 ## Evaluation sau ranking
 
-Khi `RUN_EVALUATION=True`, pipeline đánh giá BM25 và các output Hard/Soft vừa tạo rồi ghi:
+Khi pool có đủ nhãn và `RUN_EVALUATION=True`, pipeline chấm các ranking dưới
+`data/output/rq1/rq1a/top100/evaluation/`.
 
-- `data/output/rq1/rq1a/v2/evaluation/ranking_metrics.json`
-- `data/output/rq1/rq1a/v2/evaluation/per_query_metrics.jsonl`
-- `data/output/rq1/rq1a/v2/evaluation/hard_diagnostics.json`
-- `data/output/rq1/rq1a/v2/evaluation/soft_diagnostics.json`
-
-Evaluation dùng `data/gold/gold_evidence.jsonl` làm relevance binary và join bằng
-`query_id + chunk_id`. Query không có Gold trong frozen Top-30 nhận metric bằng `0` trong
-view `all_queries`; view `candidate_conditional` chỉ gồm query có Gold trong frozen pool.
+Evaluation ghép relevance bằng `query_id + chunk_id`. View `all_queries` tính trên
+toàn bộ câu hỏi. View `candidate_conditional` tính trên các câu hỏi có ít nhất
+một bằng chứng liên quan trong pool.
 
 ## Canonical RQ1a dataset paths
 
 - Final query set: `data/queries/queries.jsonl` (87 queries).
-- Frozen BM25 Top-30 pool: `data/output/rq1/shared/v2/query_candidates_v2.jsonl`.
-- Candidate lock and checksums: `data/output/rq1/shared/v2/query_candidates_v2.lock.json`.
-- Relevance annotation: `data/gold/candidate_annotations.jsonl`, keyed by
+- Frozen BM25 Top-100 pool: `data/gold/rq1/query_candidates_top100.jsonl`.
+- Candidate lock: `data/gold/rq1/query_candidates_top100.lock.json`.
+- Relevance annotation: `data/gold/rq1/candidate_annotations.jsonl`, keyed by
   `query_id + chunk_id`.
-- Candidate Gold provenance: `data/gold/candidate_provenance.jsonl`, keyed by
+- Candidate Gold provenance: `data/gold/rq1/candidate_provenance.jsonl`, keyed by
   `chunk_id`.
-- Gold evidence: `data/gold/gold_evidence.jsonl`. File này chưa hoàn tất cho tới khi
-  mọi candidate trong frozen pool đã được annotate relevance.
+- Gold evidence: `data/gold/rq1/gold_evidence.jsonl`, kèm trạng thái độ đầy đủ theo câu hỏi.
+- Các cặp cần phân xử: `data/gold/rq1/human_review_top100.jsonl`.
+- Kết quả rà soát PDF: [RQ1_TOP100_ANNOTATION_REPORT.md](data/gold/rq1/RQ1_TOP100_ANNOTATION_REPORT.md).
 
-Các file generation/audit cũ được lưu tại
-`data/migrations/promote_rq1a_top30_to_active/source_artifacts/`. Pipeline active chỉ đọc
-các canonical path ở trên. Có thể sinh Gold evidence sau khi annotation hoàn tất bằng cách
-đặt `BUILD_GOLD_EVIDENCE=True`; bước này sẽ fail mà không overwrite output nếu vẫn còn
-candidate chưa annotate.
+## Đối chiếu SG-STR bật/tắt trên RQ1 và RQ2
+
+```powershell
+python -B main.py --sgstr-ablation
+```
+
+Lệnh lấy chunks đã có, chạy SG-STR v1.1 với tầng OCR dự phòng, xây cùng một BM25
+Top-100 cho hai nhánh và chạy Hard/Soft Top-30 trước khi chấm RQ1/RQ2. Chỉ kỳ
+được công bố đầy đủ theo `chunk_id` và `value_index` trong quyết định `RECONCILE`
+mới được áp dụng. BM25 vẫn dùng cùng nội dung text, ID và điểm từ khóa. Hard
+trả tối đa 30 ứng viên và có thể trả ít hơn tùy kết quả lọc.
+
+- `--rebuild-chunks` chạy chunking vào thư mục thực nghiệm trước khi suy luận.
+- `--sgstr-predictions` nhận một thư mục inference toàn corpus đã hoàn tất để
+  tái sử dụng dự đoán sau khi kiểm tra SHA-256 và độ phủ.
+- Kết quả lưu trong thư mục mới thuộc `chunk/benchmark/results/`, hoặc đường
+  dẫn tùy chọn `--output-dir`.
+
+`RQ1_METRICS.json` đo Hit, Recall, nDCG và MRR dựa trên relevance đã có. RQ2 đo
+Coverage và Sufficiency theo các support set đã ghi nhận, đồng thời chấm riêng
+khả năng đáp ứng điều kiện khôi phục từng ô đã xác minh. Trong phép chấm theo
+kỳ, các nhóm hỗ trợ bị tác động nhưng chưa xác minh lại được giữ ngoài phần
+representation ổn định ở cả hai nhánh. `TOP100_UNJUDGED_WORKLIST.jsonl` liệt kê các
+cặp còn thiếu nhãn relevance và các cấu hình đã chọn chúng. RQ1 giữ trạng thái
+đối chiếu theo nhãn hiện có trong lúc chờ phân xử. RQ2 tiếp tục dùng nhãn hỗ trợ
+và các đối chiếu nguồn đã có.

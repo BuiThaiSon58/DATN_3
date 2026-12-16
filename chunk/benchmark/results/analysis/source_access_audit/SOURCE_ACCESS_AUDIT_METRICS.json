@@ -1,0 +1,3109 @@
+{
+  "audit_type": "READ_ONLY_SOURCE_ACCESS_AUDIT",
+  "audit_date": "2026-12-14",
+  "scope_definitions": {
+    "eligible": "HUMAN_APPROVED in the Gold loaded by each historical run. RQ1 uses all input table rows for the deployment diagnostic only.",
+    "record_pages": "Distinct physical pages containing at least one eligible record.",
+    "all_pdf_pages": "Every physical page in each PDF carrying at least one eligible record.",
+    "wordless_scan_proxy": "0 native words and the largest raster covers at least 50 percent of the page. Automated image-based proxy, no individual visual scan classification.",
+    "native_usable": "At least one native word plus the current chunker is_text_usable page-level check.",
+    "accessible": "Selected or statically reconstructed source supplies valid page dimensions and at least one nonempty word with a valid visible bounding box, independent of E1.",
+    "localization": "E1 PASS and row_localized in historical evidence trace. RQ1 rerun not conducted.",
+    "source_abstain": "Separate direct source access failures, E1 failed on accessible geometry, and abstention after E1 PASS.",
+    "mapping_counts": "Gold mappings for historical runs, extracted values for RQ1. Access and localization inherited from parent row, not verified value-level exactness.",
+    "mixed_signal": "A coarse diagnostic uses 250 DPI rotation-normalized native words and checks for any token containing a digit whose center lies in the chunk bbox. No numeric token is a warning, not a verified cause of inference error."
+  },
+  "datasets": {
+    "development": {
+      "scope": "LOCKED_V1_1_HISTORICAL_RUN",
+      "integrity": {
+        "manifest": "chunk/benchmark/results/development/comparison_20261202_182127_4c429fb0/all/sgstr_v1_1/manifest.json",
+        "manifest_sha256": "6484c4b088745c64aa03d1548832e1e2cb65c9f34012a4c3efa381769280015c",
+        "gold": "chunk/benchmark/data/development/gold/value_period_gold.jsonl",
+        "gold_sha256": "43933997805ddfcf67969e7ff023068da79532e6895cf2fbbc077aadf1ab0685",
+        "chunks_sha256": "af921794b58638e78d4d5f71fedfc87cc75a2ebb8b51b5eeb277b623af467066",
+        "artifacts_sha256": {
+          "page_processing_sha256": "39cd3136446c55350e0df06d913e2ea08b20b5c52a54dbd7bd96dbf3106c137b",
+          "decisions_sha256": "e06ae6382a95a0427b731d853c1577ef06b8c349e5f595525d064347ce4ce9d0",
+          "source_evidence_sha256": "06577b6bb9f1253ae925d60e7ed2c9286342be61aa0cdb70d47b11bea91841c0"
+        }
+      },
+      "runtime_seconds_existing": 55.02667500008829,
+      "inference_records_all": 812,
+      "inference_pages_all": 107,
+      "excluded_from_historical_scoring": 0,
+      "scoped_pdfs": 17,
+      "eligible_record_pages": {
+        "pages": 107,
+        "native_text_usable": 54,
+        "wordless_scan_proxy": 48,
+        "cache_available": 53,
+        "cache_ambiguous": 0,
+        "raster_majority": 77,
+        "native_words_present": 54,
+        "native_words_but_quality_rejected": 0,
+        "native_words_plus_majority_image": 29,
+        "cache_available_on_wordless_scan": 48,
+        "native_words_zero": 53,
+        "source_geometry_available": 107,
+        "source_geometry_unavailable": 0,
+        "historical_REGISTERED_PAGE_GEOMETRY": 59,
+        "geometry_origin_NATIVE": 54,
+        "scan_covered_by_ocr_geometry": 48,
+        "scan_covered_by_registered_ocr": 24,
+        "native_quality_false_source_geometry_available": 53,
+        "ocr_rotation_changed_dimensions": 0,
+        "historical_OCR_CACHE": 28,
+        "geometry_origin_OCR": 53,
+        "historical_NATIVE_PDF_TEXT": 20
+      },
+      "all_pdf_pages": {
+        "pages": 716,
+        "native_text_usable": 373,
+        "wordless_scan_proxy": 303,
+        "cache_available": 343,
+        "cache_ambiguous": 0,
+        "raster_majority": 628,
+        "native_words_present": 382,
+        "native_words_but_quality_rejected": 9,
+        "native_words_plus_majority_image": 325,
+        "cache_available_on_wordless_scan": 303,
+        "native_words_zero": 334
+      },
+      "records": {
+        "eligible": 812,
+        "accessible": 812,
+        "geometry_bbox_in_frame": 808,
+        "bbox_missing": 0,
+        "bbox_outside_selected_frame": 4,
+        "native_bbox_outside": 4,
+        "native_zero_word_exposed": 382,
+        "wordless_scan_exposed": 368,
+        "native_words_but_no_numeric_in_bbox": 16,
+        "usable_native_page_but_no_numeric_in_bbox": 16,
+        "ocr_origin": 382,
+        "row_localized": 808,
+        "row_not_localized": 4,
+        "abstain_total": 170,
+        "abstain_direct_source_access": 0,
+        "abstain_e1_with_geometry": 4,
+        "abstain_after_e1_pass": 166
+      },
+      "mapping_scope": {
+        "mappings_gold": 1655,
+        "on_accessible_record": 1655,
+        "on_localized_row": 1647,
+        "on_unlocalized_row": 8
+      },
+      "records_by_geometry": {
+        "REGISTERED_PAGE_GEOMETRY": 377,
+        "OCR_CACHE": 135,
+        "NATIVE_PDF_TEXT": 300
+      },
+      "e1_fail_reasons": {
+        "NO_UNIQUE_ROW_MATCH": 4
+      },
+      "abstain_after_e1_reasons": {
+        "DURATION_CUE_SCOPE_UNVERIFIED": 33,
+        "HEADER_CONTEXT_INCOMPLETE": 81,
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 24,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 1,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 2,
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 11,
+        "CHILD_HEADERS_NOT_ALIGNED": 2,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12
+      },
+      "all_abstention_reasons": {
+        "DURATION_CUE_SCOPE_UNVERIFIED": 33,
+        "HEADER_CONTEXT_INCOMPLETE": 81,
+        "NO_UNIQUE_ROW_MATCH": 4,
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 24,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 1,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 2,
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 11,
+        "CHILD_HEADERS_NOT_ALIGNED": 2,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 12
+      },
+      "scoped_documents": {
+        "AAA_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "5662ef768c74bf4c0a11d6ada617fa8dc7378f22f92e3ba86376be54b0712e97",
+          "all_pages": {
+            "pages": 39,
+            "native_text_usable": 38,
+            "wordless_scan_proxy": 0,
+            "cache_available": 1,
+            "cache_ambiguous": 0,
+            "raster_majority": 39,
+            "native_words_present": 39,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 39,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 1
+        },
+        "AAA_Baocaotaichinh_Q2_2025_Congtyme.pdf": {
+          "sha256": "2dc3f2ca96c6a70b95c61aa42d8a8793cff20329ab7d3b8dbf28dbf03ec9a0d4",
+          "all_pages": {
+            "pages": 32,
+            "native_text_usable": 31,
+            "wordless_scan_proxy": 0,
+            "cache_available": 1,
+            "cache_ambiguous": 0,
+            "raster_majority": 32,
+            "native_words_present": 32,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 32,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 2
+        },
+        "AAA_Baocaotaichinh_Q3_2025_Hopnhat.pdf": {
+          "sha256": "27e8375f2b15433e0262d8972c3e79e6b4baa2fb701b445ddd0bf317e3173963",
+          "all_pages": {
+            "pages": 41,
+            "native_text_usable": 40,
+            "wordless_scan_proxy": 0,
+            "cache_available": 1,
+            "cache_ambiguous": 0,
+            "raster_majority": 41,
+            "native_words_present": 41,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 41,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 1
+        },
+        "AAM_Baocaotaichinh_6T_2026_Soatxet.pdf": {
+          "sha256": "e52fd056ca347c11d41b28ee7957a144fc261c1407711d974fd502246365bccd",
+          "all_pages": {
+            "pages": 49,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 48,
+            "cache_available": 48,
+            "cache_ambiguous": 0,
+            "raster_majority": 49,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 48,
+            "native_words_zero": 48
+          },
+          "eligible_record_pages": 15
+        },
+        "AAM_Baocaotaichinh_Q2_2026.pdf": {
+          "sha256": "e57b53af9e905c74e9c44c88ed5d7f64d3941c2c4cdfea968ea38883c7b6897e",
+          "all_pages": {
+            "pages": 26,
+            "native_text_usable": 26,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 0,
+            "native_words_present": 26,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 12
+        },
+        "AAM_Baocaotaichinh_Q4_2025.pdf": {
+          "sha256": "cc64af9eec0646cd271ddd5a0bfdf0b395cc8d5d4e96f49a8b15fb0aae569d58",
+          "all_pages": {
+            "pages": 26,
+            "native_text_usable": 25,
+            "wordless_scan_proxy": 0,
+            "cache_available": 1,
+            "cache_ambiguous": 0,
+            "raster_majority": 0,
+            "native_words_present": 26,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 12
+        },
+        "AAT_Baocaotaichinh_Q1_2026_Congtyme.pdf": {
+          "sha256": "f9cc3ec8b42b412599cbcc670b596e46f207f9c26df0054194a4a5285637ef68",
+          "all_pages": {
+            "pages": 49,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 48,
+            "cache_available": 49,
+            "cache_ambiguous": 0,
+            "raster_majority": 49,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 48,
+            "native_words_zero": 48
+          },
+          "eligible_record_pages": 8
+        },
+        "AAT_Baocaotaichinh_Q2_2025_Hopnhat.pdf": {
+          "sha256": "f7a80e5b121ae565733b2f1296480bf83c98ac1aba2f41657b7b43a174e8dfa9",
+          "all_pages": {
+            "pages": 45,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 44,
+            "cache_available": 45,
+            "cache_ambiguous": 0,
+            "raster_majority": 45,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 44,
+            "native_words_zero": 44
+          },
+          "eligible_record_pages": 3
+        },
+        "AAT_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "1a4b1759d149a180e05ee0458599f11a73d2b9697c88d1eeb1ec8f768cdd60cf",
+          "all_pages": {
+            "pages": 51,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 50,
+            "cache_available": 51,
+            "cache_ambiguous": 0,
+            "raster_majority": 51,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 50,
+            "native_words_zero": 50
+          },
+          "eligible_record_pages": 6
+        },
+        "AAT_Baocaotaichinh_Q3_2025_Congtyme.pdf": {
+          "sha256": "c5cb8407c61de0480f013af12dc66a971afc60d440ccf4543c1d64e64516d8d9",
+          "all_pages": {
+            "pages": 48,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 47,
+            "cache_available": 48,
+            "cache_ambiguous": 0,
+            "raster_majority": 48,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 47,
+            "native_words_zero": 47
+          },
+          "eligible_record_pages": 4
+        },
+        "ACG_Baocaotaichinh_Q1_2025_Hopnhat.pdf": {
+          "sha256": "5ef77f8b90af2777e018ec25578b20aa18b71e50072ee421606d2da7c6ab2fde",
+          "all_pages": {
+            "pages": 45,
+            "native_text_usable": 45,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 45,
+            "native_words_present": 45,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 45,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 4
+        },
+        "ACG_Baocaotaichinh_Q1_2026_Congtyme.pdf": {
+          "sha256": "2540fe29801963521352529c28cffa7fd7003a11643c1b55df982662fa37b0e0",
+          "all_pages": {
+            "pages": 48,
+            "native_text_usable": 48,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 48,
+            "native_words_present": 48,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 48,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 8
+        },
+        "ACG_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "97e8487675608d8c4e07d19c76ce4afc3a1095af39ac9ef8b4288639c9bd816f",
+          "all_pages": {
+            "pages": 60,
+            "native_text_usable": 60,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 60,
+            "native_words_present": 60,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 60,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 7
+        },
+        "ACG_Baocaotaichinh_Q3_2025_Hopnhat.pdf": {
+          "sha256": "e9ef5bd44b7610cd3b4783a3dc0e7adb6636a770223119d08a3fb52c96af337c",
+          "all_pages": {
+            "pages": 55,
+            "native_text_usable": 55,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 55,
+            "native_words_present": 55,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 55,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 6
+        },
+        "ADP_Baocaotaichinh_6T_2025_Soatxet.pdf": {
+          "sha256": "9a8ab17571126365af8b25f81d1d20306f092334a2751a7f3770dbfcb0ab83aa",
+          "all_pages": {
+            "pages": 35,
+            "native_text_usable": 3,
+            "wordless_scan_proxy": 32,
+            "cache_available": 32,
+            "cache_ambiguous": 0,
+            "raster_majority": 32,
+            "native_words_present": 3,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 32,
+            "native_words_zero": 32
+          },
+          "eligible_record_pages": 8
+        },
+        "ADP_Baocaotaichinh_Q2_2025.pdf": {
+          "sha256": "eab8c1447c1af09653c46e9e2abc58d5f418ee23c5bf82b230e0058d431e98b1",
+          "all_pages": {
+            "pages": 32,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 0,
+            "cache_available": 32,
+            "cache_ambiguous": 0,
+            "raster_majority": 0,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 31
+          },
+          "eligible_record_pages": 5
+        },
+        "ADP_Baocaotaichinh_Q2_2026.pdf": {
+          "sha256": "ef40219c24a820cfeb15613af8efcdccf413d6da28f894b292524b4170460c6c",
+          "all_pages": {
+            "pages": 35,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 34,
+            "cache_available": 34,
+            "cache_ambiguous": 0,
+            "raster_majority": 34,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 34,
+            "native_words_zero": 34
+          },
+          "eligible_record_pages": 5
+        }
+      },
+      "verified_geometry_files": 87,
+      "example_rows": [
+        {
+          "pdf": "chunk/benchmark/data/development/pdf/dev/AAT_Baocaotaichinh_Q1_2026_Congtyme.pdf",
+          "page": 7,
+          "chunk_id": "AAT_Baocaotaichinh_Q1_2026_Congtyme_p0007_table_006",
+          "branch": "REGISTERED_PAGE_GEOMETRY",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2068,
+            2924
+          ],
+          "bbox": {
+            "bottom": 1191,
+            "left": 180,
+            "right": 1865,
+            "top": 1145
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/development/pdf/dev/AAT_Baocaotaichinh_Q1_2026_Congtyme.pdf",
+          "page": 9,
+          "chunk_id": "AAT_Baocaotaichinh_Q1_2026_Congtyme_p0009_table_008",
+          "branch": "REGISTERED_PAGE_GEOMETRY",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2068,
+            2924
+          ],
+          "bbox": {
+            "bottom": 1500,
+            "left": 2,
+            "right": 2062,
+            "top": 1346
+          }
+        }
+      ],
+      "mixed_native_ocr_candidate_examples": [],
+      "mixed_native_ocr_candidate_count": 0,
+      "native_rejected_examples": [],
+      "rates": {
+        "scanned_page_ratio_proxy": {
+          "numerator": 48,
+          "denominator": 107,
+          "fraction": 0.4485981308411215
+        },
+        "native_text_availability": {
+          "numerator": 54,
+          "denominator": 107,
+          "fraction": 0.5046728971962616
+        },
+        "ocr_cache_coverage_on_scan": {
+          "numerator": 48,
+          "denominator": 48,
+          "fraction": 1.0
+        },
+        "usable_source_geometry_with_compatible_bbox": {
+          "numerator": 808,
+          "denominator": 812,
+          "fraction": 0.9950738916256158
+        },
+        "source_access_coverage": {
+          "numerator": 812,
+          "denominator": 812,
+          "fraction": 1.0
+        },
+        "source_access_failure_rate": {
+          "numerator": 0,
+          "denominator": 812,
+          "fraction": 0.0
+        },
+        "source_row_localization_rate": {
+          "numerator": 808,
+          "denominator": 812,
+          "fraction": 0.9950738916256158
+        },
+        "source_related_abstention_rate_access_or_e1": {
+          "numerator": 4,
+          "denominator": 812,
+          "fraction": 0.0049261083743842365
+        }
+      }
+    },
+    "adaptation_dev": {
+      "scope": "LOCKED_V1_1_HISTORICAL_RUN",
+      "integrity": {
+        "manifest": "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/dev/sgstr_v1_1/manifest.json",
+        "manifest_sha256": "e9fdb708165f813590a8829144fa1aa10c81b49f140ea30ea852952f291ea836",
+        "gold": "chunk/benchmark/results/begin_period_v1_1/gold_opening_date_revision_124_20261128/value_period_gold.jsonl",
+        "gold_sha256": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7",
+        "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+        "artifacts_sha256": {
+          "page_processing_sha256": "321b5f7a9f4a7d64832e57749cbb0adb99f135558815d1dde5f3f7cd2e793daf",
+          "decisions_sha256": "2541ebd659edd9ec1cf3dc30c3991bf04d685fe91c28dd96f2bc72da5487c974",
+          "source_evidence_sha256": "6999902861a391aefa04c0b11979afdc7f0a9191c1604d23d04f3c90ba5b9cf0"
+        }
+      },
+      "runtime_seconds_existing": 130.86208990006708,
+      "inference_records_all": 1936,
+      "inference_pages_all": 220,
+      "excluded_from_historical_scoring": 10,
+      "scoped_pdfs": 19,
+      "eligible_record_pages": {
+        "pages": 220,
+        "native_text_usable": 0,
+        "wordless_scan_proxy": 220,
+        "cache_available": 220,
+        "cache_ambiguous": 0,
+        "raster_majority": 220,
+        "native_words_present": 0,
+        "native_words_but_quality_rejected": 0,
+        "native_words_plus_majority_image": 0,
+        "cache_available_on_wordless_scan": 220,
+        "native_words_zero": 220,
+        "source_geometry_available": 220,
+        "source_geometry_unavailable": 0,
+        "historical_OCR_CACHE": 220,
+        "geometry_origin_OCR": 220,
+        "scan_covered_by_ocr_geometry": 220,
+        "scan_covered_by_registered_ocr": 0,
+        "native_quality_false_source_geometry_available": 220,
+        "ocr_rotation_changed_dimensions": 1
+      },
+      "all_pdf_pages": {
+        "pages": 751,
+        "native_text_usable": 2,
+        "wordless_scan_proxy": 737,
+        "cache_available": 749,
+        "cache_ambiguous": 0,
+        "raster_majority": 751,
+        "native_words_present": 14,
+        "native_words_but_quality_rejected": 12,
+        "native_words_plus_majority_image": 14,
+        "cache_available_on_wordless_scan": 737,
+        "native_words_zero": 737
+      },
+      "records": {
+        "eligible": 1926,
+        "accessible": 1926,
+        "geometry_bbox_in_frame": 1926,
+        "bbox_missing": 0,
+        "bbox_outside_selected_frame": 0,
+        "native_bbox_outside": 3,
+        "native_zero_word_exposed": 1926,
+        "wordless_scan_exposed": 1926,
+        "native_words_but_no_numeric_in_bbox": 0,
+        "usable_native_page_but_no_numeric_in_bbox": 0,
+        "ocr_origin": 1926,
+        "row_localized": 1905,
+        "row_not_localized": 21,
+        "abstain_total": 1029,
+        "abstain_direct_source_access": 0,
+        "abstain_e1_with_geometry": 21,
+        "abstain_after_e1_pass": 1008
+      },
+      "mapping_scope": {
+        "mappings_gold": 3967,
+        "on_accessible_record": 3967,
+        "on_localized_row": 3924,
+        "on_unlocalized_row": 43
+      },
+      "records_by_geometry": {
+        "OCR_CACHE": 1926
+      },
+      "e1_fail_reasons": {
+        "NO_UNIQUE_ROW_MATCH": 21
+      },
+      "abstain_after_e1_reasons": {
+        "HEADER_CONTEXT_INCOMPLETE": 459,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 245,
+        "RANGE_START_UNVERIFIED": 4,
+        "OCR_DATE_TOKEN_INVALID": 61,
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 204,
+        "PARENT_ASSIGNMENT_AMBIGUOUS": 7,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 25,
+        "TABLE_AS_OF_DATE_MISSING": 3
+      },
+      "all_abstention_reasons": {
+        "HEADER_CONTEXT_INCOMPLETE": 459,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 245,
+        "RANGE_START_UNVERIFIED": 4,
+        "OCR_DATE_TOKEN_INVALID": 61,
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 204,
+        "NO_UNIQUE_ROW_MATCH": 21,
+        "PARENT_ASSIGNMENT_AMBIGUOUS": 7,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 25,
+        "TABLE_AS_OF_DATE_MISSING": 3
+      },
+      "scoped_documents": {
+        "2_abi_2026_7_31_a5c6f42_vi_baocaotaichinhsoatxet_6t_2026.pdf": {
+          "sha256": "93c5299161838b47f3d86787e9a48925edf0cf624860db9d8d0a0eb48c4b2805",
+          "all_pages": {
+            "pages": 56,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 55,
+            "cache_available": 55,
+            "cache_ambiguous": 0,
+            "raster_majority": 56,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 55,
+            "native_words_zero": 55
+          },
+          "eligible_record_pages": 15
+        },
+        "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf": {
+          "sha256": "668b13529723cbd67a4f80376adc483d898013508461a5da7c449c30bf59d84b",
+          "all_pages": {
+            "pages": 52,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 51,
+            "cache_available": 51,
+            "cache_ambiguous": 0,
+            "raster_majority": 52,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 51,
+            "native_words_zero": 51
+          },
+          "eligible_record_pages": 21
+        },
+        "ABI_Baocaotaichinh_Q3_2025.pdf": {
+          "sha256": "b996466f60370738d81e3508aaa7ab8e591bd4a614596dc1fb2a7f47c82ef5f7",
+          "all_pages": {
+            "pages": 26,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 26,
+            "cache_available": 26,
+            "cache_ambiguous": 0,
+            "raster_majority": 26,
+            "native_words_present": 0,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 26,
+            "native_words_zero": 26
+          },
+          "eligible_record_pages": 10
+        },
+        "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": {
+          "sha256": "f0fa00f22708e3321cee0d737f02d9cf9feb48e0ca09a6fd838be2d1a4c0dc09",
+          "all_pages": {
+            "pages": 59,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 59,
+            "cache_available": 59,
+            "cache_ambiguous": 0,
+            "raster_majority": 59,
+            "native_words_present": 0,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 59,
+            "native_words_zero": 59
+          },
+          "eligible_record_pages": 18
+        },
+        "BCE_Baocaotaichinh_Q1_2024_Congtyme.pdf": {
+          "sha256": "cade22a8bc0608f0b928f86da4e91f44b6bc59c205c76d835f826a2a58f606ee",
+          "all_pages": {
+            "pages": 31,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 30,
+            "cache_available": 31,
+            "cache_ambiguous": 0,
+            "raster_majority": 31,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 30,
+            "native_words_zero": 30
+          },
+          "eligible_record_pages": 9
+        },
+        "BCE_Baocaotaichinh_Q1_2025_Congtyme.pdf": {
+          "sha256": "6356ffa145eb79d2eb191bc260bd8c2d718a9176dd9cf70432d41fe81faf25a3",
+          "all_pages": {
+            "pages": 30,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 30,
+            "cache_available": 30,
+            "cache_ambiguous": 0,
+            "raster_majority": 30,
+            "native_words_present": 0,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 30,
+            "native_words_zero": 30
+          },
+          "eligible_record_pages": 9
+        },
+        "BCE_Baocaotaichinh_Q1_2025_Hopnhat.pdf": {
+          "sha256": "ba67300d79b12d308f33c2bd9551923be01269aa5d57d58f2278bc633d41e181",
+          "all_pages": {
+            "pages": 59,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 58,
+            "cache_available": 59,
+            "cache_ambiguous": 0,
+            "raster_majority": 59,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 58,
+            "native_words_zero": 58
+          },
+          "eligible_record_pages": 7
+        },
+        "BCE_Baocaotaichinh_Q2_2025_Congtyme.pdf": {
+          "sha256": "5f4f882199b2eaf77ac91381d2354146e9884d9e3809733529813a7d747a9d5a",
+          "all_pages": {
+            "pages": 62,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 62,
+            "cache_available": 62,
+            "cache_ambiguous": 0,
+            "raster_majority": 62,
+            "native_words_present": 0,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 62,
+            "native_words_zero": 62
+          },
+          "eligible_record_pages": 10
+        },
+        "BCE_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "8fad75d7c30aef3b1aaaf1c00a56cc3d8858c5373909ff5b8cbcbef2c6ef4311",
+          "all_pages": {
+            "pages": 35,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 34,
+            "cache_available": 35,
+            "cache_ambiguous": 0,
+            "raster_majority": 35,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 34,
+            "native_words_zero": 34
+          },
+          "eligible_record_pages": 7
+        },
+        "FPT_Baocaotaichinh_6T_2024_Soatxet_Congtyme.pdf": {
+          "sha256": "19829c08a1bf173407aa8939cd5e2edab01661d844baf16b35eaaae0bcb60e2a",
+          "all_pages": {
+            "pages": 46,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 45,
+            "cache_available": 46,
+            "cache_ambiguous": 0,
+            "raster_majority": 46,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 45,
+            "native_words_zero": 45
+          },
+          "eligible_record_pages": 8
+        },
+        "FPT_Baocaotaichinh_Q2_2023_Congtyme.pdf": {
+          "sha256": "a82809e8cf456f792a226d2899ffe2796bab00c116dd4010ab6f299c067ec484",
+          "all_pages": {
+            "pages": 29,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 28,
+            "cache_available": 29,
+            "cache_ambiguous": 0,
+            "raster_majority": 29,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 28,
+            "native_words_zero": 28
+          },
+          "eligible_record_pages": 13
+        },
+        "FPT_Baocaotaichinh_Q2_2024_Congtyme.pdf": {
+          "sha256": "38e29efa6a061e6c2e33927b8495e734e0d6eeb92cae0f15a1ec40cf62a43b45",
+          "all_pages": {
+            "pages": 29,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 28,
+            "cache_available": 29,
+            "cache_ambiguous": 0,
+            "raster_majority": 29,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 28,
+            "native_words_zero": 28
+          },
+          "eligible_record_pages": 12
+        },
+        "FPT_Baocaotaichinh_Q3_2023_Hopnhat.pdf": {
+          "sha256": "813cbc779d44792a782dd99700eec556e6de9703f52636c0717d8bc1f7bf6d98",
+          "all_pages": {
+            "pages": 46,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 45,
+            "cache_available": 46,
+            "cache_ambiguous": 0,
+            "raster_majority": 46,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 45,
+            "native_words_zero": 45
+          },
+          "eligible_record_pages": 15
+        },
+        "FPT_Baocaotaichinh_Q3_2024_Congtyme.pdf": {
+          "sha256": "22565fdc6a19be62f7fa0e05e3dbf2c7fea19e8eb8430c6ce1173b638a0faa4e",
+          "all_pages": {
+            "pages": 29,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 28,
+            "cache_available": 29,
+            "cache_ambiguous": 0,
+            "raster_majority": 29,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 28,
+            "native_words_zero": 28
+          },
+          "eligible_record_pages": 10
+        },
+        "FPT_Baocaotaichinh_Q3_2024_Hopnhat.pdf": {
+          "sha256": "2f9096cf597f0ee38cf6157111e942c761487fc37708f327bfdf4690272f4344",
+          "all_pages": {
+            "pages": 46,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 45,
+            "cache_available": 46,
+            "cache_ambiguous": 0,
+            "raster_majority": 46,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 45,
+            "native_words_zero": 45
+          },
+          "eligible_record_pages": 14
+        },
+        "HPG_Baocaotaichinh_Q1_2024_Hopnhat.pdf": {
+          "sha256": "168c6e9c9632f7d8f61ef755fc0ac749e681955c97ba7e506838f1be26d379b6",
+          "all_pages": {
+            "pages": 33,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 32,
+            "cache_available": 33,
+            "cache_ambiguous": 0,
+            "raster_majority": 33,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 32,
+            "native_words_zero": 32
+          },
+          "eligible_record_pages": 15
+        },
+        "HPG_Baocaotaichinh_Q4_2024_Hopnhat.pdf": {
+          "sha256": "3b32390cb4497d101cababc9c45c29984b520a62a2d25af67e2e0818d5c8d98b",
+          "all_pages": {
+            "pages": 32,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 31,
+            "cache_available": 32,
+            "cache_ambiguous": 0,
+            "raster_majority": 32,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 31,
+            "native_words_zero": 31
+          },
+          "eligible_record_pages": 13
+        },
+        "HPG_Baocaotaichinh_Q4_2025_Congtyme.pdf": {
+          "sha256": "4a92af827aaf1e73e017544d0ff20d0d14ae4d368bd9c90d5d6d60a28af8b447",
+          "all_pages": {
+            "pages": 24,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 23,
+            "cache_available": 24,
+            "cache_ambiguous": 0,
+            "raster_majority": 24,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 23,
+            "native_words_zero": 23
+          },
+          "eligible_record_pages": 7
+        },
+        "vi_baocaotaichinh_q2_2025pdf.pdf": {
+          "sha256": "a9db43687f8ff58d341575f5d5ccf15b0f35a6a0ce813a3121c3dfe886974840",
+          "all_pages": {
+            "pages": 27,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 27,
+            "cache_available": 27,
+            "cache_ambiguous": 0,
+            "raster_majority": 27,
+            "native_words_present": 0,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 27,
+            "native_words_zero": 27
+          },
+          "eligible_record_pages": 7
+        }
+      },
+      "verified_geometry_files": 220,
+      "example_rows": [
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf",
+          "page": 33,
+          "chunk_id": "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025_p0033_table_001",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2068,
+            2925
+          ],
+          "bbox": {
+            "left": 275,
+            "top": 766,
+            "right": 1873,
+            "bottom": 811
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf",
+          "page": 40,
+          "chunk_id": "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025_p0040_table_021",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2068,
+            2925
+          ],
+          "bbox": {
+            "left": 284,
+            "top": 1826,
+            "right": 1881,
+            "bottom": 1920
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf",
+          "page": 41,
+          "chunk_id": "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025_p0041_table_008",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2068,
+            2925
+          ],
+          "bbox": {
+            "left": 286,
+            "top": 1103,
+            "right": 1884,
+            "bottom": 1195
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf",
+          "page": 41,
+          "chunk_id": "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025_p0041_table_010",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2068,
+            2925
+          ],
+          "bbox": {
+            "left": 333,
+            "top": 1667,
+            "right": 1865,
+            "bottom": 1716
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025.pdf",
+          "page": 44,
+          "chunk_id": "4_abi_2026_3_16_e1c7007_vi_baocaotaichinh_kiemtoan_2025_p0044_table_002",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2068,
+            2925
+          ],
+          "bbox": {
+            "left": 286,
+            "top": 923,
+            "right": 2048,
+            "bottom": 1003
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/ABI_Baocaotaichinh_Q3_2025.pdf",
+          "page": 25,
+          "chunk_id": "ABI_Baocaotaichinh_Q3_2025_p0025_table_001",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2063,
+            2914
+          ],
+          "bbox": {
+            "left": 395,
+            "top": 792,
+            "right": 1862,
+            "bottom": 827
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+          "page": 14,
+          "chunk_id": "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0014_table_001",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2067,
+            2924
+          ],
+          "bbox": {
+            "left": 172,
+            "top": 574,
+            "right": 1878,
+            "bottom": 647
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+          "page": 30,
+          "chunk_id": "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0030_table_001",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2067,
+            2924
+          ],
+          "bbox": {
+            "left": 302,
+            "top": 2154,
+            "right": 1866,
+            "bottom": 2244
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+          "page": 30,
+          "chunk_id": "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0030_table_003",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2067,
+            2924
+          ],
+          "bbox": {
+            "left": 303,
+            "top": 2338,
+            "right": 1866,
+            "bottom": 2428
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+          "page": 41,
+          "chunk_id": "BCE_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0041_table_001",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2067,
+            2924
+          ],
+          "bbox": {
+            "left": 295,
+            "top": 2389,
+            "right": 1859,
+            "bottom": 2471
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/BCE_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+          "page": 27,
+          "chunk_id": "BCE_Baocaotaichinh_Q1_2024_Congtyme_p0027_table_001",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2080,
+            2940
+          ],
+          "bbox": {
+            "left": 374,
+            "top": 700,
+            "right": 1800,
+            "bottom": 775
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/BCE_Baocaotaichinh_Q1_2025_Congtyme.pdf",
+          "page": 26,
+          "chunk_id": "BCE_Baocaotaichinh_Q1_2025_Congtyme_p0026_table_018",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2067,
+            2923
+          ],
+          "bbox": {
+            "left": 369,
+            "top": 2165,
+            "right": 1798,
+            "bottom": 2252
+          }
+        }
+      ],
+      "mixed_native_ocr_candidate_examples": [],
+      "mixed_native_ocr_candidate_count": 0,
+      "native_rejected_examples": [],
+      "rates": {
+        "scanned_page_ratio_proxy": {
+          "numerator": 220,
+          "denominator": 220,
+          "fraction": 1.0
+        },
+        "native_text_availability": {
+          "numerator": 0,
+          "denominator": 220,
+          "fraction": 0.0
+        },
+        "ocr_cache_coverage_on_scan": {
+          "numerator": 220,
+          "denominator": 220,
+          "fraction": 1.0
+        },
+        "usable_source_geometry_with_compatible_bbox": {
+          "numerator": 1926,
+          "denominator": 1926,
+          "fraction": 1.0
+        },
+        "source_access_coverage": {
+          "numerator": 1926,
+          "denominator": 1926,
+          "fraction": 1.0
+        },
+        "source_access_failure_rate": {
+          "numerator": 0,
+          "denominator": 1926,
+          "fraction": 0.0
+        },
+        "source_row_localization_rate": {
+          "numerator": 1905,
+          "denominator": 1926,
+          "fraction": 0.9890965732087228
+        },
+        "source_related_abstention_rate_access_or_e1": {
+          "numerator": 21,
+          "denominator": 1926,
+          "fraction": 0.010903426791277258
+        }
+      }
+    },
+    "adaptation_test": {
+      "scope": "LOCKED_V1_1_HISTORICAL_RUN",
+      "integrity": {
+        "manifest": "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/test/sgstr_v1_1/manifest.json",
+        "manifest_sha256": "39097fae09a95138a45dc70b78f37e5d58926f07739857c1e354347d0ca5413f",
+        "gold": "chunk/benchmark/results/begin_period_v1_1/gold_opening_date_revision_124_20261128/value_period_gold.jsonl",
+        "gold_sha256": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7",
+        "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+        "artifacts_sha256": {
+          "page_processing_sha256": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558",
+          "decisions_sha256": "e19b7931008e21d213244a1c484262ddfd20f3699630f143491c52a9664d0d4e",
+          "source_evidence_sha256": "05c497cfe907b5a0c69bc263c48a83a42b753939c8d2bf4cc6810e26b4d90ce0"
+        }
+      },
+      "runtime_seconds_existing": 261.71802519995254,
+      "inference_records_all": 1003,
+      "inference_pages_all": 127,
+      "excluded_from_historical_scoring": 6,
+      "scoped_pdfs": 14,
+      "eligible_record_pages": {
+        "pages": 125,
+        "native_text_usable": 1,
+        "wordless_scan_proxy": 96,
+        "cache_available": 124,
+        "cache_ambiguous": 0,
+        "raster_majority": 99,
+        "native_words_present": 4,
+        "native_words_but_quality_rejected": 3,
+        "native_words_plus_majority_image": 3,
+        "cache_available_on_wordless_scan": 96,
+        "native_words_zero": 121,
+        "source_geometry_available": 125,
+        "source_geometry_unavailable": 0,
+        "historical_OCR_CACHE": 124,
+        "geometry_origin_OCR": 124,
+        "scan_covered_by_ocr_geometry": 96,
+        "scan_covered_by_registered_ocr": 0,
+        "native_quality_false_source_geometry_available": 124,
+        "ocr_rotation_changed_dimensions": 2,
+        "historical_NATIVE_PDF_TEXT": 1,
+        "geometry_origin_NATIVE": 1
+      },
+      "all_pdf_pages": {
+        "pages": 791,
+        "native_text_usable": 76,
+        "wordless_scan_proxy": 506,
+        "cache_available": 715,
+        "cache_ambiguous": 0,
+        "raster_majority": 592,
+        "native_words_present": 158,
+        "native_words_but_quality_rejected": 82,
+        "native_words_plus_majority_image": 86,
+        "cache_available_on_wordless_scan": 506,
+        "native_words_zero": 633
+      },
+      "records": {
+        "eligible": 997,
+        "accessible": 997,
+        "geometry_bbox_in_frame": 997,
+        "bbox_missing": 0,
+        "bbox_outside_selected_frame": 0,
+        "native_bbox_outside": 18,
+        "native_zero_word_exposed": 959,
+        "wordless_scan_exposed": 839,
+        "native_words_but_no_numeric_in_bbox": 35,
+        "usable_native_page_but_no_numeric_in_bbox": 0,
+        "ocr_origin": 994,
+        "row_localized": 992,
+        "row_not_localized": 5,
+        "abstain_total": 571,
+        "abstain_direct_source_access": 0,
+        "abstain_e1_with_geometry": 5,
+        "abstain_after_e1_pass": 566
+      },
+      "mapping_scope": {
+        "mappings_gold": 2126,
+        "on_accessible_record": 2126,
+        "on_localized_row": 2114,
+        "on_unlocalized_row": 12
+      },
+      "records_by_geometry": {
+        "OCR_CACHE": 994,
+        "NATIVE_PDF_TEXT": 3
+      },
+      "e1_fail_reasons": {
+        "NO_UNIQUE_ROW_MATCH": 5
+      },
+      "abstain_after_e1_reasons": {
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 63,
+        "RANGE_START_UNVERIFIED": 35,
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 208,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 54,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 48,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 22,
+        "HEADER_CONTEXT_INCOMPLETE": 103,
+        "COMPARATIVE_AS_OF_DATE_MISSING": 26,
+        "OCR_DATE_TOKEN_INVALID": 7
+      },
+      "all_abstention_reasons": {
+        "NO_UNIQUE_ROW_MATCH": 5,
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 63,
+        "RANGE_START_UNVERIFIED": 35,
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 208,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 54,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 48,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 22,
+        "HEADER_CONTEXT_INCOMPLETE": 103,
+        "COMPARATIVE_AS_OF_DATE_MISSING": 26,
+        "OCR_DATE_TOKEN_INVALID": 7
+      },
+      "scoped_documents": {
+        "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf": {
+          "sha256": "3c3f6c39c9ca9f737c3d8d52893d7320be29dbb1a4bcecfdf062fad2b45106d2",
+          "all_pages": {
+            "pages": 57,
+            "native_text_usable": 2,
+            "wordless_scan_proxy": 55,
+            "cache_available": 55,
+            "cache_ambiguous": 0,
+            "raster_majority": 55,
+            "native_words_present": 2,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 55,
+            "native_words_zero": 55
+          },
+          "eligible_record_pages": 15
+        },
+        "BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf": {
+          "sha256": "52b8a37dc84ef8d83fb515a38a931692a71cf1450b99ae5aeb9134f1c4b734d3",
+          "all_pages": {
+            "pages": 34,
+            "native_text_usable": 2,
+            "wordless_scan_proxy": 32,
+            "cache_available": 32,
+            "cache_ambiguous": 0,
+            "raster_majority": 34,
+            "native_words_present": 2,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 2,
+            "cache_available_on_wordless_scan": 32,
+            "native_words_zero": 32
+          },
+          "eligible_record_pages": 3
+        },
+        "BID_Baocaotaichinh_Q2_2024_Hopnhat.pdf": {
+          "sha256": "9c516a5225816e53e173086c77840f824d727dd01a527e58c24d4f3f5516102d",
+          "all_pages": {
+            "pages": 33,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 32,
+            "cache_available": 33,
+            "cache_ambiguous": 0,
+            "raster_majority": 33,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 32,
+            "native_words_zero": 32
+          },
+          "eligible_record_pages": 5
+        },
+        "BID_Baocaotaichinh_Q3_2026_Congtyme.pdf": {
+          "sha256": "003e57fa950fa8abd933e96db938604ec2baa85a1ac1915794e028c6b8c951eb",
+          "all_pages": {
+            "pages": 35,
+            "native_text_usable": 2,
+            "wordless_scan_proxy": 33,
+            "cache_available": 33,
+            "cache_ambiguous": 0,
+            "raster_majority": 35,
+            "native_words_present": 2,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 2,
+            "cache_available_on_wordless_scan": 33,
+            "native_words_zero": 33
+          },
+          "eligible_record_pages": 5
+        },
+        "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": {
+          "sha256": "7f0a956ecd8bd72e30355cd4c5ee41ab9075ea858cad28a2f285536c0dcbaa57",
+          "all_pages": {
+            "pages": 61,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 0,
+            "cache_available": 60,
+            "cache_ambiguous": 0,
+            "raster_majority": 0,
+            "native_words_present": 2,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 59
+          },
+          "eligible_record_pages": 13
+        },
+        "GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "853ad22dfe045d2477d9e027fa3d161a9eb2bed37c2a37bec8942fa815008deb",
+          "all_pages": {
+            "pages": 76,
+            "native_text_usable": 2,
+            "wordless_scan_proxy": 0,
+            "cache_available": 74,
+            "cache_ambiguous": 0,
+            "raster_majority": 74,
+            "native_words_present": 76,
+            "native_words_but_quality_rejected": 74,
+            "native_words_plus_majority_image": 74,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 3
+        },
+        "GAS_Baocaotaichinh_Q2_2025_Congtyme.pdf": {
+          "sha256": "2a5ecab4a130724f2866c941603d5f8e09b791b92baedf4b332d9d490276f9ad",
+          "all_pages": {
+            "pages": 69,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 0,
+            "cache_available": 69,
+            "cache_ambiguous": 0,
+            "raster_majority": 0,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 68
+          },
+          "eligible_record_pages": 12
+        },
+        "VTP_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf": {
+          "sha256": "fa45eb487b2061589056e903f61ba74fda16b169f590cc1cca525bd1ca70c380",
+          "all_pages": {
+            "pages": 107,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 106,
+            "cache_available": 107,
+            "cache_ambiguous": 0,
+            "raster_majority": 107,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 106,
+            "native_words_zero": 106
+          },
+          "eligible_record_pages": 3
+        },
+        "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": {
+          "sha256": "9bea0bdd5a85ee34b6af834b0879368c8a552d0757b35895d4035bbeccbe4104",
+          "all_pages": {
+            "pages": 53,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 52,
+            "cache_available": 53,
+            "cache_ambiguous": 0,
+            "raster_majority": 53,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 52,
+            "native_words_zero": 52
+          },
+          "eligible_record_pages": 10
+        },
+        "VTP_Baocaotaichinh_Q1_2024_Congtyme.pdf": {
+          "sha256": "3f048f7bfdee02c04c063534d7475e64955a227de7062ce88e3886a725b87ad6",
+          "all_pages": {
+            "pages": 29,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 29,
+            "cache_available": 29,
+            "cache_ambiguous": 0,
+            "raster_majority": 29,
+            "native_words_present": 0,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 29,
+            "native_words_zero": 29
+          },
+          "eligible_record_pages": 8
+        },
+        "VTP_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "f9a75a03295cc755a7e30203d56e870b3602bb2e13b932ad97da714c666ede66",
+          "all_pages": {
+            "pages": 35,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 34,
+            "cache_available": 35,
+            "cache_ambiguous": 0,
+            "raster_majority": 35,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 34,
+            "native_words_zero": 34
+          },
+          "eligible_record_pages": 10
+        },
+        "VTP_Baocaotaichinh_Q3_2025_Congtyme.pdf": {
+          "sha256": "f9f90c1d8049fbc07f67e9e6721c9027e109a680df0281145ae306b3f41bf452",
+          "all_pages": {
+            "pages": 65,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 64,
+            "cache_available": 65,
+            "cache_ambiguous": 0,
+            "raster_majority": 65,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 64,
+            "native_words_zero": 64
+          },
+          "eligible_record_pages": 18
+        },
+        "VTP_Baocaotaichinh_Q3_2025_Hopnhat.pdf": {
+          "sha256": "0be8f3e37ae1740186d835fb0531acb8c2027369c5ce6af7ddee4c9f76e9c64a",
+          "all_pages": {
+            "pages": 72,
+            "native_text_usable": 2,
+            "wordless_scan_proxy": 69,
+            "cache_available": 70,
+            "cache_ambiguous": 0,
+            "raster_majority": 72,
+            "native_words_present": 3,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 3,
+            "cache_available_on_wordless_scan": 69,
+            "native_words_zero": 69
+          },
+          "eligible_record_pages": 19
+        },
+        "VTP_Baocaotaichinh_Q4_2024_Congtyme.pdf": {
+          "sha256": "42a24a0f3fd2f1864dbe914069cd90a5897f4dc335fd1ff89da1055fda4c28e9",
+          "all_pages": {
+            "pages": 65,
+            "native_text_usable": 65,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 0,
+            "native_words_present": 65,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 1
+        }
+      },
+      "verified_geometry_files": 124,
+      "example_rows": [
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf",
+          "page": 41,
+          "chunk_id": "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0041_table_001",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2068,
+            2925
+          ],
+          "bbox": {
+            "left": 445,
+            "top": 1007,
+            "right": 1947,
+            "bottom": 1081
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/BID_Baocaotaichinh_Q2_2024_Hopnhat.pdf",
+          "page": 19,
+          "chunk_id": "BID_Baocaotaichinh_Q2_2024_Hopnhat_p0019_table_006",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2032,
+            2903
+          ],
+          "bbox": {
+            "left": 262,
+            "top": 1936,
+            "right": 1837,
+            "bottom": 2016
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf",
+          "page": 28,
+          "chunk_id": "VTP_Baocaotaichinh_6T_2026_Soatxet_Congtyme_p0028_table_001",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2924,
+            2063
+          ],
+          "bbox": {
+            "left": 408,
+            "top": 641,
+            "right": 2733,
+            "bottom": 689
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/VTP_Baocaotaichinh_Q3_2025_Congtyme.pdf",
+          "page": 22,
+          "chunk_id": "VTP_Baocaotaichinh_Q3_2025_Congtyme_p0022_table_004",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2068,
+            2924
+          ],
+          "bbox": {
+            "left": 1330,
+            "top": 1560,
+            "right": 2060,
+            "bottom": 1603
+          }
+        }
+      ],
+      "mixed_native_ocr_candidate_examples": [],
+      "mixed_native_ocr_candidate_count": 0,
+      "native_rejected_examples": [
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "page": 33,
+          "native_words": 6,
+          "native_sample": "Văn bản này được xác th",
+          "geometry": "OCR_CACHE",
+          "recognized_words": 359,
+          "eligible_records": 2,
+          "source_geometry_file": "chunk/benchmark/data/adaptation/chunks/ocr_cache/GAS_Baocaotaichinh_Q1_2026_Hopnhat/p0033_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json"
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "page": 74,
+          "native_words": 6,
+          "native_sample": "Văn bản này được xác th",
+          "geometry": "OCR_CACHE",
+          "recognized_words": 300,
+          "eligible_records": 17,
+          "source_geometry_file": "chunk/benchmark/data/adaptation/chunks/ocr_cache/GAS_Baocaotaichinh_Q1_2026_Hopnhat/p0074_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json"
+        },
+        {
+          "pdf": "chunk/benchmark/data/adaptation/pdf/GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "page": 75,
+          "native_words": 6,
+          "native_sample": "Văn bản này được xác th",
+          "geometry": "OCR_CACHE",
+          "recognized_words": 297,
+          "eligible_records": 16,
+          "source_geometry_file": "chunk/benchmark/data/adaptation/chunks/ocr_cache/GAS_Baocaotaichinh_Q1_2026_Hopnhat/p0075_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json"
+        }
+      ],
+      "rates": {
+        "scanned_page_ratio_proxy": {
+          "numerator": 96,
+          "denominator": 125,
+          "fraction": 0.768
+        },
+        "native_text_availability": {
+          "numerator": 1,
+          "denominator": 125,
+          "fraction": 0.008
+        },
+        "ocr_cache_coverage_on_scan": {
+          "numerator": 96,
+          "denominator": 96,
+          "fraction": 1.0
+        },
+        "usable_source_geometry_with_compatible_bbox": {
+          "numerator": 997,
+          "denominator": 997,
+          "fraction": 1.0
+        },
+        "source_access_coverage": {
+          "numerator": 997,
+          "denominator": 997,
+          "fraction": 1.0
+        },
+        "source_access_failure_rate": {
+          "numerator": 0,
+          "denominator": 997,
+          "fraction": 0.0
+        },
+        "source_row_localization_rate": {
+          "numerator": 992,
+          "denominator": 997,
+          "fraction": 0.9949849548645938
+        },
+        "source_related_abstention_rate_access_or_e1": {
+          "numerator": 5,
+          "denominator": 997,
+          "fraction": 0.0050150451354062184
+        }
+      }
+    },
+    "final_v1": {
+      "scope": "LOCKED_V1_1_HISTORICAL_RUN",
+      "integrity": {
+        "manifest": "546600b:chunk/benchmark/results/final_v1_all_20261203_145243_6d75f203/sgstr_v1_1/manifest.json",
+        "manifest_sha256": "e070a552084fb5f36e966f625367837391dfa8b2324c4e64b7fa93797c64ba6b",
+        "gold": "chunk/benchmark/data/final_test/gold/value_period_gold.jsonl",
+        "gold_sha256": "777beae49ad724e7fd8de429544c7c1de02ab3a1287daa43286395cc1300981e",
+        "chunks_sha256": "3a05deebf90d9b2278fa27f853b8d48fb003f1f739ff7f293a725d008680b4a0",
+        "artifacts_sha256": {
+          "page_processing_sha256": "9fae0dd79408b9a8c28301c41fa0c8fea58034f97db42976e3e06425c3c4df76",
+          "decisions_sha256": "e531f61c7d7328fad670676658074a3ac4d40c03e899cbe4903c2d2cbf1664e9",
+          "source_evidence_sha256": "d885eac64ac844c288f493bab3fe56c0704d294aad10c49d733d8de065f4edfe"
+        }
+      },
+      "runtime_seconds_existing": 230.4758711999748,
+      "inference_records_all": 3669,
+      "inference_pages_all": 437,
+      "excluded_from_historical_scoring": 48,
+      "scoped_pdfs": 41,
+      "eligible_record_pages": {
+        "pages": 426,
+        "native_text_usable": 15,
+        "wordless_scan_proxy": 372,
+        "cache_available": 411,
+        "cache_ambiguous": 0,
+        "raster_majority": 388,
+        "native_words_present": 16,
+        "native_words_but_quality_rejected": 1,
+        "native_words_plus_majority_image": 16,
+        "cache_available_on_wordless_scan": 372,
+        "native_words_zero": 410,
+        "source_geometry_available": 426,
+        "source_geometry_unavailable": 0,
+        "historical_OCR_CACHE": 411,
+        "geometry_origin_OCR": 411,
+        "scan_covered_by_ocr_geometry": 372,
+        "scan_covered_by_registered_ocr": 0,
+        "native_quality_false_source_geometry_available": 411,
+        "ocr_rotation_changed_dimensions": 11,
+        "historical_NATIVE_PDF_TEXT": 15,
+        "geometry_origin_NATIVE": 15
+      },
+      "all_pdf_pages": {
+        "pages": 1934,
+        "native_text_usable": 240,
+        "wordless_scan_proxy": 1581,
+        "cache_available": 1694,
+        "cache_ambiguous": 0,
+        "raster_majority": 1846,
+        "native_words_present": 267,
+        "native_words_but_quality_rejected": 27,
+        "native_words_plus_majority_image": 265,
+        "cache_available_on_wordless_scan": 1581,
+        "native_words_zero": 1667
+      },
+      "records": {
+        "eligible": 3621,
+        "accessible": 3621,
+        "geometry_bbox_in_frame": 3621,
+        "bbox_missing": 0,
+        "bbox_outside_selected_frame": 0,
+        "native_bbox_outside": 102,
+        "native_zero_word_exposed": 3483,
+        "wordless_scan_exposed": 3052,
+        "native_words_but_no_numeric_in_bbox": 24,
+        "usable_native_page_but_no_numeric_in_bbox": 0,
+        "ocr_origin": 3507,
+        "row_localized": 3579,
+        "row_not_localized": 42,
+        "abstain_total": 2493,
+        "abstain_direct_source_access": 0,
+        "abstain_e1_with_geometry": 42,
+        "abstain_after_e1_pass": 2451
+      },
+      "mapping_scope": {
+        "mappings_gold": 7770,
+        "on_accessible_record": 7770,
+        "on_localized_row": 7682,
+        "on_unlocalized_row": 88
+      },
+      "records_by_geometry": {
+        "OCR_CACHE": 3507,
+        "NATIVE_PDF_TEXT": 114
+      },
+      "e1_fail_reasons": {
+        "NO_UNIQUE_ROW_MATCH": 42
+      },
+      "abstain_after_e1_reasons": {
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 508,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 34,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 363,
+        "OCR_DATE_TOKEN_INVALID": 84,
+        "RANGE_START_UNVERIFIED": 64,
+        "HEADER_CONTEXT_INCOMPLETE": 1000,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 27,
+        "TABLE_AS_OF_DATE_MISSING": 16,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 80,
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 81,
+        "PARENT_ASSIGNMENT_AMBIGUOUS": 13,
+        "COMPARATIVE_AS_OF_DATE_MISSING": 181
+      },
+      "all_abstention_reasons": {
+        "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED": 508,
+        "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 34,
+        "NO_UNIQUE_ROW_MATCH": 42,
+        "DURATION_CUE_SCOPE_UNVERIFIED": 363,
+        "OCR_DATE_TOKEN_INVALID": 84,
+        "RANGE_START_UNVERIFIED": 64,
+        "HEADER_CONTEXT_INCOMPLETE": 1000,
+        "BEGIN_PERIOD_APPLICABILITY_UNVERIFIED": 27,
+        "TABLE_AS_OF_DATE_MISSING": 16,
+        "INCOMPLETE_PARENT_GROUP_COVERAGE": 80,
+        "TEMPORAL_APPLICABILITY_UNVERIFIED": 81,
+        "PARENT_ASSIGNMENT_AMBIGUOUS": 13,
+        "COMPARATIVE_AS_OF_DATE_MISSING": 181
+      },
+      "scoped_documents": {
+        "20260331___dhm___vi_bctc_kiem_toan_2025.pdf": {
+          "sha256": "0eac81da43a4ce3b63c31d0009f411f5fd89eefdc1c8bbed9d42f5f1d0e06fb8",
+          "all_pages": {
+            "pages": 54,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 53,
+            "cache_available": 54,
+            "cache_ambiguous": 0,
+            "raster_majority": 54,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 53,
+            "native_words_zero": 53
+          },
+          "eligible_record_pages": 8
+        },
+        "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf": {
+          "sha256": "817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7",
+          "all_pages": {
+            "pages": 23,
+            "native_text_usable": 23,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 23,
+            "native_words_present": 23,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 23,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 6
+        },
+        "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026.pdf": {
+          "sha256": "008b19f6e622dc227b525f20e11cb1839916bb0ea2f2a6026faf887324bdcac1",
+          "all_pages": {
+            "pages": 25,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 24,
+            "cache_available": 25,
+            "cache_ambiguous": 0,
+            "raster_majority": 25,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 24,
+            "native_words_zero": 24
+          },
+          "eligible_record_pages": 3
+        },
+        "BMP_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "8677915ef4d5f61b5b5809db688866b8279c50cea467b7b4581e7903a1e8cc72",
+          "all_pages": {
+            "pages": 37,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 36,
+            "cache_available": 37,
+            "cache_ambiguous": 0,
+            "raster_majority": 37,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 36,
+            "native_words_zero": 36
+          },
+          "eligible_record_pages": 8
+        },
+        "BMP_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "8f95fb7175261d808859b19059f4b46d9bed7269726f6f330579c98fec58565b",
+          "all_pages": {
+            "pages": 37,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 36,
+            "cache_available": 37,
+            "cache_ambiguous": 0,
+            "raster_majority": 37,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 36,
+            "native_words_zero": 36
+          },
+          "eligible_record_pages": 9
+        },
+        "BMP_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "3ac8252b6b2eedd2dbf3279f5a3d37094871285c2da50b961834e10775f0a813",
+          "all_pages": {
+            "pages": 37,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 36,
+            "cache_available": 37,
+            "cache_ambiguous": 0,
+            "raster_majority": 37,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 36,
+            "native_words_zero": 36
+          },
+          "eligible_record_pages": 10
+        },
+        "CII_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "cfd947150af9af28647b3faa156582aa902749157f49001f44ab8c1aaba8d078",
+          "all_pages": {
+            "pages": 82,
+            "native_text_usable": 82,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 82,
+            "native_words_present": 82,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 82,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 1
+        },
+        "CII_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "552ea4d994b3ad22c7182f03e39718cd51076f7a436af4e0261de02612dfe8bf",
+          "all_pages": {
+            "pages": 90,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 89,
+            "cache_available": 89,
+            "cache_ambiguous": 0,
+            "raster_majority": 90,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 89,
+            "native_words_zero": 89
+          },
+          "eligible_record_pages": 3
+        },
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "3c8e9a81d5cdb7006b096968129d259daf9bcdf8e0b9cbe5fc57ffa58961f59f",
+          "all_pages": {
+            "pages": 87,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 86,
+            "cache_available": 87,
+            "cache_ambiguous": 0,
+            "raster_majority": 87,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 86,
+            "native_words_zero": 86
+          },
+          "eligible_record_pages": 14
+        },
+        "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "e5ab7e2a3a73d6e492d8600a4a0ab71cc7d0b11b396ff2cdaa601e6211a14f5b",
+          "all_pages": {
+            "pages": 40,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 40,
+            "cache_available": 40,
+            "cache_ambiguous": 0,
+            "raster_majority": 40,
+            "native_words_present": 0,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 40,
+            "native_words_zero": 40
+          },
+          "eligible_record_pages": 16
+        },
+        "DGW_Baocaotaichinh_Q3_2025_Hopnhat.pdf": {
+          "sha256": "4d9598ecc0e164f85a0b45825761ed274151ab27a80a0c95234f67d9e9d71e58",
+          "all_pages": {
+            "pages": 39,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 38,
+            "cache_available": 39,
+            "cache_ambiguous": 0,
+            "raster_majority": 39,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 38,
+            "native_words_zero": 38
+          },
+          "eligible_record_pages": 14
+        },
+        "DPM_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "60a648d5f32bc89462580357896740b7aa38bdb279a18d4daeaefc88aeb2f553",
+          "all_pages": {
+            "pages": 51,
+            "native_text_usable": 51,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 51,
+            "native_words_present": 51,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 51,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 1
+        },
+        "FRT_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "df1b442e39e378a7de9c5906dbe9533cc529dbab7a354eb61112705c04e34160",
+          "all_pages": {
+            "pages": 27,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 26,
+            "cache_available": 27,
+            "cache_ambiguous": 0,
+            "raster_majority": 27,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 26,
+            "native_words_zero": 26
+          },
+          "eligible_record_pages": 10
+        },
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "68d8c98db3bc3dea9c89c63fe384fcbf8140420d4144fc3be3da9c08db955490",
+          "all_pages": {
+            "pages": 27,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 26,
+            "cache_available": 27,
+            "cache_ambiguous": 0,
+            "raster_majority": 27,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 26,
+            "native_words_zero": 26
+          },
+          "eligible_record_pages": 11
+        },
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "364439ebee15afd2221d260e1cdb10c010d3da9e30481b411d2afdb3a0e6cae4",
+          "all_pages": {
+            "pages": 31,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 30,
+            "cache_available": 31,
+            "cache_ambiguous": 0,
+            "raster_majority": 31,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 30,
+            "native_words_zero": 30
+          },
+          "eligible_record_pages": 7
+        },
+        "GMD_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "e36bad92065cd3066cb12b4bf52e164d4ee39cf6dd30f846fba8ea2162a88db2",
+          "all_pages": {
+            "pages": 42,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 41,
+            "cache_available": 42,
+            "cache_ambiguous": 0,
+            "raster_majority": 42,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 41,
+            "native_words_zero": 41
+          },
+          "eligible_record_pages": 19
+        },
+        "GMD_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "8c3098527fd484b66d25c352996f5b5cdff06d99a5c6c394c4aa139aa664755b",
+          "all_pages": {
+            "pages": 43,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 42,
+            "cache_available": 43,
+            "cache_ambiguous": 0,
+            "raster_majority": 43,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 42,
+            "native_words_zero": 42
+          },
+          "eligible_record_pages": 13
+        },
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "200ab4c6d66923bef503b6eb3785aac8179b58959edbb32ca7157e28a13a8c47",
+          "all_pages": {
+            "pages": 44,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 43,
+            "cache_available": 44,
+            "cache_ambiguous": 0,
+            "raster_majority": 44,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 43,
+            "native_words_zero": 43
+          },
+          "eligible_record_pages": 18
+        },
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "d2fe8d8130ad6e4acc6dfd1f23352aba2af0411dcdc245ee9c89c7a9088f93d2",
+          "all_pages": {
+            "pages": 43,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 0,
+            "cache_available": 43,
+            "cache_ambiguous": 0,
+            "raster_majority": 0,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 42
+          },
+          "eligible_record_pages": 19
+        },
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "aba42de2731a352e5821a0f27b3714e9b31f7345281b5306e9ddd90fd9ac500c",
+          "all_pages": {
+            "pages": 45,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 0,
+            "cache_available": 45,
+            "cache_ambiguous": 0,
+            "raster_majority": 0,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 0,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 44
+          },
+          "eligible_record_pages": 19
+        },
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "1c064ef81be67ebba413596105614837ffeeb343c25ce93530e969ffe794cb7e",
+          "all_pages": {
+            "pages": 71,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 70,
+            "cache_available": 71,
+            "cache_ambiguous": 0,
+            "raster_majority": 71,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 70,
+            "native_words_zero": 70
+          },
+          "eligible_record_pages": 16
+        },
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "9b12cf1a94d3c39aeab5dbe7238ed868a4442994fe858bd4c22729603743ef2a",
+          "all_pages": {
+            "pages": 75,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 74,
+            "cache_available": 75,
+            "cache_ambiguous": 0,
+            "raster_majority": 75,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 74,
+            "native_words_zero": 74
+          },
+          "eligible_record_pages": 17
+        },
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf": {
+          "sha256": "1e983dcb2ecf26e3409f78c8298f1a4ff6fdf390dab11c10979e80200e43183b",
+          "all_pages": {
+            "pages": 25,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 24,
+            "cache_available": 24,
+            "cache_ambiguous": 0,
+            "raster_majority": 25,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 24,
+            "native_words_zero": 24
+          },
+          "eligible_record_pages": 11
+        },
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf": {
+          "sha256": "a1feb54b0c48e4a7cd5ceb0acc23411c86bbb385918a924072915f43dd697c18",
+          "all_pages": {
+            "pages": 42,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 41,
+            "cache_available": 41,
+            "cache_ambiguous": 0,
+            "raster_majority": 42,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 41,
+            "native_words_zero": 41
+          },
+          "eligible_record_pages": 12
+        },
+        "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "22925e7296393fc60f3cda24487fc326198839f99468662706f212913a23ef36",
+          "all_pages": {
+            "pages": 51,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 50,
+            "cache_available": 50,
+            "cache_ambiguous": 0,
+            "raster_majority": 51,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 50,
+            "native_words_zero": 50
+          },
+          "eligible_record_pages": 10
+        },
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "1f72d36c748400b6c9a208cdd78b5a4854ea42d74074982e138f7342b97d2812",
+          "all_pages": {
+            "pages": 48,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 47,
+            "cache_available": 47,
+            "cache_ambiguous": 0,
+            "raster_majority": 48,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 47,
+            "native_words_zero": 47
+          },
+          "eligible_record_pages": 20
+        },
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "5c7bd5742886747575824de8a7e124a10e7cbffaaf72c8dad2be6fe99d2c1f63",
+          "all_pages": {
+            "pages": 59,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 58,
+            "cache_available": 58,
+            "cache_ambiguous": 0,
+            "raster_majority": 59,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 58,
+            "native_words_zero": 58
+          },
+          "eligible_record_pages": 21
+        },
+        "PC1_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "0b3e15580d69424497b9fc9d8b34e5c5dba1128eff3e0c1b66e721f3e1aa6fc3",
+          "all_pages": {
+            "pages": 52,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 51,
+            "cache_available": 52,
+            "cache_ambiguous": 0,
+            "raster_majority": 52,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 51,
+            "native_words_zero": 51
+          },
+          "eligible_record_pages": 11
+        },
+        "PC1_Baocaotaichinh_Q3_2025_Hopnhat.pdf": {
+          "sha256": "cc7c161b56c2349d451f20f35464d1ea515c2180f4ff60ff6c8c5289412ae7a1",
+          "all_pages": {
+            "pages": 50,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 49,
+            "cache_available": 50,
+            "cache_ambiguous": 0,
+            "raster_majority": 50,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 49,
+            "native_words_zero": 49
+          },
+          "eligible_record_pages": 9
+        },
+        "PVD_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "535967018d6704bca01f0bc19ddce55a6d5b72c091a1bcdcd9129e29274c5c98",
+          "all_pages": {
+            "pages": 59,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 58,
+            "cache_available": 58,
+            "cache_ambiguous": 0,
+            "raster_majority": 59,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 58,
+            "native_words_zero": 58
+          },
+          "eligible_record_pages": 1
+        },
+        "PVD_Baocaotaichinh_Q3_2025_Hopnhat.pdf": {
+          "sha256": "809caa67ca5619d44354fcf75ffca30bd106fa76727b1b23ca8a6006db234b66",
+          "all_pages": {
+            "pages": 60,
+            "native_text_usable": 1,
+            "wordless_scan_proxy": 59,
+            "cache_available": 59,
+            "cache_ambiguous": 0,
+            "raster_majority": 60,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 59,
+            "native_words_zero": 59
+          },
+          "eligible_record_pages": 4
+        },
+        "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "c89eafcede0acc47a225a36c4fd294f7feee52ac25b5b422ac2a8f1bdcefae6a",
+          "all_pages": {
+            "pages": 37,
+            "native_text_usable": 37,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 37,
+            "native_words_present": 37,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 37,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 6
+        },
+        "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf": {
+          "sha256": "887605efd26eabf0875801a29686f15845594918964a95ffe2973a8e231961e9",
+          "all_pages": {
+            "pages": 39,
+            "native_text_usable": 39,
+            "wordless_scan_proxy": 0,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 39,
+            "native_words_present": 39,
+            "native_words_but_quality_rejected": 0,
+            "native_words_plus_majority_image": 39,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 0
+          },
+          "eligible_record_pages": 1
+        },
+        "SAB_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "1ede6277e18ae1176228d22218daabbfd0997d753445f5ca57ced8532ba7bfb4",
+          "all_pages": {
+            "pages": 41,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 40,
+            "cache_available": 41,
+            "cache_ambiguous": 0,
+            "raster_majority": 41,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 40,
+            "native_words_zero": 40
+          },
+          "eligible_record_pages": 10
+        },
+        "SAB_Baocaotaichinh_Q3_2025_Hopnhat.pdf": {
+          "sha256": "2e3b0efe2818dc3c15227cd55cc40a684de03015474f1d11c08068ec94178226",
+          "all_pages": {
+            "pages": 44,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 43,
+            "cache_available": 44,
+            "cache_ambiguous": 0,
+            "raster_majority": 44,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 43,
+            "native_words_zero": 43
+          },
+          "eligible_record_pages": 14
+        },
+        "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme.pdf": {
+          "sha256": "1617e53d6ce7b23737b2e9def49ef83a8ea8abbf7cd4156e84ac3f02a9be9b4d",
+          "all_pages": {
+            "pages": 43,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 42,
+            "cache_available": 43,
+            "cache_ambiguous": 0,
+            "raster_majority": 43,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 42,
+            "native_words_zero": 42
+          },
+          "eligible_record_pages": 8
+        },
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "94da2d1724623303bf5e5327466d1c1752bc6a449099911ca45d0691d4904c0c",
+          "all_pages": {
+            "pages": 39,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 38,
+            "cache_available": 39,
+            "cache_ambiguous": 0,
+            "raster_majority": 39,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 38,
+            "native_words_zero": 38
+          },
+          "eligible_record_pages": 9
+        },
+        "VGC_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "4d9e8326bd7a00c44be943c0895ee0123d73067a73a159c90854400b97e65bf9",
+          "all_pages": {
+            "pages": 41,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 40,
+            "cache_available": 41,
+            "cache_ambiguous": 0,
+            "raster_majority": 41,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 40,
+            "native_words_zero": 40
+          },
+          "eligible_record_pages": 7
+        },
+        "VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "c260937c1cb41d33dea6b99be2e1e0ccc55478956c5f2b04ba7ceedb5879b9c2",
+          "all_pages": {
+            "pages": 46,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 45,
+            "cache_available": 46,
+            "cache_ambiguous": 0,
+            "raster_majority": 46,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 45,
+            "native_words_zero": 45
+          },
+          "eligible_record_pages": 13
+        },
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "c5a6fa1c4be744da0e100681de594d61a29fe47de8953e9a485c9ec4cabef4d4",
+          "all_pages": {
+            "pages": 48,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 47,
+            "cache_available": 48,
+            "cache_ambiguous": 0,
+            "raster_majority": 48,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 47,
+            "native_words_zero": 47
+          },
+          "eligible_record_pages": 7
+        },
+        "VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf": {
+          "sha256": "a9ef6b352897d7b55511b0a1b1c9fd6f08405138ffce11acb816033fe2fa7abc",
+          "all_pages": {
+            "pages": 60,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 59,
+            "cache_available": 60,
+            "cache_ambiguous": 0,
+            "raster_majority": 60,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 59,
+            "native_words_zero": 59
+          },
+          "eligible_record_pages": 10
+        }
+      },
+      "verified_geometry_files": 411,
+      "example_rows": [
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/20260331___dhm___vi_bctc_kiem_toan_2025.pdf",
+          "page": 45,
+          "chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_008",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2067,
+            2924
+          ],
+          "bbox": {
+            "left": 385,
+            "top": 1203,
+            "right": 1819,
+            "bottom": 1249
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/20260331___dhm___vi_bctc_kiem_toan_2025.pdf",
+          "page": 45,
+          "chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_022",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2067,
+            2924
+          ],
+          "bbox": {
+            "left": 379,
+            "top": 2410,
+            "right": 1799,
+            "bottom": 2491
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/20260331___dhm___vi_bctc_kiem_toan_2025.pdf",
+          "page": 45,
+          "chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_024",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2067,
+            2924
+          ],
+          "bbox": {
+            "left": 378,
+            "top": 2549,
+            "right": 1799,
+            "bottom": 2627
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/20260331___dhm___vi_bctc_kiem_toan_2025.pdf",
+          "page": 46,
+          "chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0046_table_002",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2067,
+            2924
+          ],
+          "bbox": {
+            "left": 389,
+            "top": 607,
+            "right": 1821,
+            "bottom": 690
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "page": 62,
+          "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0062_table_001",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2060,
+            2930
+          ],
+          "bbox": {
+            "left": 432,
+            "top": 1858,
+            "right": 1877,
+            "bottom": 1907
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "page": 84,
+          "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0084_table_003",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2060,
+            2923
+          ],
+          "bbox": {
+            "left": 430,
+            "top": 1344,
+            "right": 1876,
+            "bottom": 1426
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "page": 37,
+          "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_005",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2054,
+            2907
+          ],
+          "bbox": {
+            "left": 442,
+            "top": 1774,
+            "right": 1776,
+            "bottom": 1848
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/DGW_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+          "page": 35,
+          "chunk_id": "DGW_Baocaotaichinh_Q3_2025_Hopnhat_p0035_table_012",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2054,
+            2907
+          ],
+          "bbox": {
+            "left": 369,
+            "top": 2445,
+            "right": 1801,
+            "bottom": 2481
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/FRT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "page": 8,
+          "chunk_id": "FRT_Baocaotaichinh_Q1_2026_Hopnhat_p0008_table_002",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2907,
+            2063
+          ],
+          "bbox": {
+            "left": 453,
+            "top": 998,
+            "right": 2756,
+            "bottom": 1075
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/GMD_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "page": 31,
+          "chunk_id": "GMD_Baocaotaichinh_Q2_2026_Hopnhat_p0031_table_006",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2049,
+            2903
+          ],
+          "bbox": {
+            "left": 293,
+            "top": 1941,
+            "right": 1905,
+            "bottom": 2022
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "page": 31,
+          "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0031_table_003",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2053,
+            2935
+          ],
+          "bbox": {
+            "left": 242,
+            "top": 1001,
+            "right": 1828,
+            "bottom": 1094
+          }
+        },
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "page": 39,
+          "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0039_table_002",
+          "branch": "OCR_CACHE",
+          "reason": "NO_UNIQUE_ROW_MATCH",
+          "row_localized": false,
+          "frame": [
+            2060,
+            2928
+          ],
+          "bbox": {
+            "left": 358,
+            "top": 2401,
+            "right": 1882,
+            "bottom": 2478
+          }
+        }
+      ],
+      "mixed_native_ocr_candidate_examples": [],
+      "mixed_native_ocr_candidate_count": 0,
+      "native_rejected_examples": [
+        {
+          "pdf": "chunk/benchmark/data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "page": 1,
+          "native_words": 60,
+          "native_sample": "Digitally signed by CÔNG TY CỔ PHẦN VĨNH HOÀN DN: C=VN, L=\"Quốc Lộ 30, Phường Mỹ Ngãi, Tỉnh",
+          "geometry": "OCR_CACHE",
+          "recognized_words": 294,
+          "eligible_records": 24,
+          "source_geometry_file": "chunk/benchmark/data/final_test/chunks/ocr_cache/VHC_Baocaotaichinh_Q1_2026_Hopnhat/p0001_dpi250_vie-eng_oem3_psm6_g1a1or2c5m0.1rp4d0t0.json"
+        }
+      ],
+      "rates": {
+        "scanned_page_ratio_proxy": {
+          "numerator": 372,
+          "denominator": 426,
+          "fraction": 0.8732394366197183
+        },
+        "native_text_availability": {
+          "numerator": 15,
+          "denominator": 426,
+          "fraction": 0.035211267605633804
+        },
+        "ocr_cache_coverage_on_scan": {
+          "numerator": 372,
+          "denominator": 372,
+          "fraction": 1.0
+        },
+        "usable_source_geometry_with_compatible_bbox": {
+          "numerator": 3621,
+          "denominator": 3621,
+          "fraction": 1.0
+        },
+        "source_access_coverage": {
+          "numerator": 3621,
+          "denominator": 3621,
+          "fraction": 1.0
+        },
+        "source_access_failure_rate": {
+          "numerator": 0,
+          "denominator": 3621,
+          "fraction": 0.0
+        },
+        "source_row_localization_rate": {
+          "numerator": 3579,
+          "denominator": 3621,
+          "fraction": 0.9884009942004971
+        },
+        "source_related_abstention_rate_access_or_e1": {
+          "numerator": 42,
+          "denominator": 3621,
+          "fraction": 0.0115990057995029
+        }
+      }
+    },
+    "rq1_deployment": {
+      "scope": "AUDIT_INPUT_ONLY_NO_INFERENCE",
+      "integrity": {
+        "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84"
+      },
+      "runtime_seconds_existing": null,
+      "inference_records_all": null,
+      "inference_pages_all": null,
+      "excluded_from_historical_scoring": null,
+      "scoped_pdfs": 8,
+      "eligible_record_pages": {
+        "pages": 122,
+        "native_text_usable": 0,
+        "wordless_scan_proxy": 122,
+        "cache_available": 0,
+        "cache_ambiguous": 0,
+        "raster_majority": 122,
+        "native_words_present": 0,
+        "native_words_but_quality_rejected": 0,
+        "native_words_plus_majority_image": 0,
+        "cache_available_on_wordless_scan": 0,
+        "native_words_zero": 122,
+        "source_geometry_available": 0,
+        "source_geometry_unavailable": 122,
+        "geometry_origin_NATIVE": 122,
+        "scan_covered_by_ocr_geometry": 0,
+        "scan_covered_by_registered_ocr": 0,
+        "native_quality_false_source_geometry_available": 0,
+        "ocr_rotation_changed_dimensions": 0,
+        "counterfactual_NATIVE_PDF_TEXT": 122
+      },
+      "all_pdf_pages": {
+        "pages": 369,
+        "native_text_usable": 0,
+        "wordless_scan_proxy": 361,
+        "cache_available": 0,
+        "cache_ambiguous": 0,
+        "raster_majority": 369,
+        "native_words_present": 8,
+        "native_words_but_quality_rejected": 8,
+        "native_words_plus_majority_image": 8,
+        "cache_available_on_wordless_scan": 0,
+        "native_words_zero": 361
+      },
+      "records": {
+        "eligible": 1114,
+        "inaccessible": 1114,
+        "geometry_bbox_in_frame": 0,
+        "bbox_missing": 0,
+        "bbox_outside_selected_frame": 26,
+        "native_bbox_outside": 26,
+        "native_zero_word_exposed": 1114,
+        "wordless_scan_exposed": 1114,
+        "native_words_but_no_numeric_in_bbox": 0,
+        "usable_native_page_but_no_numeric_in_bbox": 0,
+        "ocr_origin": 0
+      },
+      "mapping_scope": {
+        "values_extracted": 2428,
+        "on_inaccessible_record": 2428
+      },
+      "records_by_geometry": {
+        "counterfactual_NATIVE_PDF_TEXT": 1114
+      },
+      "e1_fail_reasons": {},
+      "abstain_after_e1_reasons": {},
+      "all_abstention_reasons": {},
+      "scoped_documents": {
+        "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf": {
+          "sha256": "5adaee07d5aa1c5a16b2992ac20db480dc03dd9c02e61d0f361e6df479ec7012",
+          "all_pages": {
+            "pages": 46,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 45,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 46,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 45
+          },
+          "eligible_record_pages": 16
+        },
+        "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf": {
+          "sha256": "0c0101d03c634e1b000b48a46e241f10014a62d9fc37b090ea325ca6fa9e29d2",
+          "all_pages": {
+            "pages": 46,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 45,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 46,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 45
+          },
+          "eligible_record_pages": 15
+        },
+        "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf": {
+          "sha256": "1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+          "all_pages": {
+            "pages": 28,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 27,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 28,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 27
+          },
+          "eligible_record_pages": 7
+        },
+        "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf": {
+          "sha256": "d67a1f325640b433ff07cf8123681ea783a9375b6106a3e4d2ec482f9c725180",
+          "all_pages": {
+            "pages": 24,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 23,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 24,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 23
+          },
+          "eligible_record_pages": 7
+        },
+        "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf": {
+          "sha256": "8a02ac8e297c3d7d11af70dc43468fc57a62a422bc003548e3c81d02b7833031",
+          "all_pages": {
+            "pages": 37,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 36,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 37,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 36
+          },
+          "eligible_record_pages": 10
+        },
+        "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme.pdf": {
+          "sha256": "64c3a4de0f2032e0a76ee61ab3bd5cbbc9e031099ac17d5c1e6c1fa2de00cb83",
+          "all_pages": {
+            "pages": 53,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 52,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 53,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 52
+          },
+          "eligible_record_pages": 18
+        },
+        "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf": {
+          "sha256": "e546f23691b8d5d4048823d8202c658d9bf638c7076c98ba2fe95e7fc472d6b3",
+          "all_pages": {
+            "pages": 63,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 62,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 63,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 62
+          },
+          "eligible_record_pages": 27
+        },
+        "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf": {
+          "sha256": "a6155aa757b320b893a78093b0454473f4a581aead225af4eb4ef1fbd6628561",
+          "all_pages": {
+            "pages": 72,
+            "native_text_usable": 0,
+            "wordless_scan_proxy": 71,
+            "cache_available": 0,
+            "cache_ambiguous": 0,
+            "raster_majority": 72,
+            "native_words_present": 1,
+            "native_words_but_quality_rejected": 1,
+            "native_words_plus_majority_image": 1,
+            "cache_available_on_wordless_scan": 0,
+            "native_words_zero": 71
+          },
+          "eligible_record_pages": 22
+        }
+      },
+      "verified_geometry_files": 0,
+      "example_rows": [],
+      "mixed_native_ocr_candidate_examples": [],
+      "mixed_native_ocr_candidate_count": 0,
+      "native_rejected_examples": [],
+      "scored_eligibility_basis": "All RQ1 corpus table rows. No Gold or inference results are used for this deployment diagnostic.",
+      "rates": {
+        "scanned_page_ratio_proxy": {
+          "numerator": 122,
+          "denominator": 122,
+          "fraction": 1.0
+        },
+        "native_text_availability": {
+          "numerator": 0,
+          "denominator": 122,
+          "fraction": 0.0
+        },
+        "ocr_cache_coverage_on_scan": {
+          "numerator": 0,
+          "denominator": 122,
+          "fraction": 0.0
+        },
+        "usable_source_geometry_with_compatible_bbox": {
+          "numerator": 0,
+          "denominator": 1114,
+          "fraction": 0.0
+        },
+        "source_access_coverage": {
+          "numerator": 0,
+          "denominator": 1114,
+          "fraction": 0.0
+        },
+        "source_access_failure_rate": {
+          "numerator": 1114,
+          "denominator": 1114,
+          "fraction": 1.0
+        },
+        "source_row_localization_rate": null,
+        "source_related_abstention_rate_access_or_e1": null
+      }
+    }
+  },
+  "activity": {
+    "source_audit_only": true,
+    "new_sgstr_inference": false,
+    "new_ocr": false,
+    "gold_annotations_changed": false,
+    "historical_outputs_changed": false,
+    "source_implementation_changed": false,
+    "method_freeze_changed": false
+  },
+  "visual_source_checks": [
+    {
+      "dataset": "adaptation_test",
+      "pdf": "chunk/benchmark/data/adaptation/pdf/GAS_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 74,
+      "native_words": 6,
+      "existing_ocr_words": 300,
+      "finding": "Financial tables are visible. The native layer contains only an authentication text fragment."
+    },
+    {
+      "dataset": "final_v1",
+      "pdf": "chunk/benchmark/data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 1,
+      "native_words": 60,
+      "existing_ocr_words": 294,
+      "finding": "A balance sheet is visible. The native layer is the digital signature block."
+    },
+    {
+      "dataset": "rq1_deployment",
+      "pdf": "data/pdf/FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+      "physical_page": 8,
+      "native_words": 0,
+      "finding": "The financial table is visibly rotated in the raster. There are 19 corpus table rows on the page."
+    }
+  ],
+  "historical_total": {
+    "datasets": [
+      "development",
+      "adaptation_dev",
+      "adaptation_test",
+      "final_v1"
+    ],
+    "records": {
+      "eligible": 7356,
+      "accessible": 7356,
+      "geometry_bbox_in_frame": 7352,
+      "bbox_missing": 0,
+      "bbox_outside_selected_frame": 4,
+      "native_bbox_outside": 127,
+      "native_zero_word_exposed": 6750,
+      "wordless_scan_exposed": 6185,
+      "native_words_but_no_numeric_in_bbox": 75,
+      "usable_native_page_but_no_numeric_in_bbox": 16,
+      "ocr_origin": 6809,
+      "row_localized": 7284,
+      "row_not_localized": 72,
+      "abstain_total": 4263,
+      "abstain_direct_source_access": 0,
+      "abstain_e1_with_geometry": 72,
+      "abstain_after_e1_pass": 4191
+    },
+    "record_pages": 878,
+    "page_scope_totals_are_sum_across_splits": true,
+    "mapping_scope": {
+      "mappings_gold": 15518,
+      "on_accessible_record": 15518,
+      "on_localized_row": 15367,
+      "on_unlocalized_row": 151
+    },
+    "inference_records_all": 7420,
+    "excluded_from_historical_scoring": 64
+  }
+}

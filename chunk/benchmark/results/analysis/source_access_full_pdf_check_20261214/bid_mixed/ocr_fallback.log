@@ -1,0 +1,81 @@
+page=7 OSD unreliable (orientation=0 rotation=0 confidence=3.72); evaluating candidates
+page=8 OSD unreliable (orientation=0 rotation=0 confidence=3.49); evaluating candidates
+page=13 OSD unreliable (orientation=0 rotation=0 confidence=0.45); evaluating candidates
+page=14 OSD unreliable (orientation=180 rotation=180 confidence=2.37); evaluating candidates
+page=15 OSD unreliable (orientation=180 rotation=180 confidence=0.32); evaluating candidates
+page=16 OSD unreliable (orientation=0 rotation=0 confidence=0.71); evaluating candidates
+page=17 OSD unreliable (orientation=180 rotation=180 confidence=3.57); evaluating candidates
+page=18 OSD unreliable (orientation=180 rotation=180 confidence=3.12); evaluating candidates
+page=19 OSD unreliable (orientation=0 rotation=0 confidence=3.52); evaluating candidates
+page=20 OSD unreliable (orientation=0 rotation=0 confidence=4.67); evaluating candidates
+page=21 OSD unreliable (orientation=0 rotation=0 confidence=2.48); evaluating candidates
+page=22 OSD unreliable (orientation=0 rotation=0 confidence=3.30); evaluating candidates
+page=23 OSD unreliable (orientation=0 rotation=0 confidence=2.09); evaluating candidates
+page=26 OSD unreliable (orientation=270 rotation=90 confidence=2.24); evaluating candidates
+page=27 OSD unreliable (orientation=0 rotation=0 confidence=3.87); evaluating candidates
+page=28 OSD unreliable (orientation=0 rotation=0 confidence=3.43); evaluating candidates
+page=29 OSD unreliable (orientation=0 rotation=0 confidence=2.59); evaluating candidates
+page=30 OSD unreliable (orientation=0 rotation=0 confidence=1.08); evaluating candidates
+page=33 OSD unreliable (orientation=270 rotation=90 confidence=4.89); evaluating candidates
+SGSTR_INDEPENDENT_PAGE 3/3
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\adaptation\\pdf",
+  "chunking_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-full-pdf-check-wpofthtx",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 13,
+  "pages": 3,
+  "documents": 1,
+  "include_pdf_manifest": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-full-pdf-check-wpofthtx\\selected_pdf.jsonl",
+  "included_source_files": [
+    "BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf"
+  ],
+  "decision_counts": {
+    "ABSTAIN": 10,
+    "RECONCILE": 3
+  },
+  "decision_reason_counts": {
+    "TEMPORAL_APPLICABILITY_UNVERIFIED": 2,
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 3,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 8
+  },
+  "e1_status_counts": {
+    "PASS": 13
+  },
+  "e2_status_counts": {
+    "FAIL": 10,
+    "PASS": 3
+  },
+  "e2_failure_reasons": {
+    "TEMPORAL_APPLICABILITY_UNVERIFIED": 2,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 8
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 13
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 191.60853160000988,
+  "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+  "decisions_sha256": "6964b74ea8451d572ba01defdf2d4e8aa01e87a60bdaad410b4005938db15440",
+  "source_evidence_sha256": "fef6bcca1a8676e05e336d2fc5a2a020845936ed602e34eed2c451544604a23d",
+  "page_processing_sha256": "c2577fe658c7939a0994c5292be684ad21b86789d932ae9320d8c31b75d46445",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": true,
+    "ignore_saved_geometry": true
+  },
+  "source_access_sha256": "e13c26682b5f25ee527ba50444bad304d9953b3274330bfb94bd3a1420a07887"
+}

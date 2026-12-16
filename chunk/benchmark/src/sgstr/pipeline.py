@@ -11,6 +11,7 @@ import json
 import sys
 import time
 from collections import Counter, defaultdict
+from functools import partial
 from pathlib import Path
 
 
@@ -22,13 +23,15 @@ RELATIVE_PATH = HERE / "temporal_pipeline.py"
 DEFAULT_ROOT = ROOT / "chunk" / "benchmark" / "data/adaptation/pdf"
 sys.path.insert(0, str(PIPELINE))
 sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE))
 
 from ablations.pre_hsv import c8_pre_verified_membership_contract
-
 from src.parsing.layout_parser import group_words_into_lines  # noqa: E402
-from src.parsing.pdf_parser import native_words_from_page  # noqa: E402
 from src.parsing.table_layout_parser import detect_financial_table  # noqa: E402
 from src.schemas.models import OCRWord, PipelineConfig  # noqa: E402
+from sgstr_checks.decision import make_final_decision, self_check_constraints
+from sgstr_checks.hsv import c8_parent_group_coverage
+from source_access import add_source_access_arguments, read_cached_page, read_document_source, source_ocr_config
 
 
 def load_module(name: str, path: Path):
@@ -61,18 +64,7 @@ def sha256(path: Path) -> str:
 
 
 def page_geometry(pdf_path: Path, cache_root: Path, document_id: str, page: int) -> tuple[dict, str]:
-    matches = sorted((cache_root / document_id).glob(f"p{page:04d}_*.json"))
-    if len(matches) > 1:
-        raise RuntimeError(f"Ambiguous OCR cache for {document_id} p{page}")
-    if matches:
-        return json.loads(matches[0].read_text(encoding="utf-8")), "OCR_CACHE"
-    import pymupdf
-
-    with pymupdf.open(pdf_path) as document:
-        source_page = document.load_page(page - 1)
-        text = source_page.get_text("text")
-        words, width, height = native_words_from_page(source_page, 250)
-    return {"text": text, "words": [word.to_dict() for word in words], "width": width, "height": height}, "NATIVE_PDF_TEXT"
+    return read_cached_page(pdf_path, cache_root / document_id, page)
 
 
 def main() -> int:
@@ -102,6 +94,7 @@ def main() -> int:
             "'pre_verified_membership' is the frozen ablation."
         ),
     )
+    add_source_access_arguments(parser)
     args = parser.parse_args()
     deferred_root = args.deferred_root.resolve()
     chunking_root = (args.chunking_root or (DEFAULT_ROOT.parent / "chunks" if deferred_root == DEFAULT_ROOT else deferred_root / "chunking")).resolve()
@@ -113,11 +106,10 @@ def main() -> int:
 
     legacy = load_module("independent_folder_legacy", LEGACY_PATH)
     relative = load_module("independent_folder_relative", RELATIVE_PATH)
-    legacy.self_check_constraints()
+    self_check_constraints()
+    hsv_check = c8_parent_group_coverage
     if args.c8_contract == "pre_verified_membership":
-        legacy.c8_parent_group_coverage = (
-            lambda e2: c8_pre_verified_membership_contract(legacy, e2)
-        )
+        hsv_check = partial(c8_pre_verified_membership_contract, legacy)
     included_source_files = None
     if args.include_pdf_manifest:
         manifest_rows = read_jsonl(args.include_pdf_manifest.resolve())
@@ -138,15 +130,21 @@ def main() -> int:
         raise RuntimeError("No table rows matched the requested PDF subset")
     candidates = {row["chunk_id"]: relative.adapt_chunk(row) for row in chunks}
     grouped: dict[tuple[str, int], list[str]] = defaultdict(list)
+    source_candidates: dict[str, dict[int, list[dict]]] = defaultdict(lambda: defaultdict(list))
     for row in chunks:
-        grouped[(str(row["document_id"]), int(row["page"]))].append(str(row["chunk_id"]))
+        document, page, chunk_id = str(row["document_id"]), int(row["page"]), str(row["chunk_id"])
+        grouped[(document, page)].append(chunk_id)
+        source_candidates[document][page].append(candidates[chunk_id])
 
     config = PipelineConfig(table_allow_single_row=True)
     cache_root = chunking_root / "ocr_cache"
     decisions: list[dict] = []
     evidence: list[dict] = []
     pages: list[dict] = []
+    source_audit: list[dict] = []
+    source_documents = {}
     temporal_context_cache: dict[str, dict] = {}
+    ocr_config = source_ocr_config(legacy.repo_config) if args.source_ocr_fallback else None
     started = time.perf_counter()
     for page_index, ((document_id, page), chunk_ids) in enumerate(sorted(grouped.items()), 1):
         sample = candidates[chunk_ids[0]]
@@ -155,15 +153,20 @@ def main() -> int:
             raise FileNotFoundError(pdf_path)
         detail = (sample.get("document_metadata") or {}).get("reporting_period_detail")
         if document_id not in temporal_context_cache:
+            source = read_document_source(
+                pdf_path, document_id, cache_root / document_id, source_candidates[document_id],
+                ocr_config=ocr_config, ignore_saved=args.ignore_source_cache,
+            )
+            source_documents[document_id] = source
+            source_audit.extend(source.audit)
             temporal_context_cache[document_id] = relative.load_document_temporal_context(
-                pdf_path,
-                "independent",
-                document_id,
-                detail,
-                ocr_cache_dir=cache_root / document_id,
+                pdf_path, "independent", document_id, detail, page_texts=source.page_texts,
             )
         temporal_context = temporal_context_cache[document_id]
-        geometry, geometry_source = page_geometry(pdf_path, cache_root, document_id, page)
+        source = source_documents[document_id]
+        geometry, geometry_source = source.table_pages.pop(page)
+        if not source.table_pages:
+            del source_documents[document_id]
         words = [OCRWord.from_dict(word) for word in geometry.get("words") or []]
         layout = detect_financial_table(
             str(geometry.get("text") or ""),
@@ -234,7 +237,7 @@ def main() -> int:
                     )
             if args.semantic_publication_gate:
                 e2 = relative.apply_table_temporal_applicability_gate(e2)
-            decision = legacy.make_final_decision(candidate, e1, e2)
+            decision = make_final_decision(candidate, e1, e2, hsv_check=hsv_check)
             if args.semantic_publication_gate:
                 e2 = relative.finalize_temporal_publication(e2, decision)
             decision.update({
@@ -332,6 +335,12 @@ def main() -> int:
         "accuracy_available": False,
         "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
     }
+    if args.source_ocr_fallback or args.ignore_source_cache:
+        manifest["source_access"] = {"ocr_fallback": args.source_ocr_fallback, "ignore_saved_geometry": args.ignore_source_cache}
+    if source_audit:
+        source_path = args.output_dir / "source_access.jsonl"
+        write_jsonl(source_path, source_audit)
+        manifest["source_access_sha256"] = sha256(source_path)
     (args.output_dir / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8",
     )

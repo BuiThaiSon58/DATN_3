@@ -1,0 +1,199 @@
+{
+  "gold_revision": 124,
+  "gold_sha256": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7",
+  "scoped_candidate_count": 30,
+  "methods": {
+    "native_only": {
+      "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+      "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+      "benchmark_role": "FINAL_INDEPENDENT_GOLD",
+      "development_exclusion_note": "Independent final evaluation on PDF-disjoint inputs.",
+      "population": {
+        "pdf_files": 35,
+        "pdf_files_with_table_rows": 1,
+        "all_table_rows": 30,
+        "gold_approved_rows": 30,
+        "gold_excluded_rows": 0
+      },
+      "subset": {
+        "include_pdf_manifest": null,
+        "included_source_files": []
+      },
+      "decision_counts_on_approved_gold": {
+        "ABSTAIN": 30
+      },
+      "chunk_level": {
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "initial_mismatches": 30,
+        "corrected_mismatches": 0,
+        "mismatch_recovery_rate": 0.0,
+        "false_corrections": 0,
+        "final_correct": 0,
+        "final_accuracy": 0.0,
+        "final_mismatches": 30,
+        "net_correct_gain": 0
+      },
+      "value_mapping_level": {
+        "rows_original_value_exact": 0,
+        "rows_original_value_exact_rate": 0.0,
+        "rows_final_value_exact": 0,
+        "rows_final_value_exact_rate": 0.0
+      },
+      "integrity": {
+        "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+        "inference_gold_accessed": false,
+        "inference_query_accessed": false,
+        "gold_sha256": "e78d5b569f900ee4dd2ac81005d6244db920082f28cfc74d8183ce4ba3e960a1",
+        "chunks_sha256": "4453ebd7bb08b164248290b38d0c52b526a0140bfbe86fcb268575c0d095b8a0",
+        "decisions_sha256": "b22806aca4fa3de26cb2218b8be00aea28fffba1c8c72cace4817802ebb45fe3",
+        "source_evidence_sha256": "5530659ddcb48dda730bd9a536a113c02c9b7179974f5a30bd8df8a404f6daa5",
+        "evaluation_records_sha256": "09ba99405188e625dc6304e7a0aa3404bf0872b2c8b979b49ee43eb85ad17791"
+      }
+    },
+    "current_cached": {
+      "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+      "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+      "benchmark_role": "FINAL_INDEPENDENT_GOLD",
+      "development_exclusion_note": "Independent final evaluation on PDF-disjoint inputs.",
+      "population": {
+        "pdf_files": 35,
+        "pdf_files_with_table_rows": 1,
+        "all_table_rows": 30,
+        "gold_approved_rows": 30,
+        "gold_excluded_rows": 0
+      },
+      "subset": {
+        "include_pdf_manifest": null,
+        "included_source_files": []
+      },
+      "decision_counts_on_approved_gold": {
+        "RECONCILE": 30
+      },
+      "chunk_level": {
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "initial_mismatches": 30,
+        "corrected_mismatches": 30,
+        "mismatch_recovery_rate": 1.0,
+        "false_corrections": 0,
+        "final_correct": 30,
+        "final_accuracy": 1.0,
+        "final_mismatches": 0,
+        "net_correct_gain": 30
+      },
+      "value_mapping_level": {
+        "rows_original_value_exact": 0,
+        "rows_original_value_exact_rate": 0.0,
+        "rows_final_value_exact": 30,
+        "rows_final_value_exact_rate": 1.0
+      },
+      "integrity": {
+        "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+        "inference_gold_accessed": false,
+        "inference_query_accessed": false,
+        "gold_sha256": "e78d5b569f900ee4dd2ac81005d6244db920082f28cfc74d8183ce4ba3e960a1",
+        "chunks_sha256": "4453ebd7bb08b164248290b38d0c52b526a0140bfbe86fcb268575c0d095b8a0",
+        "decisions_sha256": "09e2653d4182f86b39f99031a8587c9e7e3a9d6283d184ec9e16b7d50360c841",
+        "source_evidence_sha256": "b964e0810afd4f1fbde56aea8a83f17814b485a7db0783db02ef0d220f777864",
+        "evaluation_records_sha256": "b280fdf3a5de049a6067957c109569134587fb17ef568c40941c2b3a69723c0b"
+      }
+    },
+    "cache_free_ocr": {
+      "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+      "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+      "benchmark_role": "FINAL_INDEPENDENT_GOLD",
+      "development_exclusion_note": "Independent final evaluation on PDF-disjoint inputs.",
+      "population": {
+        "pdf_files": 35,
+        "pdf_files_with_table_rows": 1,
+        "all_table_rows": 30,
+        "gold_approved_rows": 30,
+        "gold_excluded_rows": 0
+      },
+      "subset": {
+        "include_pdf_manifest": null,
+        "included_source_files": []
+      },
+      "decision_counts_on_approved_gold": {
+        "RECONCILE": 30
+      },
+      "chunk_level": {
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "initial_mismatches": 30,
+        "corrected_mismatches": 30,
+        "mismatch_recovery_rate": 1.0,
+        "false_corrections": 0,
+        "final_correct": 30,
+        "final_accuracy": 1.0,
+        "final_mismatches": 0,
+        "net_correct_gain": 30
+      },
+      "value_mapping_level": {
+        "rows_original_value_exact": 0,
+        "rows_original_value_exact_rate": 0.0,
+        "rows_final_value_exact": 30,
+        "rows_final_value_exact_rate": 1.0
+      },
+      "integrity": {
+        "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+        "inference_gold_accessed": false,
+        "inference_query_accessed": false,
+        "gold_sha256": "e78d5b569f900ee4dd2ac81005d6244db920082f28cfc74d8183ce4ba3e960a1",
+        "chunks_sha256": "4453ebd7bb08b164248290b38d0c52b526a0140bfbe86fcb268575c0d095b8a0",
+        "decisions_sha256": "09e2653d4182f86b39f99031a8587c9e7e3a9d6283d184ec9e16b7d50360c841",
+        "source_evidence_sha256": "746db2a32e4c0fb11aad6936928c891426cc50274fe49837a89585251b7c2b61",
+        "evaluation_records_sha256": "b280fdf3a5de049a6067957c109569134587fb17ef568c40941c2b3a69723c0b"
+      }
+    },
+    "cached_with_ocr": {
+      "schema_version": "deferred_35pdf_sgstr_gold_evaluation_v1",
+      "status": "EVALUATION_COMPLETE_AFTER_GOLD_OPEN",
+      "benchmark_role": "FINAL_INDEPENDENT_GOLD",
+      "development_exclusion_note": "Independent final evaluation on PDF-disjoint inputs.",
+      "population": {
+        "pdf_files": 35,
+        "pdf_files_with_table_rows": 1,
+        "all_table_rows": 30,
+        "gold_approved_rows": 30,
+        "gold_excluded_rows": 0
+      },
+      "subset": {
+        "include_pdf_manifest": null,
+        "included_source_files": []
+      },
+      "decision_counts_on_approved_gold": {
+        "RECONCILE": 30
+      },
+      "chunk_level": {
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "initial_mismatches": 30,
+        "corrected_mismatches": 30,
+        "mismatch_recovery_rate": 1.0,
+        "false_corrections": 0,
+        "final_correct": 30,
+        "final_accuracy": 1.0,
+        "final_mismatches": 0,
+        "net_correct_gain": 30
+      },
+      "value_mapping_level": {
+        "rows_original_value_exact": 0,
+        "rows_original_value_exact_rate": 0.0,
+        "rows_final_value_exact": 30,
+        "rows_final_value_exact_rate": 1.0
+      },
+      "integrity": {
+        "inference_status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+        "inference_gold_accessed": false,
+        "inference_query_accessed": false,
+        "gold_sha256": "e78d5b569f900ee4dd2ac81005d6244db920082f28cfc74d8183ce4ba3e960a1",
+        "chunks_sha256": "4453ebd7bb08b164248290b38d0c52b526a0140bfbe86fcb268575c0d095b8a0",
+        "decisions_sha256": "09e2653d4182f86b39f99031a8587c9e7e3a9d6283d184ec9e16b7d50360c841",
+        "source_evidence_sha256": "b964e0810afd4f1fbde56aea8a83f17814b485a7db0783db02ef0d220f777864",
+        "evaluation_records_sha256": "b280fdf3a5de049a6067957c109569134587fb17ef568c40941c2b3a69723c0b"
+      }
+    }
+  }
+}

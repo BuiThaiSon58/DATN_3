@@ -1,0 +1,63 @@
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-source-pilot-u1rjtqej\\pdf",
+  "chunking_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-source-pilot-u1rjtqej\\chunks",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 74,
+  "pages": 5,
+  "documents": 5,
+  "include_pdf_manifest": null,
+  "included_source_files": [],
+  "decision_counts": {
+    "ABSTAIN": 45,
+    "KEEP_VERIFIED": 29
+  },
+  "decision_reason_counts": {
+    "DURATION_CUE_SCOPE_UNVERIFIED": 2,
+    "HEADER_CONTEXT_INCOMPLETE": 35,
+    "NO_UNIQUE_ROW_MATCH": 1,
+    "TABLE_REGION_NOT_LOCALIZED": 7,
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 29
+  },
+  "e1_status_counts": {
+    "PASS": 66,
+    "FAIL": 8
+  },
+  "e2_status_counts": {
+    "FAIL": 45,
+    "PASS": 29
+  },
+  "e2_failure_reasons": {
+    "DURATION_CUE_SCOPE_UNVERIFIED": 2,
+    "HEADER_CONTEXT_INCOMPLETE": 35,
+    "E1_NOT_SUCCESSFUL": 8
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 74
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 4.219630299980054,
+  "chunks_sha256": "307e8919d6bca1fb5084962b1abadc0907a72476a8ca921d49e2a340fda8c992",
+  "decisions_sha256": "ec995f3d9e6739109fe85c362de80c0195338a2cacca6605f5caa653846819aa",
+  "source_evidence_sha256": "cd78d360b058bbdad8df442469856f04e3de947ee701713a4e3752b09dabb717",
+  "page_processing_sha256": "4153b089d09e5b70be79458365d43493bac797b8e9816ca9d9c1e47b11cac454",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": true,
+    "ignore_saved_geometry": false
+  },
+  "source_access_sha256": "82ad68450afcd69ef04a80cba936e6c1accf3bb93affb4646083abc1ef28e51d"
+}

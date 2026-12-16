@@ -193,6 +193,26 @@
     "tables/adaptation/metrics.csv": {
       "path": "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/metrics.csv",
       "sha256": "2b9f96c58d9378cc427dc0626ca998a9aab4eea7bf3f4de127c21a882e337dd8"
+    },
+    "figures/adaptation/fig10_adaptation_test_gold124.png": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig10_adaptation_test_gold124.png",
+      "sha256": "df2199dc725858fc177180c4081d5a6ab84bd9e6a3653556f0749b770ac22de3",
+      "dataset": "adaptation",
+      "cohort": "test",
+      "source": {
+        "path": "chunk/benchmark/results/begin_period_v1_1/adaptation_gold124_rescore_20261128/OVERALL_COMPARISON.json",
+        "sha256": "fafe61a50e2ebff6bded9cc195f69506ff90e9d8c7f82ac1aa4df1c7332383fd"
+      }
+    },
+    "figures/adaptation/fig10_adaptation_test_gold124.pdf": {
+      "path": "chunk/benchmark/results/thesis_results/figures/adaptation/fig10_adaptation_test_gold124.pdf",
+      "sha256": "b1fbc60d6d81a1d11e0b8b8e3c5403260d17ba444e2c3ea95b73586b2b7f31dc",
+      "dataset": "adaptation",
+      "cohort": "test",
+      "source": {
+        "path": "chunk/benchmark/results/begin_period_v1_1/adaptation_gold124_rescore_20261128/OVERALL_COMPARISON.json",
+        "sha256": "fafe61a50e2ebff6bded9cc195f69506ff90e9d8c7f82ac1aa4df1c7332383fd"
+      }
     }
   }
 }

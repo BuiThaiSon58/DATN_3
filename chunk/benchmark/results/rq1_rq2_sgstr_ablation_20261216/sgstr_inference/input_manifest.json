@@ -1,0 +1,25 @@
+{
+  "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "pdf_sha256": {
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "5adaee07d5aa1c5a16b2992ac20db480dc03dd9c02e61d0f361e6df479ec7012",
+    "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf": "0c0101d03c634e1b000b48a46e241f10014a62d9fc37b090ea325ca6fa9e29d2",
+    "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf": "1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+    "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf": "d67a1f325640b433ff07cf8123681ea783a9375b6106a3e4d2ec482f9c725180",
+    "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf": "8a02ac8e297c3d7d11af70dc43468fc57a62a422bc003548e3c81d02b7833031",
+    "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme.pdf": "64c3a4de0f2032e0a76ee61ab3bd5cbbc9e031099ac17d5c1e6c1fa2de00cb83",
+    "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf": "e546f23691b8d5d4048823d8202c658d9bf638c7076c98ba2fe95e7fc472d6b3",
+    "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf": "a6155aa757b320b893a78093b0454473f4a581aead225af4eb4ef1fbd6628561"
+  },
+  "runner_sha256": "4f2f4eb46af20dd31462df287c2ba0cdda5f22366f8f79a1338915046a948c42",
+  "source_access_sha256": "df3fdded8c6c9b39ad2a9b259c8402b09e8f0ae134c47a215af39f9f88453255",
+  "begin_period_sha256": "38a97b54f65ef6a938abbecfda9f4e34c85961c4b07ccf44ad9f90588364d391",
+  "flags": [
+    "--e2-change-level",
+    "SEMANTIC_V3",
+    "--c8-contract",
+    "verified_membership",
+    "--semantic-publication-gate",
+    "--source-ocr-fallback"
+  ],
+  "ocr_threads_per_process": "1"
+}

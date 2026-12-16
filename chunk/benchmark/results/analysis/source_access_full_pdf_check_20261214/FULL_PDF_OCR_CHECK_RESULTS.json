@@ -1,0 +1,208 @@
+{
+  "scope": "Two intact physical source PDFs. Cache ignored in both arms. Gold not accessed. No new inference on Final v1/v2.",
+  "pdf_checks": {
+    "bid_mixed": {
+      "pdf": "chunk/benchmark/data/adaptation/pdf/BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+      "pdf_sha256": "52b8a37dc84ef8d83fb515a38a931692a71cf1450b99ae5aeb9134f1c4b734d3",
+      "table_rows": 13,
+      "table_pages": 3,
+      "pdf_pages": 34,
+      "native_quality_page_counts": {
+        "wordless": 32,
+        "sparse_or_invalid_native": 0,
+        "usable_native": 2
+      },
+      "native_only": {
+        "pages_by_geometry": {
+          "NATIVE_PDF_TEXT": 3
+        },
+        "rows_by_geometry": {
+          "NATIVE_PDF_TEXT": 13
+        },
+        "e1_rows_localized": 0,
+        "e2_rows_resolved": 0,
+        "decision_counts": {
+          "ABSTAIN": 13
+        },
+        "abstain_reasons": {
+          "NO_UNIQUE_ROW_MATCH": 13
+        },
+        "runtime_seconds": 0.04962889998569153,
+        "source_processing_sha256": null
+      },
+      "ocr_fallback": {
+        "pages_by_geometry": {
+          "OCR_FALLBACK": 3
+        },
+        "rows_by_geometry": {
+          "OCR_FALLBACK": 13
+        },
+        "e1_rows_localized": 13,
+        "e2_rows_resolved": 3,
+        "decision_counts": {
+          "ABSTAIN": 10,
+          "RECONCILE": 3
+        },
+        "abstain_reasons": {
+          "TEMPORAL_APPLICABILITY_UNVERIFIED": 2,
+          "DURATION_CUE_SCOPE_UNVERIFIED": 8
+        },
+        "runtime_seconds": 191.60853160000988,
+        "source_processing_sha256": "e13c26682b5f25ee527ba50444bad304d9953b3274330bfb94bd3a1420a07887"
+      },
+      "document_source_counts": {
+        "NATIVE_PDF_TEXT": 2,
+        "OCR_FALLBACK": 32
+      },
+      "ocr_status_counts": {
+        "NOT_NEEDED": 2,
+        "USED": 32
+      },
+      "ocr_used_on_wordless_table_pages": {
+        "count": 3,
+        "total": 3
+      },
+      "ocr_used_on_native_inadequate_nonempty_pages": [],
+      "usable_native_pages_retained": [
+        1,
+        2
+      ],
+      "newly_localized_rows": 13,
+      "lost_localizations": 0,
+      "changed_decisions": 3,
+      "table_source_checks": [
+        {
+          "page": 24,
+          "source": "OCR_FALLBACK",
+          "word_count": 336,
+          "ocr_rotation": 0
+        },
+        {
+          "page": 27,
+          "source": "OCR_FALLBACK",
+          "word_count": 324,
+          "ocr_rotation": 0
+        },
+        {
+          "page": 34,
+          "source": "OCR_FALLBACK",
+          "word_count": 157,
+          "ocr_rotation": 0
+        }
+      ]
+    },
+    "fpt_rq1_scan": {
+      "pdf": "data/pdf/FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+      "pdf_sha256": "1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+      "table_rows": 101,
+      "table_pages": 7,
+      "pdf_pages": 28,
+      "native_quality_page_counts": {
+        "wordless": 27,
+        "sparse_or_invalid_native": 1,
+        "usable_native": 0
+      },
+      "native_only": {
+        "pages_by_geometry": {
+          "NATIVE_PDF_TEXT": 7
+        },
+        "rows_by_geometry": {
+          "NATIVE_PDF_TEXT": 101
+        },
+        "e1_rows_localized": 0,
+        "e2_rows_resolved": 0,
+        "decision_counts": {
+          "ABSTAIN": 101
+        },
+        "abstain_reasons": {
+          "NO_UNIQUE_ROW_MATCH": 101
+        },
+        "runtime_seconds": 0.02563940000254661,
+        "source_processing_sha256": null
+      },
+      "ocr_fallback": {
+        "pages_by_geometry": {
+          "OCR_FALLBACK": 7
+        },
+        "rows_by_geometry": {
+          "OCR_FALLBACK": 101
+        },
+        "e1_rows_localized": 101,
+        "e2_rows_resolved": 85,
+        "decision_counts": {
+          "KEEP_VERIFIED": 69,
+          "RECONCILE": 16,
+          "ABSTAIN": 16
+        },
+        "abstain_reasons": {
+          "DURATION_CUE_SCOPE_UNVERIFIED": 4,
+          "HEADER_CONTEXT_INCOMPLETE": 5,
+          "OCR_DATE_TOKEN_INVALID": 7
+        },
+        "runtime_seconds": 162.0870274999761,
+        "source_processing_sha256": "22d20e6a403aec626ed965d104cd202f10becafe51eadb64bb4be69a61ba1c40"
+      },
+      "document_source_counts": {
+        "OCR_FALLBACK": 28
+      },
+      "ocr_status_counts": {
+        "USED": 28
+      },
+      "ocr_used_on_wordless_table_pages": {
+        "count": 7,
+        "total": 7
+      },
+      "ocr_used_on_native_inadequate_nonempty_pages": [
+        1
+      ],
+      "usable_native_pages_retained": [],
+      "newly_localized_rows": 101,
+      "lost_localizations": 0,
+      "changed_decisions": 85,
+      "table_source_checks": [
+        {
+          "page": 4,
+          "source": "OCR_FALLBACK",
+          "word_count": 499,
+          "ocr_rotation": 0
+        },
+        {
+          "page": 5,
+          "source": "OCR_FALLBACK",
+          "word_count": 394,
+          "ocr_rotation": 0
+        },
+        {
+          "page": 6,
+          "source": "OCR_FALLBACK",
+          "word_count": 324,
+          "ocr_rotation": 0
+        },
+        {
+          "page": 15,
+          "source": "OCR_FALLBACK",
+          "word_count": 354,
+          "ocr_rotation": 0
+        },
+        {
+          "page": 21,
+          "source": "OCR_FALLBACK",
+          "word_count": 279,
+          "ocr_rotation": 0
+        },
+        {
+          "page": 26,
+          "source": "OCR_FALLBACK",
+          "word_count": 451,
+          "ocr_rotation": 0
+        },
+        {
+          "page": 28,
+          "source": "OCR_FALLBACK",
+          "word_count": 405,
+          "ocr_rotation": 0
+        }
+      ]
+    }
+  }
+}

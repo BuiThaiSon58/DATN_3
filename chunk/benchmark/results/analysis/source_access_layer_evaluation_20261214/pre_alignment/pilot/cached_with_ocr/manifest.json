@@ -1,0 +1,60 @@
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-source-pilot-lh5j095d\\pdf",
+  "chunking_root": "C:\\Users\\bts18\\AppData\\Local\\Temp\\sgstr-source-pilot-lh5j095d\\chunks",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 45,
+  "pages": 4,
+  "documents": 4,
+  "include_pdf_manifest": null,
+  "included_source_files": [],
+  "decision_counts": {
+    "ABSTAIN": 45
+  },
+  "decision_reason_counts": {
+    "DURATION_CUE_SCOPE_UNVERIFIED": 2,
+    "HEADER_CONTEXT_INCOMPLETE": 35,
+    "NO_UNIQUE_ROW_MATCH": 1,
+    "TABLE_REGION_NOT_LOCALIZED": 7
+  },
+  "e1_status_counts": {
+    "PASS": 37,
+    "FAIL": 8
+  },
+  "e2_status_counts": {
+    "FAIL": 45
+  },
+  "e2_failure_reasons": {
+    "DURATION_CUE_SCOPE_UNVERIFIED": 2,
+    "HEADER_CONTEXT_INCOMPLETE": 35,
+    "E1_NOT_SUCCESSFUL": 8
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 45
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 2.338682700006757,
+  "chunks_sha256": "f0d1c9e7271a61e733f98cf872415eeb12de3570c9336887aa22ae4ddf8ee9f3",
+  "decisions_sha256": "ba1b21c5701d15774128a81e28efda8faa9cbdae7a20c96257a70e487db1ec59",
+  "source_evidence_sha256": "a5d8de88eddc2feccb9c9e687cd79a53e9194fb268214fdf284c78851c03fc9d",
+  "page_processing_sha256": "588d27d7024da7dd617ba6292c87695ddc56627bb49c5fedba919730bb30f955",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": true,
+    "ignore_saved_geometry": false
+  },
+  "source_access_sha256": "a17af0ffcfb8eea0d9c60acc73f99ddbdad2638fafd83d74072488e7752d6685"
+}

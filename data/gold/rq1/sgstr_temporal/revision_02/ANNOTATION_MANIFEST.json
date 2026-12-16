@@ -1,0 +1,238 @@
+{
+  "study": "SG-STR RQ1 corpus temporal accuracy",
+  "annotation_version": "rq1_pdf_temporal_gold_v2",
+  "locked_annotation_sha256": "3201654996256d16f98aca14bf70411fddcbd367a0261a1295227c8787d37b28",
+  "annotation_completed_at": "2026-12-16T22:25:04.310910+07:00",
+  "predictions_consulted_for_annotation": false,
+  "chunk_population_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "chunk_population": 2383,
+  "table_chunk_population": 1114,
+  "source_page_count": 122,
+  "gold_status_by_row": {
+    "SOURCE_VERIFIED": 1099,
+    "SOURCE_VERIFIED_MULTI_PERIOD": 15
+  },
+  "verified_value_mappings": 2398,
+  "manual_visual_review_rows": 42,
+  "rescan_crop_matches": 27,
+  "numeric_ocr_discrepancy_cells_kept_for_temporal_scoring": 26,
+  "source_verification_method": "Source PDF page and table region header inspection; value order linked to physical cells; cross-check with already adjudicated RQ2 source conditions.",
+  "rq2_crosscheck": {
+    "source": "data\\gold\\rq2\\source_eligibility\\temporal_source_adjudication.jsonl",
+    "sha256": "45f5289adcece1f0d35bd7207b103f610f9f03ed1538f74192904676e27b60f6",
+    "checked": 13,
+    "conflicts": 0
+  },
+  "source_pdf_manifest": [
+    {
+      "pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "sha256": "5adaee07d5aa1c5a16b2992ac20db480dc03dd9c02e61d0f361e6df479ec7012",
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        23,
+        25,
+        29,
+        31,
+        32,
+        34,
+        35,
+        38,
+        41
+      ],
+      "status": {
+        "SOURCE_VERIFIED": 150
+      }
+    },
+    {
+      "pdf": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+      "sha256": "0c0101d03c634e1b000b48a46e241f10014a62d9fc37b090ea325ca6fa9e29d2",
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        24,
+        26,
+        29,
+        31,
+        32,
+        33,
+        35,
+        36,
+        39,
+        41
+      ],
+      "status": {
+        "SOURCE_VERIFIED": 147
+      }
+    },
+    {
+      "pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+      "sha256": "1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+      "pages": [
+        4,
+        5,
+        6,
+        15,
+        21,
+        26,
+        28
+      ],
+      "status": {
+        "SOURCE_VERIFIED": 101
+      }
+    },
+    {
+      "pdf": "HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "sha256": "d67a1f325640b433ff07cf8123681ea783a9375b6106a3e4d2ec482f9c725180",
+      "pages": [
+        2,
+        3,
+        5,
+        12,
+        21,
+        22,
+        24
+      ],
+      "status": {
+        "SOURCE_VERIFIED": 58
+      }
+    },
+    {
+      "pdf": "HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "sha256": "8a02ac8e297c3d7d11af70dc43468fc57a62a422bc003548e3c81d02b7833031",
+      "pages": [
+        4,
+        5,
+        7,
+        20,
+        26,
+        27,
+        30,
+        31,
+        32,
+        33
+      ],
+      "status": {
+        "SOURCE_VERIFIED": 63
+      }
+    },
+    {
+      "pdf": "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme.pdf",
+      "sha256": "64c3a4de0f2032e0a76ee61ab3bd5cbbc9e031099ac17d5c1e6c1fa2de00cb83",
+      "pages": [
+        8,
+        10,
+        11,
+        12,
+        27,
+        28,
+        31,
+        35,
+        37,
+        38,
+        40,
+        42,
+        45,
+        46,
+        47,
+        48,
+        49,
+        52
+      ],
+      "status": {
+        "SOURCE_VERIFIED": 169,
+        "SOURCE_VERIFIED_MULTI_PERIOD": 4
+      }
+    },
+    {
+      "pdf": "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf",
+      "sha256": "e546f23691b8d5d4048823d8202c658d9bf638c7076c98ba2fe95e7fc472d6b3",
+      "pages": [
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        20,
+        35,
+        36,
+        38,
+        39,
+        43,
+        44,
+        45,
+        46,
+        48,
+        50,
+        51,
+        54,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "status": {
+        "SOURCE_VERIFIED": 224,
+        "SOURCE_VERIFIED_MULTI_PERIOD": 6
+      }
+    },
+    {
+      "pdf": "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf",
+      "sha256": "a6155aa757b320b893a78093b0454473f4a581aead225af4eb4ef1fbd6628561",
+      "pages": [
+        11,
+        12,
+        13,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        48,
+        50,
+        51,
+        55,
+        56,
+        59,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "status": {
+        "SOURCE_VERIFIED": 187,
+        "SOURCE_VERIFIED_MULTI_PERIOD": 5
+      }
+    }
+  ],
+  "parent_annotation_path": "data/gold/rq1/sgstr_temporal/value_period_gold.jsonl",
+  "parent_annotation_sha256": "2c6818e7c010f6b3787d3c3c128e3b57dca227cb9409c27af38fd96022378a86",
+  "multi_period_outside_single_period_metric": 15,
+  "followup_counts": {
+    "opening_rows_verified": 22,
+    "opening_rows_with_scoped_comparative": 14,
+    "two_dates_shared_cells_rows": 14,
+    "opening_and_period_average_row": 1
+  },
+  "followup_sha256": "a09113c542e0f029c4ce2d6595323fa7f608e3c9352ddc32f2400d11ad5b2788",
+  "multi_period_annotations_sha256": "0da62f02fb516a1db8fd71fe82af096700b606362db39d01b5857845ce5210a9",
+  "previous_scored_rows_unchanged": 1077,
+  "followup_predictions_consulted": false
+}

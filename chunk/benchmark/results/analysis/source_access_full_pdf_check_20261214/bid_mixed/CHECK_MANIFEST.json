@@ -1,0 +1,221 @@
+{
+  "case": "bid_mixed",
+  "pdf": "chunk/benchmark/data/adaptation/pdf/BID_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+  "pdf_sha256": "52b8a37dc84ef8d83fb515a38a931692a71cf1450b99ae5aeb9134f1c4b734d3",
+  "original_pdf_not_sliced": true,
+  "chunks": "chunk/benchmark/data/adaptation/chunks/chunks_clean.jsonl",
+  "chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+  "table_rows": 13,
+  "table_pages": 3,
+  "pdf_pages": 34,
+  "native_inspection": [
+    {
+      "page": 1,
+      "native_words": 398,
+      "native_text_usable": true,
+      "table_page": false
+    },
+    {
+      "page": 2,
+      "native_words": 110,
+      "native_text_usable": true,
+      "table_page": false
+    },
+    {
+      "page": 3,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 4,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 5,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 6,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 7,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 8,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 9,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 10,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 11,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 12,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 13,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 14,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 15,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 16,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 17,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 18,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 19,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 20,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 21,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 22,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 23,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 24,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    },
+    {
+      "page": 25,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 26,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 27,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    },
+    {
+      "page": 28,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 29,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 30,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 31,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 32,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 33,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": false
+    },
+    {
+      "page": 34,
+      "native_words": 0,
+      "native_text_usable": false,
+      "table_page": true
+    }
+  ],
+  "source_access_sha256": "df3fdded8c6c9b39ad2a9b259c8402b09e8f0ae134c47a215af39f9f88453255",
+  "runner_sha256": "4f2f4eb46af20dd31462df287c2ba0cdda5f22366f8f79a1338915046a948c42",
+  "gold_used": false,
+  "ignored_existing_cache_in_both_arms": true
+}
