@@ -1,7 +1,8 @@
 # Geometry-complete chunking pipeline
 
-Đây là bản sao độc lập của pipeline chunking cũ, được tạo để xây benchmark
-RQ1c mà không sửa `src/` hoặc các artifact đã khóa.
+Thư mục này giữ lệnh dựng benchmark RQ1c và kiểm thử của phiên bản có hình học.
+Triển khai nằm trong [src/geometry](../../src/geometry) và dùng chung các module
+OCR, phân tích văn bản và metadata từ `src/`.
 
 ## Khác biệt so với pipeline cũ
 
@@ -16,7 +17,7 @@ RQ1c mà không sửa `src/` hoặc các artifact đã khóa.
 4. Structured row có `localization_status=SOURCE_GEOMETRY_COMPLETE`; fallback
    của pdfplumber được đánh dấu `FALLBACK_NO_GEOMETRY` và không được dùng như
    một localization thành công.
-5. Output chuẩn duy nhất nằm tại `chunk/benchmark/chunking/`. Runner kiểm tra source
+5. Output benchmark nằm tại `chunk/benchmark/data/development/chunks/`. Runner kiểm tra source
    tree cũ, config, metadata, chunks và frozen pool/lock trước/sau chạy.
 6. Ngày dùng dấu chấm như `30.9.2025` và lỗi text layer có cấu trúc đầy đủ như
    `30t09t2025` được chuẩn hóa sau khi kiểm tra lịch. Chuỗi không duy nhất như

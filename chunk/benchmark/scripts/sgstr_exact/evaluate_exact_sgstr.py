@@ -17,7 +17,7 @@ BENCH = ROOT / "chunk" / "benchmark"
 RELATIVE_SCRIPTS = Path(__file__).resolve().parents[1] / "sgstr_relative"
 sys.path.insert(0, str(RELATIVE_SCRIPTS))
 
-from failure_taxonomy import FAILURE_GROUPS, classify_failure_reason  # noqa: E402
+from src.sgstr.failure_taxonomy import FAILURE_GROUPS, classify_failure_reason  # noqa: E402
 
 
 def read_jsonl(path: Path) -> list[dict]:

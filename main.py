@@ -1,15 +1,8 @@
-"""Run the locked BM25 Top-100 pipeline or the paired SG-STR experiment."""
+"""Run the project from a single command-line entry point."""
 
-import sys
-
-from src.pipeline import run
+from src.cli import main
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["--sgstr-ablation"]:
-        from src.rq_sgstr_pipeline import main
-
-        main(sys.argv[2:])
-    else:
-        run()
+    raise SystemExit(main())
 

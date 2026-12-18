@@ -1,0 +1,4 @@
+ocr_dpi: 250
+ocr_languages: [vie, eng]
+tesseract_cmd: 'C:\Program Files\Tesseract-OCR\tesseract.exe'
+tessdata_dir: data/tessdata

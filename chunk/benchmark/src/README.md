@@ -1,17 +1,16 @@
 # Mã nguồn benchmark
 
-- `sgstr/` chứa mã phương pháp trong workspace.
-- `baselines/` và `ablations/` chứa mã cho cấu hình đối chứng và ablation.
+- `sgstr/` giữ điểm chạy tương thích cho các lệnh benchmark. Mã dùng chung nằm trong [src/sgstr](../../../src/sgstr/README.md).
+- `baselines/` chứa mã đối chứng. Quy tắc Pre-HSV của workspace nằm trong `src/sgstr/checks/`.
 - `evaluation/` chứa evaluator đã khóa checksum trong Method Freeze.
 
-Trong `sgstr_checks/`, [hsv.py](sgstr_checks/hsv.py) chứa kiểm tra phạm vi tiêu đề cha (C8),
-[tcc.py](sgstr_checks/tcc.py) chứa kiểm tra xung đột kỳ (C7), và
-[decision.py](sgstr_checks/decision.py) thực hiện quyết định cho cả dòng.
-[period_keys.py](sgstr_checks/period_keys.py) chuẩn hóa khóa kỳ dùng chung. Runner workspace
+Trong [checks](../../../src/sgstr/checks), `hsv.py` chứa kiểm tra phạm vi tiêu đề cha (C8),
+`tcc.py` chứa kiểm tra xung đột kỳ (C7), `decision.py` thực hiện quyết định cho cả dòng,
+và `period_keys.py` chuẩn hóa khóa kỳ dùng chung. Runner workspace
 gọi các module này trực tiếp. Runner RQ1c giữ giao diện tương thích cho SRL,
 căn chỉnh ban đầu và các lệnh cũ.
 
-`sgstr/source_access.py` quản lý dữ liệu nguồn theo tài liệu và trang. Runner
+[source_access.py](../../../src/sgstr/source_access.py) quản lý dữ liệu nguồn theo tài liệu và trang. Runner
 độc lập và runner Development cùng dùng module này cho hình học bảng và văn
 bản ngữ cảnh. Thêm `--source-ocr-fallback` để OCR khi hình học có sẵn không đáp
 ứng dữ liệu đầu vào và lớp chữ PDF chưa đủ cho bảng. Kết quả OCR được dùng lại

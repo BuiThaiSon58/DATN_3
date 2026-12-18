@@ -45,6 +45,20 @@ class BM25Index:
             for term, frequency in document_frequency.items()
         }
 
+    @classmethod
+    def from_statistics(cls, chunks: list[dict[str, Any]], statistics: dict) -> "BM25Index":
+        index = cls.__new__(cls)
+        index.chunks = chunks
+        index.k1 = 1.5
+        index.b = 0.75
+        index.term_frequencies = [Counter(values) for values in statistics["term_frequencies"]]
+        index.lengths = statistics["lengths"]
+        if len(index.term_frequencies) != len(chunks) or len(index.lengths) != len(chunks):
+            raise ValueError("BM25 statistics do not match the indexed chunk count")
+        index.average_length = statistics["average_length"]
+        index.idf = statistics["idf"]
+        return index
+
     def scores(self, query: str) -> list[float]:
         terms = set(tokenize(query))
         scores: list[float] = []

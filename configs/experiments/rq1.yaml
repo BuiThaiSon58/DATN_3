@@ -1,0 +1,7 @@
+pool: data/gold/rq1/query_candidates_top100.jsonl
+lock: data/gold/rq1/query_candidates_top100.lock.json
+candidate_annotations: data/gold/rq1/candidate_annotations.jsonl
+candidate_provenance: data/gold/rq1/candidate_provenance.jsonl
+frozen_pool_sha256: b400039ea55ad3d94f42af4b109588b90edcefaccf518649ef5a00b8bf68b36a
+frozen_lock_sha256: 57fb8e7261efb486ca7844c6d16e7e098023354cb76d9d6a371d3bcc6bcf14b4
+provenance_modes: [extracted]

@@ -19,10 +19,10 @@ BENCH = ROOT / "chunk" / "benchmark"
 PIPELINE = ROOT / "chunk" / "pipeline_v2"
 LEGACY = ROOT / "data" / "gold" / "rq1" / "rq1c_audit" / "experiment" / "run_rq1c.py"
 RELATIVE_RUNNER = HERE / "run_relative_sgstr.py"
-sys.path.insert(0, str(PIPELINE))
+sys.path.insert(0, str(ROOT))
 
 from src.parsing.layout_parser import group_words_into_lines  # noqa: E402
-from src.parsing.table_layout_parser import detect_financial_table  # noqa: E402
+from src.geometry.parsing.table_layout_parser import detect_financial_table  # noqa: E402
 from src.schemas.models import OCRWord, PipelineConfig  # noqa: E402
 
 

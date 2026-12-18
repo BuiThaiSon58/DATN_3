@@ -27,9 +27,9 @@ if str(ROOT) not in sys.path:
 
 from src.utils.provenance_matching import period_key
 import config
-from src.evaluation.ranking_metrics import evaluate_rankings
-from src.hard_filtering.hard_filter import run_hard_filtering
-from src.soft_reranking.soft_reranker import run_soft_reranking
+from experiments.rq1.metrics.ranking_metrics import evaluate_rankings
+from src.retrieval.hard_filter import run_hard_filtering
+from src.retrieval.soft_reranker import run_soft_reranking
 
 
 OUT = Path(__file__).resolve().parent

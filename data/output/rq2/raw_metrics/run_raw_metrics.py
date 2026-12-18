@@ -29,7 +29,7 @@ PATHS = {
     "soft_extracted": ROOT / "data/output/rq1/rq1b/v2/soft_reranking_extracted.jsonl",
     "hard_sgstr": ROOT / "data/output/rq1/rq1c/milestone5/rankings/hard_sgstr.jsonl",
     "soft_sgstr": ROOT / "data/output/rq1/rq1c/milestone5/rankings/soft_sgstr.jsonl",
-    "metric_module": ROOT / "data/output/rq2/metrics_foundation/rq2_sufficiency.py",
+    "metric_module": ROOT / "experiments/rq2/metrics/rq2_sufficiency.py",
 }
 EXPECTED = {
     "candidate_pool": "0560bb6ff6efc7e7a1c4450e49284a9d93cb1fc9c1f14d1d7fe541ad2351f678",

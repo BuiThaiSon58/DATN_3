@@ -1,0 +1,9 @@
+bm25_depth: 100
+ranking_depth: 30
+soft_lambda: 0.5
+field_weights:
+  company: 1.0
+  reporting_period: 1.0
+  evidence_periods: 1.0
+  scope: 1.0
+  statement_type: 1.0

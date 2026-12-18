@@ -9,7 +9,7 @@ import pytest
 SCRIPTS = Path(__file__).resolve().parents[1] / "scripts" / "sgstr_relative"
 sys.path.insert(0, str(SCRIPTS))
 
-from failure_taxonomy import (  # noqa: E402
+from src.sgstr.failure_taxonomy import (  # noqa: E402
     FAILURE_GROUPS,
     classify_failure_reason,
     summarize_failures,

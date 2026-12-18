@@ -1,0 +1,5 @@
+requirements: query_requirements.jsonl
+support: support_annotation/unit_support_draft.jsonl
+source_eligibility: source_eligibility/temporal_source_adjudication.jsonl
+manifest: manifest.json
+cutoffs: [1, 5, 10, 20, 30]

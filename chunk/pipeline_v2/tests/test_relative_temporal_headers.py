@@ -1,6 +1,6 @@
 from src.parsing.layout_parser import OCRLine
-from src.parsing.period_parser import detect_relative_period_headers
-from src.schemas.models import OCRWord
+from src.geometry.parsing.period_parser import detect_relative_period_headers
+from src.geometry.schemas.models import OCRWord
 
 
 def line(texts: list[str]) -> OCRLine:

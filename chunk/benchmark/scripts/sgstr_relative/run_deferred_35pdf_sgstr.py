@@ -1,8 +1,10 @@
-#!/usr/bin/env python3
-"""Compatibility entry point for existing benchmark commands and imports."""
+"""Compatibility entry for earlier benchmark commands."""
 
-from pathlib import Path as _Path
+import sys
+from pathlib import Path
 
-_source = _Path(__file__).resolve().parents[2] / "src/sgstr/pipeline.py"
-__file__ = str(_source)
-exec(compile(_source.read_bytes(), __file__, "exec"), globals())
+sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
+from src.sgstr.pipeline import *  # re-export the historical bench tooling interface
+
+if __name__ == "__main__":
+    raise SystemExit(main())

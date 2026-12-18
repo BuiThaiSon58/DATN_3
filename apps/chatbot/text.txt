@@ -1,0 +1,494 @@
+===============================================================================
+PHẢN BIỆN BÀI BÁO HỘI NGHỊ:
+"Adaptive Test-Time Compute for Small Reasoning Models: A Breadth–Token-Cap
+Characterization and Sequential Allocation Framework"
+Tác giả: Dinh-Hong Vu, The-Tai Phung, Thai-Son Bui (TDTU; hai tác giả sau là
+         sinh viên 52300059 và 52300058)
+File: DA156.pdf (13 trang, khung LNCS, pdfTeX, biên dịch ngày 11/11/2026)
+Ngày phản biện: 12/11/2026
+===============================================================================
+
+Ghi chú:
+  - Đây là lần review đầu của bài này.
+  - Bài không đánh số dòng, nên vị trí được trích theo mục, bảng và hình.
+  - Bài không có đường dẫn tới mã, cache sinh hay manifest, nên không có gì
+    để chạy lại.
+  - Mình đã:
+      - tính lại mọi tỷ lệ trong Bảng 1–3, 5 và 6, mức giảm 12,7%, các p
+        McNemar và hiệu chỉnh Holm;
+      - tra 16 tài liệu tham khảo qua arXiv API và Crossref, cùng 8 bài liên
+        quan mình gợi ý thêm;
+      - render trang 7–8 để xem Hình 2 và Hình 3.
+
+
+Cấu trúc file:
+  PHẦN A – Tóm tắt và nhận xét tổng quan
+  PHẦN B – Danh sách vấn đề
+           B1. Vấn đề chính
+           B2. Phương pháp và thiết kế
+           B3. Kiểm tra số liệu (đã tính lại)
+           B4. Tài liệu tham khảo (đã tra cứu)
+           B5. Trình bày
+  PHẦN C – Trả lời 8 câu hỏi trong form phản biện (English)
+  PHẦN E – Mã nguồn và khả năng tái lập
+  PHẦN F – Đánh giá văn phong (dấu hiệu viết bằng AI)
+  DANH SÁCH VIỆC CẦN LÀM (theo thứ tự ưu tiên)
+
+
+===============================================================================
+PHẦN A. TÓM TẮT VÀ NHẬN XÉT TỔNG QUAN
+===============================================================================
+
+Nội dung bài.
+Bài hỏi liệu một policy tuần tự, nhẹ và không dùng verifier có chọn được hai
+thứ cho từng câu hỏi hay không:
+  - giới hạn token L (max_new_tokens);
+  - số mẫu độc lập k.
+Mục tiêu là cải thiện đường Pareto giữa accuracy và số token thực sinh, so
+với cấu hình cố định và các baseline chỉ điều chỉnh một trục.
+
+Phần đã làm xong:
+  - Lưới k ∈ {1, 2, 4} × L ∈ {512, 1024, 2048} với Qwen3-1.7B (thinking mode,
+    nhiệt độ 0,7), trên 99 câu GSM8K, một lần chạy.
+  - Cùng ngân sách danh nghĩa kL = 2048:
+      - 1 × 2048 đạt 70,71% với 1.079 token;
+      - 4 × 512 đạt 28,28% với 1.989 token, vì 85,4% mẫu bị cắt cụt.
+  - Oracle "cheapest-correct" giải 83/99 câu, bằng cấu hình cố định tốt nhất
+    4 × 2048, nhưng chỉ tốn trung bình 1.023,5 token so với 4.246,7.
+  - Một controller chỉ điều chỉnh L (depth-only), dùng hồi quy logistic: giữ
+    13/20 câu trên validation và giảm 12,7% token. Bộ validation này dùng cả
+    để chọn mô hình lẫn để báo cáo.
+  - Pilot Qwen3-0.6B trên 30 câu MATH-500, với L ∈ {1024, 2048, 4096}.
+
+Phần chưa làm (bài tự nói rõ, Bảng 4):
+  - controller kết hợp k và L, là đóng góp chính, chưa được cài đặt;
+  - tập test 100 câu chưa được mở;
+  - chưa chạy lặp seed;
+  - chưa có họ mô hình thứ hai.
+
+Nhận xét tổng quan.
+Bài trung thực về giới hạn của mình, và các con số đều nhất quán. Nhưng về
+bản chất đây là một báo cáo tiến độ khóa luận: bài viết "the thesis claim",
+"the thesis will pivot", "undergraduate thesis schedule". Câu hỏi nghiên cứu
+chưa được trả lời.
+
+Phần đã hoàn thành có giá trị khoa học hạn chế:
+  (1) "Một quỹ đạo dài tốt hơn nhiều quỹ đạo ngắn bị cắt cụt" là hệ quả
+      trực tiếp của việc cắt cứng một mô hình thinking ở 512 token. Bài
+      không thử ép mô hình trả lời khi chạm cap (budget forcing), cũng không
+      thử non-thinking mode hay thinking budget có sẵn trong Qwen3.
+  (2) Khoảng cách của oracle được đo trên một lần chạy duy nhất. Vì vậy nó
+      chứa cả may mắn của từng mẫu, và cách tính chi phí cho câu không giải
+      được chưa được định nghĩa.
+  (3) Hình 2 và Hình 3 không có trong PDF: chỉ là khung trống ghi
+      "accuracy_heatmap.png" và "pareto.png".
+
+Đề xuất: REJECT, khuyến khích nộp lại khi controller kết hợp đã được đánh
+giá trên tập test đã đóng băng.
+
+
+===============================================================================
+PHẦN B. DANH SÁCH VẤN ĐỀ
+===============================================================================
+
+-------------------------------------------------------------------------------
+B1. VẤN ĐỀ CHÍNH
+-------------------------------------------------------------------------------
+B1.1 Đóng góp chính chưa tồn tại.
+  - Câu hỏi nghiên cứu (Mục 1) yêu cầu so một policy tuần tự với các baseline
+    trên tập held-out. Mục 6.2 và Bảng 4 xác nhận controller kết hợp
+    "specified but not yet implemented or evaluated", và tập test 100 câu
+    "remain unopened".
+  - Bốn đóng góp liệt kê ở Mục 1 gồm:
+      (i)   một lưới đặc trưng hóa;
+      (ii)  một phân tích oracle;
+      (iii) một pipeline kỹ thuật kèm baseline depth-only chỉ có trên
+            validation;
+      (iv)  một khung phương pháp và giao thức chưa chạy.
+    Chỉ (i) và (ii) có kết quả.
+  - Mục 10 là kế hoạch luận văn: điều kiện chuyển hướng, số câu tối thiểu,
+    ngưỡng ±10%. Nội dung này hợp với một đề cương hoặc một preregistration
+    hơn là một bài hội nghị.
+
+B1.2 Kết quả cùng ngân sách chủ yếu phản ánh việc cắt cứng.
+  - Qwen3-1.7B ở thinking mode thường viết phần suy nghĩ dài hơn 512 token
+    cho GSM8K: Bảng 2 cho thấy 85,4% mẫu 4 × 512 bị cắt, và ở 1 × 512 chỉ
+    9/99 câu đúng. Bài xem mẫu bị cắt là không hợp lệ và không cho bỏ phiếu,
+    nên tăng k ở L = 512 chủ yếu là mua thêm mẫu hỏng. Kết luận "depth
+    first" gần như được định sẵn bởi thiết kế.
+  - Các phương án tự nhiên mà một nghiên cứu về phân bổ "depth" cần có:
+      - ép trả lời khi chạm cap: chèn "</think>" và yêu cầu đáp án, như
+        budget forcing của s1 (Muennighoff et al., arXiv 2501.19393);
+      - thinking budget hoặc non-thinking mode có sẵn trong Qwen3 [14];
+      - mô hình được huấn luyện để tuân theo độ dài (L1, arXiv 2503.04697).
+    Nếu không có các phương án này, "L" chỉ là ngưỡng cắt, không phải một
+    trục phân bổ tính toán có ý nghĩa. Bài tự nói L "is not a semantic
+    measure of reasoning depth", nhưng như vậy thì chính so sánh
+    depth/breadth cũng mất phần lớn ý nghĩa.
+  - Phát hiện này cũng không mới: Snell et al. [9] và Wang et al. [13] đã chỉ
+    ra rằng cấu hình tốt nhất phụ thuộc độ khó và ngân sách. Nên đặt kết quả
+    vào bối cảnh đó thay vì gọi là "hypothesis for confirmatory evaluation".
+
+B1.3 Khoảng cách oracle bị thổi phồng và định nghĩa chưa đủ.
+  (a) Chỉ có một lần chạy. Oracle chọn cấu hình rẻ nhất mà mẫu tình cờ đúng
+      trong 9 cấu hình (12 lần sinh) cho mỗi câu. Với nhiệt độ 0,7, đó là
+      chọn trên nhiễu: một mẫu 1 × 1024 đúng nhờ may mắn sẽ được tính là
+      "đủ". Khoảng cách 13,13 điểm giữa joint oracle và depth-only oracle,
+      cùng mức "83 câu với 1.023,5 token", đều là cận trên lạc quan.
+      Bài thừa nhận một lần chạy "measures variation over problems but not
+      generation-seed variability", nhưng chưa nói tới tác động lên oracle.
+      Đề nghị:
+        - lặp ít nhất 3–5 seed;
+        - tính oracle theo xác suất đúng ước lượng cho từng câu và cấu hình,
+          rồi chọn cấu hình rẻ nhất có xác suất đúng ≥ τ;
+        - hoặc đánh giá oracle chọn trên seed A và đo trên seed B.
+  (b) Phương trình 3 chỉ định nghĩa p* cho câu có ít nhất một cấu hình đúng,
+      nên chi phí của 16 câu không giải được (và 29 câu với depth-only k = 1)
+      chưa được định nghĩa. Các số trung bình ở Bảng 3 tính trên 99 câu,
+      nên cách gán chi phí cho câu không giải được thay đổi trực tiếp các số
+      750,5 / 1.023,5 / 1.270,6. Thử suy ngược:
+        - 750,5 × 99/70 = 1.061,4;
+        - 1.023,5 × 99/83 = 1.220,8.
+      Không thể biết số nào đúng nếu bài không nói rõ. Cần nêu rõ, và nên
+      tính chi phí của câu không giải được bằng chi phí cấu hình mặc định,
+      ví dụ 1 × 2048 hoặc cấu hình lớn nhất.
+  (c) Oracle chỉ trả chi phí của cấu hình cuối cùng, không trả chi phí để
+      tìm ra cấu hình đó. Policy tuần tự ở Mục 6.2 dùng lại mẫu theo kiểu
+      lồng nhau theo k, nhưng không lồng theo L. Bài cần nói rõ:
+        - đổi L sau khi đã sinh thì có phải trả chi phí sinh lại không;
+        - "budget-constrained frontier" (83/70/69/53) được tính bằng thuật
+          toán gì (knapsack trên trung bình?).
+
+B1.4 Thiếu hình.
+  - Hình 2 (heatmap) và Hình 3 (frontier Pareto) chỉ là khung trống ghi tên
+    file "accuracy_heatmap.png" và "pareto.png". Đây là kiểu placeholder khi
+    LaTeX biên dịch ở chế độ draft hoặc thiếu file. pdfimages xác nhận PDF
+    không có ảnh nào.
+  - Mục 5 dẫn "Figure 3 shows the observed fixed-profile frontier", nhưng
+    người đọc không thấy gì.
+
+B1.5 Kết quả depth-only chỉ có trên validation, và bị chọn trên chính tập
+     đó.
+  - Mô hình logistic được chọn và báo cáo trên cùng 20 câu validation. Bài
+    tự nói là "likely optimistic".
+  - Mức tiết kiệm 12,7% ứng với 153,6 token trung bình trên 20 câu, và độ
+    chính xác phân loại nhãn chỉ 50%.
+  - Nên so với một baseline heuristic đơn giản (ví dụ L theo độ dài câu
+    hỏi), và báo cáo kết quả theo cross-validation trên 99 câu thay vì một
+    split 79/20.
+  - Ngoài ra, 79 train + 20 validation = 99. Nếu đây chính là 99 câu dùng ở
+    Mục 5 thì giả thuyết "depth first" và thiết kế controller đều được rút
+    ra từ dữ liệu có cả validation. Nên nói rõ.
+
+
+-------------------------------------------------------------------------------
+B2. PHƯƠNG PHÁP VÀ THIẾT KẾ
+-------------------------------------------------------------------------------
+B2.1 Cấu hình sinh.
+       - Qwen3 khuyến nghị cho thinking mode: nhiệt độ 0,6, top-p 0,95,
+         top-k 20. Bài dùng 0,7 và không nói tới top-k.
+       - Với GSM8K và Qwen3-1.7B, cap 2048 vẫn cắt 18,2% mẫu. Do đó 83,84%
+         cũng chỉ là trần dưới điều kiện bị cắt, không phải trần của mô hình.
+         Nên thêm một mốc L lớn hơn (4096) cho 1.7B trên GSM8K, hoặc ít nhất
+         báo cáo accuracy khi không giới hạn trên một mẫu nhỏ.
+B2.2 Parser nghiêm ngặt.
+       Bài không fallback sang con số cuối cùng trong lời giải. Điều này hợp
+       lý, nhưng cần báo cáo tỷ lệ "completed but unparseable" theo từng cấu
+       hình. Nếu tỷ lệ này đáng kể thì một phần khác biệt đến từ định dạng.
+B2.3 Một câu bị loại "flagged for manual review" (Mục 4.2). Cần nêu id câu,
+       lý do loại, và kết quả khi giữ lại câu đó.
+B2.4 Kết quả 1.7B trên MATH-500.
+       Mục 7.2 nhắc tới "the historical 1.7B stratum on the same problems"
+       với 6,7% / 26,7% / 53,3% ở ba cap 1024/2048/4096. Lần chạy này không
+       được mô tả ở Mục 4.3, nơi chỉ có 1.7B trên GSM8K và một chẩn đoán 8192
+       thất bại. Cần mô tả hoặc bỏ.
+B2.5 Đổi mô hình giữa chừng (1.7B → 0.6B) vì RTX 4060 không chạy nổi 8192
+       token. Kết quả là:
+         - toàn bộ nhãn và controller của 1.7B không dùng được cho giai đoạn
+           sau;
+         - hai phần kết quả không so sánh được với nhau.
+       Nên chọn một mô hình và hoàn thành trọn vẹn trên đó.
+B2.6 Thống kê.
+       - Mục 4.4 hứa McNemar với hiệu chỉnh Holm và paired bootstrap, nhưng
+         chỉ có các p của pilot 0.6B được báo cáo.
+       - Với "All six adjacent depth comparisons are significant after Holm"
+         và "Four of six adjacent breadth comparisons", nên đưa bảng các cặp
+         b/c và p đã hiệu chỉnh.
+       - Accuracy được hứa có khoảng Wilson nhưng không bảng nào có.
+B2.7 Hàm mục tiêu Uλ ở Phương trình 4 chưa có giá trị λ, cũng chưa có cách
+       ước lượng Pr(correct after a | s). Đây là phần cốt lõi của phương
+       pháp.
+
+
+-------------------------------------------------------------------------------
+B3. KIỂM TRA SỐ LIỆU (ĐÃ TÍNH LẠI)
+-------------------------------------------------------------------------------
+Khớp:
+  - Bảng 1: 9, 53, 70, 17, 65, 81, 28, 71, 83 trên 99 cho đúng các phần trăm
+    9,09 / 53,54 / 70,71 / 17,17 / 65,66 / 81,82 / 28,28 / 71,72 / 83,84.
+  - Bảng 2: tỷ lệ cắt cụt 338/396 = 85,4%, 71/198 = 35,9%, 18/99 = 18,2%.
+    Mức 1.988,9 token cho 4 × 512 nằm dưới mức tối đa 2.048 và phù hợp với
+    85% mẫu bị cắt. 4 × 2048 = 4.246,7, tức khoảng 1.062 token mỗi mẫu, nhất
+    quán với 1 × 2048 = 1.079,1.
+  - Bảng 3 và Mục 5:
+      - 83/99 = 83,84%;
+      - 70/99 = 70,71%;
+      - khoảng cách (83 − 70)/99 = 13,13 điểm, khớp;
+      - 70 câu chọn k = 1 cộng 13 câu chọn k > 1 bằng 83, khớp.
+  - Bảng 5: (1.213,05 − 1.059,45)/1.213,05 = 12,66%, khớp với 12,7%.
+  - Bảng 6:
+      - 3, 11, 15 trên 30 = 10,0 / 36,7 / 50,0%;
+      - tỷ lệ cắt cụt 27, 18, 13 trên 30 = 90,0 / 60,0 / 43,3%, khớp với câu
+        "Thirteen of 30".
+  - McNemar chính xác:
+      - 8 cải thiện, 0 xấu đi: p = 2 × 0,5^8 = 0,0078125; Holm × 2 =
+        0,015625;
+      - 4 cải thiện, 0 xấu đi: p = 0,125. Holm ở bước thứ hai giữ nguyên.
+      Tất cả khớp.
+  - Số liệu 1.7B trên MATH-500: 2/30, 8/30, 16/30 = 6,7 / 26,7 / 53,3%.
+
+Cần làm rõ:
+  - Chi phí trung bình của oracle (B1.3b).
+  - Câu "none selects L = 512 as cheapest-correct", dù 1 × 512 giải đúng 9
+    câu. Điều này có thể xảy ra nếu các mẫu 512 đúng đều chạm cap (chi phí =
+    512), còn mẫu ở cap cao hơn kết thúc sớm hơn. Nên báo cáo phân bố số
+    token của các mẫu đúng ở từng cap để người đọc kiểm tra.
+  - Bài viết "accuracy increases monotonically and truncation decreases"
+    trên 30 câu, mà không có khoảng tin cậy.
+
+
+-------------------------------------------------------------------------------
+B4. TÀI LIỆU THAM KHẢO (ĐÃ TRA CỨU)
+-------------------------------------------------------------------------------
+  - Bảy DOI ACL Anthology đều phân giải đúng tiêu đề và tác giả: [4], [5],
+    [6], [7], [8], [12], [13]. Riêng số trang lệch ở hai mục:
+      [5] bài ghi pp. 6919–6932, Crossref ghi 6904–6917;
+      [8] bài ghi pp. 14291–14305, Crossref ghi 14302–14316.
+  - Bốn arXiv ID đều đúng: [3] 2407.21787, [11] 2604.14853, [14] 2505.09388,
+    [15] 2110.14168.
+  - [9] Snell et al., [10] Damani et al. và [16] MATH là các bài có thật,
+    đăng ICLR 2025 và NeurIPS D&B 2021, có bản arXiv 2408.03314 và
+    2410.04707. Các link OpenReview không kiểm tra tự động được vì trang yêu
+    cầu xác minh trình duyệt.
+  - Không có tài liệu nào không phù hợp. Không có trích dẫn để độn.
+  - Nên bổ sung (đã kiểm tra trên arXiv):
+      - Muennighoff et al., "s1: Simple test-time scaling" (2501.19393):
+        budget forcing, liên quan trực tiếp tới B1.2;
+      - Aggarwal & Welleck, "L1" (2503.04697): điều khiển độ dài suy luận;
+      - Li et al., "Escape Sky-high Cost: Early-stopping Self-Consistency"
+        (2401.10480): baseline breadth-stopping kinh điển, cùng với [4];
+      - Wu et al., "Inference Scaling Laws" (2408.00724): đánh đổi giữa kích
+        thước mô hình, số mẫu và cách tổng hợp;
+      - Fu et al., "Efficiently Scaling LLM Reasoning with Certaindex"
+        (2412.20993): dừng sớm và phân bổ tính toán theo độ chắc chắn;
+      - Wu et al., "When More is Less: Understanding Chain-of-Thought Length"
+        (2502.07266): độ dài CoT tối ưu theo độ khó và năng lực mô hình.
+
+
+-------------------------------------------------------------------------------
+B5. TRÌNH BÀY
+-------------------------------------------------------------------------------
+  - Hình 2 và Hình 3 thiếu (B1.4).
+  - Hình 1 là sơ đồ dạng văn bản với mũi tên Unicode, nhánh "Proposed" bị
+    ngắt dòng. Nên vẽ lại thành hình thật.
+  - Bảng 2, 5 và 6 dùng đường kẻ dọc. LNCS khuyến nghị dùng booktabs, không
+    kẻ dọc.
+  - Bảng 4 ("Evidence status") là một danh sách việc cần làm, không phải kết
+    quả. Mục 7 "Experimental Results" mở đầu bằng bảng này.
+  - Tiêu đề quá dài và hứa một "Sequential Allocation Framework" chưa có.
+  - Abstract tự nói "remain ongoing work". Bài hội nghị cần trình bày kết
+    quả đã xong.
+  - Trích commit hash đầy đủ của mô hình trong thân bài (Mục 4.3) là không
+    cần thiết; nên chuyển xuống phần tái lập hoặc chú thích.
+  - Các cụm từ kiểu đề cương: "the thesis claim", "the thesis will pivot",
+    "undergraduate thesis schedule". Nên bỏ trong một bài hội nghị.
+  - Acknowledgements cảm ơn khoa "for supervision", trong khi người hướng
+    dẫn đã đứng tên tác giả thứ nhất. Có thể bỏ hoặc viết lại.
+  - Bài đã có Disclosure of Interests, tốt. Nhưng chưa có khai báo sử dụng
+    AI.
+
+
+===============================================================================
+PHẦN C. TRẢ LỜI CÁC CÂU HỎI TRONG FORM PHẢN BIỆN (English)
+===============================================================================
+
+1) Does the paper contribute to the body of knowledge?
+Not yet. The stated research question asks whether a verifier-free sequential
+policy improves the held-out accuracy–token frontier. The paper itself states
+that the joint controller is not implemented and that the held-out test set is
+unopened. What is completed is:
+  - a 3 × 3 breadth–token-cap grid for Qwen3-1.7B on 99 GSM8K problems with
+    one stochastic repetition;
+  - a hindsight oracle analysis;
+  - a depth-only baseline selected and reported on the same 20 validation
+    problems;
+  - a 30-problem Qwen3-0.6B pilot.
+The main empirical finding, that one 2048-token trajectory beats four
+512-token trajectories, largely follows from hard truncation of a thinking
+model whose reasoning usually exceeds 512 tokens.
+
+2) Is the paper technically sound?
+The reporting is careful and all numbers I recomputed are consistent:
+  - the percentages in Tables 1, 2, 5 and 6;
+  - the truncation rates;
+  - the 12.7% saving;
+  - the exact McNemar and Holm values.
+However:
+  (i) The oracle is computed on a single stochastic draw. Choosing the
+      cheapest profile that happened to be correct therefore overstates the
+      headroom, including the 13.13-point joint-versus-depth gap.
+  (ii) Eq. (3) does not define the cost of problems that no profile solves,
+      yet the oracle cost averages in Table 3 are over all 99 problems.
+  (iii) Truncated outputs are treated as invalid, with no forced-answer
+      variant, so "depth beats breadth" is close to built in.
+  (iv) The depth-only controller is selected and evaluated on the same
+      20 problems.
+  (v) The objective in Eq. (4) has no specified λ and no estimator for the
+      success probability.
+
+3) Is the subject matter presented in a comprehensive manner?
+Partly. Several required elements are missing:
+  - Figures 2 and 3 are missing: the PDF shows empty boxes labelled
+    "accuracy_heatmap.png" and "pareto.png".
+  - The promised Wilson intervals and pairwise McNemar tables for the grid
+    are not shown.
+  - A 1.7B MATH-500 run is mentioned in Sect. 7.2 but never described.
+Large parts of the paper (Sect. 6.2, Table 4, Sect. 10) describe planned
+work and thesis decision rules rather than results.
+
+4) Are the references provided applicable and sufficient?
+The 16 references are relevant and accurate. All DOIs and arXiv IDs
+resolve; the page ranges of [5] and [8] differ from Crossref. Please add:
+  - budget forcing and length control: s1 (arXiv 2501.19393), L1
+    (2503.04697);
+  - early-stopping self-consistency: ESC (2401.10480);
+  - inference scaling laws: Wu et al. (2408.00724);
+  - certainty-based allocation: Certaindex (2412.20993);
+  - optimal chain-of-thought length: Wu et al. (2502.07266).
+
+5) Are there references that are not appropriate? [ ] Yes  [X] No
+5a) None.
+
+6) Recommendation: [X] Reject (resubmission encouraged)
+
+7) Confidential Comments to the Editor
+This submission is an honest progress report of an undergraduate thesis
+rather than a completed study. Its central method, the joint sequential
+controller, is "specified but not yet implemented or evaluated", and the
+held-out test set is unopened. The completed characterization is consistent
+but small (99 problems, one seed, one model). Its headline result is largely
+an artefact of hard truncation. Two of the three figures are missing from
+the PDF. I encourage resubmission once the controller has been evaluated on
+the frozen test split with repeated seeds and the baselines the authors
+themselves list. The paper includes a Disclosure of Interests section but no
+statement on AI use.
+
+8) Comments to the Author
+M1. Implement and evaluate the joint controller on the frozen held-out
+    split, against:
+      - fixed profiles;
+      - the learned depth-only policy;
+      - Adaptive-Consistency/ESC-style breadth stopping;
+      - the depth-first heuristic.
+    Use repeated seeds and report paired tests. Without this, the research
+    question remains unanswered.
+M2. Repeat the grid with at least 3–5 generation seeds. Define the oracle on
+    estimated per-problem success probabilities, or select on one seed and
+    evaluate on another, so that oracle headroom is not inflated by lucky
+    samples.
+M3. Define in Eq. (3) and Table 3 the cost charged for problems that no
+    profile solves. Describe the algorithm behind the "exact
+    budget-constrained frontier" (83/70/69/53).
+M4. Add a forced-answer variant at the cap (budget forcing, as in s1) and
+    Qwen3's own thinking-budget or non-thinking mode. This shows whether
+    the depth-over-breadth result survives when truncated trajectories can
+    still answer. Report unparseable rates per profile.
+M5. Include Figures 2 and 3. The current PDF shows only placeholder boxes.
+M6. Report the depth-only controller with cross-validation over the 99
+    problems, or on data not used for selection. Compare it with a simple
+    length-based heuristic.
+m1. Give the λ value and the estimator for Pr(correct | s, a) in Eq. (4).
+m2. Add Wilson intervals to Tables 1, 2 and 6. Add the pairwise b/c counts
+    and Holm-adjusted p-values for the six depth and six breadth comparisons.
+m3. Describe the 1.7B MATH-500 run cited in Sect. 7.2, or remove it.
+    Identify the excluded GSM8K problem and the reason.
+m4. State whether the 79/20 Train/Validation problems are the 99 problems
+    used for the grid analysis in Sect. 5.
+m5. Use the recommended Qwen3 thinking-mode sampling settings, or justify
+    T = 0.7 without top-k. Consider L = 4096 for 1.7B on GSM8K, since 18%
+    of samples are still truncated at 2048.
+m6. Fix the page ranges of [5] (6904–6917) and [8] (14302–14316).
+m7. Remove thesis-planning language ("thesis claim", "pivot", "thesis
+    schedule") and shorten Sect. 10.
+m8. Redraw Fig. 1 as a proper figure. Use booktabs tables without vertical
+    rules. Shorten the title to what is delivered. Add an AI-use statement.
+
+
+===============================================================================
+PHẦN E. MÃ NGUỒN VÀ KHẢ NĂNG TÁI LẬP
+===============================================================================
+  - Mô tả hạ tầng khá tốt:
+      - manifest đóng băng;
+      - seed phụ thuộc vào (global, problem, repetition, sample);
+      - cache sinh append-only;
+      - tái sử dụng mẫu lồng nhau theo k;
+      - ghi rõ revision của mô hình.
+  - Nhưng không có link kho mã, cache sinh hay manifest, nên không kiểm tra
+    được gì.
+  - Các yếu tố ảnh hưởng tới kết quả nhưng chưa được công bố:
+      - prompt;
+      - các mẫu regex của parser;
+      - id của 100 câu GSM8K, 30 câu MATH-500 và câu bị loại;
+      - phiên bản thư viện sinh (transformers/vLLM).
+  - Đề nghị công bố:
+      - kho mã có tag;
+      - 1.200 bản ghi sinh kèm token và trạng thái cắt cụt;
+      - manifest 79/20/100;
+      - script tính oracle và frontier.
+    Với dữ liệu đó, người đọc có thể tự tính lại oracle theo các định nghĩa
+    chi phí khác nhau (B1.3).
+
+
+===============================================================================
+PHẦN F. ĐÁNH GIÁ VĂN PHONG (DẤU HIỆU VIẾT BẰNG AI)
+===============================================================================
+  Mức TRUNG BÌNH.
+  - Văn bản gọn, ngữ pháp chuẩn, thuật ngữ nhất quán, và không có lỗi kiểu
+    dịch máy.
+  - Một số dấu hiệu thường gặp ở văn bản do LLM hỗ trợ:
+      - nhiều câu rào đón theo khuôn "X, not Y": "It is an opportunity bound,
+        not a deployable policy"; "an opportunity estimate, not controller
+        evidence"; "Infrastructure is supporting evidence, not a substitute
+        for controller evaluation"; "Inconclusive does not mean equivalent";
+        "This is neither held-out confirmation nor evidence that…";
+      - từ vựng kiểu biên bản: "evidence status", "feature contracts",
+        "forbidden signals", "historical evidence", "frozen", "amendment";
+      - phần lớn các mục kết thúc bằng một câu nhắc lại rằng kết quả chưa
+        chứng minh điều gì.
+  - Hai hình bị thay bằng tên file, và Bảng 4 là danh sách trạng thái công
+    việc. Cả hai gợi ý bài được soạn tự động từ một kho dự án mà chưa được
+    biên tập lại.
+  - Bài có Disclosure of Interests nhưng không có khai báo sử dụng AI. Nếu có
+    dùng LLM để viết hay để code thì cần khai báo theo quy định của Springer.
+
+
+===============================================================================
+DANH SÁCH VIỆC CẦN LÀM (theo thứ tự ưu tiên)
+===============================================================================
+ 1. Cài đặt và đánh giá controller kết hợp trên tập test đã đóng băng, so với
+    các baseline đã liệt kê, có lặp seed (B1.1).
+ 2. Lặp lưới với 3–5 seed. Định nghĩa lại oracle trên xác suất đúng ước
+    lượng, hoặc chọn trên seed A và đo trên seed B (B1.3a).
+ 3. Định nghĩa chi phí cho câu không giải được, và mô tả thuật toán tính
+    frontier có ràng buộc ngân sách (B1.3b–c).
+ 4. Thêm biến thể ép trả lời khi chạm cap, thinking budget và non-thinking
+    mode của Qwen3; báo cáo tỷ lệ không parse được (B1.2, B2.2).
+ 5. Đưa Hình 2 và Hình 3 vào PDF; vẽ lại Hình 1 (B1.4, B5).
+ 6. Đánh giá controller depth-only bằng cross-validation và so với heuristic
+    theo độ dài câu hỏi (B1.5).
+ 7. Bổ sung λ và cách ước lượng ở Phương trình 4, khoảng Wilson, bảng
+    McNemar cho lưới; mô tả lần chạy 1.7B trên MATH-500 và câu bị loại
+    (B2.3, B2.4, B2.6, B2.7).
+ 8. Bổ sung tài liệu liên quan; sửa số trang của [5] và [8] (B4).
+ 9. Bỏ ngôn ngữ kế hoạch luận văn, rút gọn Mục 10, rút gọn tiêu đề; thêm
+    khai báo sử dụng AI và link kho mã (B5, E, F).

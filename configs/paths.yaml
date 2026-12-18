@@ -1,0 +1,8 @@
+pdf_dir: data/pdf
+metadata: data/metadata/documents.json
+chunks: data/chunks/chunks.jsonl
+queries: data/queries/queries.jsonl
+rq1_gold: data/gold/rq1
+rq2_gold: data/gold/rq2
+research_results: results
+legacy_rq1_output: data/output/rq1

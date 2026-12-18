@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run the geometry-complete chunker fork on the independent RQ1c benchmark.
 
-The fork is imported from chunk/pipeline_v2, never from the locked project src.
+The geometry-aware parser shares common modules with the research corpus parser.
 The runner never writes to data/chunks, the frozen candidate pool, or the
 project metadata catalog.
 """
@@ -24,10 +24,10 @@ from typing import Any
 
 FORK_ROOT = Path(__file__).resolve().parent
 ROOT = Path(__file__).resolve().parents[2]
-if str(FORK_ROOT) not in sys.path:
-    sys.path.insert(0, str(FORK_ROOT))
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
-from src.chunking.pipeline import PipelineStats, run_pipeline  # noqa: E402
+from src.geometry.chunking.pipeline import PipelineStats, run_pipeline  # noqa: E402
 from src.schemas.models import PipelineConfig  # noqa: E402
 
 
@@ -76,7 +76,7 @@ def source_tree_sha256(paths: tuple[Path, ...]) -> str:
 
 
 def fork_source_sha256() -> str:
-    return source_tree_sha256((FORK_ROOT / "src",))
+    return source_tree_sha256((ROOT / "src/geometry", *OLD_SOURCE_DIRS))
 
 
 def read_jsonl(path: Path) -> list[dict[str, Any]]:

@@ -7,12 +7,12 @@ from pathlib import Path
 
 FORK_ROOT = Path(__file__).resolve().parents[1]
 if str(FORK_ROOT) not in sys.path:
-    sys.path.insert(0, str(FORK_ROOT))
+    sys.path.insert(0, str(FORK_ROOT.parents[1]))
 
-from src.parsing.pdf_parser import native_words_from_page  # noqa: E402
-from src.parsing.period_parser import normalize_period_header  # noqa: E402
-from src.parsing.table_layout_parser import StructuredValue  # noqa: E402
-from src.schemas.models import EvidencePeriod, OCRWord, PageData  # noqa: E402
+from src.geometry.parsing.pdf_parser import native_words_from_page  # noqa: E402
+from src.geometry.parsing.period_parser import normalize_period_header  # noqa: E402
+from src.geometry.parsing.table_layout_parser import StructuredValue  # noqa: E402
+from src.geometry.schemas.models import EvidencePeriod, OCRWord, PageData  # noqa: E402
 
 
 class NativeGeometryTests(unittest.TestCase):

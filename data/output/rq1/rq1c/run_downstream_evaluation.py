@@ -24,9 +24,9 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 import config
-from src.evaluation.ranking_metrics import evaluate_rankings
-from src.hard_filtering.hard_filter import run_hard_filtering
-from src.soft_reranking.soft_reranker import run_soft_reranking
+from experiments.rq1.metrics.ranking_metrics import evaluate_rankings
+from src.retrieval.hard_filter import run_hard_filtering
+from src.retrieval.soft_reranker import run_soft_reranking
 from src.utils.provenance_matching import period_key
 
 

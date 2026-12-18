@@ -18,6 +18,7 @@ venv/
 
 # Generated SG-STR inference traces.
 source_evidence.jsonl
+/storage/
 
 # Local Final v1 research archive.
 /chunk/benchmark/results/analysis/FINAL_V1_RESEARCH_ARCHIVE.tar.gz
@@ -27,8 +28,6 @@ source_evidence.jsonl
 .env.*
 !.env.example
 
-# Microsoft Office temporary lock files.
-~$*.docx
 ~$*.pptx
 
 # Microsoft Office temporary lock files.

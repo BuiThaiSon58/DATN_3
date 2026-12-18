@@ -6,9 +6,9 @@ from types import SimpleNamespace
 import pymupdf
 
 BENCH = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(BENCH / "src/sgstr"), str(BENCH.parent / "pipeline_v2")]
 
-import source_access
+
+from src.sgstr import source_access
 from src.schemas.models import OCRWord, PipelineConfig
 
 

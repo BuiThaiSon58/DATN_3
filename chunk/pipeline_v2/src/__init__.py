@@ -1,2 +1,0 @@
-"""Financial-report processing pipeline."""
-
