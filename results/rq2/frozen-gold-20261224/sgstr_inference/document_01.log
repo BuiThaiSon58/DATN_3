@@ -1,0 +1,114 @@
+page=2 OSD unreliable (orientation=0 rotation=0 confidence=1.69); evaluating candidates
+page=3 OSD unreliable (orientation=0 rotation=0 confidence=0.06); evaluating candidates
+page=4 OSD unreliable (orientation=0 rotation=0 confidence=2.87); evaluating candidates
+page=5 OSD unreliable (orientation=0 rotation=0 confidence=2.50); evaluating candidates
+page=6 OSD unreliable (orientation=0 rotation=0 confidence=3.87); evaluating candidates
+page=7 OSD unreliable (orientation=180 rotation=180 confidence=1.05); evaluating candidates
+page=8 OSD unreliable (orientation=0 rotation=0 confidence=3.69); evaluating candidates
+page=9 OSD unreliable (orientation=0 rotation=0 confidence=0.39); evaluating candidates
+page=10 OSD unreliable (orientation=0 rotation=0 confidence=2.53); evaluating candidates
+page=11 OSD unreliable (orientation=180 rotation=180 confidence=1.09); evaluating candidates
+page=12 OSD unreliable (orientation=180 rotation=180 confidence=1.43); evaluating candidates
+page=13 OSD unreliable (orientation=180 rotation=180 confidence=2.52); evaluating candidates
+page=14 OSD unreliable (orientation=180 rotation=180 confidence=2.55); evaluating candidates
+page=15 OSD unreliable (orientation=180 rotation=180 confidence=0.93); evaluating candidates
+page=16 OSD unreliable (orientation=0 rotation=0 confidence=1.58); evaluating candidates
+page=17 OSD unreliable (orientation=180 rotation=180 confidence=0.42); evaluating candidates
+page=18 OSD unreliable (orientation=180 rotation=180 confidence=0.90); evaluating candidates
+page=19 OSD unreliable (orientation=180 rotation=180 confidence=1.72); evaluating candidates
+page=20 OSD unreliable (orientation=180 rotation=180 confidence=0.96); evaluating candidates
+page=21 OSD unreliable (orientation=0 rotation=0 confidence=0.53); evaluating candidates
+page=22 OSD unreliable (orientation=0 rotation=0 confidence=1.10); evaluating candidates
+page=23 OSD unreliable (orientation=0 rotation=0 confidence=1.98); evaluating candidates
+page=24 OSD unreliable (orientation=0 rotation=0 confidence=4.36); evaluating candidates
+page=25 OSD unreliable (orientation=0 rotation=0 confidence=1.88); evaluating candidates
+page=26 OSD unreliable (orientation=180 rotation=180 confidence=0.25); evaluating candidates
+page=27 OSD unreliable (orientation=0 rotation=0 confidence=0.50); evaluating candidates
+page=28 OSD unreliable (orientation=0 rotation=0 confidence=1.52); evaluating candidates
+page=29 OSD unreliable (orientation=0 rotation=0 confidence=1.98); evaluating candidates
+page=30 OSD unreliable (orientation=180 rotation=180 confidence=2.07); evaluating candidates
+page=31 OSD unreliable (orientation=0 rotation=0 confidence=1.66); evaluating candidates
+page=32 OSD unreliable (orientation=180 rotation=180 confidence=1.20); evaluating candidates
+page=33 OSD unreliable (orientation=0 rotation=0 confidence=0.52); evaluating candidates
+page=34 OSD unreliable (orientation=0 rotation=0 confidence=0.70); evaluating candidates
+page=35 OSD unreliable (orientation=0 rotation=0 confidence=0.73); evaluating candidates
+page=36 OSD unreliable (orientation=0 rotation=0 confidence=3.65); evaluating candidates
+page=37 OSD unreliable (orientation=0 rotation=0 confidence=0.19); evaluating candidates
+page=38 OSD unreliable (orientation=0 rotation=0 confidence=3.48); evaluating candidates
+page=39 OSD unreliable (orientation=0 rotation=0 confidence=0.43); evaluating candidates
+page=40 OSD unreliable (orientation=0 rotation=0 confidence=4.60); evaluating candidates
+page=41 OSD unreliable (orientation=0 rotation=0 confidence=1.61); evaluating candidates
+page=44 OSD unreliable (orientation=0 rotation=0 confidence=2.83); evaluating candidates
+page=45 OSD unreliable (orientation=0 rotation=0 confidence=2.06); evaluating candidates
+page=46 OSD unreliable (orientation=0 rotation=0 confidence=4.40); evaluating candidates
+SGSTR_INDEPENDENT_PAGE 16/16
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\data\\pdf",
+  "chunking_root": "E:\\DATN\\Gold provenance\\data\\chunks",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 150,
+  "pages": 16,
+  "documents": 1,
+  "include_pdf_manifest": "E:\\DATN\\Gold provenance\\results\\rq2\\frozen-gold-20261224\\sgstr_inference\\document_01.jsonl",
+  "included_source_files": [
+    "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf"
+  ],
+  "decision_counts": {
+    "KEEP_VERIFIED": 65,
+    "RECONCILE": 18,
+    "ABSTAIN": 67
+  },
+  "decision_reason_counts": {
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 65,
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 18,
+    "HEADER_CONTEXT_INCOMPLETE": 32,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 15,
+    "TABLE_REGION_NOT_LOCALIZED": 18,
+    "NO_UNIQUE_ROW_MATCH": 2
+  },
+  "e1_status_counts": {
+    "PASS": 130,
+    "FAIL": 20
+  },
+  "e2_status_counts": {
+    "PASS": 83,
+    "FAIL": 67
+  },
+  "e2_failure_reasons": {
+    "HEADER_CONTEXT_INCOMPLETE": 32,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 15,
+    "E1_NOT_SUCCESSFUL": 20
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 132,
+    "C8_PASSED": 18
+  },
+  "c8_parent_group_status_counts": {
+    "C8_PASSED": 36
+  },
+  "c8_eligible_records": 18,
+  "c8_evaluated_records": 18,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 18,
+  "runtime_seconds": 307.2866385999987,
+  "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "decisions_sha256": "b94ed9ee4380795fef2f3badf5162e38b831fe9179ac1b91f270f53336da13b2",
+  "source_evidence_sha256": "e2f523552c523b252a4000d53125c7ec79232ae6f08ea5a18fba02d634364098",
+  "page_processing_sha256": "c2bfd8fd65330402f9333a87d441beeef8fec255ba2b608f7739094a970b7a9f",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": true,
+    "ignore_saved_geometry": false
+  },
+  "source_access_sha256": "7c3e40f4acf17a4b0e2d791154bf79c88d22ad4c15f4671a863d55c854a2a144"
+}

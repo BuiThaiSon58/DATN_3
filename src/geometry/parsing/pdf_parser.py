@@ -8,6 +8,7 @@ from dataclasses import dataclass, replace
 from pathlib import Path
 
 from src.parsing.ocr import ocr_page
+from src.schemas.models import OCRPageResult as SharedOCRPageResult
 from src.parsing.table_parser import parse_raw_table
 from src.parsing.text_quality import is_text_usable, normalize_extracted_text, text_quality_metrics
 from src.geometry.schemas.models import (
@@ -79,7 +80,7 @@ def native_words_from_page(page: object, dpi: int) -> tuple[tuple[OCRWord, ...],
 def select_page_text(
     native_text: str,
     config: PipelineConfig,
-    ocr_provider: Callable[[], OCRPageResult | str],
+    ocr_provider: Callable[[], OCRPageResult | SharedOCRPageResult | str],
 ) -> PageTextSelection:
     """Select native text when usable; otherwise invoke the OCR provider once."""
     native_text = normalize_extracted_text(native_text)
@@ -90,7 +91,7 @@ def select_page_text(
         return PageTextSelection(native_text, "native", False, False, "SKIPPED", 0)
     try:
         provided = ocr_provider()
-        if isinstance(provided, OCRPageResult):
+        if isinstance(provided, (OCRPageResult, SharedOCRPageResult)):
             ocr_text = normalize_extracted_text(provided.text)
             return PageTextSelection(
                 ocr_text, "ocr", False, True, "SUCCESS", len(ocr_text),
@@ -144,7 +145,7 @@ def parse_pdf_with_processing(
                 native_text = page.get_text("text")
                 native_metrics = text_quality_metrics(native_text)
 
-                def provide_ocr() -> OCRPageResult:
+                def provide_ocr() -> SharedOCRPageResult:
                     return ocr_page(
                         page,
                         document_id=document_id,

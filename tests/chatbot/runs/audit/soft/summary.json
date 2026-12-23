@@ -1,0 +1,26 @@
+{
+  "questions": {
+    "covered": 37,
+    "unscored": 40,
+    "missing": 4
+  },
+  "units": {
+    "covered": 74,
+    "missing": 8,
+    "unscored": 73
+  },
+  "mean_sources": 4.21,
+  "mean_retrieval_ms": 79.9,
+  "missing": [
+    "Q005",
+    "Q026",
+    "Q052",
+    "Q068"
+  ],
+  "answer_checks": {
+    "numbers_and_page": 9,
+    "refused": 3
+  },
+  "first_content_ms": 44.3,
+  "mean_answer_ms": 45.8
+}

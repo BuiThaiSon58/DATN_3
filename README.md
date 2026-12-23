@@ -1,63 +1,115 @@
 # SG-STR cho báo cáo tài chính PDF tiếng Việt
 
-SG-STR v1.1 xác minh và hiệu chỉnh kỳ tham chiếu của số liệu trên dòng bảng. RQ1/RQ2 sử dụng cùng một pool BM25 Top 100 để đối chiếu Hard/Soft khi bật và tắt SG-STR.
+**SG-STR (Source-Grounded Selective Temporal Reconciliation)** xác minh kỳ của từng số liệu bằng cách tìm lại dòng và tiêu đề cột trên PDF gốc. Đồ án nghiên cứu ảnh hưởng của việc hiệu chỉnh kỳ đến truy hồi tài liệu và khả năng tìm đủ bằng chứng để trả lời câu hỏi tài chính.
 
-## Chạy từ VS Code hoặc terminal
+[Chạy nhanh](#chay-nhanh) · [Kiến trúc](docs/ARCHITECTURE.md) · [Tái lập thực nghiệm](docs/EXPERIMENTS.md) · [Demo chatbot](docs/DEMO.md)
 
-```powershell
-python -m pip install -r requirements.txt
-python main.py --help
-python main.py check --target research
+## Vì sao cần đối chiếu kỳ?
+
+Một báo cáo quý có thể đặt doanh thu riêng quý và doanh thu lũy kế trên **cùng một dòng**. Nếu cả hai số đều được gắn nhãn “Năm 2026”, làm sao chọn đúng doanh thu bán hàng và cung cấp dịch vụ của riêng quý II/2026?
+
+Ví dụ dưới đây lấy từ trang 6 báo cáo tài chính công ty mẹ FPT quý II/2026.
+
+| Giá trị gốc (VND) | Kỳ trích xuất | Kỳ sau SG-STR |
+| ---: | --- | --- |
+| **186.666.164.738** | Năm 2026 | **Quý II/2026** |
+| 354.589.335.568 | Năm 2026 | 6 tháng đầu năm 2026 |
+
+![Tab SG-STR đối chiếu bốn ô doanh thu FPT với kỳ quý và kỳ lũy kế trên trang 6](docs/assets/sgstr-fpt.png)
+
+## Phương pháp và kiến trúc
+
+1. **Định vị dòng nguồn.** Từ nhãn chỉ tiêu, dãy số và tọa độ, SG-STR tìm dòng tương ứng trong bảng trên PDF.
+2. **Dựng lại kỳ của từng ô.** Hệ thống nối giá trị với tiêu đề cột và nhóm cột, phân biệt số dư tại một ngày với số phát sinh trong một khoảng thời gian.
+3. **Hiệu chỉnh có chọn lọc.** Hệ thống kiểm tra phạm vi tiêu đề và xung đột thời gian. Chỉ quyết định `RECONCILE` có ánh xạ đầy đủ mới thay đổi kỳ. Giá trị, thứ tự ô và định danh đoạn được giữ nguyên.
+
+```mermaid
+flowchart TD
+    A["PDF và văn bản OCR"] --> B["Đoạn văn và dòng bảng"]
+    B --> C["SG-STR đối chiếu kỳ với PDF"]
+    B --> D["BM25 Top 100 trên văn bản gốc"]
+    Q["Câu hỏi"] --> D
+    C --> E["Kỳ gốc OFF và kỳ hiệu chỉnh ON"]
+    E --> F["Lọc Hard hoặc xếp hạng lại Soft"]
+    D --> F
+    F --> G["RQ1 · Chất lượng thứ hạng"]
+    F --> H["RQ2 · Độ đầy đủ bằng chứng"]
+    F --> I["Chatbot · Câu trả lời và trang nguồn"]
+    C --> J["Benchmark · Độ chính xác của kỳ"]
 ```
 
-| Mục đích | Lệnh |
-| --- | --- |
-| RQ1 trên pool đã khóa | `python main.py rq1` |
-| RQ1/RQ2 bật và tắt SG-STR | `python main.py rq1-rq2` |
-| Tùy chọn tái dùng inference hoặc tạo lại chunks | `python main.py rq1-rq2 --help` |
-| Chấm RQ2 trên ranking đã lưu | `python main.py rq2 --run-dir <thu_muc_ket_qua>` |
-| Chấm lại cả hai bộ metric | `python main.py evaluate --run-dir <thu_muc_ket_qua>` |
-| Liệt kê cấu hình benchmark | `python chunk/benchmark/src/run_manual.py list` |
-| Kiểm tra môi trường chatbot | `python main.py check --target chatbot` |
-| Chạy webapp UI DATN | `python main.py chatbot` |
+[Chatbot](apps/chatbot/README.md) xử lý PDF người dùng chọn. [Thực nghiệm](docs/EXPERIMENTS.md) dùng bộ câu hỏi và nhãn đã khóa để so sánh OFF/ON trên cùng tập ứng viên.
 
-`python main.py` gọi RQ1. `--sgstr-ablation` giữ vai trò lối gọi tương thích cho `rq1-rq2`. RQ2 hiện đánh giá chẩn đoán theo [Gold manifest](data/gold/rq2/manifest.json). Các lệnh đọc ranking đã lưu xác minh manifest và hỗ trợ `--current-gold` để ghi một lượt chấm mới khi revision nhãn nghiên cứu đã đổi.
+## Kết quả nghiên cứu
 
-### Khởi động webapp UI DATN
+### SG-STR có gắn đúng kỳ cho từng giá trị?
+
+Trên **3.621 dòng đủ điều kiện của Final v1**, PS-EM đo tỷ lệ dòng có đúng tập kỳ. VPM-EM yêu cầu từng giá trị khớp đúng kỳ theo thứ tự cột. Khi đủ căn cứ, SG-STR công bố quyết định xác minh hoặc hiệu chỉnh. **Đúng khi công bố** tính trên các dòng có quyết định này. **Độ phủ** cho biết chúng chiếm bao nhiêu phần trăm tổng số dòng.
+
+| Phương pháp | PS-EM | VPM-EM | Đúng khi công bố (PS-EM) | Độ phủ |
+| --- | ---: | ---: | ---: | ---: |
+| Kỳ trích xuất gốc | 28,86% | 28,86% | — | 0,00% |
+| Rule-Based | 42,72% | 42,67% | 89,08% | 32,37% |
+| Semantic V3 | 42,72% | 42,67% | 88,98% | 35,60% |
+| Pre-HSV | 42,72% | 42,67% | 88,25% | 33,36% |
+| SG-STR v1.0 | 44,46% | 44,41% | 93,54% | 33,33% |
+| **SG-STR v1.1** | **42,28%** | **42,23%** | **93,09%** | **31,15%** |
+
+**v1.1** được chọn trên tập Adaptation trước khi đánh giá Final. Trên Final v1, phiên bản này sửa đúng 486 dòng theo PS-EM. **v1.0 đạt PS-EM cao hơn** với chênh lệch 79 dòng, tập trung ở cột số đầu kỳ trong hai báo cáo NLG và CII. [Kết quả và giới hạn](docs/CURRENT_STATE.md) · [Phân tích từng thành phần](docs/EXPERIMENTS.md#benchmark)
+
+### Hiệu chỉnh kỳ ảnh hưởng thế nào đến truy hồi và bằng chứng?
+
+**RQ1** đo khả năng tìm và xếp hạng đoạn liên quan trên 87 câu hỏi. **RQ2** đo tỷ lệ yêu cầu bằng chứng được đáp ứng (Coverage) và tỷ lệ câu hỏi có đủ mọi bằng chứng bắt buộc (Sufficiency) trên 81 câu đủ điều kiện.
+
+| Xếp hạng | RQ1 Recall@5 | RQ1 nDCG@5 | RQ2 Coverage@5 | RQ2 Sufficiency@5 |
+| --- | ---: | ---: | ---: | ---: |
+| BM25 | 42,28% | 35,87% | 30,64% | 28,40% |
+| Hard OFF | 38,01% | 37,09% | 27,18% | 24,69% |
+| Hard ON | 45,23% | 43,69% | 35,82% | 32,10% |
+| Soft OFF | 61,90% | 53,63% | 41,50% | 39,51% |
+| Soft ON | 63,43% | 54,36% | 50,14% | 46,91% |
+
+Với Soft, bật SG-STR tăng số câu tìm đủ bằng chứng trong 5 kết quả đầu từ **32 lên 38 trên 81 câu**. Đây là kết quả chẩn đoán của [lượt chạy ngày 20/12/2026](docs/EXPERIMENTS.md#doi-chieu). RQ1 tính trên nhãn đã biết, còn 4 cặp chưa gán nhãn trong Top 100. RQ2 dùng bằng chứng đã xác minh theo từng ô (`usable_confirmed`). Các chỉ số này đánh giá truy hồi và bằng chứng, chưa đánh giá chất lượng câu trả lời của mô hình ngôn ngữ.
+
+<a id="chay-nhanh"></a>
+## Chạy nhanh chatbot
+
+Dùng PowerShell tại thư mục chứa `main.py` với Python 3.11+, Node.js và Tesseract OCR. Xem [cài đặt và chuẩn bị dữ liệu](docs/INSTALLATION.md) khi thiết lập máy mới. Bạn có thể tải báo cáo riêng lên hoặc dùng [mẫu FPT có sẵn](docs/DEMO.md#fpt) trong `data/pdf/`.
 
 ```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
 python -m pip install -r apps/chatbot/backend/requirements.txt
-npm ci --prefix apps/chatbot/frontend
-npm run build --prefix apps/chatbot/frontend
+npm.cmd ci --prefix apps/chatbot/frontend
+npm.cmd run build --prefix apps/chatbot/frontend
+python main.py check --target chatbot
 python main.py chatbot
 ```
 
-Mở `http://127.0.0.1:8000`. Tải PDF lên, chọn tài liệu trong thanh bên và đặt câu hỏi. Chế độ Demo trả trích đoạn kèm trang nguồn. [Cách chạy và cấu hình mô hình](apps/chatbot/README.md)
+Mở [127.0.0.1:8000](http://127.0.0.1:8000), chọn **Demo** để chạy cục bộ không cần API key. Tại tab **SG-STR**, bấm **Dùng mẫu FPT quý II/2026**, chọn dòng doanh thu rồi bấm **Hỏi trong Chat**. Tắt SG-STR, gửi câu hỏi và chọn **Hỏi lại với SG-STR bật** để so sánh hai lượt trên cùng PDF.
 
-### Chạy từng bước với dữ liệu riêng
+![Chatbot hiển thị bốn giá trị khi tắt SG-STR và chọn đúng doanh thu quý II khi bật SG-STR](docs/assets/chat-fpt.png)
+
+## Kiểm chứng bảng RQ1/RQ2
+
+Trong terminal đã kích hoạt môi trường Python, chạy lệnh dưới đây để chấm thứ hạng có sẵn bằng nhãn hiện tại. Lệnh ghi kết quả mới vào `results/rq2/`. Xem [cách đọc số liệu](docs/EXPERIMENTS.md#doi-chieu) để đối chiếu.
 
 ```powershell
-python main.py parse --input report.pdf --output-dir storage/manual/parsed
-python main.py chunk --input storage/manual/parsed/parse_manifest.json --output-dir storage/manual/chunks
-python main.py sgstr --chunks storage/manual/chunks/chunks_clean.jsonl --pdf-dir . --output-dir storage/manual/sgstr
-python main.py index --chunks storage/manual/sgstr/chunks_sgstr_on.jsonl --output-dir storage/manual/index
-python main.py retrieve --index storage/manual/index --query "Tiền và tương đương tiền cuối kỳ là bao nhiêu?" --method soft
+python main.py evaluate --run-dir chunk/benchmark/results/rq1_rq2_sgstr_ablation_20261216/evaluation --current-gold
 ```
 
-Dùng thư mục đầu ra mới cho mỗi lượt. Tesseract và language data `vie`, `eng` phục vụ OCR. Có thể đặt `SGSTR_TESSERACT_CMD` và `TESSDATA_PREFIX` trong môi trường nếu cài ở vị trí khác.
+## Mã nguồn và tài liệu
 
-## Bố cục
-
-| Vị trí | Thành phần |
+| Vị trí | Nội dung |
 | --- | --- |
-| [src/sgstr](src/sgstr/README.md) | Truy cập PDF nguồn, SRL, TPR, BEGIN_PERIOD, HSV, TCC và quyết định |
-| `src/parsing/`, `src/chunking/`, `src/geometry/` | Hàm dùng chung, chunking corpus RQ đã khóa và xử lý hình học dùng cho PDF mới |
-| `src/provenance/`, `src/retrieval/` | Yêu cầu provenance của câu hỏi, BM25, Hard Filtering và Soft Reranking |
-| `configs/` | Đường dẫn và cấu hình thực nghiệm |
-| [apps/chatbot](apps/chatbot/README.md) | UI DATN, FastAPI, tích hợp SG-STR và truy hồi PDF |
-| [experiments](experiments/README.md) | Runner, metric, annotation và phân tích RQ1/RQ2 |
-| `data/`, [results](results/README.md), `storage/` | Corpus/Gold, kết quả RQ và dữ liệu vận hành cục bộ |
-| [chunk/benchmark](chunk/benchmark/src/README.md) | Benchmark SG-STR, cấu hình và snapshot đã khóa |
-| `output/sgstr_thesis/` | Báo cáo, bài báo và slide |
+| [src/](src/) | Xử lý PDF, [SG-STR](src/sgstr/README.md), trích xuất thông tin câu hỏi và truy hồi |
+| [apps/chatbot/](apps/chatbot/README.md) | React, FastAPI, lưu trữ tài liệu và API |
+| [data/](data/) và [configs/](configs/) | Dữ liệu nghiên cứu, nhãn và cấu hình |
+| [chunk/benchmark/](chunk/benchmark/src/README.md) | Đánh giá SG-STR trên từng dòng bảng |
+| [experiments/](experiments/README.md) và [results/](results/README.md) | Chạy, chấm và phân tích RQ1/RQ2 |
+| [tests/](tests/) | Kiểm thử mã nguồn và tích hợp |
 
-Xem [trạng thái hiện tại](docs/CURRENT_STATE.md), [bản đồ từng tệp](docs/WORKSPACE_FILE_MAP.json) và [biên bản chuyển đổi](docs/migration/WORKSPACE_REFACTOR.md).
+- [Cài đặt, kiểm thử và bàn giao](docs/INSTALLATION.md)
+- [Kiến trúc hệ thống và luồng dữ liệu](docs/ARCHITECTURE.md)
+- [Tái lập SG-STR, RQ1 và RQ2](docs/EXPERIMENTS.md)
+- [Demo trên PDF mẫu và tài liệu riêng](docs/DEMO.md)

@@ -1,5 +1,5 @@
-import { ChevronDown, FileUp, Send, Square } from 'lucide-react'
-import { useEffect, useRef, useState } from 'react'
+import { ChevronDown, Send, Square } from 'lucide-react'
+import { useEffect, useRef } from 'react'
 
 export default function Composer({
   disabled,
@@ -11,8 +11,11 @@ export default function Composer({
   selectedProvider,
   documentCount,
   onProviderChange,
+  value,
+  setValue,
+  sgstr,
+  onSgstrChange,
 }) {
-  const [value, setValue] = useState('')
   const textareaRef = useRef(null)
 
   useEffect(() => {
@@ -42,14 +45,20 @@ export default function Composer({
               submit()
             }
           }}
-          placeholder="Bạn muốn hỏi gì?..."
+          placeholder={documentCount ? 'Hỏi về báo cáo đã chọn…' : 'Bạn muốn hỏi gì?'}
           rows={1}
           disabled={disabled}
           autoFocus
         />
         <div className="composer-toolbar">
           <div className="composer-tools-left">
-            <button className="attach-button" title="Hãy tải tài liệu từ sidebar" disabled><FileUp size={20} /></button>
+            {documentCount > 0 && (
+              <label className="period-switch" title="Áp dụng kỳ do SG-STR hiệu chỉnh cho câu hỏi tiếp theo">
+                <input type="checkbox" role="switch" checked={sgstr} disabled={isStreaming}
+                  onChange={(event) => onSgstrChange(event.target.checked)} />
+                SG-STR
+              </label>
+            )}
           </div>
           <div className="composer-tools-right">
             <label className="composer-model-select">
@@ -64,8 +73,8 @@ export default function Composer({
                 aria-label="Chọn mô hình AI"
               >
                 {providers.map((provider) => (
-                  <option key={provider.id} value={provider.id} disabled={!provider.available}>
-                    {provider.name}{provider.available ? '' : ' — chưa cấu hình'}
+                  <option key={provider.optionKey || provider.id} value={provider.optionKey || provider.id} disabled={!provider.available}>
+                    {provider.name}{provider.id === 'ollama' ? ` · ${provider.model}` : ''}{provider.available ? '' : ' — chưa cấu hình'}
                   </option>
                 ))}
               </select>

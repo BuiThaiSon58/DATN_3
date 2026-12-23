@@ -33,7 +33,7 @@ def _evidence_view(provenance):
                                                if (p := evidence_period(period)) is not None]}
 
 
-def rank_pair(chunks, corrected, queries):
+def rank_pair(chunks, corrected, queries, *, bm25_depth=BM25_DEPTH):
     """Reuse one text-only ranking, swapping only evidence periods for provenance scoring."""
     left, right = {r["chunk_id"]: r for r in chunks}, {r["chunk_id"]: r for r in corrected}
     if len(left) != len(chunks) or len(right) != len(corrected) or left.keys() != right.keys():
@@ -44,7 +44,7 @@ def rank_pair(chunks, corrected, queries):
     query_views = [{"query_id": q["query_id"], "query": q["query"], "required_fields": q["required_fields"],
                     "gold_query_provenance": _evidence_view(q["gold_query_provenance"])} for q in queries]
     pool = [{"query_id": q["query_id"], "query": q["query"],
-             "candidates": retrieve(index, q["query"], BM25_DEPTH)} for q in query_views]
+             "candidates": retrieve(index, q["query"], bm25_depth)} for q in query_views]
     rankings = {"bm25": {row["query_id"]: [c["chunk_id"] for c in row["candidates"][:OUTPUT_DEPTH]] for row in pool}}
     ranker_rows = {}
     for arm, corpus in (("off", left), ("on", right)):
@@ -138,13 +138,13 @@ def run(output: Path, *, sgstr_predictions: Path | None = None, rebuild_chunks: 
                     unjudged_top100_pairs=len(worklist), unjudged_pairs_returned_by_rq1_arms=sum(
                         any(name != "bm25" for name in item["selected_by"]) for item in worklist
                     ))
-    gold_dir = config.PROJECT_ROOT / "data/gold/rq2"
+    gold_dir = config.PROJECT_ROOT / profile("paths")["rq2_gold"]
+    rq2_files = profile("experiments/rq2")
     manifest["evaluation_reference_sha256"] = {
         str(p.relative_to(config.PROJECT_ROOT)): sha256(p)
         for p in (config.CANDIDATE_ANNOTATIONS_PATH, config.CANDIDATE_LOCK_FILE,
-                  gold_dir / "manifest.json", gold_dir / "query_requirements.jsonl",
-                  gold_dir / "support_annotation/unit_support_draft.jsonl",
-                  gold_dir / "source_eligibility/temporal_source_adjudication.jsonl")
+                  *(gold_dir / rq2_files[k] for k in ("manifest", "requirements", "support", "source_eligibility")),
+                  gold_dir / "temporal_approvals.jsonl")
     }
     write_json(output / "manifest.json", manifest)
     print(f"Paired RQ1/RQ2 metrics written: {output}")

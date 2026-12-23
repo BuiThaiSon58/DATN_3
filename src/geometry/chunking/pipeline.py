@@ -94,7 +94,7 @@ def pdf_inputs(input_dir: Path) -> tuple[Path, list[Path]]:
 
 
 def run_pipeline(input_dir: Path, output_dir: Path, config: PipelineConfig,
-                 metadata_path: Path | None = None, *, page_loader=None) -> PipelineStats:
+                 metadata_path: Path | None = None, *, page_loader=None, extra_rows=None) -> PipelineStats:
     """Process one PDF or all PDFs below a directory in deterministic order."""
     source_root, pdf_paths = pdf_inputs(input_dir)
     load_pages = page_loader or parse_pdf_with_processing
@@ -185,6 +185,11 @@ def run_pipeline(input_dir: Path, output_dir: Path, config: PipelineConfig,
                     chunks.extend(table_chunks)
                     table_count += len(table_chunks)
                     table_index += len(table_chunks)
+                if extra_rows and page.text_source == "native" and config.ocr_enabled:
+                    additional = extra_rows(path, document, page, layout_result, table_index,
+                                            config, output_dir / "ocr_cache")
+                    chunks.extend(additional)
+                    table_count += len(additional)
 
     clean, rejected, reasons = filter_chunks(chunks, config.min_chars)
     output_dir.mkdir(parents=True, exist_ok=True)

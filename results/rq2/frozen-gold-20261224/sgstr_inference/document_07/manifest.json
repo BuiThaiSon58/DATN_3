@@ -1,0 +1,75 @@
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\data\\pdf",
+  "chunking_root": "E:\\DATN\\Gold provenance\\data\\chunks",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 230,
+  "pages": 27,
+  "documents": 1,
+  "include_pdf_manifest": "E:\\DATN\\Gold provenance\\results\\rq2\\frozen-gold-20261224\\sgstr_inference\\document_07.jsonl",
+  "included_source_files": [
+    "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat.pdf"
+  ],
+  "decision_counts": {
+    "KEEP_VERIFIED": 66,
+    "ABSTAIN": 146,
+    "RECONCILE": 18
+  },
+  "decision_reason_counts": {
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 66,
+    "NO_UNIQUE_ROW_MATCH": 3,
+    "INCOMPLETE_PARENT_GROUP_COVERAGE": 46,
+    "HEADER_CONTEXT_INCOMPLETE": 21,
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 18,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 42,
+    "TEMPORAL_APPLICABILITY_UNVERIFIED": 33,
+    "TABLE_REGION_NOT_LOCALIZED": 1
+  },
+  "e1_status_counts": {
+    "PASS": 226,
+    "FAIL": 4
+  },
+  "e2_status_counts": {
+    "PASS": 130,
+    "FAIL": 100
+  },
+  "e2_failure_reasons": {
+    "E1_NOT_SUCCESSFUL": 4,
+    "HEADER_CONTEXT_INCOMPLETE": 21,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 42,
+    "TEMPORAL_APPLICABILITY_UNVERIFIED": 33
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 184,
+    "C8_BLOCKED": 10,
+    "C8_UNVERIFIED": 36
+  },
+  "c8_parent_group_status_counts": {
+    "C8_BLOCKED": 10,
+    "C8_UNVERIFIED": 36
+  },
+  "c8_eligible_records": 46,
+  "c8_evaluated_records": 10,
+  "c8_unverified_records": 36,
+  "c8_blocked_records": 10,
+  "c8_passed_records": 0,
+  "runtime_seconds": 346.2435353999972,
+  "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "decisions_sha256": "05cf809ce99fe2e1dc4b5f94651dd157e88bdfdd5a00d90b12afa8ba1523fa9f",
+  "source_evidence_sha256": "17981e810ba2d4aa05c90cc2e44304be5a6acd26888ccab78198286cbdf30159",
+  "page_processing_sha256": "fe6d3709614c1176a679f1336959740fd2bb8ed1ee5f49e6830b1f6c3b19c7a9",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": true,
+    "ignore_saved_geometry": false
+  },
+  "source_access_sha256": "015574df4cccb13a6d85b4c7e3ae328f3f386ca9c596973cea934d8b760f3142"
+}

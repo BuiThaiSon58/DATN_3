@@ -14,8 +14,9 @@ export async function uploadDocument(file) {
   const formData = new FormData()
   formData.append('file', file)
 
-  const response = await fetch(`${API_URL}/api/documents/upload`, {
+  const response = await fetch(`${API_URL}/api/documents/upload?background=true`, {
     method: 'POST',
+    credentials: 'include',
     body: formData,
   })
 
@@ -33,13 +34,46 @@ export async function uploadDocument(file) {
   return response.json()
 }
 
-export async function streamChat({ messages, documentIds, provider, model, signal, onEvent }) {
-  const response = await fetch(`${API_URL}/api/chat/stream`, {
+async function documentRequest(path, options) {
+  const url = `${API_URL}/api/documents${path ? '/' + path : ''}`
+  const response = await fetch(url, { credentials: 'include', ...options })
+  if (response.status === 204 || (options?.method === 'DELETE' && response.status === 404)) return
+  if (!response.ok) {
+    const body = await response.json().catch(() => ({}))
+    throw new Error(body.detail || 'Không thể đọc dữ liệu PDF.')
+  }
+  return response.json()
+}
+
+export const listDocuments = (signal) => documentRequest('', { signal, cache: 'no-store' })
+export const removeDocument = (id) => documentRequest(encodeURIComponent(id), { method: 'DELETE' })
+export const loadSample = () => documentRequest('sample/fpt', { method: 'POST' })
+export const getPeriods = (id, signal) => documentRequest(`${encodeURIComponent(id)}/sgstr`, { signal })
+
+async function session(path, options) {
+  const response = await fetch(`${API_URL}/api/v1/chats${path}`, { credentials: 'include', cache: 'no-store', ...options })
+  if (!response.ok) throw new Error('Không đồng bộ được hội thoại. Hãy tải lại lịch sử.')
+  return response.status === 204 ? null : response.json()
+}
+
+export const listChats = () => session('')
+export const createChat = () => session('/new', { method: 'POST' })
+export const readChat = id => session('/' + encodeURIComponent(id))
+export const deleteChat = id => session('/' + encodeURIComponent(id), { method: 'DELETE' })
+export const renameChat = (id, title) => session('/' + encodeURIComponent(id) + '/title?new_title=' + encodeURIComponent(title), { method: 'PATCH' })
+
+export async function streamChat({ sessionId, requestId, revision, messages, documentIds, provider, model, sgstr, signal, onEvent }) {
+  const path = sessionId ? '/api/v1/chats/' + encodeURIComponent(sessionId) + '/message/stream' : '/api/chat/stream'
+  const response = await fetch(API_URL + path, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    credentials: 'include',
+    headers: { 'Content-Type': 'application/json', Accept: 'text/event-stream' },
     body: JSON.stringify({
-      messages: messages.map(({ role, content }) => ({ role, content })),
+      ...(sessionId ? { message: messages.at(-1).content, request_id: requestId, revision }
+        : { messages: messages.map(({ role, content }) => ({ role, content })) }),
       document_ids: documentIds,
+      web_search: 'auto',
+      sgstr,
       provider,
       model,
     }),

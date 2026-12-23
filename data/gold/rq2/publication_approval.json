@@ -1,0 +1,9 @@
+{
+  "decision": "PUBLISH",
+  "reviewer_type": "HUMAN",
+  "reviewer": "Workspace user",
+  "date": "2026-12-23",
+  "recorded_at_utc": "2026-12-23T19:23:45.841895+00:00",
+  "decision_source": "User request ?h?y freeze cho t?i? immediately following the presentation of staging_final and its SHA-256.",
+  "staging_manifest_sha256": "84f3acac67cdf4de2437dfe2ca4dcfd4c7b57f5b6188ca2ebd90a14802c0477d"
+}

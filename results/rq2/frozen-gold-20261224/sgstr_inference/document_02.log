@@ -1,0 +1,107 @@
+page=3 OSD unreliable (orientation=0 rotation=0 confidence=2.10); evaluating candidates
+page=4 OSD unreliable (orientation=0 rotation=0 confidence=1.38); evaluating candidates
+page=5 OSD unreliable (orientation=0 rotation=0 confidence=1.49); evaluating candidates
+page=6 OSD unreliable (orientation=0 rotation=0 confidence=1.74); evaluating candidates
+page=7 OSD unreliable (orientation=180 rotation=180 confidence=0.07); evaluating candidates
+page=8 OSD unreliable (orientation=270 rotation=90 confidence=1.11); evaluating candidates
+page=9 OSD unreliable (orientation=270 rotation=90 confidence=0.10); evaluating candidates
+page=10 OSD unreliable (orientation=0 rotation=0 confidence=2.06); evaluating candidates
+page=11 OSD unreliable (orientation=0 rotation=0 confidence=0.76); evaluating candidates
+page=12 OSD unreliable (orientation=0 rotation=0 confidence=1.48); evaluating candidates
+page=13 OSD unreliable (orientation=180 rotation=180 confidence=0.24); evaluating candidates
+page=14 OSD unreliable (orientation=180 rotation=180 confidence=1.33); evaluating candidates
+page=15 OSD unreliable (orientation=180 rotation=180 confidence=0.28); evaluating candidates
+page=16 OSD unreliable (orientation=180 rotation=180 confidence=1.26); evaluating candidates
+page=17 OSD unreliable (orientation=180 rotation=180 confidence=2.97); evaluating candidates
+page=18 OSD unreliable (orientation=180 rotation=180 confidence=3.84); evaluating candidates
+page=19 OSD unreliable (orientation=180 rotation=180 confidence=0.62); evaluating candidates
+page=21 OSD unreliable (orientation=180 rotation=180 confidence=1.28); evaluating candidates
+page=22 OSD unreliable (orientation=270 rotation=90 confidence=0.56); evaluating candidates
+page=23 OSD unreliable (orientation=270 rotation=90 confidence=0.33); evaluating candidates
+page=24 OSD unreliable (orientation=0 rotation=0 confidence=2.86); evaluating candidates
+page=25 OSD unreliable (orientation=270 rotation=90 confidence=0.32); evaluating candidates
+page=26 OSD unreliable (orientation=0 rotation=0 confidence=1.13); evaluating candidates
+page=27 OSD unreliable (orientation=270 rotation=90 confidence=0.63); evaluating candidates
+page=28 OSD unreliable (orientation=270 rotation=90 confidence=0.71); evaluating candidates
+page=30 OSD unreliable (orientation=0 rotation=0 confidence=2.48); evaluating candidates
+page=32 OSD unreliable (orientation=270 rotation=90 confidence=0.21); evaluating candidates
+page=33 OSD unreliable (orientation=0 rotation=0 confidence=2.61); evaluating candidates
+page=34 OSD unreliable (orientation=90 rotation=270 confidence=0.34); evaluating candidates
+page=35 OSD unreliable (orientation=0 rotation=0 confidence=1.73); evaluating candidates
+page=36 OSD unreliable (orientation=0 rotation=0 confidence=1.44); evaluating candidates
+page=37 OSD unreliable (orientation=90 rotation=270 confidence=1.24); evaluating candidates
+page=38 OSD unreliable (orientation=0 rotation=0 confidence=0.85); evaluating candidates
+page=39 OSD unreliable (orientation=0 rotation=0 confidence=2.55); evaluating candidates
+page=40 OSD unreliable (orientation=0 rotation=0 confidence=3.20); evaluating candidates
+page=41 OSD unreliable (orientation=0 rotation=0 confidence=0.46); evaluating candidates
+page=42 OSD unreliable (orientation=90 rotation=270 confidence=1.47); evaluating candidates
+page=43 OSD unreliable (orientation=90 rotation=270 confidence=4.72); evaluating candidates
+page=44 OSD unreliable (orientation=270 rotation=90 confidence=0.05); evaluating candidates
+page=45 OSD unreliable (orientation=270 rotation=90 confidence=0.75); evaluating candidates
+page=46 OSD unreliable (orientation=270 rotation=90 confidence=0.23); evaluating candidates
+SGSTR_INDEPENDENT_PAGE 15/15
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\data\\pdf",
+  "chunking_root": "E:\\DATN\\Gold provenance\\data\\chunks",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 147,
+  "pages": 15,
+  "documents": 1,
+  "include_pdf_manifest": "E:\\DATN\\Gold provenance\\results\\rq2\\frozen-gold-20261224\\sgstr_inference\\document_02.jsonl",
+  "included_source_files": [
+    "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf"
+  ],
+  "decision_counts": {
+    "KEEP_VERIFIED": 68,
+    "ABSTAIN": 79
+  },
+  "decision_reason_counts": {
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 68,
+    "HEADER_CONTEXT_INCOMPLETE": 38,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 17,
+    "TABLE_REGION_NOT_LOCALIZED": 21,
+    "NO_UNIQUE_ROW_MATCH": 3
+  },
+  "e1_status_counts": {
+    "PASS": 123,
+    "FAIL": 24
+  },
+  "e2_status_counts": {
+    "PASS": 68,
+    "FAIL": 79
+  },
+  "e2_failure_reasons": {
+    "HEADER_CONTEXT_INCOMPLETE": 38,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 17,
+    "E1_NOT_SUCCESSFUL": 24
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 147
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 299.9769440000018,
+  "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "decisions_sha256": "e81bcfa4de2152797975ba9cbc539e34b343a8353cc26c4167f2b91d2eb549d4",
+  "source_evidence_sha256": "b534c6413a213b70db76b8d56e83a98507bf5a3e7a5abd2958aa219cb38c7ac2",
+  "page_processing_sha256": "86a938a1321d58236c1a15c9b7393863a8e91ffdb292e9325a62f5244680a9c0",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": true,
+    "ignore_saved_geometry": false
+  },
+  "source_access_sha256": "bda18da0cc4eecdc008dccaadcfd22fa2399e75b57452071e385bb4a2af2b709"
+}

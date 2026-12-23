@@ -28,7 +28,7 @@ def check(args) -> int:
         checks[name] = importlib.util.find_spec(name) is not None
     chatbot = args.target == "chatbot"
     if chatbot:
-        for name in ("fastapi", "uvicorn", "httpx", "dotenv", "multipart"):
+        for name in ("fastapi", "uvicorn", "httpx", "dotenv", "multipart", "pydantic_settings", "pymongo"):
             checks[name] = importlib.util.find_spec(name) is not None
     if chatbot or args.rebuild_chunks:
         checks["Tesseract"] = shutil.which(ocr["tesseract_cmd"]) is not None

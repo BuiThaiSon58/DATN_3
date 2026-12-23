@@ -1,0 +1,22 @@
+{
+  "questions": {
+    "covered": 35,
+    "unscored": 40,
+    "missing": 6
+  },
+  "units": {
+    "covered": 71,
+    "missing": 11,
+    "unscored": 73
+  },
+  "mean_sources": 3.56,
+  "mean_retrieval_ms": 44.0,
+  "missing": [
+    "Q005",
+    "Q009",
+    "Q026",
+    "Q047",
+    "Q068",
+    "Q089"
+  ]
+}

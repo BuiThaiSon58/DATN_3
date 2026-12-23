@@ -56,6 +56,9 @@ export function loadConversations() {
       const normalized = value
         .filter((item) => item && typeof item === 'object')
         .map((item) => ({
+          sessionId: item.sessionId,
+          revision: item.revision,
+          legacyCount: item.legacyCount || 0,
           id: typeof item.id === 'string' ? item.id : newId(),
           title: typeof item.title === 'string' ? item.title : 'Cuộc trò chuyện mới',
           createdAt: item.createdAt || new Date().toISOString(),

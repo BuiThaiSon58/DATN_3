@@ -283,9 +283,9 @@ button { color: inherit; }
 .markdown-body th, .markdown-body td { padding: 8px 10px; border: 1px solid #dedfd9; text-align: left; }
 .markdown-body th { background: #f1f1ee; }
 .markdown-body a { color: var(--accent); }
-.stream-cursor { display: inline-block; width: 7px; height: 17px; margin-left: 3px; border-radius: 2px; background: var(--accent); vertical-align: -3px; animation: blink .85s infinite; }
+.markdown-body.streaming > :last-child::after { content: ''; display: inline-block; width: 6px; height: 1em; margin-left: 3px; border-radius: 2px; background: var(--accent); vertical-align: -2px; animation: blink .85s infinite; }
 @keyframes blink { 50% { opacity: .2; } }
-.typing-dots { height: 30px; display: flex; align-items: center; gap: 4px; }
+.typing-dots { height: 30px; display: flex; align-items: center; gap: 4px; color: #62645f; font-size: var(--font-secondary); }
 .typing-dots span { width: 5px; height: 5px; border-radius: 50%; background: #969791; animation: bounce 1.2s infinite ease-in-out; }
 .typing-dots span:nth-child(2) { animation-delay: .12s; }.typing-dots span:nth-child(3) { animation-delay: .24s; }
 @keyframes bounce { 0%, 60%, 100% { transform: translateY(0); opacity: .45; } 30% { transform: translateY(-4px); opacity: 1; } }
@@ -301,6 +301,10 @@ button { color: inherit; }
 .composer textarea::placeholder { color: #999a95; }
 .composer-toolbar { min-height: 36px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .composer-toolbar button { display: grid; place-items: center; border: 0; cursor: pointer; }
+.composer-toolbar { flex-wrap: wrap; }
+.web-sources { display: grid; gap: 5px; margin: 12px 0; font-size: 13px; overflow-wrap: anywhere; }
+.web-sources a { color: #087670; }
+.web-sources iframe { width: 100%; height: 100px; border: 0; }
 .composer-tools-left, .composer-tools-right { min-width: 0; display: flex; align-items: center; gap: 8px; }
 .attach-button { width: 38px; height: 38px; border-radius: 9px; background: transparent; color: #575757; }
 .attach-button:disabled { opacity: .45; cursor: default; }
@@ -411,7 +415,7 @@ button { color: inherit; }
   .suggestion-grid button { min-height: 68px; }
   .messages { width: calc(100% - 18px); }
   .composer-toolbar { justify-content: flex-end; }
-  .composer-tools-left { display: none; }
+  .composer-tools-left { display: flex; flex-wrap: wrap; width: 100%; }
   .composer-model-select { width: 132px; height: 38px; }
   .composer-model-select strong { max-width: 96px; }
   .composer-model-select small { display: none; }

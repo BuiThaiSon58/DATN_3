@@ -68,6 +68,31 @@ def test_rq2_withholds_edited_representation_in_both_arms():
     assert len(withheld) == 1
 
 
+def test_common_support_excludes_edits_from_either_version():
+    row, decisions, evidence = data()
+    on, _ = apply_sgstr([row], decisions, evidence)
+    before = value_mappings([row])
+    after = value_mappings(on)
+    groups = {("q", "u"): [("row",), ("text",)]}
+    unchanged, _ = _stable_supports(groups, before, before)
+    common, withheld = _stable_supports(groups, before, before, after)
+    assert unchanged == groups
+    assert common == {("q", "u"): [("text",)]}
+    assert (common, withheld) == _stable_supports(groups, before, after, before)
+
+
+def test_smaller_bm25_pool_is_exact_prefix_for_both_arms():
+    first, _, _ = data()
+    chunks = [first, {**first, "chunk_id": "second"}]
+    queries = [{"query_id": "q", "query": "Tai san", "required_fields": ["evidence_periods"],
+                "gold_query_provenance": {"evidence_periods": [point("2025-01-01")]}}]
+    full, _, _ = rank_pair(chunks, chunks, queries)
+    small, ranks, _ = rank_pair(chunks, chunks, queries, bm25_depth=1)
+    assert len(full[0]["candidates"]) == 2
+    assert small[0]["candidates"] == full[0]["candidates"][:1]
+    assert all(r["q"] == ranks["bm25"]["q"] for r in ranks.values())
+
+
 def test_rq1_unjudged_candidate_is_reported_without_assigning_relevance():
     pool = {"q": ["known", "unjudged"]}
     rankings = {"hard_off": {"q": ["known"]}, "hard_on": {"q": ["unjudged", "known"]},

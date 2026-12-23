@@ -1,0 +1,145 @@
+{
+  "status": "diagnostic",
+  "queries": 87,
+  "rq1c_reconciled": 37,
+  "rq1_gold_sha256": "151821400de8b544522d33237470a10629057bc7df681a0a4e4e8eb519173adf",
+  "ranking_replay": "matched archived RQ1c Top30 and SG-STR Top100",
+  "rq2_gold_sha256": {
+    "data\\gold\\rq2\\manifest.json": "826165de8137ffdacb0d0308654ddfff329c89b406efe497def610232aeb12f8",
+    "data\\gold\\rq2\\query_requirements.jsonl": "688b69b4a74353f282fa6cad82858dfd483aab93999f1ea98008c691e26252e3",
+    "data\\gold\\rq2\\support_annotation\\unit_support_draft.jsonl": "1c264a81ce47a5928819f85af47d2f3495cfda6693121ec17107b5cc9f8a9278",
+    "data\\gold\\rq2\\source_eligibility\\temporal_source_adjudication.jsonl": "45f5289adcece1f0d35bd7207b103f610f9f03ed1538f74192904676e27b60f6"
+  },
+  "rq1c_30": {
+    "unjudged": 4,
+    "official": {
+      "support_mapping_final": false,
+      "evaluation_ready": false,
+      "whole_RQ2_gold_final": false
+    },
+    "withheld_pair": [
+      {
+        "query_id": "Q009",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001"
+        ]
+      }
+    ],
+    "withheld_common": [
+      {
+        "query_id": "Q009",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001"
+        ]
+      }
+    ],
+    "claims": {
+      "False->True": 9,
+      "False->False": 4
+    }
+  },
+  "sgstr_30": {
+    "unjudged": 4,
+    "official": {
+      "support_mapping_final": false,
+      "evaluation_ready": false,
+      "whole_RQ2_gold_final": false
+    },
+    "withheld_pair": [
+      {
+        "query_id": "Q009",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001"
+        ]
+      }
+    ],
+    "withheld_common": [
+      {
+        "query_id": "Q009",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001"
+        ]
+      }
+    ],
+    "claims": {
+      "False->True": 8,
+      "False->False": 5
+    }
+  },
+  "sgstr_100": {
+    "unjudged": 4,
+    "official": {
+      "support_mapping_final": false,
+      "evaluation_ready": false,
+      "whole_RQ2_gold_final": false
+    },
+    "withheld_pair": [
+      {
+        "query_id": "Q009",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001"
+        ]
+      }
+    ],
+    "withheld_common": [
+      {
+        "query_id": "Q009",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016",
+          "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001"
+        ]
+      },
+      {
+        "query_id": "Q019",
+        "unit_id": "U1",
+        "chunk_ids": [
+          "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001"
+        ]
+      }
+    ],
+    "claims": {
+      "False->True": 8,
+      "False->False": 5
+    }
+  },
+  "pair_review_sha256": "82f596824f1390945e1cf4f2750173ac6ce29197a30385bb4a6ea67fa1e34cc6",
+  "unreviewed_unit_candidates": {
+    "1": 8,
+    "5": 119,
+    "10": 345,
+    "20": 978,
+    "30": 1832
+  }
+}

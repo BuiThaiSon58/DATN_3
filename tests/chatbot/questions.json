@@ -1,0 +1,87 @@
+[
+  [
+    "A01",
+    "Q1_2026",
+    "Trên báo cáo tình hình tài chính hợp nhất Q1/2026 của FPT, hàng tồn kho tại ngày 31/03/2026 là bao nhiêu?",
+    3,
+    "1094571460159"
+  ],
+  [
+    "A02",
+    "Q1_2026",
+    "Tiền và các khoản tương đương tiền của FPT hợp nhất tại ngày 31/03/2026 là bao nhiêu VND?",
+    3,
+    "7993577611642"
+  ],
+  [
+    "A03",
+    "Q1_2026",
+    "Các khoản tương đương tiền của FPT hợp nhất ngày 31/03/2026 là bao nhiêu? Chỉ lấy mã 112.",
+    3,
+    "2970891918610"
+  ],
+  [
+    "A04",
+    "Q1_2026",
+    "Giá gốc hàng tồn kho mã 141 và dự phòng giảm giá hàng tồn kho mã 142 tại 31/03/2026 của FPT hợp nhất là bao nhiêu?",
+    3,
+    "1163844658543",
+    "-69273198384"
+  ],
+  [
+    "A05",
+    "Q2_2026",
+    "Hàng tồn kho của FPT công ty mẹ tại 30/06/2026 và 31/12/2025 là bao nhiêu?",
+    4,
+    "759410254",
+    "546094254"
+  ],
+  [
+    "A06",
+    "Q1_2026",
+    "Doanh thu thuần và lợi nhuận sau thuế FPT hợp nhất quý 1 năm 2026 là bao nhiêu?",
+    7,
+    "12479997206775",
+    "2476789833481"
+  ],
+  [
+    "A07",
+    "Q2_2026",
+    "Doanh thu thuần và lợi nhuận sau thuế FPT quý 2 năm 2026 là bao nhiêu?",
+    6,
+    "185712066316",
+    "1271162013695"
+  ],
+  [
+    "A08",
+    "Q2_2026",
+    "Lợi nhuận trước thuế FPT Q2-2026 là bao nhiêu?",
+    6,
+    "1271750180874"
+  ],
+  [
+    "A09",
+    "Q2_2026",
+    "Doanh thu thuần và lợi nhuận sau thuế của FPT quý 3 năm 2026 là bao nhiêu?",
+    null
+  ],
+  [
+    "A10",
+    "Q1_2026",
+    "Lợi nhuận sau thuế của công ty HPG quý 1 năm 2026 là bao nhiêu?",
+    null
+  ],
+  [
+    "A11",
+    "Q2_2026",
+    "Doanh thu thuần FPT hợp nhất Q2/2026 là bao nhiêu?",
+    null
+  ],
+  [
+    "A12",
+    "Q1_2026",
+    "Doanh thu thuần FPT quý I/2026 là bao nhiêu?",
+    7,
+    "12479997206775"
+  ]
+]

@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 from collections import Counter
+from datetime import date
 from pathlib import Path
 from statistics import mean
 
@@ -99,11 +101,79 @@ def value_mappings(chunks):
     return mappings
 
 
-def _confirmed_source_sets(adjudications, metric, pools, off):
+def _temporal_identity(row):
+    claims = row["source_derived_value_period_mapping"]
+    if not claims:
+        raise ValueError("RQ2 v2 temporal mapping is empty")
+    normalized = []
+    for c in claims:
+        index, column = c["value_index"], c["source_column_ordinal"]
+        source_period = evidence_period(c["source_period"])
+        period = canonical_key(source_period)
+        if (type(index) is not int or index < 0 or type(column) is not int or column < 0
+                or c.get("selector_type") != "CONTEXT_VALUE_INDEX"
+                or not isinstance(c.get("raw_value"), str) or not c["raw_value"]
+                or not period or "LABEL" in period):
+            raise ValueError("Invalid RQ2 v2 value selector, column, value or canonical period")
+        if source_period["type"] == "RANGE":
+            if date.fromisoformat(source_period["start"]) > date.fromisoformat(source_period["end"]):
+                raise ValueError("RQ2 v2 source period starts after it ends")
+        else:
+            date.fromisoformat(source_period.get("date") or source_period.get("end"))
+        normalized.append((index, column, c["raw_value"], period))
+    if len({c[0] for c in normalized}) != len(normalized) or len({c[1] for c in normalized}) != len(normalized):
+        raise ValueError("Duplicate RQ2 v2 value selector or source column")
+    fields = ("query_id", "unit_id", "chunk_id", "source_file", "source_page", "metric", "scope", "unit", "source_row")
+    values = tuple(row[f] for f in fields)
+    if any(not isinstance(v, str) or not v.strip() for f, v in zip(fields, values) if f != "source_page"):
+        raise ValueError("Missing RQ2 v2 temporal identity")
+    if type(row["source_page"]) is not int or row["source_page"] < 1:
+        raise ValueError("Invalid RQ2 v2 source page")
+    return values, tuple(sorted(normalized))
+
+
+def _confirmed_source_sets(adjudications, metric, pools, off, *, policy_version="1.0",
+                           approvals=None, requirements=None, frozen_chunks=None):
+    if policy_version not in {"1.0", "2.0"}:
+        raise ValueError(f"Unsupported RQ2 annotation policy {policy_version!r}")
+    approval_by_id = {}
+    if policy_version == "2.0":
+        if approvals is None or requirements is None or frozen_chunks is None:
+            raise ValueError("RQ2 v2 requires temporal approval ledger, frozen units and frozen chunks")
+        for d in approvals:
+            ref = d["adjudication_id"]
+            if not isinstance(ref, str) or not ref.strip() or ref in approval_by_id:
+                raise ValueError("Missing or duplicate RQ2 temporal approval ID")
+            approval_by_id[ref] = d
     sets = []
     for row in read_jsonl(adjudications):
+        if policy_version == "2.0" and ("decision" not in row or "proposed_decision" in row):
+            raise ValueError("RQ2 v2 temporal input must contain release decisions rather than draft proposals")
         if row["decision"] != "ELIGIBLE_UNIQUE_TEMPORAL_MAPPING":
             continue
+        if policy_version == "2.0":
+            if row.get("annotation_status") != "HUMAN_APPROVED":
+                raise ValueError(f"RQ2 v2 temporal mapping lacks human approval for {row['blind_id']}")
+            ref = (row.get("human_approval") or {}).get("adjudication_ref")
+            decision = approval_by_id.get(ref, {})
+            if (decision.get("scope") != "TEMPORAL_SOURCE" or decision.get("decision") != "APPROVE"
+                    or decision.get("reviewer_type") != "HUMAN"
+                    or any(not isinstance(decision.get(k), str) or not decision[k].strip()
+                           for k in ("reviewer", "date", "decision_source", "reason"))):
+                raise ValueError(f"RQ2 v2 temporal approval reference is missing or invalid for {row['blind_id']}")
+            date.fromisoformat(decision["date"])
+            if _temporal_identity(row) != _temporal_identity(decision["target"]):
+                raise ValueError(f"RQ2 v2 temporal approval target mismatch for {row['blind_id']}")
+            if row["unit_id"] not in requirements.get(row["query_id"], ()):
+                raise ValueError(f"RQ2 v2 temporal unit is outside frozen requirements for {row['blind_id']}")
+            chunk = frozen_chunks.get(row["chunk_id"], {})
+            context = chunk.get("context", {})
+            if (row["source_file"] != chunk.get("source_file") or row["source_page"] != chunk.get("page")
+                    or row["scope"] != chunk.get("document_metadata", {}).get("scope")
+                    or row["unit"] != context.get("unit")
+                    or row["source_row"] != context.get("row_label")
+                    or row["metric"] != (context.get("code") or context.get("row_label"))):
+                raise ValueError(f"RQ2 v2 temporal mapping differs from frozen representation for {row['blind_id']}")
         if not all(row.get(k) is True for k in ("source_eligible", "source_row_and_value_match", "pdf_mapping_unique")):
             raise ValueError(f"RQ2 source adjudication not confirmed for {row['blind_id']}")
         k = row["chunk_id"]
@@ -119,12 +189,13 @@ def _confirmed_source_sets(adjudications, metric, pools, off):
     return metric.normalize_source_eligibility_rows(sets, allowed_chunk_ids_by_query=pools)
 
 
-def _stable_supports(supports, before, after):
+def _stable_supports(supports, before, after, *other_variants):
     """Withhold unchecked groups touched by an edit from both paired arms."""
     def signatures(values):
         return [(v["value_index"], canonical_key(v["period"])) for v in values]
 
-    changes = {k for k, values in after.items() if signatures(values) != signatures(before.get(k, []))}
+    changes = {k for variant in (after, *other_variants) for k, values in variant.items()
+               if signatures(values) != signatures(before.get(k, []))}
     stable, withheld = {}, []
     for (q, u), groups in supports.items():
         if groups is None:
@@ -139,16 +210,41 @@ def _stable_supports(supports, before, after):
     return stable, withheld
 
 
-def evaluate_rq2(root, rankings, pools, before, after):
-    gold_dir = root / profile("paths")["rq2_gold"]
+def evaluate_rq2(root, rankings, pools, before, after, *, other_variants=(), gold_dir=None):
+    gold_dir = Path(gold_dir) if gold_dir is not None else root / profile("paths")["rq2_gold"]
     settings = profile("experiments/rq2")
     manifest = json.loads((gold_dir / settings["manifest"]).read_text(encoding="utf-8-sig"))
+    version = manifest.get("annotation_policy_version")
+    if version is None:
+        if manifest.get("version") != 1:
+            raise ValueError("RQ2 Gold must declare its annotation policy version")
+        version = "1.0"
+    if version not in {"1.0", "2.0"} or (manifest.get("version") in {2, "2", "2.0"} and version != "2.0"):
+        raise ValueError(f"Unsupported or inconsistent RQ2 annotation policy {version!r}")
+    approvals = frozen_chunks = None
+    if version == "2.0":
+        if manifest.get("status") != "FROZEN" or manifest.get("evaluation_ready") is not True:
+            raise ValueError("RQ2 v2 evaluation requires a frozen, evaluation-ready release")
+        files = [settings[key] for key in ("requirements", "support", "source_eligibility")]
+        files.append("temporal_approvals.jsonl")
+        corpus = root / profile("paths")["chunks"]
+        for file, path, expected in [
+            *((f, gold_dir / f, manifest.get("outputs_sha256", {}).get(f)) for f in files),
+            ("frozen corpus", corpus, manifest.get("corpus_sha256")),
+        ]:
+            if not expected or hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+                raise ValueError(f"RQ2 v2 frozen checksum missing or mismatched: {file}")
+        approvals = read_jsonl(gold_dir / "temporal_approvals.jsonl")
+        frozen_chunks = {row["chunk_id"]: row for row in read_jsonl(corpus)}
     metric = rq2_sufficiency
     eligible, excluded = manifest["eligible_query_ids"], manifest["excluded_query_ids"]
     units = metric.normalize_requirements_rows(read_jsonl(gold_dir / settings["requirements"]))
     support = metric.normalize_support_rows(read_jsonl(gold_dir / settings["support"]), support_field="human_support_sets")
-    stable, withheld = _stable_supports(support, before, after)
-    source = _confirmed_source_sets(gold_dir / settings["source_eligibility"], metric, pools, before)
+    # Keep the same representation support in all arms of a multi-version comparison.
+    stable, withheld = _stable_supports(support, before, after, *other_variants)
+    source = _confirmed_source_sets(gold_dir / settings["source_eligibility"], metric, pools, before,
+                                    policy_version=version, approvals=approvals, requirements=units,
+                                    frozen_chunks=frozen_chunks)
     base = dict(ks=CUTOFFS, eligible_query_ids=eligible, excluded_query_ids=excluded,
                 required_units_by_query=units, candidate_pools_by_query=pools, official_evaluation=False)
     raw_results, usable_results = {}, {}

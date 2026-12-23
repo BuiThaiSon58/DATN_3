@@ -1,0 +1,4 @@
+{"query_id": "Q007", "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0022_text_001", "bm25_rank": 99, "selected_by": []}
+{"query_id": "Q008", "chunk_id": "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0019_text_001", "bm25_rank": 81, "selected_by": ["hard_off", "soft_off", "hard_on", "soft_on"]}
+{"query_id": "Q030", "chunk_id": "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0010_text_002", "bm25_rank": 32, "selected_by": ["soft_off", "soft_on"]}
+{"query_id": "Q051", "chunk_id": "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_table_002", "bm25_rank": 44, "selected_by": ["hard_off", "soft_off", "hard_on", "soft_on"]}

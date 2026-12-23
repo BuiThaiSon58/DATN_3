@@ -42,7 +42,7 @@ export default function Sidebar({
 
   const groups = useMemo(() => {
     const filtered = conversations
-      .filter((conversation) => conversation.messages.length > 0)
+      .filter((conversation) => conversation.messages.length > 0 || conversation.sessionId)
       .filter((conversation) => conversation.title.toLocaleLowerCase('vi').includes(query.toLocaleLowerCase('vi')))
       .sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt))
     return filtered.reduce((result, conversation) => {

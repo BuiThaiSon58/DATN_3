@@ -1,0 +1,100 @@
+page=4 OSD unreliable (orientation=0 rotation=0 confidence=4.93); evaluating candidates
+page=10 OSD unreliable (orientation=0 rotation=0 confidence=2.20); evaluating candidates
+page=11 OSD unreliable (orientation=0 rotation=0 confidence=4.33); evaluating candidates
+page=12 OSD unreliable (orientation=0 rotation=0 confidence=2.63); evaluating candidates
+page=16 OSD unreliable (orientation=0 rotation=0 confidence=3.67); evaluating candidates
+page=20 OSD unreliable (orientation=0 rotation=0 confidence=1.46); evaluating candidates
+page=24 OSD unreliable (orientation=0 rotation=0 confidence=4.78); evaluating candidates
+page=25 OSD unreliable (orientation=0 rotation=0 confidence=4.08); evaluating candidates
+page=26 OSD unreliable (orientation=0 rotation=0 confidence=0.02); evaluating candidates
+page=27 OSD unreliable (orientation=180 rotation=180 confidence=4.21); evaluating candidates
+page=28 OSD unreliable (orientation=180 rotation=180 confidence=1.32); evaluating candidates
+page=29 OSD unreliable (orientation=180 rotation=180 confidence=3.96); evaluating candidates
+page=30 OSD unreliable (orientation=180 rotation=180 confidence=0.10); evaluating candidates
+page=31 OSD unreliable (orientation=0 rotation=0 confidence=0.43); evaluating candidates
+page=32 OSD unreliable (orientation=180 rotation=180 confidence=1.21); evaluating candidates
+page=33 OSD unreliable (orientation=180 rotation=180 confidence=1.07); evaluating candidates
+page=34 OSD unreliable (orientation=180 rotation=180 confidence=0.10); evaluating candidates
+page=39 OSD unreliable (orientation=0 rotation=0 confidence=3.84); evaluating candidates
+page=41 OSD unreliable (orientation=0 rotation=0 confidence=0.48); evaluating candidates
+page=45 OSD unreliable (orientation=0 rotation=0 confidence=3.43); evaluating candidates
+page=47 OSD unreliable (orientation=0 rotation=0 confidence=4.42); evaluating candidates
+page=50 OSD unreliable (orientation=0 rotation=0 confidence=2.28); evaluating candidates
+page=56 OSD unreliable (orientation=0 rotation=0 confidence=4.53); evaluating candidates
+page=60 OSD unreliable (orientation=0 rotation=0 confidence=3.02); evaluating candidates
+page=63 OSD unreliable (orientation=0 rotation=0 confidence=4.40); evaluating candidates
+page=65 OSD unreliable (orientation=0 rotation=0 confidence=3.81); evaluating candidates
+page=67 OSD unreliable (orientation=0 rotation=0 confidence=4.86); evaluating candidates
+page=69 OSD unreliable (orientation=0 rotation=0 confidence=4.58); evaluating candidates
+SGSTR_INDEPENDENT_PAGE 22/22
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_SEMANTIC_V3",
+  "e2_change_level": "SEMANTIC_V3",
+  "pdf_root": "E:\\DATN\\Gold provenance\\data\\pdf",
+  "chunking_root": "E:\\DATN\\Gold provenance\\data\\chunks",
+  "semantic_publication_gate": true,
+  "c8_contract": "verified_membership",
+  "publication_lifecycle": "PROPOSE_THEN_ATOMIC_COMMIT_AFTER_C8_C7",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 192,
+  "pages": 22,
+  "documents": 1,
+  "include_pdf_manifest": "E:\\DATN\\Gold provenance\\results\\rq2\\frozen-gold-20261224\\sgstr_inference\\document_08.jsonl",
+  "included_source_files": [
+    "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat.pdf"
+  ],
+  "decision_counts": {
+    "KEEP_VERIFIED": 59,
+    "RECONCILE": 29,
+    "ABSTAIN": 104
+  },
+  "decision_reason_counts": {
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 59,
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 29,
+    "NO_UNIQUE_ROW_MATCH": 5,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 67,
+    "HEADER_CONTEXT_INCOMPLETE": 18,
+    "TEMPORAL_APPLICABILITY_UNVERIFIED": 14
+  },
+  "e1_status_counts": {
+    "PASS": 187,
+    "FAIL": 5
+  },
+  "e2_status_counts": {
+    "PASS": 88,
+    "FAIL": 104
+  },
+  "e2_failure_reasons": {
+    "E1_NOT_SUCCESSFUL": 5,
+    "DURATION_CUE_SCOPE_UNVERIFIED": 67,
+    "HEADER_CONTEXT_INCOMPLETE": 18,
+    "TEMPORAL_APPLICABILITY_UNVERIFIED": 14
+  },
+  "c8_record_status_counts": {
+    "C8_PASSED": 18,
+    "C8_NOT_APPLICABLE": 174
+  },
+  "c8_parent_group_status_counts": {
+    "C8_PASSED": 36
+  },
+  "c8_eligible_records": 18,
+  "c8_evaluated_records": 18,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 18,
+  "runtime_seconds": 360.8236218999991,
+  "chunks_sha256": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+  "decisions_sha256": "fa20bdbcbe2935668c0844c2a297af335b3eedb23641e296bfc515b050848819",
+  "source_evidence_sha256": "428a3685d05335923be51cfe1517871941263d0c40b7e4e3318875dcf839fa5e",
+  "page_processing_sha256": "b5e7fc6db9a6a8985828f68bf33c017811439642474af4d4099aa547f231f2ba",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER",
+  "source_access": {
+    "ocr_fallback": true,
+    "ignore_saved_geometry": false
+  },
+  "source_access_sha256": "29bcef9b28c79eb26aeaebd36fbb95d75febd128a9c6c83f24201770f6e51676"
+}

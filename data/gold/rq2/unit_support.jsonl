@@ -1,0 +1,155 @@
+{"query_id": "Q001", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_012"], ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_013", "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_014"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q001-U1-unit"}
+{"query_id": "Q002", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005", "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_text_001"], ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_text_001", "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q002-U1-unit"}
+{"query_id": "Q003", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q003-U1-unit"}
+{"query_id": "Q004", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0017_text_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q004-U1-unit"}
+{"query_id": "Q004", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0017_text_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q004-U2-unit"}
+{"query_id": "Q004", "unit_id": "U3", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0017_text_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q004-U3-unit"}
+{"query_id": "Q004", "unit_id": "U4", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0017_text_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q004-U4-unit"}
+{"query_id": "Q004", "unit_id": "U5", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0017_text_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q004-U5-unit"}
+{"query_id": "Q005", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q005-U1-unit"}
+{"query_id": "Q006", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0010_text_001", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0010_text_003"], ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0010_text_003", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0011_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q006-U1-unit"}
+{"query_id": "Q007", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q007-U1-unit"}
+{"query_id": "Q007", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q007-U2-unit"}
+{"query_id": "Q007", "unit_id": "U3", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q007-U3-unit"}
+{"query_id": "Q007", "unit_id": "U4", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q007-U4-unit"}
+{"query_id": "Q007", "unit_id": "U5", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q007-U5-unit"}
+{"query_id": "Q007", "unit_id": "U6", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q007-U6-unit"}
+{"query_id": "Q007", "unit_id": "U7", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q007-U7-unit"}
+{"query_id": "Q008", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0018_text_004"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q008-U1-unit"}
+{"query_id": "Q008", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0018_text_004"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q008-U2-unit"}
+{"query_id": "Q008", "unit_id": "U3", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0018_text_004"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q008-U3-unit"}
+{"query_id": "Q008", "unit_id": "U4", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q008-U4-unit"}
+{"query_id": "Q009", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q009-U1-unit"}
+{"query_id": "Q010", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q010-U1-unit"}
+{"query_id": "Q011", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q011-U1-unit"}
+{"query_id": "Q012", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q012-U1-unit"}
+{"query_id": "Q013", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0003_table_013"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q013-U1-unit"}
+{"query_id": "Q014", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0022_table_001"], ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0022_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q014-U1-unit"}
+{"query_id": "Q015", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0003_table_017"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q015-U1-unit"}
+{"query_id": "Q016", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q016-U1-unit"}
+{"query_id": "Q017", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0031_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q017-U1-unit"}
+{"query_id": "Q018", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0037_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q018-U1-unit"}
+{"query_id": "Q019", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_table_001"], ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q019-U1-unit"}
+{"query_id": "Q020", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0045_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q020-U1-unit"}
+{"query_id": "Q021", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q021-U1-unit"}
+{"query_id": "Q022", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_table_001"], ["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0066_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q022-U1-unit"}
+{"query_id": "Q025", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_007"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q025-U1-unit"}
+{"query_id": "Q025", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_007"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q025-U2-unit"}
+{"query_id": "Q026", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q026-U1-unit"}
+{"query_id": "Q026", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0006_table_010"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q026-U2-unit"}
+{"query_id": "Q027", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q027-U1-unit"}
+{"query_id": "Q028", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q028-U1-unit"}
+{"query_id": "Q028", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q028-U2-unit"}
+{"query_id": "Q029", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q029-U1-unit"}
+{"query_id": "Q029", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q029-U2-unit"}
+{"query_id": "Q030", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q030-U1-unit"}
+{"query_id": "Q030", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0010_text_001", "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0010_text_002"], ["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0009_text_001", "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0010_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q030-U2-unit"}
+{"query_id": "Q032", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q032-U1-unit"}
+{"query_id": "Q032", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q032-U2-unit"}
+{"query_id": "Q033", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q033-U1-unit"}
+{"query_id": "Q033", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0032_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q033-U2-unit"}
+{"query_id": "Q034", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0004_table_002"], ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0004_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q034-U1-unit"}
+{"query_id": "Q035", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q035-U1-unit"}
+{"query_id": "Q035", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q035-U2-unit"}
+{"query_id": "Q036", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q036-U1-unit"}
+{"query_id": "Q037", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q037-U1-unit"}
+{"query_id": "Q037", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q037-U2-unit"}
+{"query_id": "Q038", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0011_text_001", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0011_text_002"], ["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0010_text_001", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0011_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q038-U1-unit"}
+{"query_id": "Q039", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0032_table_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q039-U1-unit"}
+{"query_id": "Q040", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q040-U1-unit"}
+{"query_id": "Q040", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0033_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q040-U2-unit"}
+{"query_id": "Q041", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_table_001", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q041-U1-unit"}
+{"query_id": "Q041", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_table_001", "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q041-U2-unit"}
+{"query_id": "Q042", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0004_table_011"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q042-U1-unit"}
+{"query_id": "Q042", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0004_table_011"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q042-U2-unit"}
+{"query_id": "Q043", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q043-U1-unit"}
+{"query_id": "Q043", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q043-U2-unit"}
+{"query_id": "Q044", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q044-U1-unit"}
+{"query_id": "Q044", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q044-U2-unit"}
+{"query_id": "Q045", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0007_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q045-U1-unit"}
+{"query_id": "Q045", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q045-U2-unit"}
+{"query_id": "Q046", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0008_text_001", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0008_text_003"], ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0008_text_003", "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0009_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q046-U1-unit"}
+{"query_id": "Q046", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q046-U2-unit"}
+{"query_id": "Q047", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0015_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q047-U1-unit"}
+{"query_id": "Q048", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q048-U1-unit"}
+{"query_id": "Q048", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q048-U2-unit"}
+{"query_id": "Q049", "unit_id": "U1", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_table_001"], ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q049-U1-unit"}
+{"query_id": "Q049", "unit_id": "U2", "human_support_sets": [["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_table_001"], ["FPT_Baocaotaichinh_Q2_2026_Congtyme_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q049-U2-unit"}
+{"query_id": "Q052", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_table_002"], ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0002_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q052-U1-unit"}
+{"query_id": "Q053", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q053-U1-unit"}
+{"query_id": "Q053", "unit_id": "U2", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0005_table_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q053-U2-unit"}
+{"query_id": "Q054", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q054-U1-unit"}
+{"query_id": "Q054", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q054-U2-unit"}
+{"query_id": "Q055", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_table_002"], ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q055-U1-unit"}
+{"query_id": "Q055", "unit_id": "U2", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_table_002"], ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q055-U2-unit"}
+{"query_id": "Q056", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_table_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q056-U1-unit"}
+{"query_id": "Q056", "unit_id": "U2", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0012_table_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q056-U2-unit"}
+{"query_id": "Q057", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_table_001"], ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q057-U1-unit"}
+{"query_id": "Q057", "unit_id": "U2", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_table_001"], ["HPG_Baocaotaichinh_Q2_2025_Congtyme_p0021_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q057-U2-unit"}
+{"query_id": "Q059", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_table_004"], ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0030_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q059-U1-unit"}
+{"query_id": "Q060", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q060-U1-unit"}
+{"query_id": "Q060", "unit_id": "U2", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q060-U2-unit"}
+{"query_id": "Q061", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_table_001"], ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q061-U1-unit"}
+{"query_id": "Q061", "unit_id": "U2", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_table_001"], ["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0020_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q061-U2-unit"}
+{"query_id": "Q063", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q063-U1-unit"}
+{"query_id": "Q063", "unit_id": "U2", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q063-U2-unit"}
+{"query_id": "Q064", "unit_id": "U1", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q064-U1-unit"}
+{"query_id": "Q064", "unit_id": "U2", "human_support_sets": [["HPG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q064-U2-unit"}
+{"query_id": "Q065", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q065-U1-unit"}
+{"query_id": "Q065", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q065-U2-unit"}
+{"query_id": "Q066", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q066-U1-unit"}
+{"query_id": "Q066", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q066-U2-unit"}
+{"query_id": "Q067", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0007_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q067-U1-unit"}
+{"query_id": "Q067", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0009_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q067-U2-unit"}
+{"query_id": "Q068", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q068-U1-unit"}
+{"query_id": "Q068", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0010_table_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q068-U2-unit"}
+{"query_id": "Q069", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006", "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002"], ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_005", "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002"], ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_text_001", "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q069-U1-unit"}
+{"query_id": "Q069", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_006", "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002"], ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_table_005", "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002"], ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0011_text_001", "VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0012_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q069-U2-unit"}
+{"query_id": "Q070", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q070-U1-unit"}
+{"query_id": "Q070", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q070-U2-unit"}
+{"query_id": "Q070", "unit_id": "U3", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q070-U3-unit"}
+{"query_id": "Q070", "unit_id": "U4", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q070-U4-unit"}
+{"query_id": "Q070", "unit_id": "U5", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q070-U5-unit"}
+{"query_id": "Q070", "unit_id": "U6", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0020_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q070-U6-unit"}
+{"query_id": "Q071", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_text_003"], ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_table_017"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q071-U1-unit"}
+{"query_id": "Q071", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_text_003"], ["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0035_table_017"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q071-U2-unit"}
+{"query_id": "Q072", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q072-U1-unit"}
+{"query_id": "Q072", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q072-U2-unit"}
+{"query_id": "Q073", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q073-U1-unit"}
+{"query_id": "Q074", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q074-U1-unit"}
+{"query_id": "Q074", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q074-U2-unit"}
+{"query_id": "Q074", "unit_id": "U3", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q074-U3-unit"}
+{"query_id": "Q074", "unit_id": "U4", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0005_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q074-U4-unit"}
+{"query_id": "Q074", "unit_id": "U5", "human_support_sets": [["VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme_p0006_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q074-U5-unit"}
+{"query_id": "Q075", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q075-U1-unit"}
+{"query_id": "Q075", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q075-U2-unit"}
+{"query_id": "Q076", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q076-U1-unit"}
+{"query_id": "Q076", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q076-U2-unit"}
+{"query_id": "Q077", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q077-U1-unit"}
+{"query_id": "Q078", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q078-U1-unit"}
+{"query_id": "Q078", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q078-U2-unit"}
+{"query_id": "Q079", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003"], ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_001"], ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0012_text_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0013_text_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q079-U1-unit"}
+{"query_id": "Q080", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"], ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_table_002", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q080-U1-unit"}
+{"query_id": "Q080", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"], ["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_table_002", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0014_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q080-U2-unit"}
+{"query_id": "Q081", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q081-U1-unit"}
+{"query_id": "Q082", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q082-U1-unit"}
+{"query_id": "Q082", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q082-U2-unit"}
+{"query_id": "Q082", "unit_id": "U3", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q082-U3-unit"}
+{"query_id": "Q082", "unit_id": "U4", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0005_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q082-U4-unit"}
+{"query_id": "Q082", "unit_id": "U5", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_001", "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0006_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q082-U5-unit"}
+{"query_id": "Q083", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q083-U1-unit"}
+{"query_id": "Q084", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q084-U1-unit"}
+{"query_id": "Q084", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q084-U2-unit"}
+{"query_id": "Q084", "unit_id": "U3", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q084-U3-unit"}
+{"query_id": "Q084", "unit_id": "U4", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_003", "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_004"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q084-U4-unit"}
+{"query_id": "Q084", "unit_id": "U5", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0028_text_004"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q084-U5-unit"}
+{"query_id": "Q086", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q086-U1-unit"}
+{"query_id": "Q086", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q086-U2-unit"}
+{"query_id": "Q087", "unit_id": "U1", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q087-U1-unit"}
+{"query_id": "Q087", "unit_id": "U2", "human_support_sets": [], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q087-U2-unit"}
+{"query_id": "Q088", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q088-U1-unit"}
+{"query_id": "Q089", "unit_id": "U1", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q089-U1-unit"}
+{"query_id": "Q089", "unit_id": "U2", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q089-U2-unit"}
+{"query_id": "Q089", "unit_id": "U3", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001", "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q089-U3-unit"}
+{"query_id": "Q089", "unit_id": "U4", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_001", "VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0005_text_002"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q089-U4-unit"}
+{"query_id": "Q089", "unit_id": "U5", "human_support_sets": [["VNM_Baocaotaichinh_Q2_2026_Soatxet_Hopnhat_p0006_text_001"]], "decision": "APPROVE", "approval_ref": "ABCDG-G-Q089-U5-unit"}
