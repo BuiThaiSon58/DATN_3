@@ -1,0 +1,1258 @@
+{
+  "case_id": "DBC",
+  "source_pdf": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+  "sha256": "4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+  "pages": 24,
+  "pages_with_text": 1,
+  "expected_value": "394003156136",
+  "expected_page": 2,
+  "expected_company": "DBC",
+  "expected_unit": "VND",
+  "expected_scope": "CONSOLIDATED",
+  "expected_period": "2026-03-31",
+  "question": "DBC hợp nhất ngày 31/03/2026 có tiền và các khoản tương đương tiền bao nhiêu VND?",
+  "source_verification": "PDF_VISUAL_CHECK",
+  "split": "outside_RQ_corpus_Final_benchmark",
+  "status": "ERROR",
+  "extract_and_ocr_ms": 127324.01740000932,
+  "index_ms": 44.013100006850436,
+  "upload_cold_ms": 127472.30819999822,
+  "upload_http": 201,
+  "record": {
+    "document_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+    "title": "DBC_Baocaotaichinh_Q1_2026_Hopnhat",
+    "file_name": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "file_type": "pdf",
+    "file_size": 7161391,
+    "status": "ready",
+    "chunk_count": 64,
+    "created_at": "2026-12-24T16:13:43.030814Z",
+    "reconciled_rows": 0
+  },
+  "upload_warm_ms": 41.34209999756422,
+  "dedup": true,
+  "turns": [
+    {
+      "sgstr": false,
+      "latency_ms": 83.96499999798834,
+      "answer": "**Tiền và các khoản tương đương tiền** (31/03/2026). Chưa đủ căn cứ để xác nhận giá trị cho kỳ này. Mình tìm thấy dòng chỉ tiêu ở trang thứ 2 trong tệp PDF DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf [1].\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.",
+      "events": [
+        {
+          "type": "trace",
+          "stage": "extract_query",
+          "status": "complete",
+          "title": "Câu hỏi hiện tại",
+          "detail": "DBC hợp nhất ngày 31/03/2026 có tiền và các khoản tương đương tiền bao nhiêu VND?",
+          "source": "Người dùng"
+        },
+        {
+          "type": "meta",
+          "provider": "demo",
+          "model": "demo"
+        },
+        {
+          "type": "trace",
+          "stage": "context",
+          "status": "complete",
+          "title": "Ngữ cảnh hội thoại",
+          "detail": "Sử dụng 0 tin nhắn trước.",
+          "source": "Lịch sử chat"
+        },
+        {
+          "type": "trace",
+          "stage": "constraints",
+          "status": "complete",
+          "title": "Ràng buộc truy xuất",
+          "detail": "DBC · CONSOLIDATED · BALANCE_SHEET",
+          "source": "Doanh nghiệp · Phạm vi · Loại báo cáo"
+        },
+        {
+          "type": "trace",
+          "stage": "plan",
+          "status": "complete",
+          "title": "Yêu cầu bằng chứng",
+          "detail": "SINGLE_FACT · 1 chỉ tiêu theo kỳ · 1 PDF phù hợp",
+          "source": "Phân tích câu hỏi"
+        },
+        {
+          "type": "trace",
+          "stage": "unit",
+          "status": "complete",
+          "title": "U1 · Tiền và các khoản tương đương tiền",
+          "detail": "31/03/2026 · PARTIAL",
+          "source": "Kiểm tra bằng chứng"
+        },
+        {
+          "type": "trace",
+          "stage": "source",
+          "status": "complete",
+          "title": "[1] Dự đoán trang",
+          "detail": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf · trang 2",
+          "source": "Dự đoán trang"
+        },
+        {
+          "type": "trace",
+          "stage": "retrieval",
+          "status": "complete",
+          "title": "Truy hồi bằng chứng PDF",
+          "detail": "Chọn 1 đoạn từ 64 ứng viên BM25. Đã xét Top 5 → 10 → 15 → 20 → 25 → 30.",
+          "source": "soft · SG-STR tắt"
+        },
+        {
+          "type": "trace",
+          "stage": "period_check",
+          "status": "complete",
+          "title": "Đối chiếu kỳ của số liệu bảng",
+          "detail": "Độ phủ kỳ 0%. Còn thiếu 1 kỳ.",
+          "source": "Ánh xạ giá trị và kỳ trong các nguồn được chọn"
+        },
+        {
+          "type": "retrieval",
+          "ranking": "soft",
+          "sgstr": false,
+          "top_k": 5,
+          "pool_size": 64,
+          "query_provenance": {
+            "company": "DBC",
+            "reporting_period": null,
+            "evidence_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ],
+            "scope": "CONSOLIDATED",
+            "statement_type": "BALANCE_SHEET"
+          },
+          "checked_depths": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "intent": "SINGLE_FACT",
+          "calculations": [],
+          "documents": [
+            "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1"
+          ],
+          "reports": {
+            "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1": {
+              "company": "DBC",
+              "scope": "CONSOLIDATED",
+              "period": "2026-Q1",
+              "origins": {
+                "scope": "cover",
+                "period": "cover",
+                "company": "filename"
+              }
+            }
+          },
+          "unit_support": {
+            "chunks": [
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0006_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0010_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0024_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0001_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0007_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0012_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0001_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0005_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0010_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0017_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0024_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0021_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0016_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0015_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0014_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0015_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0003_text_003",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0020_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0008_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0019_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0018_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_003",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0014_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0004_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0003_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0006_text_004",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0020_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0019_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0016_text_002"
+            ],
+            "units": {
+              "U1": {
+                "labels": [
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE"
+                ],
+                "partial": {},
+                "conflict": false,
+                "location_only": true
+              }
+            }
+          },
+          "stop_reason": "missing",
+          "period_check": {
+            "coverage": 0.0,
+            "missing_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ]
+          },
+          "units": [
+            {
+              "label": "Tiền và các khoản tương đương tiền",
+              "code": "110",
+              "period": {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              },
+              "statement_type": "BALANCE_SHEET",
+              "required": true,
+              "source_type": "PDF",
+              "conflict": false,
+              "unit": null,
+              "value": null,
+              "company": "DBC",
+              "scope": "CONSOLIDATED",
+              "chunk_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "document_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+              "suggested_page": 2,
+              "location": "direct",
+              "id": "U1",
+              "status": "PARTIAL",
+              "location_only": true,
+              "provided_information": [
+                "page"
+              ],
+              "missing_information": [
+                "metric",
+                "period",
+                "value",
+                "unit"
+              ],
+              "partial_reason": "unverified_column_or_value",
+              "potential_joint_with": []
+            }
+          ]
+        },
+        {
+          "type": "citations",
+          "items": [
+            {
+              "number": 1,
+              "origin": "page",
+              "unit_rank": null,
+              "document_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+              "file_name": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+              "page": 2,
+              "chunk_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "bbox": null,
+              "url": "/api/documents/doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1/pdf#page=2",
+              "excerpt": "CÔNG TY CP TẬP ĐOÀN DABACO VIỆT NAM (Kèm theo Pei fone ale 20/4/2026\n\nDia chỉ: Số 35 Lý Thái Tổ, phường Võ Cường, tỉnh Bắc Ninh at et comm, CỤ THA Glin)\n\nBAO CAO TINH HÌNH TÀI CHÍNH HOP NHAT\n\nTai ngay 31 thang 3 nam 2026\n\nDon vi tinh: VND\n\nA- TAI SAN NGAN HAN ‘oo! | 8.261.723.804.892 | 8.572.918.009.847\n\nI. Tiền và các khoản tương đương tiền nh 426.188.880.308 | „\n\n1. Tiền Ll 185.489.772.195 411.610.018.928#7\n\n2. Các khoản tương đương tiền 112 m 208.513.383.941 14.578.861.384$\n\nII. Đầu tr tài chính nginhan |0 | 1869282414222| 1.845.219.903.39\\F\\\n\n123 | | 1.869.282.414.222 1.845.219.903.397 WR\n\nIII. Các khoản phải thu ngắn hạn 130 =—. 706.754.515.064",
+              "unit": null,
+              "code": null,
+              "location_only": true,
+              "values": [],
+              "row_label": null,
+              "chunk_type": "text",
+              "sgstr_applied": false,
+              "provenance": {
+                "company": null,
+                "reporting_period": null,
+                "evidence_periods": [],
+                "scope": null,
+                "statement_type": "BALANCE_SHEET"
+              },
+              "bm25_rank": null,
+              "rank": null,
+              "base_score": null,
+              "score": null,
+              "field_matches": {}
+            }
+          ]
+        },
+        {
+          "type": "chunk",
+          "content": "**Tiền và các khoản tương đương tiền** (31/03/2026). Chưa đủ căn cứ để xác nhận giá trị cho kỳ này. Mình tìm thấy dòng chỉ tiêu ở trang thứ 2 trong tệp PDF DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf [1]."
+        },
+        {
+          "type": "chunk",
+          "content": "\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu."
+        },
+        {
+          "type": "trace",
+          "stage": "finalize",
+          "status": "complete",
+          "title": "Hoàn thiện phản hồi",
+          "detail": "Đã nhận 330 ký tự. Nội dung đầu tiên sau 78.1 ms, hoàn tất sau 78.1 ms.",
+          "source": "demo"
+        },
+        {
+          "type": "done",
+          "chunk_count": 2,
+          "character_count": 330,
+          "timing": {
+            "first_content_ms": 78.1,
+            "generation_ms": 78.1
+          }
+        }
+      ],
+      "value_present": false,
+      "page_present": true
+    },
+    {
+      "sgstr": true,
+      "latency_ms": 70.7127999921795,
+      "answer": "**Tiền và các khoản tương đương tiền** (31/03/2026). Chưa đủ căn cứ để xác nhận giá trị cho kỳ này. Mình tìm thấy dòng chỉ tiêu ở trang thứ 2 trong tệp PDF DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf [1].\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.",
+      "events": [
+        {
+          "type": "trace",
+          "stage": "extract_query",
+          "status": "complete",
+          "title": "Câu hỏi hiện tại",
+          "detail": "DBC hợp nhất ngày 31/03/2026 có tiền và các khoản tương đương tiền bao nhiêu VND?",
+          "source": "Người dùng"
+        },
+        {
+          "type": "meta",
+          "provider": "demo",
+          "model": "demo"
+        },
+        {
+          "type": "trace",
+          "stage": "context",
+          "status": "complete",
+          "title": "Ngữ cảnh hội thoại",
+          "detail": "Sử dụng 0 tin nhắn trước.",
+          "source": "Lịch sử chat"
+        },
+        {
+          "type": "trace",
+          "stage": "constraints",
+          "status": "complete",
+          "title": "Ràng buộc truy xuất",
+          "detail": "DBC · CONSOLIDATED · BALANCE_SHEET",
+          "source": "Doanh nghiệp · Phạm vi · Loại báo cáo"
+        },
+        {
+          "type": "trace",
+          "stage": "plan",
+          "status": "complete",
+          "title": "Yêu cầu bằng chứng",
+          "detail": "SINGLE_FACT · 1 chỉ tiêu theo kỳ · 1 PDF phù hợp",
+          "source": "Phân tích câu hỏi"
+        },
+        {
+          "type": "trace",
+          "stage": "unit",
+          "status": "complete",
+          "title": "U1 · Tiền và các khoản tương đương tiền",
+          "detail": "31/03/2026 · PARTIAL",
+          "source": "Kiểm tra bằng chứng"
+        },
+        {
+          "type": "trace",
+          "stage": "source",
+          "status": "complete",
+          "title": "[1] Dự đoán trang",
+          "detail": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf · trang 2",
+          "source": "Dự đoán trang"
+        },
+        {
+          "type": "trace",
+          "stage": "retrieval",
+          "status": "complete",
+          "title": "Truy hồi bằng chứng PDF",
+          "detail": "Chọn 1 đoạn từ 64 ứng viên BM25. Đã xét Top 5 → 10 → 15 → 20 → 25 → 30.",
+          "source": "soft · SG-STR bật"
+        },
+        {
+          "type": "trace",
+          "stage": "period_check",
+          "status": "complete",
+          "title": "Đối chiếu kỳ của số liệu bảng",
+          "detail": "Độ phủ kỳ 0%. Còn thiếu 1 kỳ.",
+          "source": "Ánh xạ giá trị và kỳ trong các nguồn được chọn"
+        },
+        {
+          "type": "retrieval",
+          "ranking": "soft",
+          "sgstr": true,
+          "top_k": 5,
+          "pool_size": 64,
+          "query_provenance": {
+            "company": "DBC",
+            "reporting_period": null,
+            "evidence_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ],
+            "scope": "CONSOLIDATED",
+            "statement_type": "BALANCE_SHEET"
+          },
+          "checked_depths": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "intent": "SINGLE_FACT",
+          "calculations": [],
+          "documents": [
+            "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1"
+          ],
+          "reports": {
+            "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1": {
+              "company": "DBC",
+              "scope": "CONSOLIDATED",
+              "period": "2026-Q1",
+              "origins": {
+                "scope": "cover",
+                "period": "cover",
+                "company": "filename"
+              }
+            }
+          },
+          "unit_support": {
+            "chunks": [
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0006_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0010_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0024_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0001_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0007_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0012_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0001_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0005_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0010_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0017_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0024_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0021_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0016_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0015_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0014_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0015_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0003_text_003",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0020_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0008_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0019_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0018_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_003",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0014_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0004_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0003_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0006_text_004",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0020_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0019_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0016_text_002"
+            ],
+            "units": {
+              "U1": {
+                "labels": [
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE"
+                ],
+                "partial": {},
+                "conflict": false,
+                "location_only": true
+              }
+            }
+          },
+          "stop_reason": "missing",
+          "period_check": {
+            "coverage": 0.0,
+            "missing_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ]
+          },
+          "units": [
+            {
+              "label": "Tiền và các khoản tương đương tiền",
+              "code": "110",
+              "period": {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              },
+              "statement_type": "BALANCE_SHEET",
+              "required": true,
+              "source_type": "PDF",
+              "conflict": false,
+              "unit": null,
+              "value": null,
+              "company": "DBC",
+              "scope": "CONSOLIDATED",
+              "chunk_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "document_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+              "suggested_page": 2,
+              "location": "direct",
+              "id": "U1",
+              "status": "PARTIAL",
+              "location_only": true,
+              "provided_information": [
+                "page"
+              ],
+              "missing_information": [
+                "metric",
+                "period",
+                "value",
+                "unit"
+              ],
+              "partial_reason": "unverified_column_or_value",
+              "potential_joint_with": []
+            }
+          ]
+        },
+        {
+          "type": "citations",
+          "items": [
+            {
+              "number": 1,
+              "origin": "page",
+              "unit_rank": null,
+              "document_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+              "file_name": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+              "page": 2,
+              "chunk_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "bbox": null,
+              "url": "/api/documents/doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1/pdf#page=2",
+              "excerpt": "CÔNG TY CP TẬP ĐOÀN DABACO VIỆT NAM (Kèm theo Pei fone ale 20/4/2026\n\nDia chỉ: Số 35 Lý Thái Tổ, phường Võ Cường, tỉnh Bắc Ninh at et comm, CỤ THA Glin)\n\nBAO CAO TINH HÌNH TÀI CHÍNH HOP NHAT\n\nTai ngay 31 thang 3 nam 2026\n\nDon vi tinh: VND\n\nA- TAI SAN NGAN HAN ‘oo! | 8.261.723.804.892 | 8.572.918.009.847\n\nI. Tiền và các khoản tương đương tiền nh 426.188.880.308 | „\n\n1. Tiền Ll 185.489.772.195 411.610.018.928#7\n\n2. Các khoản tương đương tiền 112 m 208.513.383.941 14.578.861.384$\n\nII. Đầu tr tài chính nginhan |0 | 1869282414222| 1.845.219.903.39\\F\\\n\n123 | | 1.869.282.414.222 1.845.219.903.397 WR\n\nIII. Các khoản phải thu ngắn hạn 130 =—. 706.754.515.064",
+              "unit": null,
+              "code": null,
+              "location_only": true,
+              "values": [],
+              "row_label": null,
+              "chunk_type": "text",
+              "sgstr_applied": false,
+              "provenance": {
+                "company": null,
+                "reporting_period": null,
+                "evidence_periods": [],
+                "scope": null,
+                "statement_type": "BALANCE_SHEET"
+              },
+              "bm25_rank": null,
+              "rank": null,
+              "base_score": null,
+              "score": null,
+              "field_matches": {}
+            }
+          ]
+        },
+        {
+          "type": "chunk",
+          "content": "**Tiền và các khoản tương đương tiền** (31/03/2026). Chưa đủ căn cứ để xác nhận giá trị cho kỳ này. Mình tìm thấy dòng chỉ tiêu ở trang thứ 2 trong tệp PDF DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf [1]."
+        },
+        {
+          "type": "chunk",
+          "content": "\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu."
+        },
+        {
+          "type": "trace",
+          "stage": "finalize",
+          "status": "complete",
+          "title": "Hoàn thiện phản hồi",
+          "detail": "Đã nhận 330 ký tự. Nội dung đầu tiên sau 68.2 ms, hoàn tất sau 68.2 ms.",
+          "source": "demo"
+        },
+        {
+          "type": "done",
+          "chunk_count": 2,
+          "character_count": 330,
+          "timing": {
+            "first_content_ms": 68.2,
+            "generation_ms": 68.2
+          }
+        }
+      ],
+      "value_present": false,
+      "page_present": true
+    },
+    {
+      "sgstr": false,
+      "latency_ms": 66.58699999388773,
+      "answer": "**Tiền và các khoản tương đương tiền** (31/03/2026). Chưa đủ căn cứ để xác nhận giá trị cho kỳ này. Mình tìm thấy dòng chỉ tiêu ở trang thứ 2 trong tệp PDF DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf [1].\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.",
+      "events": [
+        {
+          "type": "trace",
+          "stage": "extract_query",
+          "status": "complete",
+          "title": "Câu hỏi hiện tại",
+          "detail": "DBC hợp nhất ngày 31/03/2026 có tiền và các khoản tương đương tiền bao nhiêu VND?",
+          "source": "Người dùng"
+        },
+        {
+          "type": "meta",
+          "provider": "demo",
+          "model": "demo"
+        },
+        {
+          "type": "trace",
+          "stage": "context",
+          "status": "complete",
+          "title": "Ngữ cảnh hội thoại",
+          "detail": "Sử dụng 0 tin nhắn trước.",
+          "source": "Lịch sử chat"
+        },
+        {
+          "type": "trace",
+          "stage": "constraints",
+          "status": "complete",
+          "title": "Ràng buộc truy xuất",
+          "detail": "DBC · CONSOLIDATED · BALANCE_SHEET",
+          "source": "Doanh nghiệp · Phạm vi · Loại báo cáo"
+        },
+        {
+          "type": "trace",
+          "stage": "plan",
+          "status": "complete",
+          "title": "Yêu cầu bằng chứng",
+          "detail": "SINGLE_FACT · 1 chỉ tiêu theo kỳ · 1 PDF phù hợp",
+          "source": "Phân tích câu hỏi"
+        },
+        {
+          "type": "trace",
+          "stage": "unit",
+          "status": "complete",
+          "title": "U1 · Tiền và các khoản tương đương tiền",
+          "detail": "31/03/2026 · PARTIAL",
+          "source": "Kiểm tra bằng chứng"
+        },
+        {
+          "type": "trace",
+          "stage": "source",
+          "status": "complete",
+          "title": "[1] Dự đoán trang",
+          "detail": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf · trang 2",
+          "source": "Dự đoán trang"
+        },
+        {
+          "type": "trace",
+          "stage": "retrieval",
+          "status": "complete",
+          "title": "Truy hồi bằng chứng PDF",
+          "detail": "Chọn 1 đoạn từ 64 ứng viên BM25. Đã xét Top 5 → 10 → 15 → 20 → 25 → 30.",
+          "source": "soft · SG-STR tắt"
+        },
+        {
+          "type": "trace",
+          "stage": "period_check",
+          "status": "complete",
+          "title": "Đối chiếu kỳ của số liệu bảng",
+          "detail": "Độ phủ kỳ 0%. Còn thiếu 1 kỳ.",
+          "source": "Ánh xạ giá trị và kỳ trong các nguồn được chọn"
+        },
+        {
+          "type": "retrieval",
+          "ranking": "soft",
+          "sgstr": false,
+          "top_k": 5,
+          "pool_size": 64,
+          "query_provenance": {
+            "company": "DBC",
+            "reporting_period": null,
+            "evidence_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ],
+            "scope": "CONSOLIDATED",
+            "statement_type": "BALANCE_SHEET"
+          },
+          "checked_depths": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "intent": "SINGLE_FACT",
+          "calculations": [],
+          "documents": [
+            "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1"
+          ],
+          "reports": {
+            "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1": {
+              "company": "DBC",
+              "scope": "CONSOLIDATED",
+              "period": "2026-Q1",
+              "origins": {
+                "scope": "cover",
+                "period": "cover",
+                "company": "filename"
+              }
+            }
+          },
+          "unit_support": {
+            "chunks": [
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0006_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0010_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0024_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0001_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0007_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0012_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0001_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0005_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0010_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0017_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0024_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0021_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0016_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0015_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0014_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0015_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0003_text_003",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0020_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0008_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0019_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0018_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_003",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0014_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0004_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0003_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0006_text_004",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0020_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0019_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0016_text_002"
+            ],
+            "units": {
+              "U1": {
+                "labels": [
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE"
+                ],
+                "partial": {},
+                "conflict": false,
+                "location_only": true
+              }
+            }
+          },
+          "stop_reason": "missing",
+          "period_check": {
+            "coverage": 0.0,
+            "missing_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ]
+          },
+          "units": [
+            {
+              "label": "Tiền và các khoản tương đương tiền",
+              "code": "110",
+              "period": {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              },
+              "statement_type": "BALANCE_SHEET",
+              "required": true,
+              "source_type": "PDF",
+              "conflict": false,
+              "unit": null,
+              "value": null,
+              "company": "DBC",
+              "scope": "CONSOLIDATED",
+              "chunk_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "document_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+              "suggested_page": 2,
+              "location": "direct",
+              "id": "U1",
+              "status": "PARTIAL",
+              "location_only": true,
+              "provided_information": [
+                "page"
+              ],
+              "missing_information": [
+                "metric",
+                "period",
+                "value",
+                "unit"
+              ],
+              "partial_reason": "unverified_column_or_value",
+              "potential_joint_with": []
+            }
+          ]
+        },
+        {
+          "type": "citations",
+          "items": [
+            {
+              "number": 1,
+              "origin": "page",
+              "unit_rank": null,
+              "document_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+              "file_name": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+              "page": 2,
+              "chunk_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "bbox": null,
+              "url": "/api/documents/doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1/pdf#page=2",
+              "excerpt": "CÔNG TY CP TẬP ĐOÀN DABACO VIỆT NAM (Kèm theo Pei fone ale 20/4/2026\n\nDia chỉ: Số 35 Lý Thái Tổ, phường Võ Cường, tỉnh Bắc Ninh at et comm, CỤ THA Glin)\n\nBAO CAO TINH HÌNH TÀI CHÍNH HOP NHAT\n\nTai ngay 31 thang 3 nam 2026\n\nDon vi tinh: VND\n\nA- TAI SAN NGAN HAN ‘oo! | 8.261.723.804.892 | 8.572.918.009.847\n\nI. Tiền và các khoản tương đương tiền nh 426.188.880.308 | „\n\n1. Tiền Ll 185.489.772.195 411.610.018.928#7\n\n2. Các khoản tương đương tiền 112 m 208.513.383.941 14.578.861.384$\n\nII. Đầu tr tài chính nginhan |0 | 1869282414222| 1.845.219.903.39\\F\\\n\n123 | | 1.869.282.414.222 1.845.219.903.397 WR\n\nIII. Các khoản phải thu ngắn hạn 130 =—. 706.754.515.064",
+              "unit": null,
+              "code": null,
+              "location_only": true,
+              "values": [],
+              "row_label": null,
+              "chunk_type": "text",
+              "sgstr_applied": false,
+              "provenance": {
+                "company": null,
+                "reporting_period": null,
+                "evidence_periods": [],
+                "scope": null,
+                "statement_type": "BALANCE_SHEET"
+              },
+              "bm25_rank": null,
+              "rank": null,
+              "base_score": null,
+              "score": null,
+              "field_matches": {}
+            }
+          ]
+        },
+        {
+          "type": "chunk",
+          "content": "**Tiền và các khoản tương đương tiền** (31/03/2026). Chưa đủ căn cứ để xác nhận giá trị cho kỳ này. Mình tìm thấy dòng chỉ tiêu ở trang thứ 2 trong tệp PDF DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf [1]."
+        },
+        {
+          "type": "chunk",
+          "content": "\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu."
+        },
+        {
+          "type": "trace",
+          "stage": "finalize",
+          "status": "complete",
+          "title": "Hoàn thiện phản hồi",
+          "detail": "Đã nhận 330 ký tự. Nội dung đầu tiên sau 64.3 ms, hoàn tất sau 64.4 ms.",
+          "source": "demo"
+        },
+        {
+          "type": "done",
+          "chunk_count": 2,
+          "character_count": 330,
+          "timing": {
+            "first_content_ms": 64.3,
+            "generation_ms": 64.4
+          }
+        }
+      ],
+      "value_present": false,
+      "page_present": true
+    },
+    {
+      "sgstr": true,
+      "latency_ms": 65.1514000055613,
+      "answer": "**Tiền và các khoản tương đương tiền** (31/03/2026). Chưa đủ căn cứ để xác nhận giá trị cho kỳ này. Mình tìm thấy dòng chỉ tiêu ở trang thứ 2 trong tệp PDF DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf [1].\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.",
+      "events": [
+        {
+          "type": "trace",
+          "stage": "extract_query",
+          "status": "complete",
+          "title": "Câu hỏi hiện tại",
+          "detail": "DBC hợp nhất ngày 31/03/2026 có tiền và các khoản tương đương tiền bao nhiêu VND?",
+          "source": "Người dùng"
+        },
+        {
+          "type": "meta",
+          "provider": "demo",
+          "model": "demo"
+        },
+        {
+          "type": "trace",
+          "stage": "context",
+          "status": "complete",
+          "title": "Ngữ cảnh hội thoại",
+          "detail": "Sử dụng 0 tin nhắn trước.",
+          "source": "Lịch sử chat"
+        },
+        {
+          "type": "trace",
+          "stage": "constraints",
+          "status": "complete",
+          "title": "Ràng buộc truy xuất",
+          "detail": "DBC · CONSOLIDATED · BALANCE_SHEET",
+          "source": "Doanh nghiệp · Phạm vi · Loại báo cáo"
+        },
+        {
+          "type": "trace",
+          "stage": "plan",
+          "status": "complete",
+          "title": "Yêu cầu bằng chứng",
+          "detail": "SINGLE_FACT · 1 chỉ tiêu theo kỳ · 1 PDF phù hợp",
+          "source": "Phân tích câu hỏi"
+        },
+        {
+          "type": "trace",
+          "stage": "unit",
+          "status": "complete",
+          "title": "U1 · Tiền và các khoản tương đương tiền",
+          "detail": "31/03/2026 · PARTIAL",
+          "source": "Kiểm tra bằng chứng"
+        },
+        {
+          "type": "trace",
+          "stage": "source",
+          "status": "complete",
+          "title": "[1] Dự đoán trang",
+          "detail": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf · trang 2",
+          "source": "Dự đoán trang"
+        },
+        {
+          "type": "trace",
+          "stage": "retrieval",
+          "status": "complete",
+          "title": "Truy hồi bằng chứng PDF",
+          "detail": "Chọn 1 đoạn từ 64 ứng viên BM25. Đã xét Top 5 → 10 → 15 → 20 → 25 → 30.",
+          "source": "soft · SG-STR bật"
+        },
+        {
+          "type": "trace",
+          "stage": "period_check",
+          "status": "complete",
+          "title": "Đối chiếu kỳ của số liệu bảng",
+          "detail": "Độ phủ kỳ 0%. Còn thiếu 1 kỳ.",
+          "source": "Ánh xạ giá trị và kỳ trong các nguồn được chọn"
+        },
+        {
+          "type": "retrieval",
+          "ranking": "soft",
+          "sgstr": true,
+          "top_k": 5,
+          "pool_size": 64,
+          "query_provenance": {
+            "company": "DBC",
+            "reporting_period": null,
+            "evidence_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ],
+            "scope": "CONSOLIDATED",
+            "statement_type": "BALANCE_SHEET"
+          },
+          "checked_depths": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "intent": "SINGLE_FACT",
+          "calculations": [],
+          "documents": [
+            "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1"
+          ],
+          "reports": {
+            "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1": {
+              "company": "DBC",
+              "scope": "CONSOLIDATED",
+              "period": "2026-Q1",
+              "origins": {
+                "scope": "cover",
+                "period": "cover",
+                "company": "filename"
+              }
+            }
+          },
+          "unit_support": {
+            "chunks": [
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0006_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0010_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0024_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0001_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0007_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0012_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0001_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0005_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0010_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0017_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0024_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0021_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0016_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0015_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0014_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0015_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0003_text_003",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0020_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0008_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0019_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0018_text_001",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_003",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0014_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0004_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0003_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0006_text_004",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0020_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0019_text_002",
+              "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0016_text_002"
+            ],
+            "units": {
+              "U1": {
+                "labels": [
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE"
+                ],
+                "partial": {},
+                "conflict": false,
+                "location_only": true
+              }
+            }
+          },
+          "stop_reason": "missing",
+          "period_check": {
+            "coverage": 0.0,
+            "missing_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ]
+          },
+          "units": [
+            {
+              "label": "Tiền và các khoản tương đương tiền",
+              "code": "110",
+              "period": {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              },
+              "statement_type": "BALANCE_SHEET",
+              "required": true,
+              "source_type": "PDF",
+              "conflict": false,
+              "unit": null,
+              "value": null,
+              "company": "DBC",
+              "scope": "CONSOLIDATED",
+              "chunk_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "document_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+              "suggested_page": 2,
+              "location": "direct",
+              "id": "U1",
+              "status": "PARTIAL",
+              "location_only": true,
+              "provided_information": [
+                "page"
+              ],
+              "missing_information": [
+                "metric",
+                "period",
+                "value",
+                "unit"
+              ],
+              "partial_reason": "unverified_column_or_value",
+              "potential_joint_with": []
+            }
+          ]
+        },
+        {
+          "type": "citations",
+          "items": [
+            {
+              "number": 1,
+              "origin": "page",
+              "unit_rank": null,
+              "document_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+              "file_name": "DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+              "page": 2,
+              "chunk_id": "doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1_p0002_text_001",
+              "bbox": null,
+              "url": "/api/documents/doc_4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1/pdf#page=2",
+              "excerpt": "CÔNG TY CP TẬP ĐOÀN DABACO VIỆT NAM (Kèm theo Pei fone ale 20/4/2026\n\nDia chỉ: Số 35 Lý Thái Tổ, phường Võ Cường, tỉnh Bắc Ninh at et comm, CỤ THA Glin)\n\nBAO CAO TINH HÌNH TÀI CHÍNH HOP NHAT\n\nTai ngay 31 thang 3 nam 2026\n\nDon vi tinh: VND\n\nA- TAI SAN NGAN HAN ‘oo! | 8.261.723.804.892 | 8.572.918.009.847\n\nI. Tiền và các khoản tương đương tiền nh 426.188.880.308 | „\n\n1. Tiền Ll 185.489.772.195 411.610.018.928#7\n\n2. Các khoản tương đương tiền 112 m 208.513.383.941 14.578.861.384$\n\nII. Đầu tr tài chính nginhan |0 | 1869282414222| 1.845.219.903.39\\F\\\n\n123 | | 1.869.282.414.222 1.845.219.903.397 WR\n\nIII. Các khoản phải thu ngắn hạn 130 =—. 706.754.515.064",
+              "unit": null,
+              "code": null,
+              "location_only": true,
+              "values": [],
+              "row_label": null,
+              "chunk_type": "text",
+              "sgstr_applied": false,
+              "provenance": {
+                "company": null,
+                "reporting_period": null,
+                "evidence_periods": [],
+                "scope": null,
+                "statement_type": "BALANCE_SHEET"
+              },
+              "bm25_rank": null,
+              "rank": null,
+              "base_score": null,
+              "score": null,
+              "field_matches": {}
+            }
+          ]
+        },
+        {
+          "type": "chunk",
+          "content": "**Tiền và các khoản tương đương tiền** (31/03/2026). Chưa đủ căn cứ để xác nhận giá trị cho kỳ này. Mình tìm thấy dòng chỉ tiêu ở trang thứ 2 trong tệp PDF DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf [1]."
+        },
+        {
+          "type": "chunk",
+          "content": "\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu."
+        },
+        {
+          "type": "trace",
+          "stage": "finalize",
+          "status": "complete",
+          "title": "Hoàn thiện phản hồi",
+          "detail": "Đã nhận 330 ký tự. Nội dung đầu tiên sau 62.7 ms, hoàn tất sau 62.7 ms.",
+          "source": "demo"
+        },
+        {
+          "type": "done",
+          "chunk_count": 2,
+          "character_count": 330,
+          "timing": {
+            "first_content_ms": 62.7,
+            "generation_ms": 62.7
+          }
+        }
+      ],
+      "value_present": false,
+      "page_present": true
+    }
+  ],
+  "pdf_roundtrip": true,
+  "error": "OSError(41, 'The directory is not empty')"
+}

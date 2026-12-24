@@ -96,3 +96,13 @@ def test_hybrid(topic):
     q = f"Đối chiếu báo cáo PDF của FPT với {topic}"
     assert route(q, "auto", ["doc"]) == (True, True)
     assert route(q, "off", ["doc"]) == (False, True)
+
+
+def test_analysis_adverb_does_not_override_consolidated_scope(ask):
+    result = ask("Phân tích riêng biến động doanh thu thuần FPT hợp nhất Q1/2026 so với cùng kỳ và tính phần trăm thay đổi.")
+    assert not result.get("notice")
+    assert all(unit["scope"] == "CONSOLIDATED" for unit in result["units"])
+    assert len(result["units"]) == 2
+    assert result["calculations"]
+    conflict = ask("Doanh thu thuần FPT vừa hợp nhất vừa riêng Q1/2026?")
+    assert conflict.get("notice")

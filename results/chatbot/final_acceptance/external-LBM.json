@@ -1,0 +1,1199 @@
+{
+  "case_id": "LBM",
+  "source_pdf": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf",
+  "sha256": "817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7",
+  "pages": 23,
+  "pages_with_text": 23,
+  "expected_value": "993421896758",
+  "expected_page": 2,
+  "expected_company": "LBM",
+  "expected_unit": "VND",
+  "expected_scope": "CONSOLIDATED",
+  "expected_period": "2026-03-31",
+  "question": "LBM hợp nhất ngày 31/03/2026 có tổng tài sản bao nhiêu VND?",
+  "source_verification": "PDF_VISUAL_CHECK",
+  "split": "outside_RQ_corpus_Final_benchmark",
+  "status": "ERROR",
+  "extract_and_ocr_ms": 206807.3735999933,
+  "sgstr_ms": 5628.432599987718,
+  "index_ms": 124.16279999888502,
+  "upload_cold_ms": 212856.6598999896,
+  "upload_http": 201,
+  "record": {
+    "document_id": "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7",
+    "title": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026",
+    "file_name": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf",
+    "file_type": "pdf",
+    "file_size": 9236089,
+    "status": "ready",
+    "chunk_count": 158,
+    "created_at": "2026-12-24T16:14:55.466434Z",
+    "reconciled_rows": 0
+  },
+  "upload_warm_ms": 53.60939999809489,
+  "dedup": true,
+  "turns": [
+    {
+      "sgstr": false,
+      "latency_ms": 170.90850000386126,
+      "answer": "**Tổng tài sản** (31/03/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này.\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.",
+      "events": [
+        {
+          "type": "trace",
+          "stage": "extract_query",
+          "status": "complete",
+          "title": "Câu hỏi hiện tại",
+          "detail": "LBM hợp nhất ngày 31/03/2026 có tổng tài sản bao nhiêu VND?",
+          "source": "Người dùng"
+        },
+        {
+          "type": "meta",
+          "provider": "demo",
+          "model": "demo"
+        },
+        {
+          "type": "trace",
+          "stage": "context",
+          "status": "complete",
+          "title": "Ngữ cảnh hội thoại",
+          "detail": "Sử dụng 0 tin nhắn trước.",
+          "source": "Lịch sử chat"
+        },
+        {
+          "type": "trace",
+          "stage": "constraints",
+          "status": "complete",
+          "title": "Ràng buộc truy xuất",
+          "detail": "Chưa xác định · CONSOLIDATED · BALANCE_SHEET",
+          "source": "Doanh nghiệp · Phạm vi · Loại báo cáo"
+        },
+        {
+          "type": "trace",
+          "stage": "plan",
+          "status": "complete",
+          "title": "Yêu cầu bằng chứng",
+          "detail": "SINGLE_FACT · 1 chỉ tiêu theo kỳ · 1 PDF phù hợp",
+          "source": "Phân tích câu hỏi"
+        },
+        {
+          "type": "trace",
+          "stage": "unit",
+          "status": "complete",
+          "title": "U1 · Tổng tài sản",
+          "detail": "31/03/2026 · NONE",
+          "source": "Kiểm tra bằng chứng"
+        },
+        {
+          "type": "trace",
+          "stage": "retrieval",
+          "status": "complete",
+          "title": "Truy hồi bằng chứng PDF",
+          "detail": "Chọn 0 đoạn từ 100 ứng viên BM25. Đã xét Top 5 → 10 → 15 → 20 → 25 → 30.",
+          "source": "soft · SG-STR tắt"
+        },
+        {
+          "type": "trace",
+          "stage": "period_check",
+          "status": "complete",
+          "title": "Đối chiếu kỳ của số liệu bảng",
+          "detail": "Độ phủ kỳ 0%. Còn thiếu 1 kỳ.",
+          "source": "Ánh xạ giá trị và kỳ trong các nguồn được chọn"
+        },
+        {
+          "type": "retrieval",
+          "ranking": "soft",
+          "sgstr": false,
+          "top_k": 5,
+          "pool_size": 100,
+          "query_provenance": {
+            "company": null,
+            "reporting_period": null,
+            "evidence_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ],
+            "scope": "CONSOLIDATED",
+            "statement_type": "BALANCE_SHEET"
+          },
+          "checked_depths": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "intent": "SINGLE_FACT",
+          "calculations": [],
+          "documents": [
+            "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7"
+          ],
+          "reports": {
+            "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7": {
+              "company": null,
+              "scope": "CONSOLIDATED",
+              "period": null,
+              "origins": {
+                "scope": "table_title"
+              }
+            }
+          },
+          "unit_support": {
+            "chunks": [
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0013_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0002_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0019_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_011",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_011",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_012",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0017_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_006",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_007",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_008",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_006",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_007",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_008",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_010"
+            ],
+            "units": {
+              "U1": {
+                "labels": [
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE"
+                ],
+                "partial": {},
+                "conflict": false,
+                "location_only": false
+              }
+            }
+          },
+          "stop_reason": "missing",
+          "period_check": {
+            "coverage": 0.0,
+            "missing_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ]
+          },
+          "units": [
+            {
+              "label": "Tổng tài sản",
+              "code": "270|280",
+              "period": {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              },
+              "statement_type": "BALANCE_SHEET",
+              "required": true,
+              "source_type": "PDF",
+              "conflict": false,
+              "unit": null,
+              "value": null,
+              "company": null,
+              "scope": "CONSOLIDATED",
+              "chunk_id": null,
+              "id": "U1",
+              "status": "NONE",
+              "location_only": false,
+              "provided_information": [],
+              "missing_information": [
+                "metric",
+                "period",
+                "value",
+                "unit"
+              ],
+              "partial_reason": "missing_metric",
+              "potential_joint_with": []
+            }
+          ]
+        },
+        {
+          "type": "citations",
+          "items": []
+        },
+        {
+          "type": "chunk",
+          "content": "**Tổng tài sản** (31/03/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này."
+        },
+        {
+          "type": "chunk",
+          "content": "\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu."
+        },
+        {
+          "type": "trace",
+          "stage": "finalize",
+          "status": "complete",
+          "title": "Hoàn thiện phản hồi",
+          "detail": "Đã nhận 212 ký tự. Nội dung đầu tiên sau 164.5 ms, hoàn tất sau 164.6 ms.",
+          "source": "demo"
+        },
+        {
+          "type": "done",
+          "chunk_count": 2,
+          "character_count": 212,
+          "timing": {
+            "first_content_ms": 164.5,
+            "generation_ms": 164.6
+          }
+        }
+      ],
+      "value_present": false,
+      "page_present": false
+    },
+    {
+      "sgstr": true,
+      "latency_ms": 142.88739999756217,
+      "answer": "**Tổng tài sản** (31/03/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này.\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.",
+      "events": [
+        {
+          "type": "trace",
+          "stage": "extract_query",
+          "status": "complete",
+          "title": "Câu hỏi hiện tại",
+          "detail": "LBM hợp nhất ngày 31/03/2026 có tổng tài sản bao nhiêu VND?",
+          "source": "Người dùng"
+        },
+        {
+          "type": "meta",
+          "provider": "demo",
+          "model": "demo"
+        },
+        {
+          "type": "trace",
+          "stage": "context",
+          "status": "complete",
+          "title": "Ngữ cảnh hội thoại",
+          "detail": "Sử dụng 0 tin nhắn trước.",
+          "source": "Lịch sử chat"
+        },
+        {
+          "type": "trace",
+          "stage": "constraints",
+          "status": "complete",
+          "title": "Ràng buộc truy xuất",
+          "detail": "Chưa xác định · CONSOLIDATED · BALANCE_SHEET",
+          "source": "Doanh nghiệp · Phạm vi · Loại báo cáo"
+        },
+        {
+          "type": "trace",
+          "stage": "plan",
+          "status": "complete",
+          "title": "Yêu cầu bằng chứng",
+          "detail": "SINGLE_FACT · 1 chỉ tiêu theo kỳ · 1 PDF phù hợp",
+          "source": "Phân tích câu hỏi"
+        },
+        {
+          "type": "trace",
+          "stage": "unit",
+          "status": "complete",
+          "title": "U1 · Tổng tài sản",
+          "detail": "31/03/2026 · NONE",
+          "source": "Kiểm tra bằng chứng"
+        },
+        {
+          "type": "trace",
+          "stage": "retrieval",
+          "status": "complete",
+          "title": "Truy hồi bằng chứng PDF",
+          "detail": "Chọn 0 đoạn từ 100 ứng viên BM25. Đã xét Top 5 → 10 → 15 → 20 → 25 → 30.",
+          "source": "soft · SG-STR bật"
+        },
+        {
+          "type": "trace",
+          "stage": "period_check",
+          "status": "complete",
+          "title": "Đối chiếu kỳ của số liệu bảng",
+          "detail": "Độ phủ kỳ 0%. Còn thiếu 1 kỳ.",
+          "source": "Ánh xạ giá trị và kỳ trong các nguồn được chọn"
+        },
+        {
+          "type": "retrieval",
+          "ranking": "soft",
+          "sgstr": true,
+          "top_k": 5,
+          "pool_size": 100,
+          "query_provenance": {
+            "company": null,
+            "reporting_period": null,
+            "evidence_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ],
+            "scope": "CONSOLIDATED",
+            "statement_type": "BALANCE_SHEET"
+          },
+          "checked_depths": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "intent": "SINGLE_FACT",
+          "calculations": [],
+          "documents": [
+            "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7"
+          ],
+          "reports": {
+            "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7": {
+              "company": null,
+              "scope": "CONSOLIDATED",
+              "period": null,
+              "origins": {
+                "scope": "table_title"
+              }
+            }
+          },
+          "unit_support": {
+            "chunks": [
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0013_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0002_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0019_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_011",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_011",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_012",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0017_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_006",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_007",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_008",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_006",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_007",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_008",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_010"
+            ],
+            "units": {
+              "U1": {
+                "labels": [
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE"
+                ],
+                "partial": {},
+                "conflict": false,
+                "location_only": false
+              }
+            }
+          },
+          "stop_reason": "missing",
+          "period_check": {
+            "coverage": 0.0,
+            "missing_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ]
+          },
+          "units": [
+            {
+              "label": "Tổng tài sản",
+              "code": "270|280",
+              "period": {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              },
+              "statement_type": "BALANCE_SHEET",
+              "required": true,
+              "source_type": "PDF",
+              "conflict": false,
+              "unit": null,
+              "value": null,
+              "company": null,
+              "scope": "CONSOLIDATED",
+              "chunk_id": null,
+              "id": "U1",
+              "status": "NONE",
+              "location_only": false,
+              "provided_information": [],
+              "missing_information": [
+                "metric",
+                "period",
+                "value",
+                "unit"
+              ],
+              "partial_reason": "missing_metric",
+              "potential_joint_with": []
+            }
+          ]
+        },
+        {
+          "type": "citations",
+          "items": []
+        },
+        {
+          "type": "chunk",
+          "content": "**Tổng tài sản** (31/03/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này."
+        },
+        {
+          "type": "chunk",
+          "content": "\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu."
+        },
+        {
+          "type": "trace",
+          "stage": "finalize",
+          "status": "complete",
+          "title": "Hoàn thiện phản hồi",
+          "detail": "Đã nhận 212 ký tự. Nội dung đầu tiên sau 140.9 ms, hoàn tất sau 140.9 ms.",
+          "source": "demo"
+        },
+        {
+          "type": "done",
+          "chunk_count": 2,
+          "character_count": 212,
+          "timing": {
+            "first_content_ms": 140.9,
+            "generation_ms": 140.9
+          }
+        }
+      ],
+      "value_present": false,
+      "page_present": false
+    },
+    {
+      "sgstr": false,
+      "latency_ms": 130.18649999867193,
+      "answer": "**Tổng tài sản** (31/03/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này.\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.",
+      "events": [
+        {
+          "type": "trace",
+          "stage": "extract_query",
+          "status": "complete",
+          "title": "Câu hỏi hiện tại",
+          "detail": "LBM hợp nhất ngày 31/03/2026 có tổng tài sản bao nhiêu VND?",
+          "source": "Người dùng"
+        },
+        {
+          "type": "meta",
+          "provider": "demo",
+          "model": "demo"
+        },
+        {
+          "type": "trace",
+          "stage": "context",
+          "status": "complete",
+          "title": "Ngữ cảnh hội thoại",
+          "detail": "Sử dụng 0 tin nhắn trước.",
+          "source": "Lịch sử chat"
+        },
+        {
+          "type": "trace",
+          "stage": "constraints",
+          "status": "complete",
+          "title": "Ràng buộc truy xuất",
+          "detail": "Chưa xác định · CONSOLIDATED · BALANCE_SHEET",
+          "source": "Doanh nghiệp · Phạm vi · Loại báo cáo"
+        },
+        {
+          "type": "trace",
+          "stage": "plan",
+          "status": "complete",
+          "title": "Yêu cầu bằng chứng",
+          "detail": "SINGLE_FACT · 1 chỉ tiêu theo kỳ · 1 PDF phù hợp",
+          "source": "Phân tích câu hỏi"
+        },
+        {
+          "type": "trace",
+          "stage": "unit",
+          "status": "complete",
+          "title": "U1 · Tổng tài sản",
+          "detail": "31/03/2026 · NONE",
+          "source": "Kiểm tra bằng chứng"
+        },
+        {
+          "type": "trace",
+          "stage": "retrieval",
+          "status": "complete",
+          "title": "Truy hồi bằng chứng PDF",
+          "detail": "Chọn 0 đoạn từ 100 ứng viên BM25. Đã xét Top 5 → 10 → 15 → 20 → 25 → 30.",
+          "source": "soft · SG-STR tắt"
+        },
+        {
+          "type": "trace",
+          "stage": "period_check",
+          "status": "complete",
+          "title": "Đối chiếu kỳ của số liệu bảng",
+          "detail": "Độ phủ kỳ 0%. Còn thiếu 1 kỳ.",
+          "source": "Ánh xạ giá trị và kỳ trong các nguồn được chọn"
+        },
+        {
+          "type": "retrieval",
+          "ranking": "soft",
+          "sgstr": false,
+          "top_k": 5,
+          "pool_size": 100,
+          "query_provenance": {
+            "company": null,
+            "reporting_period": null,
+            "evidence_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ],
+            "scope": "CONSOLIDATED",
+            "statement_type": "BALANCE_SHEET"
+          },
+          "checked_depths": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "intent": "SINGLE_FACT",
+          "calculations": [],
+          "documents": [
+            "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7"
+          ],
+          "reports": {
+            "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7": {
+              "company": null,
+              "scope": "CONSOLIDATED",
+              "period": null,
+              "origins": {
+                "scope": "table_title"
+              }
+            }
+          },
+          "unit_support": {
+            "chunks": [
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0013_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0002_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0019_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_011",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_011",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_012",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0017_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_006",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_007",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_008",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_006",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_007",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_008",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_010"
+            ],
+            "units": {
+              "U1": {
+                "labels": [
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE"
+                ],
+                "partial": {},
+                "conflict": false,
+                "location_only": false
+              }
+            }
+          },
+          "stop_reason": "missing",
+          "period_check": {
+            "coverage": 0.0,
+            "missing_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ]
+          },
+          "units": [
+            {
+              "label": "Tổng tài sản",
+              "code": "270|280",
+              "period": {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              },
+              "statement_type": "BALANCE_SHEET",
+              "required": true,
+              "source_type": "PDF",
+              "conflict": false,
+              "unit": null,
+              "value": null,
+              "company": null,
+              "scope": "CONSOLIDATED",
+              "chunk_id": null,
+              "id": "U1",
+              "status": "NONE",
+              "location_only": false,
+              "provided_information": [],
+              "missing_information": [
+                "metric",
+                "period",
+                "value",
+                "unit"
+              ],
+              "partial_reason": "missing_metric",
+              "potential_joint_with": []
+            }
+          ]
+        },
+        {
+          "type": "citations",
+          "items": []
+        },
+        {
+          "type": "chunk",
+          "content": "**Tổng tài sản** (31/03/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này."
+        },
+        {
+          "type": "chunk",
+          "content": "\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu."
+        },
+        {
+          "type": "trace",
+          "stage": "finalize",
+          "status": "complete",
+          "title": "Hoàn thiện phản hồi",
+          "detail": "Đã nhận 212 ký tự. Nội dung đầu tiên sau 128.0 ms, hoàn tất sau 128.1 ms.",
+          "source": "demo"
+        },
+        {
+          "type": "done",
+          "chunk_count": 2,
+          "character_count": 212,
+          "timing": {
+            "first_content_ms": 128.0,
+            "generation_ms": 128.1
+          }
+        }
+      ],
+      "value_present": false,
+      "page_present": false
+    },
+    {
+      "sgstr": true,
+      "latency_ms": 142.81089999713004,
+      "answer": "**Tổng tài sản** (31/03/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này.\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.",
+      "events": [
+        {
+          "type": "trace",
+          "stage": "extract_query",
+          "status": "complete",
+          "title": "Câu hỏi hiện tại",
+          "detail": "LBM hợp nhất ngày 31/03/2026 có tổng tài sản bao nhiêu VND?",
+          "source": "Người dùng"
+        },
+        {
+          "type": "meta",
+          "provider": "demo",
+          "model": "demo"
+        },
+        {
+          "type": "trace",
+          "stage": "context",
+          "status": "complete",
+          "title": "Ngữ cảnh hội thoại",
+          "detail": "Sử dụng 0 tin nhắn trước.",
+          "source": "Lịch sử chat"
+        },
+        {
+          "type": "trace",
+          "stage": "constraints",
+          "status": "complete",
+          "title": "Ràng buộc truy xuất",
+          "detail": "Chưa xác định · CONSOLIDATED · BALANCE_SHEET",
+          "source": "Doanh nghiệp · Phạm vi · Loại báo cáo"
+        },
+        {
+          "type": "trace",
+          "stage": "plan",
+          "status": "complete",
+          "title": "Yêu cầu bằng chứng",
+          "detail": "SINGLE_FACT · 1 chỉ tiêu theo kỳ · 1 PDF phù hợp",
+          "source": "Phân tích câu hỏi"
+        },
+        {
+          "type": "trace",
+          "stage": "unit",
+          "status": "complete",
+          "title": "U1 · Tổng tài sản",
+          "detail": "31/03/2026 · NONE",
+          "source": "Kiểm tra bằng chứng"
+        },
+        {
+          "type": "trace",
+          "stage": "retrieval",
+          "status": "complete",
+          "title": "Truy hồi bằng chứng PDF",
+          "detail": "Chọn 0 đoạn từ 100 ứng viên BM25. Đã xét Top 5 → 10 → 15 → 20 → 25 → 30.",
+          "source": "soft · SG-STR bật"
+        },
+        {
+          "type": "trace",
+          "stage": "period_check",
+          "status": "complete",
+          "title": "Đối chiếu kỳ của số liệu bảng",
+          "detail": "Độ phủ kỳ 0%. Còn thiếu 1 kỳ.",
+          "source": "Ánh xạ giá trị và kỳ trong các nguồn được chọn"
+        },
+        {
+          "type": "retrieval",
+          "ranking": "soft",
+          "sgstr": true,
+          "top_k": 5,
+          "pool_size": 100,
+          "query_provenance": {
+            "company": null,
+            "reporting_period": null,
+            "evidence_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ],
+            "scope": "CONSOLIDATED",
+            "statement_type": "BALANCE_SHEET"
+          },
+          "checked_depths": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "intent": "SINGLE_FACT",
+          "calculations": [],
+          "documents": [
+            "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7"
+          ],
+          "reports": {
+            "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7": {
+              "company": null,
+              "scope": "CONSOLIDATED",
+              "period": null,
+              "origins": {
+                "scope": "table_title"
+              }
+            }
+          },
+          "unit_support": {
+            "chunks": [
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0013_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0002_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0019_text_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_011",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_010",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_011",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_table_012",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0010_text_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0015_text_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0017_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0021_text_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_006",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0011_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_005",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_007",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0014_table_008",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_001",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_002",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_003",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_004",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_006",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_007",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_008",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_009",
+              "doc_817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7_p0018_table_010"
+            ],
+            "units": {
+              "U1": {
+                "labels": [
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE",
+                  "NONE"
+                ],
+                "partial": {},
+                "conflict": false,
+                "location_only": false
+              }
+            }
+          },
+          "stop_reason": "missing",
+          "period_check": {
+            "coverage": 0.0,
+            "missing_periods": [
+              {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              }
+            ]
+          },
+          "units": [
+            {
+              "label": "Tổng tài sản",
+              "code": "270|280",
+              "period": {
+                "type": "POINT_IN_TIME",
+                "label": "2026-03-31",
+                "date": "2026-03-31"
+              },
+              "statement_type": "BALANCE_SHEET",
+              "required": true,
+              "source_type": "PDF",
+              "conflict": false,
+              "unit": null,
+              "value": null,
+              "company": null,
+              "scope": "CONSOLIDATED",
+              "chunk_id": null,
+              "id": "U1",
+              "status": "NONE",
+              "location_only": false,
+              "provided_information": [],
+              "missing_information": [
+                "metric",
+                "period",
+                "value",
+                "unit"
+              ],
+              "partial_reason": "missing_metric",
+              "potential_joint_with": []
+            }
+          ]
+        },
+        {
+          "type": "citations",
+          "items": []
+        },
+        {
+          "type": "chunk",
+          "content": "**Tổng tài sản** (31/03/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này."
+        },
+        {
+          "type": "chunk",
+          "content": "\n\nNếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu."
+        },
+        {
+          "type": "trace",
+          "stage": "finalize",
+          "status": "complete",
+          "title": "Hoàn thiện phản hồi",
+          "detail": "Đã nhận 212 ký tự. Nội dung đầu tiên sau 140.6 ms, hoàn tất sau 140.7 ms.",
+          "source": "demo"
+        },
+        {
+          "type": "done",
+          "chunk_count": 2,
+          "character_count": 212,
+          "timing": {
+            "first_content_ms": 140.6,
+            "generation_ms": 140.7
+          }
+        }
+      ],
+      "value_present": false,
+      "page_present": false
+    }
+  ],
+  "pdf_roundtrip": true,
+  "error": "OSError(41, 'The directory is not empty')"
+}

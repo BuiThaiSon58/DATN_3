@@ -210,7 +210,7 @@ def _stable_supports(supports, before, after, *other_variants):
     return stable, withheld
 
 
-def evaluate_rq2(root, rankings, pools, before, after, *, other_variants=(), gold_dir=None):
+def evaluate_rq2(root, rankings, pools, before, after, *, other_variants=(), gold_dir=None, official=False):
     gold_dir = Path(gold_dir) if gold_dir is not None else root / profile("paths")["rq2_gold"]
     settings = profile("experiments/rq2")
     manifest = json.loads((gold_dir / settings["manifest"]).read_text(encoding="utf-8-sig"))
@@ -236,6 +236,9 @@ def evaluate_rq2(root, rankings, pools, before, after, *, other_variants=(), gol
                 raise ValueError(f"RQ2 v2 frozen checksum missing or mismatched: {file}")
         approvals = read_jsonl(gold_dir / "temporal_approvals.jsonl")
         frozen_chunks = {row["chunk_id"]: row for row in read_jsonl(corpus)}
+    if official:
+        from experiments.rq2.release_validation import verified_manifest
+        manifest = verified_manifest(root, gold_dir, manifest, pools)
     metric = rq2_sufficiency
     eligible, excluded = manifest["eligible_query_ids"], manifest["excluded_query_ids"]
     units = metric.normalize_requirements_rows(read_jsonl(gold_dir / settings["requirements"]))
@@ -246,7 +249,8 @@ def evaluate_rq2(root, rankings, pools, before, after, *, other_variants=(), gol
                                     policy_version=version, approvals=approvals, requirements=units,
                                     frozen_chunks=frozen_chunks)
     base = dict(ks=CUTOFFS, eligible_query_ids=eligible, excluded_query_ids=excluded,
-                required_units_by_query=units, candidate_pools_by_query=pools, official_evaluation=False)
+                required_units_by_query=units, candidate_pools_by_query=pools, official_evaluation=official,
+                official_manifest=manifest if official else None, expected_pool_size=100 if official else None)
     raw_results, usable_results = {}, {}
     for method, records in rankings.items():
         raw_results[method] = metric.aggregate_rq2_metrics(
@@ -268,7 +272,7 @@ def evaluate_rq2(root, rankings, pools, before, after, *, other_variants=(), gol
                              "effective_in_top30": {name: matches(r[q], after if name.endswith("_on") else before)
                                                      for name, r in rankings.items()}})
     return {
-        "status": "DIAGNOSTIC_EXISTING_SUPPORT_AND_CONFIRMED_TEMPORAL_CLAIMS",
+        "status": "OFFICIAL_FROZEN_TOP100" if official else "DIAGNOSTIC_EXISTING_SUPPORT_AND_CONFIRMED_TEMPORAL_CLAIMS",
         "official_ready": {k: manifest[k] for k in ("support_mapping_final", "evaluation_ready", "whole_RQ2_gold_final")},
         "representation": raw_results, "usable_confirmed": usable_results,
         "paired_representation": paired_metrics({k: v["per_query_metrics"] for k, v in raw_results.items()},

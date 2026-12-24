@@ -1,0 +1,29 @@
+{
+  "experiment": "rq2",
+  "source_run": "E:\\DATN\\Gold provenance\\results\\rq2\\frozen-gold-20261224",
+  "source_manifest_sha256": "83a9f5e61103582e6b522ce92c9d229385cc605a1c7ef7ebe9daed31e8b7da90",
+  "status": "OFFICIAL_FROZEN_TOP100",
+  "saved_evaluation_reference_verified": true,
+  "updated_annotation_references": [],
+  "rq1_status": "OFFICIAL_FROZEN_TOP100",
+  "rq2_status": "OFFICIAL_FROZEN_TOP100",
+  "rq1_gold_manifest_sha256": "39771cca82c90c18663cddd979898d551405792564461a682b757fa6d678a85b",
+  "rq2_gold_manifest_sha256": "60ffd0a40a2d01ba764259f00d08721de498672ddf8122ffc0f365d0b9e69c3d",
+  "rq2_readiness_verification": {
+    "query_requirements_final": true,
+    "exclusions_final": true,
+    "source_eligibility_final": true,
+    "usable_evaluation_ready": true,
+    "basis": "Verified publication, exact file checksums, query/exclusion statuses, pair and unit approvals, support groups, temporal decision ledger and official metric gates."
+  },
+  "regenerated_ranking_identity": {
+    "queries": 87,
+    "lists": 435,
+    "all_equal": true
+  },
+  "outputs_sha256": {
+    "RQ1_METRICS.json": "d506c29c4123d38566c5712b07ae244acd04c01060fc1ca9400c5b488b413f43",
+    "RQ2_METRICS.json": "5defb930a0c8d437e5e50ca11756c10e51b9332b7251eb95f316b104b2af13e6",
+    "SUMMARY.csv": "c3779d4faadc898b9fc1e8a83a304fc619bb13c4e439705f708a87e7f1b5b522"
+  }
+}

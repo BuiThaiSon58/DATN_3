@@ -1,0 +1,8 @@
+{
+  "experiment": "rq2",
+  "source_run": "results\\rq2\\frozen-gold-20261224",
+  "source_manifest_sha256": "83a9f5e61103582e6b522ce92c9d229385cc605a1c7ef7ebe9daed31e8b7da90",
+  "status": "OFFICIAL_FROZEN_TOP100",
+  "saved_evaluation_reference_verified": true,
+  "updated_annotation_references": []
+}

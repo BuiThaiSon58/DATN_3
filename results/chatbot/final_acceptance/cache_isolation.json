@@ -1,0 +1,764 @@
+[
+  {
+    "sgstr": false,
+    "latency_ms": 438.89549998857547,
+    "units": [
+      {
+        "label": "Doanh thu thuần",
+        "code": "10",
+        "period": {
+          "type": "RANGE",
+          "label": "2026-Q2",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "statement_type": "INCOME_STATEMENT",
+        "required": true,
+        "source_type": "PDF",
+        "conflict": false,
+        "unit": null,
+        "value": null,
+        "company": "FPT",
+        "scope": "SEPARATE",
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_table_002",
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "matched_label": "Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+        "suggested_page": 6,
+        "location": "direct",
+        "id": "U1",
+        "status": "PARTIAL",
+        "location_only": true,
+        "provided_information": [
+          "metric",
+          "page",
+          "unit"
+        ],
+        "missing_information": [
+          "period",
+          "value"
+        ],
+        "partial_reason": "unverified_column_or_value",
+        "potential_joint_with": []
+      }
+    ],
+    "evidence": [
+      {
+        "number": 1,
+        "origin": "query",
+        "unit_rank": null,
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "file_name": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+        "page": 6,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_table_002",
+        "bbox": {
+          "left": 392,
+          "top": 791,
+          "right": 2786,
+          "bottom": 834
+        },
+        "url": "/api/documents/doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf/pdf#page=6",
+        "excerpt": "Doanh thu thuần về bán hàng và cung cấp dịch vụ | Năm 2026: 185.712.066.316 | Năm 2025: 213.182.891.878 | Năm 2026: 353.635.237.146 | Năm 2025: 400.471.612.217",
+        "unit": "VND",
+        "code": "10",
+        "location_only": true,
+        "values": [],
+        "row_label": "Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+        "chunk_type": "table_row",
+        "sgstr_applied": false,
+        "provenance": {
+          "company": "FPT",
+          "reporting_period": {
+            "label": "2026-Q2",
+            "type": "QUARTER",
+            "year": 2026,
+            "quarter": 2,
+            "start": "2026-04-01",
+            "end": "2026-06-30"
+          },
+          "evidence_periods": [
+            {
+              "type": "RANGE",
+              "label": "2026",
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            {
+              "type": "RANGE",
+              "label": "2025",
+              "start": "2025-01-01",
+              "end": "2025-12-31"
+            },
+            {
+              "type": "RANGE",
+              "label": "2026",
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            {
+              "type": "RANGE",
+              "label": "2025",
+              "start": "2025-01-01",
+              "end": "2025-12-31"
+            }
+          ],
+          "scope": "SEPARATE",
+          "statement_type": "INCOME_STATEMENT"
+        },
+        "bm25_rank": 6,
+        "rank": 4,
+        "base_score": 0.54624174,
+        "score": 0.587271024529,
+        "field_matches": {
+          "company": 1.0,
+          "reporting_period": 1.0,
+          "evidence_periods": 0.0,
+          "scope": 1.0,
+          "statement_type": 1.0
+        }
+      }
+    ],
+    "period_check": {
+      "coverage": 0.0,
+      "missing_periods": [
+        {
+          "type": "RANGE",
+          "label": "2026-Q2",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        }
+      ]
+    }
+  },
+  {
+    "sgstr": true,
+    "latency_ms": 229.82429999683518,
+    "units": [
+      {
+        "label": "Doanh thu thuần",
+        "code": "10",
+        "period": {
+          "type": "RANGE",
+          "label": "2026-Q2",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "statement_type": "INCOME_STATEMENT",
+        "required": true,
+        "source_type": "PDF",
+        "conflict": false,
+        "unit": "VND",
+        "value": "185.712.066.316",
+        "company": "FPT",
+        "scope": "SEPARATE",
+        "value_index": 0,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_table_002",
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "matched_label": "Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+        "suggested_page": 6,
+        "id": "U1",
+        "status": "FULL",
+        "location_only": false,
+        "provided_information": [
+          "metric",
+          "period",
+          "value",
+          "unit"
+        ],
+        "missing_information": [],
+        "partial_reason": null,
+        "potential_joint_with": []
+      }
+    ],
+    "evidence": [
+      {
+        "number": 1,
+        "origin": "query",
+        "unit_rank": null,
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "file_name": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+        "page": 6,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_table_002",
+        "bbox": {
+          "left": 392,
+          "top": 791,
+          "right": 2786,
+          "bottom": 834
+        },
+        "url": "/api/documents/doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf/pdf#page=6",
+        "excerpt": "Doanh thu thuần về bán hàng và cung cấp dịch vụ | Năm 2026: 185.712.066.316 | Năm 2025: 213.182.891.878 | Năm 2026: 353.635.237.146 | Năm 2025: 400.471.612.217",
+        "unit": "VND",
+        "code": "10",
+        "location_only": false,
+        "values": [
+          {
+            "value_index": 0,
+            "raw_value": "185.712.066.316",
+            "period": {
+              "type": "RANGE",
+              "label": "2026-Q2",
+              "start": "2026-04-01",
+              "end": "2026-06-30"
+            }
+          },
+          {
+            "value_index": 1,
+            "raw_value": "213.182.891.878",
+            "period": {
+              "type": "RANGE",
+              "label": "2025-Q2",
+              "start": "2025-04-01",
+              "end": "2025-06-30"
+            }
+          },
+          {
+            "value_index": 2,
+            "raw_value": "353.635.237.146",
+            "period": {
+              "type": "RANGE",
+              "label": "2026-H1",
+              "start": "2026-01-01",
+              "end": "2026-06-30"
+            }
+          },
+          {
+            "value_index": 3,
+            "raw_value": "400.471.612.217",
+            "period": {
+              "type": "RANGE",
+              "label": "2025-H1",
+              "start": "2025-01-01",
+              "end": "2025-06-30"
+            }
+          }
+        ],
+        "row_label": "Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+        "chunk_type": "table_row",
+        "sgstr_applied": true,
+        "provenance": {
+          "company": "FPT",
+          "reporting_period": {
+            "label": "2026-Q2",
+            "type": "QUARTER",
+            "year": 2026,
+            "quarter": 2,
+            "start": "2026-04-01",
+            "end": "2026-06-30"
+          },
+          "evidence_periods": [
+            {
+              "type": "RANGE",
+              "label": "2026-Q2",
+              "start": "2026-04-01",
+              "end": "2026-06-30"
+            },
+            {
+              "type": "RANGE",
+              "label": "2025-Q2",
+              "start": "2025-04-01",
+              "end": "2025-06-30"
+            },
+            {
+              "type": "RANGE",
+              "label": "2026-H1",
+              "start": "2026-01-01",
+              "end": "2026-06-30"
+            },
+            {
+              "type": "RANGE",
+              "label": "2025-H1",
+              "start": "2025-01-01",
+              "end": "2025-06-30"
+            }
+          ],
+          "scope": "SEPARATE",
+          "statement_type": "INCOME_STATEMENT"
+        },
+        "bm25_rank": 6,
+        "rank": 4,
+        "base_score": 0.54624174,
+        "score": 0.687271024529,
+        "field_matches": {
+          "company": 1.0,
+          "reporting_period": 1.0,
+          "evidence_periods": 1.0,
+          "scope": 1.0,
+          "statement_type": 1.0
+        }
+      },
+      {
+        "number": 2,
+        "origin": "context",
+        "unit_rank": null,
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "file_name": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+        "page": 6,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_text_001",
+        "bbox": null,
+        "url": "/api/documents/doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf/pdf#page=6",
+        "excerpt": "Sế 10 phố Phạm Văn Bạch BÁO CÁO TÀI CHÍNH RIÊNG\n\nThành phố Hà Nội, Việt Nam a đến ngày 30 tháng 06 năm 2026\n\nBÁO CÁO KẾT QUẢ HOẠT ĐỘNG KINH DOANH\n\nCho kỳ hoạt động từ ngày 01 thang 01 năm 2026 đến ngày 30 tháng 06 năm 2026\n\nMẪU SỐ B 02-DN\n\nĐơn vị: VND\n\nCHỈ TIÊU Mã Thuyết Quý 2 Lũy kế từ đầu năm đến cuối quý này\n\nsố mình Năm 2026 Năm 2025 Năm 2026 Năm 2025\n\n1 Doanh thu bán hang và cung cấp dịch vụ 01 15 186.666.164.738 213.182.891.878 354.589.335.568 400.471.612.217\n\n2_ Các khoản giảm trừ 02 954.098.422 = 954.098.422 =\n\n3 Doanh thu thuần về bán hàng và cung cấp dịch vụ 10 185.712.066.316 213.182.891.878 353.635.237.146 400.471.612.217",
+        "unit": null,
+        "code": null,
+        "location_only": false,
+        "values": [],
+        "row_label": null,
+        "chunk_type": "text",
+        "sgstr_applied": false,
+        "provenance": {
+          "company": "FPT",
+          "reporting_period": {
+            "label": "2026-Q2",
+            "type": "QUARTER",
+            "year": 2026,
+            "quarter": 2,
+            "start": "2026-04-01",
+            "end": "2026-06-30"
+          },
+          "evidence_periods": [],
+          "scope": "SEPARATE",
+          "statement_type": "INCOME_STATEMENT"
+        },
+        "bm25_rank": null,
+        "rank": null,
+        "base_score": null,
+        "score": null,
+        "field_matches": {}
+      },
+      {
+        "number": 3,
+        "origin": "context",
+        "unit_rank": null,
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "file_name": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+        "page": 7,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0007_text_001",
+        "bbox": null,
+        "url": "/api/documents/doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf/pdf#page=7",
+        "excerpt": "Thành phố Hà Nội, Việt Nam đến ngày 30 tháng 06 năm 2026\n\nGIẢI TRÌNH:\n\nCông ty Cổ phần FPT giải trình biến động chỉ tiêu doanh thu thuần và lợi nhuận sau thuế quý 2 năm 2026 so với cùng kỳ năm trước như sau:\n\nDVT: Triệu đồng\n\nQuý 2 Lũy kế\n\nChỉ tiêu Năm 2026 Năm 2025 Biến động (+t/-) Biến động % Năm 2026 Năm 2025 Biến động (+/-) Biến động %\n\nDoanh thu thuần 185.712 213.183 (27.471) -13% 353.635 400.472 (46.836) -12%\n\nLợi nhuận sau thuế thụ nhập doanh nghiệp 1.271.162 1.176.593 94.569 8% 3.099.190 1.975.885 1.123.305 57%\n\nDoanh thu thuần trên báo cáo tài chính riêng của Công ty Cổ phần FPT tại quý 2/2026 đạt 186 tỷ đồng, giảm 13% so với cùng kỳ năm ngoái. Lũy kế 6 tháng đầu năm 2026, doanh thu",
+        "unit": null,
+        "code": null,
+        "location_only": false,
+        "values": [],
+        "row_label": null,
+        "chunk_type": "text",
+        "sgstr_applied": false,
+        "provenance": {
+          "company": "FPT",
+          "reporting_period": {
+            "label": "2026-Q2",
+            "type": "QUARTER",
+            "year": 2026,
+            "quarter": 2,
+            "start": "2026-04-01",
+            "end": "2026-06-30"
+          },
+          "evidence_periods": [
+            {
+              "type": "RANGE",
+              "label": "2026-Q2",
+              "start": "2026-04-01",
+              "end": "2026-06-30"
+            },
+            {
+              "type": "RANGE",
+              "label": "2026-H1",
+              "start": "2026-01-01",
+              "end": "2026-06-30"
+            }
+          ],
+          "scope": "SEPARATE",
+          "statement_type": "INCOME_STATEMENT"
+        },
+        "bm25_rank": null,
+        "rank": null,
+        "base_score": null,
+        "score": null,
+        "field_matches": {}
+      }
+    ],
+    "period_check": {
+      "coverage": 1.0,
+      "missing_periods": []
+    }
+  },
+  {
+    "sgstr": false,
+    "latency_ms": 438.9022999966983,
+    "units": [
+      {
+        "label": "Doanh thu thuần",
+        "code": "10",
+        "period": {
+          "type": "RANGE",
+          "label": "2026-Q2",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "statement_type": "INCOME_STATEMENT",
+        "required": true,
+        "source_type": "PDF",
+        "conflict": false,
+        "unit": null,
+        "value": null,
+        "company": "FPT",
+        "scope": "SEPARATE",
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_table_002",
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "matched_label": "Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+        "suggested_page": 6,
+        "location": "direct",
+        "id": "U1",
+        "status": "PARTIAL",
+        "location_only": true,
+        "provided_information": [
+          "metric",
+          "page",
+          "unit"
+        ],
+        "missing_information": [
+          "period",
+          "value"
+        ],
+        "partial_reason": "unverified_column_or_value",
+        "potential_joint_with": []
+      }
+    ],
+    "evidence": [
+      {
+        "number": 1,
+        "origin": "query",
+        "unit_rank": null,
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "file_name": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+        "page": 6,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_table_002",
+        "bbox": {
+          "left": 392,
+          "top": 791,
+          "right": 2786,
+          "bottom": 834
+        },
+        "url": "/api/documents/doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf/pdf#page=6",
+        "excerpt": "Doanh thu thuần về bán hàng và cung cấp dịch vụ | Năm 2026: 185.712.066.316 | Năm 2025: 213.182.891.878 | Năm 2026: 353.635.237.146 | Năm 2025: 400.471.612.217",
+        "unit": "VND",
+        "code": "10",
+        "location_only": true,
+        "values": [],
+        "row_label": "Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+        "chunk_type": "table_row",
+        "sgstr_applied": false,
+        "provenance": {
+          "company": "FPT",
+          "reporting_period": {
+            "label": "2026-Q2",
+            "type": "QUARTER",
+            "year": 2026,
+            "quarter": 2,
+            "start": "2026-04-01",
+            "end": "2026-06-30"
+          },
+          "evidence_periods": [
+            {
+              "type": "RANGE",
+              "label": "2026",
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            {
+              "type": "RANGE",
+              "label": "2025",
+              "start": "2025-01-01",
+              "end": "2025-12-31"
+            },
+            {
+              "type": "RANGE",
+              "label": "2026",
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            {
+              "type": "RANGE",
+              "label": "2025",
+              "start": "2025-01-01",
+              "end": "2025-12-31"
+            }
+          ],
+          "scope": "SEPARATE",
+          "statement_type": "INCOME_STATEMENT"
+        },
+        "bm25_rank": 6,
+        "rank": 4,
+        "base_score": 0.54624174,
+        "score": 0.587271024529,
+        "field_matches": {
+          "company": 1.0,
+          "reporting_period": 1.0,
+          "evidence_periods": 0.0,
+          "scope": 1.0,
+          "statement_type": 1.0
+        }
+      }
+    ],
+    "period_check": {
+      "coverage": 0.0,
+      "missing_periods": [
+        {
+          "type": "RANGE",
+          "label": "2026-Q2",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        }
+      ]
+    }
+  },
+  {
+    "sgstr": true,
+    "latency_ms": 231.3185999955749,
+    "units": [
+      {
+        "label": "Doanh thu thuần",
+        "code": "10",
+        "period": {
+          "type": "RANGE",
+          "label": "2026-Q2",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "statement_type": "INCOME_STATEMENT",
+        "required": true,
+        "source_type": "PDF",
+        "conflict": false,
+        "unit": "VND",
+        "value": "185.712.066.316",
+        "company": "FPT",
+        "scope": "SEPARATE",
+        "value_index": 0,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_table_002",
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "matched_label": "Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+        "suggested_page": 6,
+        "id": "U1",
+        "status": "FULL",
+        "location_only": false,
+        "provided_information": [
+          "metric",
+          "period",
+          "value",
+          "unit"
+        ],
+        "missing_information": [],
+        "partial_reason": null,
+        "potential_joint_with": []
+      }
+    ],
+    "evidence": [
+      {
+        "number": 1,
+        "origin": "query",
+        "unit_rank": null,
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "file_name": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+        "page": 6,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_table_002",
+        "bbox": {
+          "left": 392,
+          "top": 791,
+          "right": 2786,
+          "bottom": 834
+        },
+        "url": "/api/documents/doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf/pdf#page=6",
+        "excerpt": "Doanh thu thuần về bán hàng và cung cấp dịch vụ | Năm 2026: 185.712.066.316 | Năm 2025: 213.182.891.878 | Năm 2026: 353.635.237.146 | Năm 2025: 400.471.612.217",
+        "unit": "VND",
+        "code": "10",
+        "location_only": false,
+        "values": [
+          {
+            "value_index": 0,
+            "raw_value": "185.712.066.316",
+            "period": {
+              "type": "RANGE",
+              "label": "2026-Q2",
+              "start": "2026-04-01",
+              "end": "2026-06-30"
+            }
+          },
+          {
+            "value_index": 1,
+            "raw_value": "213.182.891.878",
+            "period": {
+              "type": "RANGE",
+              "label": "2025-Q2",
+              "start": "2025-04-01",
+              "end": "2025-06-30"
+            }
+          },
+          {
+            "value_index": 2,
+            "raw_value": "353.635.237.146",
+            "period": {
+              "type": "RANGE",
+              "label": "2026-H1",
+              "start": "2026-01-01",
+              "end": "2026-06-30"
+            }
+          },
+          {
+            "value_index": 3,
+            "raw_value": "400.471.612.217",
+            "period": {
+              "type": "RANGE",
+              "label": "2025-H1",
+              "start": "2025-01-01",
+              "end": "2025-06-30"
+            }
+          }
+        ],
+        "row_label": "Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+        "chunk_type": "table_row",
+        "sgstr_applied": true,
+        "provenance": {
+          "company": "FPT",
+          "reporting_period": {
+            "label": "2026-Q2",
+            "type": "QUARTER",
+            "year": 2026,
+            "quarter": 2,
+            "start": "2026-04-01",
+            "end": "2026-06-30"
+          },
+          "evidence_periods": [
+            {
+              "type": "RANGE",
+              "label": "2026-Q2",
+              "start": "2026-04-01",
+              "end": "2026-06-30"
+            },
+            {
+              "type": "RANGE",
+              "label": "2025-Q2",
+              "start": "2025-04-01",
+              "end": "2025-06-30"
+            },
+            {
+              "type": "RANGE",
+              "label": "2026-H1",
+              "start": "2026-01-01",
+              "end": "2026-06-30"
+            },
+            {
+              "type": "RANGE",
+              "label": "2025-H1",
+              "start": "2025-01-01",
+              "end": "2025-06-30"
+            }
+          ],
+          "scope": "SEPARATE",
+          "statement_type": "INCOME_STATEMENT"
+        },
+        "bm25_rank": 6,
+        "rank": 4,
+        "base_score": 0.54624174,
+        "score": 0.687271024529,
+        "field_matches": {
+          "company": 1.0,
+          "reporting_period": 1.0,
+          "evidence_periods": 1.0,
+          "scope": 1.0,
+          "statement_type": 1.0
+        }
+      },
+      {
+        "number": 2,
+        "origin": "context",
+        "unit_rank": null,
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "file_name": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+        "page": 6,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0006_text_001",
+        "bbox": null,
+        "url": "/api/documents/doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf/pdf#page=6",
+        "excerpt": "Sế 10 phố Phạm Văn Bạch BÁO CÁO TÀI CHÍNH RIÊNG\n\nThành phố Hà Nội, Việt Nam a đến ngày 30 tháng 06 năm 2026\n\nBÁO CÁO KẾT QUẢ HOẠT ĐỘNG KINH DOANH\n\nCho kỳ hoạt động từ ngày 01 thang 01 năm 2026 đến ngày 30 tháng 06 năm 2026\n\nMẪU SỐ B 02-DN\n\nĐơn vị: VND\n\nCHỈ TIÊU Mã Thuyết Quý 2 Lũy kế từ đầu năm đến cuối quý này\n\nsố mình Năm 2026 Năm 2025 Năm 2026 Năm 2025\n\n1 Doanh thu bán hang và cung cấp dịch vụ 01 15 186.666.164.738 213.182.891.878 354.589.335.568 400.471.612.217\n\n2_ Các khoản giảm trừ 02 954.098.422 = 954.098.422 =\n\n3 Doanh thu thuần về bán hàng và cung cấp dịch vụ 10 185.712.066.316 213.182.891.878 353.635.237.146 400.471.612.217",
+        "unit": null,
+        "code": null,
+        "location_only": false,
+        "values": [],
+        "row_label": null,
+        "chunk_type": "text",
+        "sgstr_applied": false,
+        "provenance": {
+          "company": "FPT",
+          "reporting_period": {
+            "label": "2026-Q2",
+            "type": "QUARTER",
+            "year": 2026,
+            "quarter": 2,
+            "start": "2026-04-01",
+            "end": "2026-06-30"
+          },
+          "evidence_periods": [],
+          "scope": "SEPARATE",
+          "statement_type": "INCOME_STATEMENT"
+        },
+        "bm25_rank": null,
+        "rank": null,
+        "base_score": null,
+        "score": null,
+        "field_matches": {}
+      },
+      {
+        "number": 3,
+        "origin": "context",
+        "unit_rank": null,
+        "document_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+        "file_name": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+        "page": 7,
+        "chunk_id": "doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf_p0007_text_001",
+        "bbox": null,
+        "url": "/api/documents/doc_1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf/pdf#page=7",
+        "excerpt": "Thành phố Hà Nội, Việt Nam đến ngày 30 tháng 06 năm 2026\n\nGIẢI TRÌNH:\n\nCông ty Cổ phần FPT giải trình biến động chỉ tiêu doanh thu thuần và lợi nhuận sau thuế quý 2 năm 2026 so với cùng kỳ năm trước như sau:\n\nDVT: Triệu đồng\n\nQuý 2 Lũy kế\n\nChỉ tiêu Năm 2026 Năm 2025 Biến động (+t/-) Biến động % Năm 2026 Năm 2025 Biến động (+/-) Biến động %\n\nDoanh thu thuần 185.712 213.183 (27.471) -13% 353.635 400.472 (46.836) -12%\n\nLợi nhuận sau thuế thụ nhập doanh nghiệp 1.271.162 1.176.593 94.569 8% 3.099.190 1.975.885 1.123.305 57%\n\nDoanh thu thuần trên báo cáo tài chính riêng của Công ty Cổ phần FPT tại quý 2/2026 đạt 186 tỷ đồng, giảm 13% so với cùng kỳ năm ngoái. Lũy kế 6 tháng đầu năm 2026, doanh thu",
+        "unit": null,
+        "code": null,
+        "location_only": false,
+        "values": [],
+        "row_label": null,
+        "chunk_type": "text",
+        "sgstr_applied": false,
+        "provenance": {
+          "company": "FPT",
+          "reporting_period": {
+            "label": "2026-Q2",
+            "type": "QUARTER",
+            "year": 2026,
+            "quarter": 2,
+            "start": "2026-04-01",
+            "end": "2026-06-30"
+          },
+          "evidence_periods": [
+            {
+              "type": "RANGE",
+              "label": "2026-Q2",
+              "start": "2026-04-01",
+              "end": "2026-06-30"
+            },
+            {
+              "type": "RANGE",
+              "label": "2026-H1",
+              "start": "2026-01-01",
+              "end": "2026-06-30"
+            }
+          ],
+          "scope": "SEPARATE",
+          "statement_type": "INCOME_STATEMENT"
+        },
+        "bm25_rank": null,
+        "rank": null,
+        "base_score": null,
+        "score": null,
+        "field_matches": {}
+      }
+    ],
+    "period_check": {
+      "coverage": 1.0,
+      "missing_periods": []
+    }
+  }
+]

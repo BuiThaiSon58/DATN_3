@@ -1,0 +1,232 @@
+[
+  {
+    "case_id": "M01",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Doanh thu thuần FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Còn cùng kỳ năm trước?"
+    ],
+    "expected_values": [
+      "185712066316",
+      "213182891878"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2025-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "followup"
+  },
+  {
+    "case_id": "M02",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Doanh thu thuần FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Số này ở trang nào?"
+    ],
+    "expected_values": [
+      "185712066316",
+      "185712066316"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2026-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "citation"
+  },
+  {
+    "case_id": "M03",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Lợi nhuận gộp FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Còn cùng kỳ năm trước?"
+    ],
+    "expected_values": [
+      "145343859884",
+      "165398510580"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2025-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "followup"
+  },
+  {
+    "case_id": "M04",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Lợi nhuận gộp FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Số này ở trang nào?"
+    ],
+    "expected_values": [
+      "145343859884",
+      "145343859884"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2026-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "citation"
+  },
+  {
+    "case_id": "M05",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Lợi nhuận trước thuế FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Còn cùng kỳ năm trước?"
+    ],
+    "expected_values": [
+      "1271750180874",
+      "1173882323437"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2025-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "followup"
+  },
+  {
+    "case_id": "M06",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Lợi nhuận trước thuế FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Số này ở trang nào?"
+    ],
+    "expected_values": [
+      "1271750180874",
+      "1271750180874"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2026-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "citation"
+  },
+  {
+    "case_id": "M07",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Lợi nhuận sau thuế FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Còn cùng kỳ năm trước?"
+    ],
+    "expected_values": [
+      "1271162013695",
+      "1176592522928"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2025-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "followup"
+  },
+  {
+    "case_id": "M08",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Lợi nhuận sau thuế FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Số này ở trang nào?"
+    ],
+    "expected_values": [
+      "1271162013695",
+      "1271162013695"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2026-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "citation"
+  },
+  {
+    "case_id": "M09",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Giá vốn hàng bán FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Còn cùng kỳ năm trước?"
+    ],
+    "expected_values": [
+      "40368206432",
+      "47784336698"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2025-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "followup"
+  },
+  {
+    "case_id": "M10",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_scope": "SEPARATE",
+    "expected_unit": "VND",
+    "expected_page": 6,
+    "turns": [
+      "Giá vốn hàng bán FPT công ty mẹ quý II/2026 là bao nhiêu?",
+      "Số này ở trang nào?"
+    ],
+    "expected_values": [
+      "40368206432",
+      "40368206432"
+    ],
+    "expected_periods": [
+      "2026-Q2",
+      "2026-Q2"
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED",
+    "split": "known_document_new_conversation",
+    "mode": "citation"
+  }
+]

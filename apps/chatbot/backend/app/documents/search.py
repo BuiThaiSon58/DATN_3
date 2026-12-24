@@ -429,11 +429,13 @@ def search_documents(root: Path, question: str, options: RetrievalOptions) -> di
     limit = min(options.top_k or defaults["evidence_limit"], cfg["ranking_depth"])
     index, names, original, applied = _load_documents(root, options)
     reports = _report_info(names, index.chunks)
-    text = _plain(question)
+    # "Phan tich rieng bien dong" limits the analysis topic, not report scope.
+    scope_question = re.sub(r"\bphân tích riêng biến động\b", "phân tích biến động", question, flags=re.IGNORECASE)
+    text = _plain(scope_question)
     companies = {m["company"] for m in reports.values() if m["company"]}
     companies.update({"FPT", "VNM", "HPG"})
     companies.update(re.findall(r"\b(?:công ty|mã)\s+([A-Z]{3})\b", question))
-    provenance = _period_view(extract_query_provenance(question, companies))
+    provenance = _period_view(extract_query_provenance(scope_question, companies))
     overview = _overview(question)
     kind = finance.intent(text, overview)
     metrics = finance.requested(text, overview)

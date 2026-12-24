@@ -1,0 +1,274 @@
+[
+  {
+    "query_id": "Q002",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q005",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_019"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": false,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": false,
+      "soft_on": false
+    }
+  },
+  {
+    "query_id": "Q009",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q010",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_014"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q011",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_005"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q012",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_009"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q027",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_009"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q029",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_018"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q036",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_010"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": false,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": false,
+      "soft_on": false
+    }
+  },
+  {
+    "query_id": "Q037",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": false,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": false,
+      "soft_on": false
+    }
+  },
+  {
+    "query_id": "Q037",
+    "unit_id": "U2",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2025_Hopnhat_p0008_table_004"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": false,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": false,
+      "soft_on": false
+    }
+  },
+  {
+    "query_id": "Q045",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q2_2026_Congtyme_p0006_table_016"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q028",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_006"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q028",
+    "unit_id": "U2",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_006"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q029",
+    "unit_id": "U2",
+    "chunk_ids": [
+      "FPT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_003"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": true,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": true,
+      "soft_on": true
+    }
+  },
+  {
+    "query_id": "Q078",
+    "unit_id": "U1",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_005"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": false,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": false,
+      "soft_on": false
+    }
+  },
+  {
+    "query_id": "Q078",
+    "unit_id": "U2",
+    "chunk_ids": [
+      "VNM_Baocaotaichinh_Q2_2025_Soatxet_Hopnhat_p0010_table_005"
+    ],
+    "correct_mapping_off": false,
+    "correct_mapping_on": false,
+    "effective_in_top30": {
+      "bm25": false,
+      "hard_off": false,
+      "soft_off": false,
+      "hard_on": false,
+      "soft_on": false
+    }
+  }
+]

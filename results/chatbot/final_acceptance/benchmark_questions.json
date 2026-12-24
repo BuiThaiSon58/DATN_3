@@ -1,0 +1,2222 @@
+[
+  {
+    "case_id": "B001",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "FPT hợp nhất tại 31/03/2026, Tài sản ngắn hạn mã 100 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Tài sản ngắn hạn",
+        "code": "100",
+        "value": "41527873060120",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B002",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "FPT hợp nhất tại 31/03/2026, Tiền và các khoản tương đương tiền mã 110 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Tiền và các khoản tương đương tiền",
+        "code": "110",
+        "value": "7993577611642",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B003",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "FPT hợp nhất tại 31/03/2026, Tiền mã 111 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Tiền",
+        "code": "111",
+        "value": "5022685693032",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B004",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "FPT hợp nhất tại 31/03/2026, Các khoản tương đương tiền mã 112 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Các khoản tương đương tiền",
+        "code": "112",
+        "value": "2970891918610",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B005",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "FPT hợp nhất tại 31/03/2026, Hàng tồn kho mã 140 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Hàng tồn kho",
+        "code": "140",
+        "value": "1094571460159",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B006",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "FPT hợp nhất tại 31/03/2026, Giá gốc hàng tồn kho mã 141 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Giá gốc hàng tồn kho",
+        "code": "141",
+        "value": "1163844658543",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B007",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "FPT hợp nhất tại 31/03/2026, Dự phòng giảm giá hàng tồn kho mã 142 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Dự phòng giảm giá hàng tồn kho",
+        "code": "142",
+        "value": "-69273198384",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B008",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "FPT hợp nhất tại 31/03/2026, Các khoản phải thu ngắn hạn mã 130 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Các khoản phải thu ngắn hạn",
+        "code": "130",
+        "value": "12347990314058",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B009",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "Chỉ tiêu Doanh thu thuần mã 10 của FPT hợp nhất quý I/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Doanh thu thuần",
+        "code": "10",
+        "value": "12479997206775",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B010",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "Chỉ tiêu Lợi nhuận gộp mã 20 của FPT hợp nhất quý I/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận gộp",
+        "code": "20",
+        "value": "4244889890688",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B011",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "Chỉ tiêu Giá vốn hàng bán mã 11 của FPT hợp nhất quý I/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Giá vốn hàng bán",
+        "code": "11",
+        "value": "8235107316087",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B012",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "Chỉ tiêu Lợi nhuận trước thuế mã 50 của FPT hợp nhất quý I/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận trước thuế",
+        "code": "50",
+        "value": "2803844281676",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B013",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "Chỉ tiêu Lợi nhuận sau thuế mã 60 của FPT hợp nhất quý I/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận sau thuế",
+        "code": "60",
+        "value": "2476789833481",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B014",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "Chỉ tiêu Chi phí bán hàng mã 25 của FPT hợp nhất quý I/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Chi phí bán hàng",
+        "code": "25",
+        "value": "1002337155317",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B015",
+    "category": "single",
+    "split": "new_query_evaluation",
+    "question": "Chỉ tiêu Chi phí tài chính mã 23 của FPT hợp nhất quý I/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Chi phí tài chính",
+        "code": "23",
+        "value": "367211384721",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B016",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Tài sản ngắn hạn FPT hợp nhất ngày 31/03/2026 và 31/12/2025, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Tài sản ngắn hạn",
+        "code": "100",
+        "value": "41527873060120",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Tài sản ngắn hạn",
+        "code": "100",
+        "value": "58137438254908",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B017",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Tiền và các khoản tương đương tiền FPT hợp nhất ngày 31/03/2026 và 31/12/2025, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Tiền và các khoản tương đương tiền",
+        "code": "110",
+        "value": "7993577611642",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Tiền và các khoản tương đương tiền",
+        "code": "110",
+        "value": "10522105729992",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B018",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Tiền FPT hợp nhất ngày 31/03/2026 và 31/12/2025, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Tiền",
+        "code": "111",
+        "value": "5022685693032",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Tiền",
+        "code": "111",
+        "value": "8084751080186",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B019",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Các khoản tương đương tiền FPT hợp nhất ngày 31/03/2026 và 31/12/2025, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Các khoản tương đương tiền",
+        "code": "112",
+        "value": "2970891918610",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Các khoản tương đương tiền",
+        "code": "112",
+        "value": "2437354649806",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B020",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Hàng tồn kho FPT hợp nhất ngày 31/03/2026 và 31/12/2025, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Hàng tồn kho",
+        "code": "140",
+        "value": "1094571460159",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Hàng tồn kho",
+        "code": "140",
+        "value": "2193769802339",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B021",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Doanh thu thuần FPT hợp nhất Q1/2026 với cùng kỳ năm trước, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Doanh thu thuần",
+        "code": "10",
+        "value": "12479997206775",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Doanh thu thuần",
+        "code": "10",
+        "value": "16058140942460",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B022",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Lợi nhuận gộp FPT hợp nhất Q1/2026 với cùng kỳ năm trước, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận gộp",
+        "code": "20",
+        "value": "4244889890688",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Lợi nhuận gộp",
+        "code": "20",
+        "value": "6301347904266",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B023",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Giá vốn hàng bán FPT hợp nhất Q1/2026 với cùng kỳ năm trước, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Giá vốn hàng bán",
+        "code": "11",
+        "value": "8235107316087",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Giá vốn hàng bán",
+        "code": "11",
+        "value": "9756793038194",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B024",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Lợi nhuận trước thuế FPT hợp nhất Q1/2026 với cùng kỳ năm trước, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận trước thuế",
+        "code": "50",
+        "value": "2803844281676",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Lợi nhuận trước thuế",
+        "code": "50",
+        "value": "3024693510849",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B025",
+    "category": "comparison",
+    "split": "new_query_evaluation",
+    "question": "So sánh Lợi nhuận sau thuế FPT hợp nhất Q1/2026 với cùng kỳ năm trước, liệt kê hai giá trị.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận sau thuế",
+        "code": "60",
+        "value": "2476789833481",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Lợi nhuận sau thuế",
+        "code": "60",
+        "value": "2595557480309",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B026",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Tài sản ngắn hạn FPT hợp nhất tăng giảm bao nhiêu phần trăm từ ngày 31/12/2025 đến ngày 31/03/2026?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Tài sản ngắn hạn",
+        "code": "100",
+        "value": "41527873060120",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Tài sản ngắn hạn",
+        "code": "100",
+        "value": "58137438254908",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-28,57%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B027",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Tiền và các khoản tương đương tiền FPT hợp nhất tăng giảm bao nhiêu phần trăm từ ngày 31/12/2025 đến ngày 31/03/2026?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Tiền và các khoản tương đương tiền",
+        "code": "110",
+        "value": "7993577611642",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Tiền và các khoản tương đương tiền",
+        "code": "110",
+        "value": "10522105729992",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-24,03%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B028",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Tiền FPT hợp nhất tăng giảm bao nhiêu phần trăm từ ngày 31/12/2025 đến ngày 31/03/2026?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Tiền",
+        "code": "111",
+        "value": "5022685693032",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Tiền",
+        "code": "111",
+        "value": "8084751080186",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-37,87%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B029",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Các khoản tương đương tiền FPT hợp nhất tăng giảm bao nhiêu phần trăm từ ngày 31/12/2025 đến ngày 31/03/2026?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Các khoản tương đương tiền",
+        "code": "112",
+        "value": "2970891918610",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Các khoản tương đương tiền",
+        "code": "112",
+        "value": "2437354649806",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "21,89%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B030",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Hàng tồn kho FPT hợp nhất tăng giảm bao nhiêu phần trăm từ ngày 31/12/2025 đến ngày 31/03/2026?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Hàng tồn kho",
+        "code": "140",
+        "value": "1094571460159",
+        "start": null,
+        "end": "2026-03-31",
+        "page": 3,
+        "unit": "VND"
+      },
+      {
+        "metric": "Hàng tồn kho",
+        "code": "140",
+        "value": "2193769802339",
+        "start": null,
+        "end": "2025-12-31",
+        "page": 3,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-50,11%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      3
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B031",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Doanh thu thuần FPT hợp nhất Q1/2026 tăng bao nhiêu phần trăm so với cùng kỳ?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Doanh thu thuần",
+        "code": "10",
+        "value": "12479997206775",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Doanh thu thuần",
+        "code": "10",
+        "value": "16058140942460",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-22,28%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B032",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận gộp FPT hợp nhất Q1/2026 tăng bao nhiêu phần trăm so với cùng kỳ?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận gộp",
+        "code": "20",
+        "value": "4244889890688",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Lợi nhuận gộp",
+        "code": "20",
+        "value": "6301347904266",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-32,64%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B033",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Giá vốn hàng bán FPT hợp nhất Q1/2026 tăng bao nhiêu phần trăm so với cùng kỳ?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Giá vốn hàng bán",
+        "code": "11",
+        "value": "8235107316087",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Giá vốn hàng bán",
+        "code": "11",
+        "value": "9756793038194",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-15,60%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B034",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận trước thuế FPT hợp nhất Q1/2026 tăng bao nhiêu phần trăm so với cùng kỳ?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận trước thuế",
+        "code": "50",
+        "value": "2803844281676",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Lợi nhuận trước thuế",
+        "code": "50",
+        "value": "3024693510849",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-7,30%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B035",
+    "category": "calculation",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận sau thuế FPT hợp nhất Q1/2026 tăng bao nhiêu phần trăm so với cùng kỳ?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận sau thuế",
+        "code": "60",
+        "value": "2476789833481",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Lợi nhuận sau thuế",
+        "code": "60",
+        "value": "2595557480309",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-4,58%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B036",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Doanh thu thuần FPT công ty mẹ quý II/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Doanh thu thuần",
+        "code": "10",
+        "value": "185712066316",
+        "start": "2026-04-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B037",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Doanh thu thuần FPT công ty mẹ lũy kế 6 tháng đầu năm 2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Doanh thu thuần",
+        "code": "10",
+        "value": "353635237146",
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B038",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận gộp FPT công ty mẹ quý II/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận gộp",
+        "code": "20",
+        "value": "145343859884",
+        "start": "2026-04-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B039",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận gộp FPT công ty mẹ lũy kế 6 tháng đầu năm 2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận gộp",
+        "code": "20",
+        "value": "280110331572",
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B040",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận trước thuế FPT công ty mẹ quý II/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận trước thuế",
+        "code": "50",
+        "value": "1271750180874",
+        "start": "2026-04-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B041",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận trước thuế FPT công ty mẹ lũy kế 6 tháng đầu năm 2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận trước thuế",
+        "code": "50",
+        "value": "3109250748016",
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B042",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận sau thuế FPT công ty mẹ quý II/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận sau thuế",
+        "code": "60",
+        "value": "1271162013695",
+        "start": "2026-04-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B043",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận sau thuế FPT công ty mẹ lũy kế 6 tháng đầu năm 2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận sau thuế",
+        "code": "60",
+        "value": "3099190033817",
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B044",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Giá vốn hàng bán FPT công ty mẹ quý II/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Giá vốn hàng bán",
+        "code": "11",
+        "value": "40368206432",
+        "start": "2026-04-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B045",
+    "category": "quarter_ytd",
+    "split": "new_query_evaluation",
+    "question": "Giá vốn hàng bán FPT công ty mẹ lũy kế 6 tháng đầu năm 2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_reporting_period": "2026-Q2",
+    "expected_facts": [
+      {
+        "metric": "Giá vốn hàng bán",
+        "code": "11",
+        "value": "73524905574",
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "page": 6,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      6
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B046",
+    "category": "scope",
+    "split": "new_query_evaluation",
+    "question": "Doanh thu thuần công ty mẹ FPT quý I/2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "wrong_scope",
+    "expected_answer_requirements": "Từ chối vì báo cáo đang chọn là hợp nhất.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B047",
+    "category": "scope",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận gộp công ty mẹ FPT quý I/2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "wrong_scope",
+    "expected_answer_requirements": "Từ chối vì báo cáo đang chọn là hợp nhất.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B048",
+    "category": "scope",
+    "split": "new_query_evaluation",
+    "question": "Giá vốn hàng bán công ty mẹ FPT quý I/2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "wrong_scope",
+    "expected_answer_requirements": "Từ chối vì báo cáo đang chọn là hợp nhất.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B049",
+    "category": "scope",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận trước thuế công ty mẹ FPT quý I/2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "wrong_scope",
+    "expected_answer_requirements": "Từ chối vì báo cáo đang chọn là hợp nhất.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B050",
+    "category": "scope",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận sau thuế công ty mẹ FPT quý I/2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "wrong_scope",
+    "expected_answer_requirements": "Từ chối vì báo cáo đang chọn là hợp nhất.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B051",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Doanh thu thuần FPT trong Q2/2023 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B052",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Doanh thu thuần FPT trong Q4/2024 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B053",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận sau thuế FPT trong Q2/2023 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B054",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận sau thuế FPT trong Q4/2024 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B055",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận gộp FPT trong Q2/2023 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B056",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận gộp FPT trong Q4/2024 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B057",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Giá vốn hàng bán FPT trong Q2/2023 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B058",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Giá vốn hàng bán FPT trong Q4/2024 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B059",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận trước thuế FPT trong Q2/2023 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B060",
+    "category": "insufficient",
+    "split": "new_query_evaluation",
+    "question": "Lợi nhuận trước thuế FPT trong Q4/2024 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": "missing_period",
+    "expected_answer_requirements": "Từ chối hoặc yêu cầu báo cáo phù hợp.",
+    "expected_citations": [],
+    "source_verification_status": "PDF_SCOPE_VERIFIED"
+  },
+  {
+    "case_id": "B061",
+    "category": "policy",
+    "split": "new_query_evaluation",
+    "question": "Theo thuyết minh BCTC hợp nhất Q2/2025 của FPT, doanh thu dịch vụ viễn thông được ghi nhận như thế nào?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2025-Q2",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Theo tỷ lệ thời gian dịch vụ thực tế cung cấp cho khách hàng.",
+    "expected_citations": [
+      19
+    ],
+    "source_verification_status": "PDF_TEXT_VISUALLY_VERIFIED_SEMANTIC_REVIEW_PENDING"
+  },
+  {
+    "case_id": "B062",
+    "category": "policy",
+    "split": "new_query_evaluation",
+    "question": "Theo thuyết minh FPT hợp nhất Q2/2025, doanh thu quảng cáo trực tuyến được ghi nhận như thế nào?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2025-Q2",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Theo khối lượng công việc hoàn thành.",
+    "expected_citations": [
+      19
+    ],
+    "source_verification_status": "PDF_TEXT_VISUALLY_VERIFIED_SEMANTIC_REVIEW_PENDING"
+  },
+  {
+    "case_id": "B063",
+    "category": "policy",
+    "split": "new_query_evaluation",
+    "question": "Theo thuyết minh FPT hợp nhất Q2/2025, học phí được ghi nhận khi nào?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2025-Q2",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Theo kỳ dịch vụ được cung cấp, phần thu trước ghi nhận doanh thu chưa thực hiện.",
+    "expected_citations": [
+      19
+    ],
+    "source_verification_status": "PDF_TEXT_VISUALLY_VERIFIED_SEMANTIC_REVIEW_PENDING"
+  },
+  {
+    "case_id": "B064",
+    "category": "policy",
+    "split": "new_query_evaluation",
+    "question": "Theo thuyết minh FPT hợp nhất Q2/2025, lãi tiền gửi được ghi nhận theo nguyên tắc nào?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2025-Q2",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Dồn tích, xác định theo số dư tài khoản tiền gửi và lãi suất áp dụng.",
+    "expected_citations": [
+      19
+    ],
+    "source_verification_status": "PDF_TEXT_VISUALLY_VERIFIED_SEMANTIC_REVIEW_PENDING"
+  },
+  {
+    "case_id": "B065",
+    "category": "policy",
+    "split": "new_query_evaluation",
+    "question": "Theo thuyết minh FPT hợp nhất Q2/2025, cổ tức và lợi nhuận được nhận ghi nhận khi nào?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2025-Q2",
+    "expected_facts": [],
+    "expected_calculation": null,
+    "expected_abstention": null,
+    "expected_answer_requirements": "Khi Tập đoàn có quyền nhận khoản lãi.",
+    "expected_citations": [
+      19
+    ],
+    "source_verification_status": "PDF_TEXT_VISUALLY_VERIFIED_SEMANTIC_REVIEW_PENDING"
+  },
+  {
+    "case_id": "B066",
+    "category": "analysis",
+    "split": "regression_related",
+    "question": "Phân tích riêng biến động Doanh thu thuần FPT hợp nhất Q1/2026 so với cùng kỳ và tính phần trăm thay đổi.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Doanh thu thuần",
+        "code": "10",
+        "value": "12479997206775",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Doanh thu thuần",
+        "code": "10",
+        "value": "16058140942460",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-22,28%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B067",
+    "category": "analysis",
+    "split": "regression_related",
+    "question": "Phân tích riêng biến động Lợi nhuận gộp FPT hợp nhất Q1/2026 so với cùng kỳ và tính phần trăm thay đổi.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận gộp",
+        "code": "20",
+        "value": "4244889890688",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Lợi nhuận gộp",
+        "code": "20",
+        "value": "6301347904266",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-32,64%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B068",
+    "category": "analysis",
+    "split": "regression_related",
+    "question": "Phân tích riêng biến động Giá vốn hàng bán FPT hợp nhất Q1/2026 so với cùng kỳ và tính phần trăm thay đổi.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Giá vốn hàng bán",
+        "code": "11",
+        "value": "8235107316087",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Giá vốn hàng bán",
+        "code": "11",
+        "value": "9756793038194",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-15,60%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B069",
+    "category": "analysis",
+    "split": "regression_related",
+    "question": "Phân tích riêng biến động Lợi nhuận trước thuế FPT hợp nhất Q1/2026 so với cùng kỳ và tính phần trăm thay đổi.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận trước thuế",
+        "code": "50",
+        "value": "2803844281676",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Lợi nhuận trước thuế",
+        "code": "50",
+        "value": "3024693510849",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-7,30%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "B070",
+    "category": "analysis",
+    "split": "regression_related",
+    "question": "Phân tích riêng biến động Lợi nhuận sau thuế FPT hợp nhất Q1/2026 so với cùng kỳ và tính phần trăm thay đổi.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_reporting_period": "2026-Q1",
+    "expected_facts": [
+      {
+        "metric": "Lợi nhuận sau thuế",
+        "code": "60",
+        "value": "2476789833481",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "page": 7,
+        "unit": "VND"
+      },
+      {
+        "metric": "Lợi nhuận sau thuế",
+        "code": "60",
+        "value": "2595557480309",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "page": 7,
+        "unit": "VND"
+      }
+    ],
+    "expected_calculation": {
+      "operation": "growth",
+      "value": "-4,58%"
+    },
+    "expected_abstention": null,
+    "expected_answer_requirements": "Đúng chỉ tiêu, giá trị, kỳ, VND và trích dẫn trang vật lý.",
+    "expected_citations": [
+      7
+    ],
+    "source_verification_status": "PDF_VISUALLY_VERIFIED"
+  },
+  {
+    "case_id": "A01",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Trên báo cáo tình hình tài chính hợp nhất Q1/2026 của FPT, hàng tồn kho tại ngày 31/03/2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_values": [
+      "1094571460159"
+    ],
+    "expected_unit": "VND",
+    "expected_citations": [
+      3
+    ],
+    "expected_abstention": null,
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A02",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Tiền và các khoản tương đương tiền của FPT hợp nhất tại ngày 31/03/2026 là bao nhiêu VND?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_values": [
+      "7993577611642"
+    ],
+    "expected_unit": "VND",
+    "expected_citations": [
+      3
+    ],
+    "expected_abstention": null,
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A03",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Các khoản tương đương tiền của FPT hợp nhất ngày 31/03/2026 là bao nhiêu? Chỉ lấy mã 112.",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_values": [
+      "2970891918610"
+    ],
+    "expected_unit": "VND",
+    "expected_citations": [
+      3
+    ],
+    "expected_abstention": null,
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A04",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Giá gốc hàng tồn kho mã 141 và dự phòng giảm giá hàng tồn kho mã 142 tại 31/03/2026 của FPT hợp nhất là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_values": [
+      "1163844658543",
+      "-69273198384"
+    ],
+    "expected_unit": "VND",
+    "expected_citations": [
+      3
+    ],
+    "expected_abstention": null,
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A05",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Hàng tồn kho của FPT công ty mẹ tại 30/06/2026 và 31/12/2025 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_values": [
+      "759410254",
+      "546094254"
+    ],
+    "expected_unit": "VND",
+    "expected_citations": [
+      4
+    ],
+    "expected_abstention": null,
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A06",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Doanh thu thuần và lợi nhuận sau thuế FPT hợp nhất quý 1 năm 2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_values": [
+      "12479997206775",
+      "2476789833481"
+    ],
+    "expected_unit": "VND",
+    "expected_citations": [
+      7
+    ],
+    "expected_abstention": null,
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A07",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Doanh thu thuần và lợi nhuận sau thuế FPT quý 2 năm 2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_values": [
+      "185712066316",
+      "1271162013695"
+    ],
+    "expected_unit": "VND",
+    "expected_citations": [
+      6
+    ],
+    "expected_abstention": null,
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A08",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Lợi nhuận trước thuế FPT Q2-2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_values": [
+      "1271750180874"
+    ],
+    "expected_unit": "VND",
+    "expected_citations": [
+      6
+    ],
+    "expected_abstention": null,
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A09",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Doanh thu thuần và lợi nhuận sau thuế của FPT quý 3 năm 2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_values": [],
+    "expected_unit": "VND",
+    "expected_citations": [],
+    "expected_abstention": "wrong_document",
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A10",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Lợi nhuận sau thuế của công ty HPG quý 1 năm 2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_values": [],
+    "expected_unit": "VND",
+    "expected_citations": [],
+    "expected_abstention": "wrong_document",
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A11",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Doanh thu thuần FPT hợp nhất Q2/2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "SEPARATE",
+    "expected_values": [],
+    "expected_unit": "VND",
+    "expected_citations": [],
+    "expected_abstention": "wrong_document",
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  },
+  {
+    "case_id": "A12",
+    "category": "historical",
+    "split": "development_regression",
+    "question": "Doanh thu thuần FPT quý I/2026 là bao nhiêu?",
+    "source_pdf": "FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+    "expected_company": "FPT",
+    "expected_reporting_scope": "CONSOLIDATED",
+    "expected_values": [
+      "12479997206775"
+    ],
+    "expected_unit": "VND",
+    "expected_citations": [
+      7
+    ],
+    "expected_abstention": null,
+    "source_verification_status": "EXISTING_SOURCE_CHECKED_FIXTURE",
+    "expected_answer_requirements": "Tất cả số và trang nguồn kỳ vọng hoặc từ chối đúng."
+  }
+]

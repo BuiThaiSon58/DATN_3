@@ -21,7 +21,7 @@ from apps.chatbot.backend.app.schemas import ChatRequest, RetrievalOptions
 from src.retrieval.indexer import BM25Index
 
 MODEL = "qwen3:4b-q4_K_M"
-CORPUS = ROOT / "results/rq1_rq2/bm100-hard-soft-20261220_173711/chunks_sgstr_on.jsonl"
+CORPUS = ROOT / "results/rq2/frozen-gold-20261224/chunks_sgstr_on.jsonl"
 
 
 def read(path):
@@ -82,7 +82,7 @@ async def live(rows, output, opts):
 def benchmark(rows, output, opts):
     gold = ROOT / "data/gold/rq2"
     supports = {(x["query_id"], x["unit_id"]): x["human_support_sets"]
-                for x in read(gold / "support_annotation/unit_support_draft.jsonl")}
+                for x in read(gold / "unit_support.jsonl")}
     counts = {}
     with loader(rows), (output / "evidence.jsonl").open("x", encoding="utf8") as out:
         for item in read(gold / "query_requirements.jsonl"):
@@ -95,7 +95,7 @@ def benchmark(rows, output, opts):
             for unit in item["required_evidence_units"]:
                 uid = unit["unit_id"]
                 groups = supports[qid, uid]
-                unit_checks[uid] = any(g and set(g) <= set(ids) for g in groups) if groups else None
+                unit_checks[uid] = any(g and set(g) <= set(ids) for g in groups) if groups is not None else None
                 if unit_checks[uid] is False:
                     audit[uid] = {k: result.get("retrieval_ranks", {}).get(k)
                                   for group in groups for k in group if k not in ids}
@@ -145,7 +145,7 @@ if __name__ == "__main__":
     args.output.mkdir(parents=True, exist_ok=False)
     inputs = [ROOT / "data/chunks/chunks.jsonl" if args.off else CORPUS, HERE / "questions.json",
               ROOT / "data/gold/rq2/query_requirements.jsonl",
-              ROOT / "data/gold/rq2/support_annotation/unit_support_draft.jsonl"]
+              ROOT / "data/gold/rq2/unit_support.jsonl"]
     versions = {path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest() for path in inputs}
     (args.output / "config.json").write_text(json.dumps(dict(model=MODEL, live=args.live,
         sgstr=opts.sgstr, top_k=opts.top_k, temperature=0, web="off", sha256=versions)), encoding="utf8")

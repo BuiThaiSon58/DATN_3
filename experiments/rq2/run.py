@@ -10,7 +10,7 @@ from src.sgstr.integration import sha256, write_json
 from src.utils.io import read_jsonl, write_jsonl
 
 
-def run(run_dir: Path, output: Path, *, include_rq1: bool = False, current_gold: bool = False) -> None:
+def run(run_dir: Path, output: Path, *, include_rq1: bool = False, current_gold: bool = False, official: bool = False) -> None:
     manifest_file = run_dir / "manifest.json"
     manifest = json.loads(manifest_file.read_text(encoding="utf-8-sig"))
     if "NOT_SCORED" in manifest.get("evaluation_status", ""):
@@ -51,11 +51,17 @@ def run(run_dir: Path, output: Path, *, include_rq1: bool = False, current_gold:
     if manifest.get("corrected_chunks_sha256") and sha256(corrected) != manifest["corrected_chunks_sha256"]:
         raise ValueError("Saved SG-STR output chunks changed")
     rq2 = evaluate_rq2(config.PROJECT_ROOT, rankings, pool,
-                       value_mappings(read_jsonl(original)), value_mappings(read_jsonl(corrected)))
+                       value_mappings(read_jsonl(original)), value_mappings(read_jsonl(corrected)), official=official)
+    if include_rq1 and official:
+        from experiments.rq1.evaluate_frozen import score
+        rq1 = score(run_dir)
     output.mkdir(parents=True, exist_ok=False)
     write_json(output / "RQ2_METRICS.json", rq2)
     if include_rq1:
-        rq1, unjudged = evaluate_rq1(rankings, pool, read_jsonl(config.CANDIDATE_ANNOTATIONS_PATH))
+        if official:
+            unjudged = []
+        else:
+            rq1, unjudged = evaluate_rq1(rankings, pool, read_jsonl(config.CANDIDATE_ANNOTATIONS_PATH))
         write_json(output / "RQ1_METRICS.json", rq1)
         write_jsonl(output / "TOP100_UNJUDGED_WORKLIST.jsonl", unjudged)
     write_json(output / "manifest.json", {"experiment": "rq2", "source_run": str(run_dir),

@@ -411,7 +411,7 @@ def computations(text, units):
         output.append(dict(label=label, value=value, operation=ratio,
                            operands=[str(x), str(y)], sources=[lhs["chunk_id"], rhs["chunk_id"]]))
 
-    if "bien " in text:
+    if re.search(r"\bbien (?:loi nhuan|lai gop|lnst)\b", text):
         code = "20" if "gop" in text else "60"
         for profit in groups.get(code, []):
             for revenue in groups.get("10", []):

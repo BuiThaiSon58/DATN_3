@@ -102,6 +102,7 @@ def parser() -> argparse.ArgumentParser:
     rq2 = cmds.add_parser("rq2", help="Evaluate RQ2 on saved rankings")
     rq2.add_argument("--run-dir", type=Path, required=True)
     rq2.add_argument("--output-dir", type=Path)
+    rq2.add_argument("--official", action="store_true", help="Verify frozen releases and use official scoring")
     rq2.add_argument("--current-gold", action="store_true", help="Rescore with the current research labels")
     cmds.add_parser("rq1-rq2", help="Compare SG-STR off/on on one shared BM25 pool")
     evaluate = cmds.add_parser("evaluate", help="Re-evaluate a saved research run")
@@ -110,6 +111,7 @@ def parser() -> argparse.ArgumentParser:
     source.add_argument("--run-dir", type=Path)
     evaluate.add_argument("--experiment", choices=("rq1", "rq2", "rq1_rq2"))
     evaluate.add_argument("--output-dir", type=Path)
+    evaluate.add_argument("--official", action="store_true", help="Verify frozen releases and use official scoring")
     evaluate.add_argument("--current-gold", action="store_true", help="Rescore with the current research labels")
     chat = cmds.add_parser("chatbot", help="Start UI DATN and the financial PDF API")
     chat.add_argument("--host")
@@ -195,7 +197,7 @@ def dispatch(args) -> int:
             if manifest.get("experiment") == "rq2" and manifest.get("source_run"):
                 source = Path(manifest["source_run"])
             run(source, (args.output_dir or result_directory("rq2")).resolve(),
-                include_rq1=command == "evaluate", current_gold=args.current_gold)
+                include_rq1=command == "evaluate", current_gold=args.current_gold, official=args.official)
     elif command == "chatbot":
         from apps.chatbot.backend.run import serve
 
