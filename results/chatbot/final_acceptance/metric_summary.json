@@ -1,0 +1,388 @@
+{
+  "demo-off": {
+    "cases": 82,
+    "metrics": {
+      "numerical": {
+        "passed": 19,
+        "total": 75
+      },
+      "temporal": {
+        "passed": 22,
+        "total": 75
+      },
+      "unit": {
+        "passed": 19,
+        "total": 75
+      },
+      "scope": {
+        "passed": 22,
+        "total": 75
+      },
+      "citation": {
+        "passed": 19,
+        "total": 75
+      },
+      "strict": {
+        "passed": 31,
+        "total": 68
+      },
+      "calculation": {
+        "passed": 3,
+        "total": 15
+      },
+      "completeness": {
+        "passed": 13,
+        "total": 50
+      },
+      "abstention": {
+        "passed": 18,
+        "total": 18
+      }
+    },
+    "stages": {
+      "incorrect_or_missing": 32,
+      "complete": 13,
+      "correct_abstention": 18,
+      "semantic_review_pending": 5,
+      "inappropriate_abstention": 5,
+      "historical_numbers_present": 5,
+      "historical_incomplete": 4
+    },
+    "provider_calls": 0
+  },
+  "demo-on": {
+    "cases": 82,
+    "metrics": {
+      "numerical": {
+        "passed": 54,
+        "total": 75
+      },
+      "temporal": {
+        "passed": 54,
+        "total": 75
+      },
+      "unit": {
+        "passed": 54,
+        "total": 75
+      },
+      "scope": {
+        "passed": 54,
+        "total": 75
+      },
+      "citation": {
+        "passed": 54,
+        "total": 75
+      },
+      "strict": {
+        "passed": 56,
+        "total": 68
+      },
+      "calculation": {
+        "passed": 8,
+        "total": 15
+      },
+      "completeness": {
+        "passed": 38,
+        "total": 50
+      },
+      "abstention": {
+        "passed": 18,
+        "total": 18
+      }
+    },
+    "stages": {
+      "incorrect_or_missing": 7,
+      "complete": 38,
+      "correct_abstention": 18,
+      "semantic_review_pending": 5,
+      "inappropriate_abstention": 5,
+      "historical_numbers_present": 9
+    },
+    "provider_calls": 0
+  },
+  "demo-off-after-fix": {
+    "cases": 5,
+    "metrics": {
+      "numerical": {
+        "passed": 0,
+        "total": 10
+      },
+      "temporal": {
+        "passed": 1,
+        "total": 10
+      },
+      "unit": {
+        "passed": 0,
+        "total": 10
+      },
+      "scope": {
+        "passed": 1,
+        "total": 10
+      },
+      "citation": {
+        "passed": 0,
+        "total": 10
+      },
+      "strict": {
+        "passed": 0,
+        "total": 5
+      },
+      "calculation": {
+        "passed": 0,
+        "total": 5
+      },
+      "completeness": {
+        "passed": 0,
+        "total": 5
+      },
+      "abstention": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    "stages": {
+      "incorrect_or_missing": 5
+    },
+    "provider_calls": 0
+  },
+  "demo-on-after-fix": {
+    "cases": 5,
+    "metrics": {
+      "numerical": {
+        "passed": 10,
+        "total": 10
+      },
+      "temporal": {
+        "passed": 10,
+        "total": 10
+      },
+      "unit": {
+        "passed": 10,
+        "total": 10
+      },
+      "scope": {
+        "passed": 10,
+        "total": 10
+      },
+      "citation": {
+        "passed": 10,
+        "total": 10
+      },
+      "strict": {
+        "passed": 5,
+        "total": 5
+      },
+      "calculation": {
+        "passed": 5,
+        "total": 5
+      },
+      "completeness": {
+        "passed": 5,
+        "total": 5
+      },
+      "abstention": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    "stages": {
+      "complete": 5
+    },
+    "provider_calls": 0
+  },
+  "ollama-off": {
+    "cases": 9,
+    "metrics": {
+      "numerical": {
+        "passed": 0,
+        "total": 0
+      },
+      "temporal": {
+        "passed": 0,
+        "total": 0
+      },
+      "unit": {
+        "passed": 0,
+        "total": 0
+      },
+      "scope": {
+        "passed": 0,
+        "total": 0
+      },
+      "citation": {
+        "passed": 0,
+        "total": 0
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      },
+      "calculation": {
+        "passed": 0,
+        "total": 0
+      },
+      "completeness": {
+        "passed": 0,
+        "total": 0
+      },
+      "abstention": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "stages": {
+      "execution_error": 5,
+      "historical_numbers_present": 1,
+      "historical_incomplete": 2,
+      "correct_abstention": 1
+    },
+    "provider_calls": 5
+  },
+  "ollama-on": {
+    "cases": 9,
+    "metrics": {
+      "numerical": {
+        "passed": 0,
+        "total": 0
+      },
+      "temporal": {
+        "passed": 0,
+        "total": 0
+      },
+      "unit": {
+        "passed": 0,
+        "total": 0
+      },
+      "scope": {
+        "passed": 0,
+        "total": 0
+      },
+      "citation": {
+        "passed": 0,
+        "total": 0
+      },
+      "strict": {
+        "passed": 1,
+        "total": 1
+      },
+      "calculation": {
+        "passed": 0,
+        "total": 0
+      },
+      "completeness": {
+        "passed": 0,
+        "total": 0
+      },
+      "abstention": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "stages": {
+      "execution_error": 5,
+      "historical_numbers_present": 3,
+      "correct_abstention": 1
+    },
+    "provider_calls": 5
+  },
+  "ollama-off-retry": {
+    "cases": 1,
+    "metrics": {
+      "numerical": {
+        "passed": 0,
+        "total": 0
+      },
+      "temporal": {
+        "passed": 0,
+        "total": 0
+      },
+      "unit": {
+        "passed": 0,
+        "total": 0
+      },
+      "scope": {
+        "passed": 0,
+        "total": 0
+      },
+      "citation": {
+        "passed": 0,
+        "total": 0
+      },
+      "strict": {
+        "passed": 0,
+        "total": 0
+      },
+      "calculation": {
+        "passed": 0,
+        "total": 0
+      },
+      "completeness": {
+        "passed": 0,
+        "total": 0
+      },
+      "abstention": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    "stages": {
+      "semantic_review_pending": 1
+    },
+    "provider_calls": 1
+  },
+  "ollama-on-retry": {
+    "cases": 1,
+    "metrics": {
+      "numerical": {
+        "passed": 0,
+        "total": 0
+      },
+      "temporal": {
+        "passed": 0,
+        "total": 0
+      },
+      "unit": {
+        "passed": 0,
+        "total": 0
+      },
+      "scope": {
+        "passed": 0,
+        "total": 0
+      },
+      "citation": {
+        "passed": 0,
+        "total": 0
+      },
+      "strict": {
+        "passed": 0,
+        "total": 0
+      },
+      "calculation": {
+        "passed": 0,
+        "total": 0
+      },
+      "completeness": {
+        "passed": 0,
+        "total": 0
+      },
+      "abstention": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    "stages": {
+      "semantic_review_pending": 1
+    },
+    "provider_calls": 1
+  },
+  "multiturn": {
+    "passed": 4,
+    "total": 10
+  },
+  "on_off_retrieval": {
+    "ordered_selection_changed": 10,
+    "membership_changed": 9,
+    "top5_ranked_changed": 9,
+    "unit_outcomes_changed": 0
+  }
+}

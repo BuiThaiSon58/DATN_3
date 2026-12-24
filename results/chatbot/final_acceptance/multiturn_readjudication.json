@@ -1,0 +1,112 @@
+[
+  {
+    "case_id": "M01",
+    "mode": "followup",
+    "previous": true,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": "213182891878",
+    "expected_page": 6,
+    "answer": "**Doanh thu thuần** (quý II/2026) là **185.712.066.316 VND** [1]\n\n**Doanh thu thuần** (quý II/2025) là **213.182.891.878 VND** [1]"
+  },
+  {
+    "case_id": "M02",
+    "mode": "citation",
+    "previous": false,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": null,
+    "expected_page": 6,
+    "answer": "Bạn có thể xem trang thứ 6 trong tệp PDF FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf [1]."
+  },
+  {
+    "case_id": "M03",
+    "mode": "followup",
+    "previous": false,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": "165398555180",
+    "expected_page": 6,
+    "answer": "**Lợi nhuận gộp** (quý II/2026) là **145.343.859.884 VND** [1]\n\n**Lợi nhuận gộp** (quý II/2025) là **165.398.555.180 VND** [1]"
+  },
+  {
+    "case_id": "M04",
+    "mode": "citation",
+    "previous": false,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": null,
+    "expected_page": 6,
+    "answer": "Bạn có thể xem trang thứ 6 trong tệp PDF FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf [1]."
+  },
+  {
+    "case_id": "M05",
+    "mode": "followup",
+    "previous": true,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": "1173882323437",
+    "expected_page": 6,
+    "answer": "**Lợi nhuận trước thuế** (quý II/2026) là **1.271.750.180.874 VND** [1]\n\n**Lợi nhuận trước thuế** (quý II/2025) là **1.173.882.323.437 VND** [1]"
+  },
+  {
+    "case_id": "M06",
+    "mode": "citation",
+    "previous": false,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": null,
+    "expected_page": 6,
+    "answer": "Bạn có thể xem trang thứ 6 trong tệp PDF FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf [1]."
+  },
+  {
+    "case_id": "M07",
+    "mode": "followup",
+    "previous": true,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": "1176592522928",
+    "expected_page": 6,
+    "answer": "**Lợi nhuận sau thuế** (quý II/2026) là **1.271.162.013.695 VND** [1]\n\n**Lợi nhuận sau thuế** (quý II/2025) là **1.176.592.522.928 VND** [1]"
+  },
+  {
+    "case_id": "M08",
+    "mode": "citation",
+    "previous": false,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": null,
+    "expected_page": 6,
+    "answer": "Bạn có thể xem trang thứ 6 trong tệp PDF FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf [1]."
+  },
+  {
+    "case_id": "M09",
+    "mode": "followup",
+    "previous": true,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": "47784336698",
+    "expected_page": 6,
+    "answer": "**Giá vốn hàng bán** (quý II/2026) là **40.368.206.432 VND** [1]\n\n**Giá vốn hàng bán** (quý II/2025) là **47.784.336.698 VND** [1]"
+  },
+  {
+    "case_id": "M10",
+    "mode": "citation",
+    "previous": false,
+    "first_turn_pass": true,
+    "followup_pass": true,
+    "case_pass": true,
+    "expected_value": null,
+    "expected_page": 6,
+    "answer": "Bạn có thể xem trang thứ 6 trong tệp PDF FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf [1]."
+  }
+]

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="29.708" timestamp="2026-12-24T23:54:53.470712+07:00" hostname="ThaiSon"><testcase classname="tests.integration.test_chatbot_browser" name="test_chat_web_controls_and_reload[390]" time="8.107" /><testcase classname="tests.integration.test_chatbot_browser" name="test_chat_web_controls_and_reload[1366]" time="6.605" /><testcase classname="tests.integration.test_chatbot_browser" name="test_fpt_continuation_after_reload" time="13.525"><failure message="Failed: aotaichinh_Q3_2026_Hopnhat.pdf [6].&#10;Lưu chuyển tiền thuần từ hoạt động kinh doanh (quý III/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này.&#10;&#10;Các số liệu hiện có chưa đủ để đánh giá dòng tiền từ hoạt động kinh doanh trong kỳ hỏi.&#10;&#10;Nếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.&#10;&#10;Đã xác nhận 4/8 mục&#10;9 nguồn PDF&#10;SG-STR bật&#10;Đối chiếu kỳ&#10;Hỏi lại với SG-STR tắt&#10;Sao chép&#10;Tạo lại&#10;U&#10;Tổng tài sản 75.329.492.718.303 VND&#10;Nợ phải trả 31.290.111.378.462 VND&#10;AI&#10;&#10;Không thể tạo câu trả lời. Không tìm thấy dữ liệu trong trình duyệt này.&#10;&#10;Sao chép&#10;Tạo lại&#10;SG-STR&#10;Demo&#10;demo&#10;Ollama · qwen3:4b — chưa cấu hình&#10;Gemini&#10;GPT&#10;Demo">tests\integration\test_chatbot_browser.py:107: in send
+    page.locator(".assistant-message").last.get_by_text(expect, exact=False).first.wait_for()
+D:\Python3.12\Lib\site-packages\playwright\sync_api\_generated.py:13847: in wait_for
+    self._sync(
+D:\Python3.12\Lib\site-packages\playwright\_impl\locator.py:959: in wait_for
+    await self._frame._channel.waitForSelector(
+D:\Python3.12\Lib\site-packages\playwright\_impl\channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+D:\Python3.12\Lib\site-packages\playwright\_impl\channel_owner.py:394: in finish
+    raise e from None
+D:\Python3.12\Lib\site-packages\playwright\_impl\channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python3.12\Lib\site-packages\playwright\_impl\utils\zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+E   playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 12000ms exceeded.
+E   Call log:
+E     - waiting for locator(".assistant-message").last.get_by_text("41,54%").first to be visible
+
+During handling of the above exception, another exception occurred:
+tests\integration\test_chatbot_browser.py:112: in test_fpt_continuation_after_reload
+    send("Tổng tài sản 75.329.492.718.303 VND\nNợ phải trả 31.290.111.378.462 VND", "41,54%")
+tests\integration\test_chatbot_browser.py:109: in send
+    pytest.fail(page.locator("body").inner_text()[-700:])
+E   Failed: aotaichinh_Q3_2026_Hopnhat.pdf [6].
+E   Lưu chuyển tiền thuần từ hoạt động kinh doanh (quý III/2026). Chưa tìm được bằng chứng phù hợp cho chỉ tiêu này.
+E   
+E   Các số liệu hiện có chưa đủ để đánh giá dòng tiền từ hoạt động kinh doanh trong kỳ hỏi.
+E   
+E   Nếu bạn gửi thêm số liệu hoặc trang báo cáo liên quan, mình có thể đối chiếu và giúp bạn phân tích hoặc tính toán phần còn thiếu.
+E   
+E   Đã xác nhận 4/8 mục
+E   9 nguồn PDF
+E   SG-STR bật
+E   Đối chiếu kỳ
+E   Hỏi lại với SG-STR tắt
+E   Sao chép
+E   Tạo lại
+E   U
+E   Tổng tài sản 75.329.492.718.303 VND
+E   Nợ phải trả 31.290.111.378.462 VND
+E   AI
+E   
+E   Không thể tạo câu trả lời. Không tìm thấy dữ liệu trong trình duyệt này.
+E   
+E   Sao chép
+E   Tạo lại
+E   SG-STR
+E   Demo
+E   demo
+E   Ollama · qwen3:4b — chưa cấu hình
+E   Gemini
+E   GPT
+E   Demo</failure></testcase></testsuite></testsuites>
