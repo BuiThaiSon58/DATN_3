@@ -64,12 +64,18 @@ Trên **3.621 dòng đủ điều kiện của Final v1**, PS-EM đo tỷ lệ d
 | Xếp hạng | RQ1 Recall@5 | RQ1 nDCG@5 | RQ2 Coverage@5 | RQ2 Sufficiency@5 |
 | --- | ---: | ---: | ---: | ---: |
 | BM25 | 42,28% | 35,87% | 30,64% | 28,40% |
-| Hard OFF | 38,01% | 37,09% | 27,18% | 24,69% |
-| Hard ON | 45,23% | 43,69% | 35,82% | 32,10% |
-| Soft OFF | 61,90% | 53,63% | 41,50% | 39,51% |
-| Soft ON | 63,43% | 54,36% | 50,14% | 46,91% |
+| Hard OFF | 37,91% | 37,05% | 28,42% | 25,93% |
+| Hard ON | 45,13% | 43,65% | 38,29% | 34,57% |
+| Soft OFF | 61,80% | 53,59% | 41,50% | 39,51% |
+| Soft ON | 63,33% | 54,32% | 51,38% | 48,15% |
 
-Với Soft, bật SG-STR tăng số câu tìm đủ bằng chứng trong 5 kết quả đầu từ **32 lên 38 trên 81 câu**. Đây là kết quả chẩn đoán của [lượt chạy ngày 20/12/2026](docs/EXPERIMENTS.md#doi-chieu). RQ1 tính trên nhãn đã biết, còn 4 cặp chưa gán nhãn trong Top 100. RQ2 dùng bằng chứng đã xác minh theo từng ô (`usable_confirmed`). Các chỉ số này đánh giá truy hồi và bằng chứng, chưa đánh giá chất lượng câu trả lời của mô hình ngôn ngữ.
+[Lượt chấm chính thức ngày 24/12/2026](results/rq1_rq2/final-official-20261224/ACCEPTANCE.md) dùng 8.700 nhãn RQ1 đã phân xử. Với RQ2 ở chế độ `usable_confirmed`, Soft tăng từ **32 lên 39 trên 81 câu**. Cả bảy câu tăng đều thuộc FPT. [Kiểm thử ứng dụng](results/chatbot/revision/TONG_KET.md) có giao thức và mẫu số riêng.
+
+Chấm lại từ thứ hạng đã lưu trong một thư mục đầu ra mới bằng lệnh sau.
+
+```powershell
+python main.py evaluate --run-dir results/rq2/frozen-gold-20261224 --official --output-dir review_replay
+```
 
 <a id="chay-nhanh"></a>
 ## Chạy nhanh chatbot

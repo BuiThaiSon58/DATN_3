@@ -14,7 +14,7 @@ def report_info(name, rows):
     cover = plain(" ".join(r["text"][:2000] for r in rows if r.get("page") in (1, 2))[:9000])
     titles = plain(" ".join({r["context"].get("table_title") or "" for r in rows}))
     name = plain(name)
-    ticker = re.match(r"^([a-z]{3})_", name)
+    ticker = re.match(r"^(?:[0-9]+_+)?([a-z]{3})_+", name)
     quarter = re.search(r"_q([1-4])_(20\d\d)(?:_|\.)", name)
 
     def fill(key, value, origin):
@@ -37,5 +37,5 @@ def report_info(name, rows):
         fill("period", quarters.pop(), "cover")
     fill("company", ticker[1].upper() if ticker else None, "filename")
     fill("period", f"{quarter[2]}-Q{quarter[1]}" if quarter else None, "filename")
-    fill("scope", "CONSOLIDATED" if "_hopnhat" in name else "SEPARATE" if "_congtyme" in name else None, "filename")
+    fill("scope", "CONSOLIDATED" if "_hopnhat" in name or "_hop_nhat" in name else "SEPARATE" if "_congtyme" in name else None, "filename")
     return dict(**fields, origins=origins)

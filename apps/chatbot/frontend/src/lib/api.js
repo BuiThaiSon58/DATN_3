@@ -11,6 +11,7 @@ export async function getProviders() {
 }
 
 export async function uploadDocument(file) {
+  await initializeBrowser()
   const formData = new FormData()
   formData.append('file', file)
 
@@ -35,6 +36,7 @@ export async function uploadDocument(file) {
 }
 
 async function documentRequest(path, options) {
+  await initializeBrowser()
   const url = `${API_URL}/api/documents${path ? '/' + path : ''}`
   const response = await fetch(url, { credentials: 'include', ...options })
   if (response.status === 204 || (options?.method === 'DELETE' && response.status === 404)) return
@@ -51,18 +53,28 @@ export const loadSample = () => documentRequest('sample/fpt', { method: 'POST' }
 export const getPeriods = (id, signal) => documentRequest(`${encodeURIComponent(id)}/sgstr`, { signal })
 
 async function session(path, options) {
+  if (path) await initializeBrowser()
   const response = await fetch(`${API_URL}/api/v1/chats${path}`, { credentials: 'include', cache: 'no-store', ...options })
   if (!response.ok) throw new Error('Không đồng bộ được hội thoại. Hãy tải lại lịch sử.')
   return response.status === 204 ? null : response.json()
 }
 
-export const listChats = () => session('')
+// Serialize the first cookie-setting request even under React StrictMode.
+let bootstrap
+function initializeBrowser() {
+  return bootstrap ??= session('').catch(error => {
+    bootstrap = undefined
+    throw error
+  })
+}
+export const listChats = () => bootstrap ? initializeBrowser().then(() => session('')) : initializeBrowser()
 export const createChat = () => session('/new', { method: 'POST' })
 export const readChat = id => session('/' + encodeURIComponent(id))
 export const deleteChat = id => session('/' + encodeURIComponent(id), { method: 'DELETE' })
 export const renameChat = (id, title) => session('/' + encodeURIComponent(id) + '/title?new_title=' + encodeURIComponent(title), { method: 'PATCH' })
 
 export async function streamChat({ sessionId, requestId, revision, messages, documentIds, provider, model, sgstr, signal, onEvent }) {
+  await initializeBrowser()
   const path = sessionId ? '/api/v1/chats/' + encodeURIComponent(sessionId) + '/message/stream' : '/api/chat/stream'
   const response = await fetch(API_URL + path, {
     method: 'POST',

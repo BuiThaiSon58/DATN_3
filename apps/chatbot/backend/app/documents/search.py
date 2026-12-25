@@ -427,7 +427,10 @@ def search_documents(root: Path, question: str, options: RetrievalOptions) -> di
     defaults = profile("chatbot")
     method = options.ranking or defaults["ranking"]
     limit = min(options.top_k or defaults["evidence_limit"], cfg["ranking_depth"])
+    from time import perf_counter
+    start = perf_counter()
     index, names, original, applied = _load_documents(root, options)
+    loaded = perf_counter()
     reports = _report_info(names, index.chunks)
     # "Phan tich rieng bien dong" limits the analysis topic, not report scope.
     scope_question = re.sub(r"\bphân tích riêng biến động\b", "phân tích biến động", question, flags=re.IGNORECASE)
@@ -532,6 +535,7 @@ def search_documents(root: Path, question: str, options: RetrievalOptions) -> di
     if overview:
         query += (" doanh thu thuần lợi nhuận sau thuế tỷ đồng lũy kế biến động cùng kỳ"
                   " thay đổi phương pháp hợp nhất tổng cộng tài sản nợ phải trả lưu chuyển tiền thuần")
+    planned = perf_counter()
     pool = retrieve(index, query, cfg["bm25_depth"])
     for row in pool:
         row["context"] = _period_view(original.get(row["chunk_id"], row["context"]))
@@ -539,6 +543,7 @@ def search_documents(root: Path, question: str, options: RetrievalOptions) -> di
             for field in ("company", "scope"):
                 row["document_metadata"][field] = reports[row["document_id"]][field]
     ranked = _rank(pool, question, provenance, method, cfg)
+    ranked_at = perf_counter()
     adaptive = options.top_k is None and method == "soft"
     depth = limit if options.top_k is not None else cfg["ranking_depth"]
     rules = {**provenance, "explicit_statement": explicit, "query_text": text, "plans": plans}
@@ -555,6 +560,20 @@ def search_documents(root: Path, question: str, options: RetrievalOptions) -> di
                     candidates.append({**r, "context": _period_view(ctx), "rank": None,
                                        "base_score": None, "source_location": source_location(r),
                                        "document_metadata": reports[r["document_id"]], "origin": "table"})
+        if adaptive:
+            # Build only the requested slice of the fact index, from the active period view.
+            from .grid_facts import recover_rows, fact_rows
+            candidates.extend(fact_rows(index.chunks, original, reports, plans, candidates))
+            if len(allowed) == 1:
+                doc_id = next(iter(allowed))
+                missing = []
+                for metric, p in plans:
+                    if metric.code in {"270|280", "110", "140"}:
+                        _, check = finance.resolve(candidates, metric, p, rules)
+                        if check["value"] is None and not check["conflict"]:
+                            missing.append((metric, p))
+                if missing:
+                    candidates.extend(recover_rows(root, doc_id, reports[doc_id], index.chunks, missing))
         if adaptive:
             selected = []
             for i, (metric, p) in enumerate(plans):
@@ -600,9 +619,11 @@ def search_documents(root: Path, question: str, options: RetrievalOptions) -> di
             selected = [r for r in selected if re.search("chung toi|kiem toan vien|kpmg", _plain(r["text"]))]
     if adaptive:
         selected.extend(_additional_context(index.chunks, selected, text, units, original))
+    resolved = perf_counter()
     calculations = finance.computations(text, units)
     if overview and not calculations:
         calculations = finance.computations("bien loi nhuan sau thue", units)
+    computed = perf_counter()
     location_ids = {u["chunk_id"] for u in units if u["value"] is None}
     location_ids.difference_update(u["chunk_id"] for u in units if u["value"] is not None)
     mappings = value_mappings(selected)
@@ -612,7 +633,7 @@ def search_documents(root: Path, question: str, options: RetrievalOptions) -> di
         location = row["source_location"]
         page = location.get("page")
         evidence.append({
-            "number": number, "origin": row.get("origin", "query" if row["rank"] else "page"),
+            "number": number, "currency_page": row.get("currency_page"), "origin": row.get("origin", "query" if row["rank"] else "page"),
             "unit_rank": row.get("unit_rank"), "document_id": doc, "file_name": names[doc],
             "page": page, "chunk_id": chunk, "bbox": location.get("bbox"),
             "url": f"/api/documents/{doc}/pdf#page={page}", "excerpt": row["text"][:1500],
@@ -627,6 +648,9 @@ def search_documents(root: Path, question: str, options: RetrievalOptions) -> di
         })
     return {
         "ranking": method, "sgstr": options.sgstr, "top_k": limit,
+        "timing_ms": dict(index=(loaded-start)*1000, plan=(planned-loaded)*1000,
+                          ranking=(ranked_at-planned)*1000, evidence=(resolved-ranked_at)*1000,
+                          calculation=(computed-resolved)*1000),
         "pool_size": len(pool), "query_provenance": provenance, "checked_depths": steps,
         "retrieval_ranks": {r["chunk_id"]: {"bm25": r["rank"], "rank": r.get("final_rank", r["rank"])}
                             for r in ranked},
@@ -642,6 +666,10 @@ def grounded_prompt(question: str, result: dict) -> str:
     records = [{key: row[key] for key in (
         "number", "file_name", "page", "excerpt", "code", "row_label", "unit", "values", "provenance", "sgstr_applied"
     )} for row in result["evidence"] if not row.get("location_only")]
+    if result.get("compact"):
+        records = [{k: r[k] for k in ("number", "page", "excerpt", "unit", "values", "row_label")} for r in records[:4]]
+        for r in records:
+            r["excerpt"] = r["excerpt"][:800]
     overview = ("Tóm tắt trong tối đa 3 câu. Phân biệt số gốc và số điều chỉnh cùng kỳ. "
                 "Ưu tiên giải trình của doanh nghiệp, phân biệt quý và lũy kế. " if _overview(question) else "")
     return (

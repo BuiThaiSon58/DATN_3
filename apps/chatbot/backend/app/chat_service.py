@@ -295,7 +295,7 @@ async def _standard_answer(request: ChatRequest) -> AsyncIterator[dict]:
             yield dict(type="chunk", content=demo_evidence(evidence, result["query_provenance"]["evidence_periods"]))
             return
         messages = [ChatMessage(role="system", content=settings.system_prompt), messages[-1].model_copy(update={
-            "content": grounded_prompt(question, {**result, "evidence": evidence}),
+            "content": grounded_prompt(question, {**result, "evidence": evidence, "compact": provider == "ollama"}),
         })]
 
     if provider == "demo":
@@ -307,5 +307,18 @@ async def _standard_answer(request: ChatRequest) -> AsyncIterator[dict]:
             yield trace("verify", "Kiểm tra trước khi hiển thị", "Đối chiếu số và trích dẫn theo từng đoạn.",
                         f"{provider} · temperature {min(temperature, 0.2):g}")
             iterator = guarded(iterator, evidence)
+            if provider == "ollama":
+                try:
+                    async with asyncio.timeout(15):
+                        async for part in iterator:
+                            yield dict(type="chunk", content=part)
+                except (TimeoutError, httpx.TimeoutException, ProviderError) as exc:
+                    if isinstance(exc, ProviderError) and not isinstance(exc.__cause__, httpx.TimeoutException):
+                        raise
+                    yield trace("fallback", "Dừng diễn giải", type(exc).__name__, "PDF")
+                    verified_text = "Chưa hoàn tất diễn giải. " + demo_evidence(
+                        evidence, result["query_provenance"]["evidence_periods"])
+                    yield dict(type="chunk", content=verified_text)
+                return
     async for chunk in iterator:
         yield dict(type="chunk", content=chunk)

@@ -30,6 +30,7 @@ class Metric:
         row = re.sub(r"^[a-z]{1,4}[.,]\s*_?\s*", "", row)
         row = re.sub(r"\s+v[i]*\.\d+$", "", row)
         row = re.sub(r"\s*\([\d +=\-]+\)$", "", row)
+        row = row.strip(" _")
         code = str(context.get("code") or "").strip()
         if context.get("statement_type") not in (None, "", self.statement):
             return False
@@ -43,6 +44,9 @@ class Metric:
 
 INCOME = "INCOME_STATEMENT"
 METRICS = [
+    Metric("100", "Tài sản ngắn hạn", "tai san ngan han"),
+    Metric("23", "Chi phí tài chính", "chi phi tai chinh", INCOME),
+    Metric("25", "Chi phí bán hàng", "chi phi ban hang", INCOME),
     Metric("110", "Tiền và các khoản tương đương tiền", r"tien va (?:cac khoan )?tuong duong tien",
            aliases="tien va tuong duong tien"),
     Metric("111", "Tiền", "tien", aliases="tien mat"),
@@ -126,7 +130,7 @@ def requested(text, overview=False):
     result = []
     # Match long labels first so that 110 does not request 112 as well.
     for metric in sorted(METRICS, key=lambda m: -len(m.label)):
-        if metric.code == "111":
+        if metric.code == "111" and not re.search(r"^(?:so sanh )?tien [a-z]{3} (?:hop nhat|rieng|cong ty me) ", text):
             continue
         pattern = rf"\b(?:{plain(metric.label)}" + ("|" + metric.aliases if metric.aliases else "") + r")\b"
         if re.search(pattern, text):

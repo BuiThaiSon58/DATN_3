@@ -29,6 +29,9 @@ async def stream_ollama(
         "stream": True,
         "options": {"temperature": temperature},
     }
+    if messages and "Bằng chứng PDF:" in messages[-1].content:
+        payload.update(keep_alive="15m")
+        payload["options"].update(num_predict=220, num_ctx=4096)
     timeout = httpx.Timeout(120.0, connect=10.0)
     try:
         async with httpx.AsyncClient(timeout=timeout) as client:
