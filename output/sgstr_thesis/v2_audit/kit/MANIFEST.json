@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "state": "LOCAL_REVIEWER_ARTIFACT",
+  "scope": "Re-score frozen Final v1 predictions without source PDFs",
+  "prepared_date": "2026-12-07",
+  "runnable_methods": [
+    "rule_based",
+    "semantic_v3",
+    "pre_hsv",
+    "sgstr_v1_0",
+    "sgstr_v1_1"
+  ],
+  "source_evidence_provenance": {
+    "rule_based": {
+      "original_sha256": "c230ff513f1884d47152f898b7652b4638095de9455572a123f5bdb93e7c334d",
+      "projection_sha256": "58e3474d74e2c30fb05f1637926d737db859d29c809f57e45d7e186af9addcba",
+      "rows": 3669
+    },
+    "semantic_v3": {
+      "original_sha256": "f1a7789aedd658e4e0c6670c824f5b7b01142d961990618c88b04edecab7069a",
+      "projection_sha256": "92960afd7404dd1d0427ca27526873494b70a9e5e71443f53c8dca8e0016e9ac",
+      "rows": 3669
+    },
+    "pre_hsv": {
+      "original_sha256": "97d39435dd5f0c4c8f51f17ed05f2a00bde22e568c4b035dbd4c423d58e8f3b3",
+      "projection_sha256": "92960afd7404dd1d0427ca27526873494b70a9e5e71443f53c8dca8e0016e9ac",
+      "rows": 3669
+    },
+    "sgstr_v1_0": {
+      "original_sha256": "9038b2662d40a9a3285889140e7eeaadd569ebc063779e528242dabfd931dd79",
+      "projection_sha256": "2a86b93a32bca6bface47114c71b9c243f90bcc944781468002cc8339fbbf9fe",
+      "rows": 3669
+    },
+    "sgstr_v1_1": {
+      "original_sha256": "d885eac64ac844c288f493bab3fe56c0704d294aad10c49d733d8de065f4edfe",
+      "projection_sha256": "92960afd7404dd1d0427ca27526873494b70a9e5e71443f53c8dca8e0016e9ac",
+      "rows": 3669
+    }
+  },
+  "diagnostic_members_in_research_archive": {
+    "diagnostic_sample_manifest.json": {
+      "path_in_archive": "chunk/benchmark/results/final_v1_all_20261203_145243_6d75f203/TEMPORAL_EVIDENCE_BOTTLENECK_ANALYSIS/diagnostic_sample_manifest.json",
+      "sha256": "e8f989df0e8fdc9e9db7d8406e4412ca2c6d13b1d2391eeadb099bd027b05a02"
+    },
+    "evidence_comparison.jsonl": {
+      "path_in_archive": "chunk/benchmark/results/final_v1_all_20261203_145243_6d75f203/TEMPORAL_EVIDENCE_BOTTLENECK_ANALYSIS/evidence_comparison.jsonl",
+      "sha256": "e45cdbbe419c51dd165590bfc3d9a8da65400c21cbb418e35bb8d9f35cbbe1a8"
+    },
+    "CANDIDATE_SELECTION_CRITERIA.json": {
+      "path_in_archive": "chunk/benchmark/results/ttc_spdi_regression_evaluation/CANDIDATE_SELECTION_CRITERIA.json",
+      "sha256": "933165af977d04a67fdc37689ea8dd1d0898964668eed09fb6b3272efb8a0414"
+    },
+    "CANDIDATE_SELECTION_REPORT.md": {
+      "path_in_archive": "chunk/benchmark/results/ttc_spdi_regression_evaluation/CANDIDATE_SELECTION_REPORT.md",
+      "sha256": "93c356a4c7cd844baa829a8e1045b64cf75b028fc99798b9a4a75797e78d4924"
+    },
+    "QUANTITATIVE_CRITERION_RESULTS.json": {
+      "path_in_archive": "chunk/benchmark/results/ttc_spdi_regression_evaluation/QUANTITATIVE_CRITERION_RESULTS.json",
+      "sha256": "a4acbf27e733a1caef4a1a502f827092c22c9366ffc7a70d57f31ea22225b2d7"
+    }
+  },
+  "package_files_sha256": {
+    "audit/adaptation/GOLD_124_MANIFEST.json": "d00c3b469528147d71a1a7ca9426f5588a32711f4244e9c0493050294fa27ed8",
+    "audit/adaptation/GOLD_36_SOURCE_REVIEW.jsonl": "f4ef08bd84f14303b422ce610607e5997ba2a0e10e33126692dd3538731d4474",
+    "audit/adaptation/OVERALL_COMPARISON.json": "fafe61a50e2ebff6bded9cc195f69506ff90e9d8c7f82ac1aa4df1c7332383fd",
+    "audit/adaptation/RESCORE_MANIFEST.json": "e8c2a6515651e22898404d1fdd68a39443d70eac914e916ccfec197a1997832d",
+    "audit/BOOTSTRAP_EXPECTED_ROUNDED.json": "cb9d74eeec3e41be42e2db2618dc3d157adb7e74eebf4305667ababa7cf6435b",
+    "audit/diagnostics/CANDIDATE_SELECTION_CRITERIA.json": "933165af977d04a67fdc37689ea8dd1d0898964668eed09fb6b3272efb8a0414",
+    "audit/diagnostics/CANDIDATE_SELECTION_REPORT.md": "93c356a4c7cd844baa829a8e1045b64cf75b028fc99798b9a4a75797e78d4924",
+    "audit/diagnostics/DIAGNOSTIC_ACCOUNTING.json": "f9e15145dd13c1a029ca43d0f1a4a38dbd51984149c8347e160c80ce4b25b2f0",
+    "audit/diagnostics/diagnostic_sample_manifest.json": "e8f989df0e8fdc9e9db7d8406e4412ca2c6d13b1d2391eeadb099bd027b05a02",
+    "audit/diagnostics/QUANTITATIVE_CRITERION_RESULTS.json": "a4acbf27e733a1caef4a1a502f827092c22c9366ffc7a70d57f31ea22225b2d7",
+    "audit/FINAL_EVALUATION_CONFIG_MANIFEST.json": "5d0cc3ee31efda9f9d5428c5594c7d943c6ae2d6ca8d8a56c9686b001c0cc5d9",
+    "audit/FINAL_EVALUATION_PROTOCOL.md": "81a11b6f6bc8f5474e4f25f28165b91550e1b34528e2857a2020c1160d774303",
+    "audit/FINAL_GOLD_V1_FREEZE_MANIFEST.json": "40fc1146610c1fdc4bb76853402a7e8ccffad840b45db39e2da2b6a6e3368185",
+    "audit/FINAL_GOLD_V1_SCORING_COHORT.json": "72ccb7fd50a1feb05d1406b42b3e863572239a61cafcd2c4a320b37e54d3a10c",
+    "audit/gold/AUDIT_CANDIDATE_MANIFEST.json": "52ddc44017e9dbe0a01f6bf5376d0c719119adf3804ff37db867631616aa3dc1",
+    "audit/gold/EXCLUSION_ACCOUNTING.json": "b758cd3ff236ee386fad0ce248370e125c611d6e730c6c37d71a7d70440cbb71",
+    "audit/gold/FINAL_GOLD_AUDIT_COMPLETION.json": "17f2538b10836238c440ed679da7fa3462187aef825dfe1046ea09b6fa13634b",
+    "audit/gold/VALIDATION_AND_DIFF.json": "e1c3863d84d206aa54680af29f83ebe3b5143fe11f71cc9366cdace8f4dd5c56",
+    "audit/gold/VERIFIED_EXISTING_GOLD_12_REVIEW.json": "bade7ba50a5ab7dc6cdea7aba3a1a0f98f71dc9ce230409de13976b67dfcc52f",
+    "audit/LOCAL_REPLAY_VALIDATION.json": "6a5474502392152aa3a0043bd50d4a1cfca9989223e0c00983373c12734b30d9",
+    "audit/METHOD_FREEZE_MANIFEST.json": "b3b8a73ef1d538e282b65cd76fdce317927c478a2649713ececb47f706f109b2",
+    "audit/PERIOD_REPRESENTATION_INVARIANT.json": "ab736f19671490130d7d9fe23c33d8d0fa4fe7b66a70af30abe659058268c67b",
+    "chunk/benchmark/scripts/_input_paths.py": "bbe710c824925778ae718ff34cca0e65176f89077b1abc68946851bc32f365de",
+    "chunk/benchmark/src/evaluation/evaluator.py": "9338ce8a0de4b7a6ed727db95ade396bf7b0f8d98d0cb64e6d441a40237f3510",
+    "frozen/INPUT_HEADER_COHORT.json": "a51775d5460e8438edda1e114f54f02baa50f0d35ee8c4b19b6424b3dbc19732",
+    "frozen/metrics.json": "fee0c7ff4bb6e14d8d17edb3d8bd48cc2c43e2873594972e223fbf97098a3c5c",
+    "frozen/pre_hsv/decisions.jsonl": "e2eca6c5e91e6997e1007c42b2da4d97f51f4d6c2c991286daac730cc1a8529a",
+    "frozen/pre_hsv/gold_evaluation_records.jsonl": "2e72f8b62c1c4121a566eeeb97eac0234c45f3ed8a859e08b854ca842c12df41",
+    "frozen/pre_hsv/gold_evaluation_summary.json": "ebc5bc1031a0d0b62175ba94e3168626e615898fefbbb54835dcc06f8473c53f",
+    "frozen/pre_hsv/manifest.json": "d2fdd4724465c56c0ef71e4fefd9379fee189103fc24c3cfd41d2dda852e7f9f",
+    "frozen/pre_hsv/source_evidence.jsonl": "92960afd7404dd1d0427ca27526873494b70a9e5e71443f53c8dca8e0016e9ac",
+    "frozen/PREDICTION_FREEZE_MANIFEST.json": "347776f9f800aaf62cb84bb1d791adcd78ff13e3749d99e885a8b97fb64c5a05",
+    "frozen/rule_based/decisions.jsonl": "ec58acfdd37726723ab0d664022c69ad78021c66b7ea4c2ffc0953db024c4aa8",
+    "frozen/rule_based/gold_evaluation_records.jsonl": "a795faa7c732d5552c4bd3cbb3b2dd079496d6b24ae86b8daa181b2c5bb758e3",
+    "frozen/rule_based/gold_evaluation_summary.json": "c4eb40eced224f567e143037e8d1bc43e7551edd74d89a228cfaebca5e3876dc",
+    "frozen/rule_based/manifest.json": "9c5262abc734d3193c1881f4e1240c3d372c4fe546c98894d126280a79f47f39",
+    "frozen/rule_based/source_evidence.jsonl": "58e3474d74e2c30fb05f1637926d737db859d29c809f57e45d7e186af9addcba",
+    "frozen/run_manifest.json": "f68fa0eb18a47c4f692e59878d693359febeafd86bef94a6d609f63f5ed4c749",
+    "frozen/semantic_v3/decisions.jsonl": "6274c29c06e5e6fc8d9e1d61b12b822bb1c0a9bdfe6c5e1284a67be3bc4b7379",
+    "frozen/semantic_v3/gold_evaluation_records.jsonl": "c8155ba4e5347898ec4130bcac7f48e79032adea302a409df2a3affb8ea1f1b9",
+    "frozen/semantic_v3/gold_evaluation_summary.json": "c948440649e562a48c89ffc1bec2f2682b852b825c643d58046e13aff580ecb4",
+    "frozen/semantic_v3/manifest.json": "587c23c4a4f11ff40ff08dbcc6a11e6adacb604161a11bbc6aff1e0be94aa38c",
+    "frozen/semantic_v3/source_evidence.jsonl": "92960afd7404dd1d0427ca27526873494b70a9e5e71443f53c8dca8e0016e9ac",
+    "frozen/sgstr_v1_0/decisions.jsonl": "95b65fa64b2e9983b3dd4863352960a40a5b1ef27ebeabe161964c10cb2aedbd",
+    "frozen/sgstr_v1_0/gold_evaluation_records.jsonl": "9b8bc4703ea4e7cf534f9fb50076bb150eb9eb64f8082ac924838f73a409f22c",
+    "frozen/sgstr_v1_0/gold_evaluation_summary.json": "2f7bc92955b0d69ae86ce70ddde53c139b6f666a297db70f81ffad3fa42259c1",
+    "frozen/sgstr_v1_0/manifest.json": "506b59f1a232f11ad90b21519f042c05a4bdea1c62bd002259e3e70c5ae226d8",
+    "frozen/sgstr_v1_0/source_evidence.jsonl": "2a86b93a32bca6bface47114c71b9c243f90bcc944781468002cc8339fbbf9fe",
+    "frozen/sgstr_v1_1/decisions.jsonl": "e531f61c7d7328fad670676658074a3ac4d40c03e899cbe4903c2d2cbf1664e9",
+    "frozen/sgstr_v1_1/gold_evaluation_records.jsonl": "44caccd7bd1fa5766a000df8e1d191efde0602ba34d88657a72a2055f4b844f4",
+    "frozen/sgstr_v1_1/gold_evaluation_summary.json": "0830fdf8b32e6ddbb371d7900d24086aedac67145fd542cec7de30c90cb9e0e9",
+    "frozen/sgstr_v1_1/manifest.json": "e070a552084fb5f36e966f625367837391dfa8b2324c4e64b7fa93797c64ba6b",
+    "frozen/sgstr_v1_1/source_evidence.jsonl": "92960afd7404dd1d0427ca27526873494b70a9e5e71443f53c8dca8e0016e9ac",
+    "frozen/snapshots/v1_0_source.tar.gz": "07e67021bc87db0a190e5393dba401d0ae6c820200185f00b01b080ac6da8e68",
+    "frozen/snapshots/v1_1_source.tar.gz": "c4ce4195b54dd51a823c3c7eaa2839a5e3b5fb6634bd19ce90b8bfe078342fec",
+    "inputs/chunks/chunks_clean.jsonl": "3a05deebf90d9b2278fa27f853b8d48fb003f1f739ff7f293a725d008680b4a0",
+    "inputs/gold/value_period_gold.jsonl": "777beae49ad724e7fd8de429544c7c1de02ab3a1287daa43286395cc1300981e",
+    "inputs/SOURCE_PDF_MANIFEST.jsonl": "df7b5319ca1d2a29a676f4666bdda98d0a223e4e6a9bfdb0b6414a06ab2b7323",
+    "README.md": "c2e87adf83fc6ac26d83403e886cc1316af063d310d7c0a6bca2c103697dd88a",
+    "reproduce.py": "6b4b7a2a3faf31435d456d58381edb1fe50254b0570ee2f88054510cec4a8c5f"
+  }
+}

@@ -5,7 +5,9 @@
 Các ví dụ dùng PowerShell trên Windows. Mở terminal tại thư mục gốc của dự án, nơi có `main.py`. Để chạy chatbot, làm theo phần cài đặt rồi chuyển sang [khởi động ứng dụng](DEMO.md#demo). Để kiểm chứng số liệu mà không xử lý lại PDF, xem [chấm lại thứ hạng đã lưu](EXPERIMENTS.md#doi-chieu).
 
 <a id="cai-dat"></a>
-## 1. Chuẩn bị môi trường
+## 1. Chuẩn bị môi trường phát triển
+
+[Thông số các đợt thực nghiệm](../results/chatbot/experimental-release/CONFIGURATION.md) được lưu riêng.
 
 ### Python và thư viện
 
@@ -27,13 +29,20 @@ Mỗi lần mở terminal mới, kích hoạt lại môi trường bằng `.\.ve
 
 Cài Tesseract OCR để xử lý PDF scan. Cấu hình mặc định dùng `C:\Program Files\Tesseract-OCR\tesseract.exe`, độ phân giải 250 DPI và thư mục `data/tessdata/` chứa `vie.traineddata`, `eng.traineddata`, `osd.traineddata`. Tệp `osd` phục vụ nhận diện hướng trang. [Cấu hình OCR](../configs/parsing.yaml) · [Dữ liệu ngôn ngữ](../data/tessdata/README.md)
 
-Nếu Tesseract hoặc dữ liệu ngôn ngữ ở vị trí khác, đặt hai biến sau trong terminal đang chạy Python. Thay đường dẫn bằng vị trí thực tế trên máy.
+Nếu Tesseract hoặc dữ liệu ngôn ngữ ở vị trí khác, đặt các biến sau trong terminal đang chạy Python. Thay đường dẫn bằng vị trí thực tế trên máy.
 
 ```powershell
 $env:SGSTR_TESSERACT_CMD = 'C:\Program Files\Tesseract-OCR\tesseract.exe'
+$env:TESSERACT_CMD = $env:SGSTR_TESSERACT_CMD
+$env:Path = "$(Split-Path -Parent $env:TESSERACT_CMD);$env:Path"
+Get-Command tesseract
+tesseract --version
 $env:TESSDATA_PREFIX = (Resolve-Path 'data\tessdata').Path
 & $env:SGSTR_TESSERACT_CMD --list-langs
+python main.py check
 ```
+
+Xác nhận danh sách có `vie`, `eng` và `osd`. Lệnh `check` kiểm tra thư viện và dữ liệu dự án. Dùng `--list-langs` để kiểm tra trực tiếp OCR. Nếu gặp “tesseract is not installed or it's not in your PATH”, kiểm tra `Test-Path $env:TESSERACT_CMD`, đặt lại đường dẫn và khởi động lại backend trong cùng terminal. Trình đọc thông thường dùng `SGSTR_TESSERACT_CMD`, bộ đọc bổ sung bảng dùng `TESSERACT_CMD` hoặc PATH.
 
 ### Dữ liệu theo tác vụ
 
@@ -76,7 +85,7 @@ python -m pytest -q tests/integration
 python -m pytest -q -rs
 ```
 
-Lệnh đầu chạy kiểm thử tích hợp. Lệnh sau chạy toàn bộ các bộ test trong [pyproject.toml](../pyproject.toml) và in lý do các bài bị bỏ qua. Trên máy phát triển, lần chạy tham chiếu có 355 bài đạt và 3 bài bỏ qua do bộ dữ liệu RQ2 cũ đã ngừng sử dụng.
+Lệnh đầu chạy kiểm thử tích hợp. Lệnh sau chạy toàn bộ các bộ test trong [pyproject.toml](../pyproject.toml) và in lý do các bài bị bỏ qua. Số ca phụ thuộc phiên bản và phạm vi lựa chọn. Ghi lại lệnh và kết quả của lần chạy mới.
 
 ### Lỗi thường gặp
 
@@ -85,7 +94,7 @@ Lệnh đầu chạy kiểm thử tích hợp. Lệnh sau chạy toàn bộ các
 | `ModuleNotFoundError` | Kiểm tra `python -c "import sys; print(sys.executable)"` và cài requirements bằng chính Python đó. |
 | Trang chủ chỉ hiện thông tin API | Build frontend theo mục 1, dừng và khởi động lại backend để nạp `frontend/dist/`. |
 | Cổng 8000 đang được dùng | Mở ứng dụng đang chạy hoặc dùng `python main.py chatbot --port 8001` rồi vào `http://127.0.0.1:8001`. Vite mặc định vẫn trỏ tới 8000. |
-| Thiếu Tesseract hoặc ngôn ngữ OCR | Kiểm tra hai biến môi trường ở mục 1, đường dẫn file `.traineddata` và chạy lại lệnh `check`. |
+| Thiếu Tesseract hoặc ngôn ngữ OCR | Kiểm tra các biến môi trường ở mục 1, đường dẫn file `.traineddata` và chạy lại lệnh `check`. |
 | Thiếu `source_evidence.jsonl` khi tái dùng suy luận | Khôi phục thư mục suy luận đầy đủ hoặc chạy cách A ở mục 3. |
 | `FileExistsError` khi chạy thí nghiệm | Chọn tên thư mục mới hoặc để runner tự đặt tên. Giữ kết quả cũ để đối chiếu. |
 | Checksum không khớp | Kiểm tra đúng phiên bản PDF, corpus, nhãn, manifest, snapshot và cache. Phục hồi tệp gốc theo manifest của lượt chạy. |

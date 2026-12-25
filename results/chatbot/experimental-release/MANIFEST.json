@@ -1,0 +1,181 @@
+{
+  "identifier": "SGSTR-chatbot-evidence-20261224-25",
+  "status": "ARTIFACTS_VERIFIED_EXECUTION_SNAPSHOT_UNKNOWN",
+  "reviewed_head": "4345dfc5c652c375501bf1b50ccf8f275be00237",
+  "execution_time": "2026-12-24/25 local window from test XML and archive, individual run times not authenticated",
+  "groups": {
+    "acceptance": {
+      "archive_commit": "ff1defcb74925c458f3bed6f8ca26bf82da61e4a",
+      "execution_commit": null,
+      "working_tree_at_run": null,
+      "files": {
+        "results/chatbot/final_acceptance/acceptance_manifest.json": "c488036adfa038fc0b884546dba401d3ca46e81232fca92a8277777cfe789f4e",
+        "results/chatbot/final_acceptance/after-fix-tests.xml": "9f63d41370c8ca3235e9b61e6cd927e9b42b11a5658b6678a49addce3b7225a2",
+        "results/chatbot/final_acceptance/answer_metrics.csv": "df45ba0e81b0bda831f94a73231698818b41ae187c83116411805fa80019a7f6",
+        "results/chatbot/final_acceptance/benchmark_questions.json": "721560534cdfa5f309d2f5274e11201a6724e5d5166a664d016c50c54dbf847d",
+        "results/chatbot/final_acceptance/browser-followup.xml": "0bb950c4df44004b300ceac896d248d008711abfacd6117da13bc71c0d196201",
+        "results/chatbot/final_acceptance/browser-tests.xml": "0132b154466284eb9adda1db713a122a5895461e0c91f5f4c6962cf26b93608c",
+        "results/chatbot/final_acceptance/cache_isolation.json": "1747d69e3e22630375467b5453c6219af1bb80edbdd83964cbe1142a89e10a11",
+        "results/chatbot/final_acceptance/CHATBOT_ACCEPTANCE.md": "faa5e263ab11ff68a7845eff10ecf85ebd3bb5702b0a6887a00a6ee2ad7b53fc",
+        "results/chatbot/final_acceptance/chatbot_off_on.png": "c1efb68000b28ea145d99facb22952cdb46764294daa8caad35449800115c530",
+        "results/chatbot/final_acceptance/demo-off-after-fix.jsonl": "d119c91f57db0cfc8d0006e123564c113cfbd7c25c74b981e4083af17609c1b1",
+        "results/chatbot/final_acceptance/demo-off-scope-regression-fixed.jsonl": "3eddb6fefba537dba94ae9a378e1ac2314a930f887722646dd68df723e2d825a",
+        "results/chatbot/final_acceptance/demo-off-scope-regression.jsonl": "13b0e33ed50df777f05a9905f919b13fdcc912b47a323e2f58e00b58bf213255",
+        "results/chatbot/final_acceptance/demo-off.jsonl": "91a84af523b790f990852e1b502d2b95bfb041bec84d38bfac08684da388515e",
+        "results/chatbot/final_acceptance/demo-on-after-fix.jsonl": "46e7c6bb9b9943d76f5c0f98fee8ce01d9404792ea7c7df2f2b8d17e06e5b0c3",
+        "results/chatbot/final_acceptance/demo-on-scope-regression-fixed.jsonl": "00e8376c382ca3fbaa1a10fe67298134a44e65cf176ce27691b01d2c8e76aaf9",
+        "results/chatbot/final_acceptance/demo-on-scope-regression.jsonl": "027cd1fddc208842bf58461a0977fe8c084982648d1ea4fdc99c073a85c88ef1",
+        "results/chatbot/final_acceptance/demo-on.jsonl": "91cbe24eecf8f92e682bf33a40316c27a281a2033ceec60e14d9b9c47a572404",
+        "results/chatbot/final_acceptance/external-DBC.json": "12fd98cff31949f63ce131d514b8a47298d36998b28af790ae90d8448957d92b",
+        "results/chatbot/final_acceptance/external-LBM.json": "e3d078f289be44cf1a681f4b88492f8c9bd17942ba888d637d324075b713b218",
+        "results/chatbot/final_acceptance/external-VTD.json": "e0626ef8023d9664c3711800bd5e7cf9775e41a396706a04bc65b9853441144b",
+        "results/chatbot/final_acceptance/final-scope-tests.xml": "9ca93135f808464b374d57f48b21ba3d9ef7c2609cdc66b71d8fd0d17e78a1eb",
+        "results/chatbot/final_acceptance/FOLLOWUP_AUDIT.md": "91b007b47bbc7e712206dde10903d6e19f292ea8ff8b29bbbdd634a775228764",
+        "results/chatbot/final_acceptance/latency_statistics.json": "efdc3458f26c6eeee3155c3a336297f5f779a59a9b986b519025bd818b243c6f",
+        "results/chatbot/final_acceptance/m03-source.png": "6687d68b92be214c25603a06c611e9314acfa31235e7db4f074bb9239e3ec72a",
+        "results/chatbot/final_acceptance/metric_summary.json": "d7052b9b2c9733366214c5d83d6396433d9be3d3e4f93ff5cfa3f1d881b3decc",
+        "results/chatbot/final_acceptance/multiturn_questions.json": "86525caae38f884228d961fbff2e0469b2fa18c3a76c4c0d8a78dc15347719b9",
+        "results/chatbot/final_acceptance/multiturn_readjudication.json": "c28afb88737dcb19042cc41850eadbf8779315d9055d9c035848aea1a483880c",
+        "results/chatbot/final_acceptance/multiturn_results.json": "0ea34e5191b34aad1b7fdd2bb1c52a7ccd9565459075637a6ec1e99d342182b0",
+        "results/chatbot/final_acceptance/ollama-off-retry.jsonl": "5b46f4923ba565c4a8c21925a37c45669c245b947b763a32b7b2a8f78a28a87e",
+        "results/chatbot/final_acceptance/ollama-off.jsonl": "f712fc4cbc8224fd12225b99a22fef017b708a86ae6da41019e020a60b0294ce",
+        "results/chatbot/final_acceptance/ollama-on-retry.jsonl": "616ce7ffc7b27bdf4ef5ab31152bf708272aef07583f71d936382e2bff43a913",
+        "results/chatbot/final_acceptance/ollama-on.jsonl": "f9abc2f7b1aa1a277b086d3d38f08de76799be97b462e81d65b5506560ac2a3c",
+        "results/chatbot/final_acceptance/paired_statistics.csv": "a3983430539af51c790da6cf06a5ce2f3ae027d11660af21346c95f21349e207",
+        "results/chatbot/final_acceptance/regression-tests.xml": "874054ed46153ebcd13851e1a34ee9f14f6bf914edd1e302653c09a14b49c2b1",
+        "results/chatbot/final_acceptance/retrieval_audit.json": "1a39963e06193918fac5e6fa16907c1eadda83a32229baf8e579006a6a1f9526",
+        "results/chatbot/final_acceptance/temporal_recovery.json": "4801ebed9030470e02c4b1892eafe53c0e383cd7f62943540ef9857e7b807be2"
+      }
+    },
+    "revision": {
+      "archive_commit": "4345dfc5c652c375501bf1b50ccf8f275be00237",
+      "execution_commit": null,
+      "working_tree_at_run": null,
+      "files": {
+        "results/chatbot/revision/checksums.json": "d9bbc0af55b339132682b3e686da1bd2520b225b3182e1f8abc85fb1c5872ba3",
+        "results/chatbot/revision/external.json": "5657c4d142babcabef653be0ffd29590b292f68fcb2638454d69ce6cc27d81a0",
+        "results/chatbot/revision/oracle_sufficiency.json": "f66cb6c437928d20a0363c41f590353b4f0d1d4de827611787ed10f76a93fc75",
+        "results/chatbot/revision/screen.json": "b990b0c6306090b79d00d9cf50b7b2319c5f5df9c4c295a9576c909a7988e33e",
+        "results/chatbot/revision/TONG_KET.md": "b9a866543fb396c0ca9094794b7128c411ec8b1f49f49ca86777ac71790c2eef",
+        "results/chatbot/revision/adaptive/config.json": "6cc7e63588a95f815955b90ff537f9f1328bea1af5fed6ad799546b8930f30af",
+        "results/chatbot/revision/adaptive/evidence.jsonl": "a4deaeb940c9938338f02ff0401e26f28657321f5c070efb827e229f6ee372fe",
+        "results/chatbot/revision/adaptive/summary.json": "926b769fd38fc9ecbe92e9cfa6ce9b2b32ec0cec0a3c6990fa60c6c86ba496c8",
+        "results/chatbot/revision/final/browser.xml": "6ec71c2680b7ee5f8aace2cd955906f5752a17b45968441732b6559d4a8c3260",
+        "results/chatbot/revision/final/demo-off.jsonl": "bf2cab71ef32b46682f79015cee8c53af4c9bf022156881900f3eed11d32a5d0",
+        "results/chatbot/revision/final/demo-on.jsonl": "5215be93df36d5e587ad71e00a229f2813f8809bc716c2bd6a0089f7b7c67676",
+        "results/chatbot/revision/final/ollama-off.jsonl": "14b31b2c04969f4819c7665036cea1df05644ed00e857b55f17ba3e2320762b3",
+        "results/chatbot/revision/final/ollama-on.jsonl": "b40043621ab1197201c387c4da05f2f2820e89c255b97db8a25b2d49aad2c9a3",
+        "results/chatbot/revision/final/tests.xml": "d006df658585d9071b495b1f2ed603cf808149e1f4ce3ab7811aa6b035388f8b",
+        "results/chatbot/revision/no_facts/evidence.jsonl": "cf15b9e656d40a20c3100961df4d8d286bd65c6b232ae20b3d46089c764f7a89",
+        "results/chatbot/revision/no_facts/summary.json": "d6a52fd72a2e2b42ca0f0ca72db59c207456ff0ff215fbd31713901b3746178f",
+        "results/chatbot/revision/off/config.json": "f56d701f561c51038c2c5a85a6946c890870a63c3f4994d25367aa0029168c0e",
+        "results/chatbot/revision/off/evidence.jsonl": "9a27137263ebaadf4804a41674f6fe9ed77385e4dfce232b36ca6d1973ccf41d",
+        "results/chatbot/revision/off/summary.json": "115aae48090be297d3d3f1e1d6586da75214b98cc12d3ddb99f2a932ea5d9e6b",
+        "results/chatbot/revision/replay/manifest.json": "5097e10033394b6b43fecd9b7b2a6b75d39b8cd6b05cac66c39a6132d864a7d5",
+        "results/chatbot/revision/replay/RQ1_METRICS.json": "d506c29c4123d38566c5712b07ae244acd04c01060fc1ca9400c5b488b413f43",
+        "results/chatbot/revision/replay/RQ2_METRICS.json": "5defb930a0c8d437e5e50ca11756c10e51b9332b7251eb95f316b104b2af13e6",
+        "results/chatbot/revision/replay/TOP100_UNJUDGED_WORKLIST.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "results/chatbot/revision/top5/config.json": "604bc95b4e870679188b534cde6e925c067b422bb3c76b2d71edc52fb612a393",
+        "results/chatbot/revision/top5/evidence.jsonl": "e86bf23515dcecc5064b19d18644895e10f5b2c6303b5743d57a043dc835b344",
+        "results/chatbot/revision/top5/summary.json": "2f9faba69de18fceb9ef843cb8d1aad6a25a325771dc0858c74e832095ea7324",
+        "results/chatbot/revision/final/adaptive/config.json": "6cc7e63588a95f815955b90ff537f9f1328bea1af5fed6ad799546b8930f30af",
+        "results/chatbot/revision/final/adaptive/evidence.jsonl": "3ee2b78a64f2a2dea490b1bf627d5a41f8336c5c946bdcc508b1df6aa3b711cb",
+        "results/chatbot/revision/final/adaptive/summary.json": "f17445312079a1803c3ee593797fd648ee733b874a84b4cf563afb12dd08b824"
+      }
+    }
+  },
+  "run_inputs": {
+    "data/gold/rq1/final_top100/manifest.json": "39771cca82c90c18663cddd979898d551405792564461a682b757fa6d678a85b",
+    "data/gold/rq2/manifest.json": "60ffd0a40a2d01ba764259f00d08721de498672ddf8122ffc0f365d0b9e69c3d",
+    "data/chunks/chunks.jsonl": "8367312300443b7aaf5204d8c540be2f8bac26c768f58152c23183118efc7a84",
+    "data/gold/rq1/query_candidates_top100.jsonl": "b400039ea55ad3d94f42af4b109588b90edcefaccf518649ef5a00b8bf68b36a",
+    "results/rq2/frozen-gold-20261224/chunks_sgstr_on.jsonl": "326e765973108c605c2c827c58ab568bf88ef0178c6c6779201899bfb71ecf59",
+    "results/rq1_rq2/final-official-20261224/RQ1_METRICS.json": "d506c29c4123d38566c5712b07ae244acd04c01060fc1ca9400c5b488b413f43",
+    "results/rq1_rq2/final-official-20261224/RQ2_METRICS.json": "5defb930a0c8d437e5e50ca11756c10e51b9332b7251eb95f316b104b2af13e6"
+  },
+  "verified_revision_checksums": 29,
+  "source_reference_only": {
+    "configs/chatbot.yaml": "f80f5cdef530a27f1b228e85c8f2d5ee641aad572f04b0c32ee0ca0134f4c332",
+    "configs/parsing.yaml": "acea54b46b17a52b1fcbb0cda7dda00c3f01377d5ed5c11752a6783e75f8be1f",
+    "configs/retrieval.yaml": "2107b879334810520191bd7106e207b40bed2836230271d0c3c53fb88df5bddb",
+    "tests/chatbot/run_questions.py": "207b8bb370c5ac083da1dc6d9ad8d87378cda649d0163e15177daafe17bf165b",
+    "tests/chatbot/run_acceptance.py": "9a6ec3343c3b493378bee2a5b09cd7a889d17bc7afba84a1caedaa818bd4cfbe",
+    "tests/chatbot/replay_external.py": "040e615b643c2c88423ec81e05dd6d307dd31eab433acd2edc76347bdbb1812d",
+    "tests/chatbot/screen_pages.py": "18c037aedfdea4152ba36c5502616e94e16dd582018f32b830b6eaaa2a9bef61",
+    "apps/chatbot/backend/app/chat_service.py": "f9449a65501b432388c482d2964f0a365ec6f96c298f1a6e59a8d2a3b6e0c1db",
+    "apps/chatbot/backend/app/documents/search.py": "4154123e017b9f0d75d60cb93d83caf7360e07878a2156af2218952dac50c02f",
+    "apps/chatbot/backend/app/documents/finance.py": "a8138f370ace6558aa197f64c5ff0cdb574a9c66fee7eec987b97df782876f11",
+    "apps/chatbot/backend/app/verification.py": "14f848399afa73a0e7bdac5a0256fca42e371dc34ebd0345519c1af1c2b0c745",
+    "apps/chatbot/backend/app/providers.py": "6183d407d123c7a1721b6cf28a4ad356802f1986540e21b79fb0244a80a2cdd3",
+    "apps/chatbot/backend/requirements.txt": "b6edb7b654e11bc03e7f4cf7f6b0446b02972c663cc9b6c59a8672bb8f302bd5",
+    "requirements.txt": "e058cc13e4cceb4c83fdd3ebde24c1f45e8dfdfe7eeebe35ce6659614eb687d2",
+    "apps/chatbot/frontend/package-lock.json": "22785b83fab1ee3853faac66bfd03efb8466d0cb52ec2db7cb845e78c00033ae"
+  },
+  "pdf_present_at_review": {
+    "data/pdf/FPT_Baocaotaichinh_Q2_2025_Hopnhat.pdf": "0c0101d03c634e1b000b48a46e241f10014a62d9fc37b090ea325ca6fa9e29d2",
+    "data/pdf/FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf": "1e3aeef55b5fc49097197dc7a4f4dbf1398ee5fbedc0e7a1f8a36cbde13721bf",
+    "data/pdf/FPT_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "5adaee07d5aa1c5a16b2992ac20db480dc03dd9c02e61d0f361e6df479ec7012",
+    "chunk/benchmark/data/final_test/pdf/DBC_Baocaotaichinh_Q1_2026_Hopnhat.pdf": "4d3be696449f4e9b6d84857c807ea5e5cda672a6f7d032a730f9da2476a391d1",
+    "chunk/benchmark/data/final_test/pdf/20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf": "817e1a0046bb5301e0b308a7247a21c6ead1685c5925e7cb31cbed5a187cf0e7",
+    "chunk/benchmark/data/final_test/pdf/2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026.pdf": "008b19f6e622dc227b525f20e11cb1839916bb0ea2f2a6026faf887324bdcac1"
+  },
+  "test_logs": {
+    "results/chatbot/revision/final/tests.xml": {
+      "timestamp": "2026-12-25T02:42:08.688476+07:00",
+      "tests": "230",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0"
+    },
+    "results/chatbot/revision/final/browser.xml": {
+      "timestamp": "2026-12-25T02:42:46.431657+07:00",
+      "tests": "3",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0"
+    },
+    "output/sgstr_thesis/v2_audit/app.xml": {
+      "timestamp": "2026-12-25T08:44:47.902416+07:00",
+      "tests": "231",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0"
+    },
+    "output/sgstr_thesis/v2_audit/browser.xml": {
+      "timestamp": "2026-12-25T08:45:20.880623+07:00",
+      "tests": "3",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0"
+    },
+    "output/sgstr_thesis/v2_audit/research.xml": {
+      "timestamp": "2026-12-25T08:44:46.486714+07:00",
+      "tests": "52",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0"
+    }
+  },
+  "limitations": [
+    "No pre-run code or dependency lock linked to traces",
+    "No proof of full runtime prompt, machine, per-run time or index snapshot",
+    "Browser and unit tests during review use development tree"
+  ],
+  "documentation": [
+    "CONFIGURATION.md",
+    "REPRODUCIBILITY.md",
+    "LIMITATIONS.md",
+    "ARTIFACT_INDEX.md"
+  ],
+  "model": "qwen3:4b-q4_K_M",
+  "benchmark": "results/chatbot/final_acceptance/benchmark_questions.json",
+  "config": [
+    "configs/chatbot.yaml",
+    "configs/parsing.yaml",
+    "configs/retrieval.yaml"
+  ],
+  "baseline_source": "ff1defcb74925c458f3bed6f8ca26bf82da61e4a",
+  "archive_evidence": "git log -1 -- results/chatbot/{revision,final_acceptance} separately. XML dates saved under test_logs. No binding of execution to these commits.",
+  "completeness": "PARTIALLY VERIFIED",
+  "results": "output/sgstr_thesis/v2_audit/checks.json"
+}

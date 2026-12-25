@@ -1,0 +1,81 @@
+{
+  "scope": "Final v1 frozen decisions and chunks; evaluator normalization; missing period keys omitted",
+  "sources": {
+    "chunks_sha256": "3a05deebf90d9b2278fa27f853b8d48fb003f1f739ff7f293a725d008680b4a0",
+    "gold_sha256": "777beae49ad724e7fd8de429544c7c1de02ab3a1287daa43286395cc1300981e",
+    "decisions_sha256": {
+      "rule_based": "ec58acfdd37726723ab0d664022c69ad78021c66b7ea4c2ffc0953db024c4aa8",
+      "semantic_v3": "6274c29c06e5e6fc8d9e1d61b12b822bb1c0a9bdfe6c5e1284a67be3bc4b7379",
+      "pre_hsv": "e2eca6c5e91e6997e1007c42b2da4d97f51f4d6c2c991286daac730cc1a8529a",
+      "sgstr_v1_0": "95b65fa64b2e9983b3dd4863352960a40a5b1ef27ebeabe161964c10cb2aedbd",
+      "sgstr_v1_1": "e531f61c7d7328fad670676658074a3ac4d40c03e899cbe4903c2d2cbf1664e9"
+    }
+  },
+  "methods": {
+    "rule_based": {
+      "by_annotation_status": {
+        "EXCLUDED": {
+          "equal": 48,
+          "unequal": 0
+        },
+        "HUMAN_APPROVED": {
+          "equal": 3621,
+          "unequal": 0
+        }
+      },
+      "mismatch_ids": []
+    },
+    "semantic_v3": {
+      "by_annotation_status": {
+        "EXCLUDED": {
+          "equal": 48,
+          "unequal": 0
+        },
+        "HUMAN_APPROVED": {
+          "equal": 3621,
+          "unequal": 0
+        }
+      },
+      "mismatch_ids": []
+    },
+    "pre_hsv": {
+      "by_annotation_status": {
+        "EXCLUDED": {
+          "equal": 48,
+          "unequal": 0
+        },
+        "HUMAN_APPROVED": {
+          "equal": 3621,
+          "unequal": 0
+        }
+      },
+      "mismatch_ids": []
+    },
+    "sgstr_v1_0": {
+      "by_annotation_status": {
+        "EXCLUDED": {
+          "equal": 48,
+          "unequal": 0
+        },
+        "HUMAN_APPROVED": {
+          "equal": 3621,
+          "unequal": 0
+        }
+      },
+      "mismatch_ids": []
+    },
+    "sgstr_v1_1": {
+      "by_annotation_status": {
+        "EXCLUDED": {
+          "equal": 48,
+          "unequal": 0
+        },
+        "HUMAN_APPROVED": {
+          "equal": 3621,
+          "unequal": 0
+        }
+      },
+      "mismatch_ids": []
+    }
+  }
+}

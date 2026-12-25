@@ -1,0 +1,30 @@
+{
+  "dataset": "final_v1",
+  "methods": [
+    "extracted",
+    "rule_based",
+    "semantic_v3",
+    "pre_hsv",
+    "sgstr_v1_0",
+    "sgstr_v1_1"
+  ],
+  "gold_path": "chunk/benchmark/data/final_test/gold/value_period_gold.jsonl",
+  "gold_sha256": "777beae49ad724e7fd8de429544c7c1de02ab3a1287daa43286395cc1300981e",
+  "chunks_sha256": "3a05deebf90d9b2278fa27f853b8d48fb003f1f739ff7f293a725d008680b4a0",
+  "evaluator_sha256": "9338ce8a0de4b7a6ed727db95ade396bf7b0f8d98d0cb64e6d441a40237f3510",
+  "outputs_sha256": {
+    "rule_based/gold_evaluation_summary.json": "c4eb40eced224f567e143037e8d1bc43e7551edd74d89a228cfaebca5e3876dc",
+    "rule_based/gold_evaluation_records.jsonl": "a795faa7c732d5552c4bd3cbb3b2dd079496d6b24ae86b8daa181b2c5bb758e3",
+    "semantic_v3/gold_evaluation_summary.json": "c948440649e562a48c89ffc1bec2f2682b852b825c643d58046e13aff580ecb4",
+    "semantic_v3/gold_evaluation_records.jsonl": "c8155ba4e5347898ec4130bcac7f48e79032adea302a409df2a3affb8ea1f1b9",
+    "pre_hsv/gold_evaluation_summary.json": "ebc5bc1031a0d0b62175ba94e3168626e615898fefbbb54835dcc06f8473c53f",
+    "pre_hsv/gold_evaluation_records.jsonl": "2e72f8b62c1c4121a566eeeb97eac0234c45f3ed8a859e08b854ca842c12df41",
+    "sgstr_v1_0/gold_evaluation_summary.json": "2f7bc92955b0d69ae86ce70ddde53c139b6f666a297db70f81ffad3fa42259c1",
+    "sgstr_v1_0/gold_evaluation_records.jsonl": "9b8bc4703ea4e7cf534f9fb50076bb150eb9eb64f8082ac924838f73a409f22c",
+    "sgstr_v1_1/gold_evaluation_summary.json": "0830fdf8b32e6ddbb371d7900d24086aedac67145fd542cec7de30c90cb9e0e9",
+    "sgstr_v1_1/gold_evaluation_records.jsonl": "44caccd7bd1fa5766a000df8e1d191efde0602ba34d88657a72a2055f4b844f4",
+    "PREDICTION_FREEZE_MANIFEST.json": "347776f9f800aaf62cb84bb1d791adcd78ff13e3749d99e885a8b97fb64c5a05",
+    "INPUT_HEADER_COHORT.json": "a51775d5460e8438edda1e114f54f02baa50f0d35ee8c4b19b6424b3dbc19732",
+    "SOURCE_PDF_MANIFEST.jsonl": "df7b5319ca1d2a29a676f4666bdda98d0a223e4e6a9bfdb0b6414a06ab2b7323"
+  }
+}

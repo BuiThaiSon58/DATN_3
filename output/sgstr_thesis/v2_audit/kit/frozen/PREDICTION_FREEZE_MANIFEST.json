@@ -1,0 +1,77 @@
+{
+  "dataset": "final_v1",
+  "status": "PREDICTIONS_FROZEN",
+  "method_ids": [
+    "extracted",
+    "rule_based",
+    "semantic_v3",
+    "pre_hsv",
+    "sgstr_v1_0",
+    "sgstr_v1_1"
+  ],
+  "table_rows": 3669,
+  "chunks_sha256": "3a05deebf90d9b2278fa27f853b8d48fb003f1f739ff7f293a725d008680b4a0",
+  "source_pdf_manifest_sha256": "df7b5319ca1d2a29a676f4666bdda98d0a223e4e6a9bfdb0b6414a06ab2b7323",
+  "input_header_cohort_sha256": "a51775d5460e8438edda1e114f54f02baa50f0d35ee8c4b19b6424b3dbc19732",
+  "gold_freeze_manifest_sha256": "40fc1146610c1fdc4bb76853402a7e8ccffad840b45db39e2da2b6a6e3368185",
+  "outputs_sha256": {
+    "rule_based/manifest.json": "9c5262abc734d3193c1881f4e1240c3d372c4fe546c98894d126280a79f47f39",
+    "rule_based/decisions.jsonl": "ec58acfdd37726723ab0d664022c69ad78021c66b7ea4c2ffc0953db024c4aa8",
+    "rule_based/source_evidence.jsonl": "c230ff513f1884d47152f898b7652b4638095de9455572a123f5bdb93e7c334d",
+    "rule_based/page_processing.jsonl": "9fae0dd79408b9a8c28301c41fa0c8fea58034f97db42976e3e06425c3c4df76",
+    "rule_based/manual_run.json": "538207257fcbfcab2580907d92e20f780a557757cea4874924c9f2e9768b136a",
+    "semantic_v3/manifest.json": "587c23c4a4f11ff40ff08dbcc6a11e6adacb604161a11bbc6aff1e0be94aa38c",
+    "semantic_v3/decisions.jsonl": "6274c29c06e5e6fc8d9e1d61b12b822bb1c0a9bdfe6c5e1284a67be3bc4b7379",
+    "semantic_v3/source_evidence.jsonl": "f1a7789aedd658e4e0c6670c824f5b7b01142d961990618c88b04edecab7069a",
+    "semantic_v3/page_processing.jsonl": "9fae0dd79408b9a8c28301c41fa0c8fea58034f97db42976e3e06425c3c4df76",
+    "semantic_v3/manual_run.json": "3c46b077957d1ba9403656babe73770dbcc0499aa50b7efe58c40e131f6cd9aa",
+    "pre_hsv/manifest.json": "d2fdd4724465c56c0ef71e4fefd9379fee189103fc24c3cfd41d2dda852e7f9f",
+    "pre_hsv/decisions.jsonl": "e2eca6c5e91e6997e1007c42b2da4d97f51f4d6c2c991286daac730cc1a8529a",
+    "pre_hsv/source_evidence.jsonl": "97d39435dd5f0c4c8f51f17ed05f2a00bde22e568c4b035dbd4c423d58e8f3b3",
+    "pre_hsv/page_processing.jsonl": "9fae0dd79408b9a8c28301c41fa0c8fea58034f97db42976e3e06425c3c4df76",
+    "pre_hsv/manual_run.json": "35d3635add55d3b044902e4674e02bcbcb2718cb3316e6737cd4160f3ba1e951",
+    "sgstr_v1_0/manifest.json": "506b59f1a232f11ad90b21519f042c05a4bdea1c62bd002259e3e70c5ae226d8",
+    "sgstr_v1_0/decisions.jsonl": "95b65fa64b2e9983b3dd4863352960a40a5b1ef27ebeabe161964c10cb2aedbd",
+    "sgstr_v1_0/source_evidence.jsonl": "9038b2662d40a9a3285889140e7eeaadd569ebc063779e528242dabfd931dd79",
+    "sgstr_v1_0/page_processing.jsonl": "9fae0dd79408b9a8c28301c41fa0c8fea58034f97db42976e3e06425c3c4df76",
+    "sgstr_v1_0/manual_run.json": "fd276c3a97f21f0e0103d587cbc37425e7d38ece1574876480bd3aedd9298f3e",
+    "sgstr_v1_1/manifest.json": "e070a552084fb5f36e966f625367837391dfa8b2324c4e64b7fa93797c64ba6b",
+    "sgstr_v1_1/decisions.jsonl": "e531f61c7d7328fad670676658074a3ac4d40c03e899cbe4903c2d2cbf1664e9",
+    "sgstr_v1_1/source_evidence.jsonl": "d885eac64ac844c288f493bab3fe56c0704d294aad10c49d733d8de065f4edfe",
+    "sgstr_v1_1/page_processing.jsonl": "9fae0dd79408b9a8c28301c41fa0c8fea58034f97db42976e3e06425c3c4df76",
+    "sgstr_v1_1/manual_run.json": "a0013d6898ee30e1b158ace946aa7f508a8dfc07702d4e855d0e1739e8401681"
+  },
+  "runtime": {
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "PyMuPDF": "1.28.2",
+    "pdfplumber": "0.11.10",
+    "pdfminer.six": "20260107",
+    "pypdfium2": "5.13.0",
+    "pytesseract": "0.3.13",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.4.3",
+    "pandas": "3.0.2",
+    "Pillow": "12.2.0",
+    "packaging": "24.2",
+    "cryptography": "46.0.5",
+    "matplotlib": "3.10.9",
+    "pytest": "8.4.2",
+    "jsonschema": "4.26.0",
+    "pydantic": "2.11.1"
+  },
+  "pdf_disjointness": {
+    "development": {
+      "exact_name_overlap": [],
+      "sha256_overlap": []
+    },
+    "adaptation": {
+      "exact_name_overlap": [],
+      "sha256_overlap": []
+    }
+  },
+  "split_reference_sha256": {
+    "development": "3cdb71a9a30c14357744b825884f54577e1096745662612487d3b3e7a21d3c52",
+    "adaptation": "358abd18f5326f2b6631215dc0193065ed3354a5fc41f05ce8d0b59bd3e100af"
+  },
+  "frozen_at_utc": "2026-12-03T08:10:40.863341+00:00"
+}

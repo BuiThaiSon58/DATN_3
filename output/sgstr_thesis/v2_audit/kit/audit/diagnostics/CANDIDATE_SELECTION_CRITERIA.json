@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "status": "APPROVED_LOCKED_FOR_REGRESSION",
+  "locked_on_local_date": "2026-12-04",
+  "timezone": "Asia/Saigon",
+  "execution_authorized": true,
+  "regression_run_started": false,
+  "candidate_regression_outcomes_seen": false,
+  "protocol": {
+    "file": "REGRESSION_EVALUATION_PROTOCOL.md",
+    "sha256": "08e8f6e259b79b9d6cb8339e2125e8527fbe9d23cad04aec8ccdeaff71c881ed"
+  },
+  "scope": {
+    "development_entry_runs_per_condition": 1,
+    "adaptation_entry_runs_per_condition": 2,
+    "guard_cohorts": [
+      "development/dev",
+      "development/test",
+      "adaptation/dev",
+      "adaptation/test"
+    ],
+    "ranking_cohort": "adaptation/test",
+    "descriptive_aggregates": [
+      "development/all",
+      "adaptation/all"
+    ],
+    "no_results_based_tuning": true,
+    "no_manual_evidence_adapter": true,
+    "no_final_data": true,
+    "evaluation_is_historical_regression_not_independent_test": true,
+    "inference_run_count": 15
+  },
+  "verified_inputs": {
+    "snapshot": {
+      "path": "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/sgstr_v1_1_candidate_locked_source.tar.gz",
+      "sha256": "c4ce4195b54dd51a823c3c7eaa2839a5e3b5fb6634bd19ce90b8bfe078342fec"
+    },
+    "candidate": {
+      "source_path": "chunk/benchmark/results/final_v1_all_20261203_145243_6d75f203/MINIMAL_TEMPORAL_SEMANTIC_REFINEMENT/experiment_source/temporal_pipeline.py",
+      "sha256": "e726c96491c957fb70e95f03767ae1c3935692ac4c7ac24ac0106c91dff0e3c1",
+      "git_branch": "experiment/minimal-temporal-semantic-refinement",
+      "git_commit": "cebe067062c1566dec8c2003643c64401cc04b9b",
+      "modified_existing_functions": [
+        "_cue_semantic",
+        "_scoped_temporal_context",
+        "_temporal_spans_from_words",
+        "enrich_relative_parent_evidence"
+      ],
+      "new_functions": [
+        "_column_duration_claims",
+        "_duration_scope_at_column",
+        "_mask_calendar_fields",
+        "_verified_parent_ranges"
+      ],
+      "candidate_scope": "Only the copied E2 module changes. All other source members load byte-identical from frozen v1.1."
+    },
+    "archive_members_sha256": {
+      "chunk/benchmark/src/sgstr/temporal_pipeline.py": "3b226e15004a32db757b601fc34f79a0edefd505b9941c5f860a9784680743ff",
+      "chunk/benchmark/src/sgstr/pipeline.py": "28ce43817388e8878006de674ff6503a2e1d874cf11bf3bff7411520b440b5b1",
+      "chunk/benchmark/scripts/sgstr_exact/evaluate_exact_sgstr.py": "12f423ed0db49344d61fe267156713c95785821dcb4cc6abfe80076309fd1f9c",
+      "data/gold/rq1/rq1c_audit/experiment/run_rq1c.py": "7a429f099afb6b61a8fa24e5739a86a2f098643d80c06000ba77d88709d1031f"
+    },
+    "method": {
+      "id": "sgstr_v1_1",
+      "source_snapshot": "v1.1",
+      "resolver_version": "v1.1",
+      "e2_change_level": "SEMANTIC_V3",
+      "semantic_publication_gate": true,
+      "c8_contract": "verified_membership",
+      "evaluation_only": false,
+      "threshold_profile": "common_thresholds",
+      "components": {
+        "srl": true,
+        "tpr": true,
+        "begin_period": "source_role_and_applicability",
+        "hsv_verified_membership": true,
+        "c8_legacy_membership": false,
+        "tcc_c7_after_c8": true,
+        "selective_decision": true,
+        "atomic_propose_then_commit": true,
+        "abstain_preserves_extracted": true,
+        "evidence_tracing": "E1/E2 plus BEGIN_PERIOD",
+        "gold_in_inference": false
+      }
+    },
+    "evaluators": {
+      "development": {
+        "archive_member": "chunk/benchmark/scripts/sgstr_exact/evaluate_exact_sgstr.py",
+        "sha256": "12f423ed0db49344d61fe267156713c95785821dcb4cc6abfe80076309fd1f9c"
+      },
+      "adaptation": {
+        "path": "chunk/benchmark/src/evaluation/evaluator.py",
+        "sha256": "9338ce8a0de4b7a6ed727db95ade396bf7b0f8d98d0cb64e6d441a40237f3510"
+      }
+    },
+    "runtime": {
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "packages": {
+        "PyMuPDF": "1.28.2",
+        "pdfplumber": "0.11.10",
+        "pdfminer.six": "20260107",
+        "pypdfium2": "5.13.0",
+        "pytesseract": "0.3.13",
+        "opencv-python": "5.0.0.93",
+        "numpy": "2.4.3",
+        "pandas": "3.0.2",
+        "Pillow": "12.2.0",
+        "packaging": "24.2",
+        "cryptography": "46.0.5",
+        "matplotlib": "3.10.9",
+        "pytest": "8.4.2",
+        "jsonschema": "4.26.0",
+        "pydantic": "2.11.1"
+      }
+    },
+    "planned_populations": {
+      "development": {
+        "all": {
+          "registered_rows": 812,
+          "eligible_rows": 812,
+          "excluded_rows": 0
+        },
+        "dev": {
+          "registered_rows": 232,
+          "eligible_rows": 232,
+          "excluded_rows": 0
+        },
+        "test": {
+          "registered_rows": 580,
+          "eligible_rows": 580,
+          "excluded_rows": 0
+        },
+        "pdf_manifest_entries": 20,
+        "pdfs_with_registered_rows": 17
+      },
+      "adaptation": {
+        "dev": {
+          "registered_rows": 1936,
+          "eligible_rows": 1926,
+          "excluded_rows": 10,
+          "pdf_manifest_entries": 20,
+          "pdfs_with_registered_rows": 19
+        },
+        "test": {
+          "registered_rows": 1003,
+          "eligible_rows": 997,
+          "excluded_rows": 6,
+          "pdf_manifest_entries": 15,
+          "pdfs_with_registered_rows": 14
+        }
+      }
+    },
+    "source_disjointness": {
+      "cross_dataset_shared_pdf_sha256": 0
+    },
+    "major_input_sha256": {
+      "chunk/benchmark/results/method_freeze/METHOD_FREEZE_MANIFEST.json": "b3b8a73ef1d538e282b65cd76fdce317927c478a2649713ececb47f706f109b2",
+      "chunk/benchmark/results/method_freeze/FINAL_EVALUATION_CONFIG_MANIFEST.json": "5d0cc3ee31efda9f9d5428c5594c7d943c6ae2d6ca8d8a56c9686b001c0cc5d9",
+      "chunk/benchmark/results/pre_freeze_verification/METHOD_CONFIGURATION_MATRIX.json": "92e7b88d020a103f610ce698b1fa88fbba9a0bc2b8d9723aafeb8a248bfcc02a",
+      "chunk/benchmark/results/begin_period_v1_1/adaptation_gold124_rescore_20261128/RESCORE_MANIFEST.json": "e8c2a6515651e22898404d1fdd68a39443d70eac914e916ccfec197a1997832d",
+      "chunk/benchmark/data/development/gold/value_period_gold.jsonl": "43933997805ddfcf67969e7ff023068da79532e6895cf2fbbc077aadf1ab0685",
+      "chunk/benchmark/results/begin_period_v1_1/gold_opening_date_revision_124_20261128/value_period_gold.jsonl": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7",
+      "chunk/benchmark/src/evaluation/evaluator.py": "9338ce8a0de4b7a6ed727db95ade396bf7b0f8d98d0cb64e6d441a40237f3510",
+      "chunk/benchmark/scripts/_input_paths.py": "bbe710c824925778ae718ff34cca0e65176f89077b1abc68946851bc32f365de",
+      "chunk/benchmark/data/development/extracted/extracted_provenance.jsonl": "318a56271270fe33e73077436c448a15af85d0a27ec6badf97d5baab5909d11f",
+      "chunk/benchmark/data/development/source/benchmark_records.jsonl": "6786d1a4642d2b7d8f186f73220a469c3ee05f32b298640f6a0aabd7d966e01a",
+      "chunk/benchmark/data/development/source/pdf_split_manifest.jsonl": "3cdb71a9a30c14357744b825884f54577e1096745662612487d3b3e7a21d3c52",
+      "chunk/benchmark/data/development/chunks/chunks_clean.jsonl": "af921794b58638e78d4d5f71fedfc87cc75a2ebb8b51b5eeb277b623af467066",
+      "chunk/benchmark/data/development/chunks/chunking_manifest.json": "45b6e8a1989f579d82f95a1d76b8b093d88b9008bcca533585b33226792be782",
+      "chunk/benchmark/data/adaptation/chunks/chunks_clean.jsonl": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+      "chunk/benchmark/data/adaptation/chunks/manifest.json": "358abd18f5326f2b6631215dc0193065ed3354a5fc41f05ce8d0b59bd3e100af",
+      "chunk/benchmark/data/adaptation/splits/split_manifest.json": "a26cfcdcaed84ae45f09583e08614d187d08c85704dfad90daa3d74f4a0523c6",
+      "chunk/benchmark/data/adaptation/splits/dev/pdf_manifest.jsonl": "619077819bffd83a0aa98ff9b8fce1682a01b2d24a5c3d03d45b14defe19d3c4",
+      "chunk/benchmark/data/adaptation/splits/test/pdf_manifest.jsonl": "ce8148810086c659529bbebe9b3e8a0a600bdc281380bf8ae8047a1580b8fe37",
+      "chunk/benchmark/results/final_v1_all_20261203_145243_6d75f203/MINIMAL_TEMPORAL_SEMANTIC_REFINEMENT/guarded_run/registry.json": "eb9d7bd15a125a006129714624227892941e4fec3c5374519a5fb8802884c5c1",
+      "chunk/benchmark/results/final_v1_all_20261203_145243_6d75f203/MINIMAL_TEMPORAL_SEMANTIC_REFINEMENT/TEMPORAL_SEMANTIC_UNIT_TEST_RESULTS.json": "605250c364e5efbe4bec394ba8aa90582b8ef3c6fe1900059a3711bd7275602f",
+      "chunk/benchmark/results/final_v1_all_20261203_145243_6d75f203/MINIMAL_TEMPORAL_SEMANTIC_REFINEMENT/candidate.patch": "b879e8014983391ff3d6756c661c4c17cf9804df47fb60c40f181e93a69b343c",
+      "chunk/benchmark/results/development/comparison_20261202_182127_4c429fb0/run_manifest.json": "2143ea5073bc6a6da45709eda2865dadfc3797ed6636345494a61b5d8c032497",
+      "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/run_manifest.json": "26f9b619e6ca7d6489517a832021c067696ffb959c31c42736802e99b7933769"
+    },
+    "input_tree_sha256": {
+      "development_pdfs": {
+        "files": 20,
+        "sha256": "13cd1efce8bd4b61e85125a26404c5d9898c48146d823cb3fdff6a74b97e9030"
+      },
+      "development_source": {
+        "files": 75,
+        "sha256": "0f5e62e0913af24a83f8eff5cff6f5d595675e5b7a4f55edd97e7248edc3f1a7"
+      },
+      "development_chunks": {
+        "files": 403,
+        "sha256": "4c4f07b5d9615307d578390f463198b0a92c3de1c43e151250bd724eec5ccbf6"
+      },
+      "adaptation_pdfs": {
+        "files": 35,
+        "sha256": "f23e946f4a13c1369743fef071a07678ece2b131f9e29d7074b8ab6575eca54a"
+      },
+      "adaptation_ocr_cache": {
+        "files": 1465,
+        "sha256": "d5dd2ea480961dbd66d095ed31a08383869e1c32843460d14782ad9e438aa68c"
+      }
+    },
+    "historical_base_output_sha256": {
+      "chunk/benchmark/results/development/comparison_20261202_182127_4c429fb0/all/sgstr_v1_1/decisions.jsonl": "e06ae6382a95a0427b731d853c1577ef06b8c349e5f595525d064347ce4ce9d0",
+      "chunk/benchmark/results/development/comparison_20261202_182127_4c429fb0/all/sgstr_v1_1/source_evidence.jsonl": "06577b6bb9f1253ae925d60e7ed2c9286342be61aa0cdb70d47b11bea91841c0",
+      "chunk/benchmark/results/development/comparison_20261202_182127_4c429fb0/all/sgstr_v1_1/page_processing.jsonl": "39cd3136446c55350e0df06d913e2ea08b20b5c52a54dbd7bd96dbf3106c137b",
+      "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/dev/sgstr_v1_1/decisions.jsonl": "2541ebd659edd9ec1cf3dc30c3991bf04d685fe91c28dd96f2bc72da5487c974",
+      "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/dev/sgstr_v1_1/source_evidence.jsonl": "6999902861a391aefa04c0b11979afdc7f0a9191c1604d23d04f3c90ba5b9cf0",
+      "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/dev/sgstr_v1_1/page_processing.jsonl": "321b5f7a9f4a7d64832e57749cbb0adb99f135558815d1dde5f3f7cd2e793daf",
+      "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/test/sgstr_v1_1/decisions.jsonl": "e19b7931008e21d213244a1c484262ddfd20f3699630f143491c52a9664d0d4e",
+      "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/test/sgstr_v1_1/source_evidence.jsonl": "05c497cfe907b5a0c69bc263c48a83a42b753939c8d2bf4cc6810e26b4d90ce0",
+      "chunk/benchmark/results/adaptation/comparison_20261202_182127_4c429fb0/test/sgstr_v1_1/page_processing.jsonl": "0ef37dda3d99db836a55087a14c9b01bf0c5ad78f22eb51fa0d319ce4371c558"
+    },
+    "tree_algorithm": "SHA-256 of compact JSON mapping repo-relative posix paths to per-file SHA-256 with keys sorted, ensure_ascii=false, separators comma and colon, encoded UTF-8, no trailing newline."
+  },
+  "conditions": {
+    "BASE": {
+      "module": "frozen_v1_1",
+      "ttc": false,
+      "spdi": false
+    },
+    "BASE-OFF": {
+      "module": "verified_E2_candidate",
+      "ttc": false,
+      "spdi": false,
+      "eligible_for_selection": false
+    },
+    "A": {
+      "module": "verified_E2_candidate",
+      "ttc": true,
+      "spdi": false
+    },
+    "B": {
+      "module": "verified_E2_candidate",
+      "ttc": false,
+      "spdi": true
+    },
+    "AB": {
+      "module": "verified_E2_candidate",
+      "ttc": true,
+      "spdi": true
+    }
+  },
+  "metrics": {
+    "eligible": "Only HUMAN_APPROVED records under the applicable unchanged evaluator. EXCLUDED are not scored.",
+    "issued_decisions": [
+      "KEEP_VERIFIED",
+      "RECONCILE"
+    ],
+    "abstention_decision": "ABSTAIN",
+    "PS_EM": "Evaluator final period-set exactness per eligible row.",
+    "VPM_EM": "Evaluator final ordered value-period mapping exactness per eligible row.",
+    "correct_issuance": "Issued and final exact for the basis (PS or VPM).",
+    "wrong_issuance": "Issued and final non-exact for the basis (PS or VPM).",
+    "new_wrong_issuance": "Wrong issuance for the candidate on an eligible row where BASE was not a wrong issuance for the same basis.",
+    "issuance_precision": "Correct issuance / issued. Zero issued => null. Report PS as historical basis and VPM separately.",
+    "coverage": "Issued / eligible rows.",
+    "false_corrections": "Original exact and final non-exact for the basis, using evaluator flags (Development false-correction fields or Adaptation PS field and VPM exactness predicates).",
+    "abstention": "ABSTAIN count and count / eligible rows.",
+    "comparison_math": "Use counts and exact fractions (cross-products), not rounded report percentages.",
+    "new_false_corrections": "Candidate false-correction IDs minus BASE false-correction IDs, calculated independently per cohort and basis."
+  },
+  "transitions": {
+    "pairs": [
+      [
+        "BASE",
+        "A"
+      ],
+      [
+        "BASE",
+        "B"
+      ],
+      [
+        "BASE",
+        "AB"
+      ],
+      [
+        "A",
+        "AB"
+      ]
+    ],
+    "correctness_labels": [
+      "CORRECT_TO_CORRECT",
+      "CORRECT_TO_WRONG",
+      "WRONG_TO_CORRECT",
+      "WRONG_TO_WRONG"
+    ],
+    "issuance_transitions_required": [
+      "CORRECT_ISSUANCE_TO_ABSTAIN",
+      "WRONG_ISSUANCE_TO_ABSTAIN",
+      "NEW_CORRECT_ISSUANCE",
+      "NEW_WRONG_ISSUANCE"
+    ],
+    "bases": [
+      "PS",
+      "VPM"
+    ],
+    "key": [
+      "dataset",
+      "split",
+      "reference_condition",
+      "candidate_condition",
+      "chunk_id"
+    ],
+    "additional_fields": [
+      "new_false_correction_PS",
+      "new_false_correction_VPM"
+    ]
+  },
+  "strata": {
+    "normalization": "Unicode NFD, strip combining marks, casefold, map U+0111 to d, collapse whitespace. Use ASCII regex without changing source files.",
+    "input_locations": [
+      "context.values[].raw_temporal_header",
+      "context.values[].parent_header",
+      "context.column_headers",
+      "context.composite_headers",
+      "explicit relative_semantic on those input structures"
+    ],
+    "input_value_text_fields": [
+      "raw_temporal_header",
+      "raw",
+      "raw_text",
+      "text",
+      "label",
+      "header",
+      "parent",
+      "parent_text",
+      "child",
+      "child_text"
+    ],
+    "match_level": "At least one input header or explicit relative_semantic matches. Use only structured input header and path fields, not row label, numeric source values, candidate output, document text or PDF company names.",
+    "rules": {
+      "BEGIN_PERIOD": {
+        "exact_relative_semantic": "BEGIN_PERIOD",
+        "regex": "^(?:so\\s+(?:du\\s+)?)?dau\\s+ky\\b"
+      },
+      "BEGIN_YEAR": {
+        "exact_relative_semantic": "BEGIN_YEAR",
+        "regex": "^(?:so\\s+(?:du\\s+)?)?dau\\s+nam\\b"
+      },
+      "QUARTER_CUE": {
+        "regex": "\\bquy\\s*(?:[1-4]|i{1,3}|iv)\\b"
+      },
+      "YTD_CUE": {
+        "regex": "\\bluy\\s+ke\\b|\\b(?:tu\\s+)?dau\\s+nam\\s+den\\b|\\b(?:6|sau|9|chin)\\s+thang\\s+dau\\s+nam\\b"
+      }
+    },
+    "table_type": "Use frozen context.statement_type, section as separate field. Empty or absent => UNSPECIFIED.",
+    "gold_period_type": "Read canonical_period.type for all Gold mappings. Classify single-type POINT_IN_TIME, RANGE (or an evaluator-recognized interval), mixed, or OTHER and retain the original types. Never infer a quarter from RANGE alone.",
+    "overlap_policy": "Header strata are multi-label. PDF/table/group counts do not alter the global eligibility list."
+  },
+  "integrity_requirements": {
+    "historical_base": [
+      "decisions",
+      "source_evidence",
+      "page_processing"
+    ],
+    "historical_comparison": "Exact known hashes or identical parsed records by the matching ID, with array/value order retained. On substantive drift suspend candidate selection.",
+    "same_inference_ids": true,
+    "same_e1_and_page_processing": true,
+    "same_eligible_ids_by_evaluator": true,
+    "same_gold_and_original_provenance_by_row": true,
+    "prediction_freeze_before_scoring": true,
+    "recheck_shas_after_evaluation": true,
+    "method_integrity_failure_status": "INSUFFICIENT_BASIS_FOR_SELECTION",
+    "base_off": "Verify full BASE-OFF parity with BASE before A/B/AB. Match decisions, evidence, page processing and parsed row scores."
+  },
+  "eligibility": {
+    "reference": "BASE",
+    "apply_independently_to_cohorts": [
+      "development/dev",
+      "development/test",
+      "adaptation/dev",
+      "adaptation/test"
+    ],
+    "conditions_each_basis_each_cohort": [
+      {
+        "metric": "final_correct_count",
+        "operator": ">=",
+        "delta_from_base": 0
+      },
+      {
+        "metric": "correct_issuance_count",
+        "operator": ">=",
+        "delta_from_base": 0
+      },
+      {
+        "metric": "issuance_precision",
+        "operator": ">=",
+        "delta_from_base": 0
+      },
+      {
+        "metric": "false_corrections_count",
+        "operator": "<=",
+        "delta_from_base": 0
+      },
+      {
+        "metric": "new_wrong_issuance_count",
+        "operator": "==",
+        "limit": 0
+      },
+      {
+        "metric": "new_false_corrections_count",
+        "operator": "==",
+        "limit": 0
+      }
+    ],
+    "basis_values": [
+      "PS",
+      "VPM"
+    ],
+    "null_precision": "If BASE is defined and candidate is null, fail. If BASE is null, its precision constraint is inapplicable. Other gates still apply.",
+    "coverage": {
+      "max_loss_percentage_points": 1,
+      "integer_test": "100*(base_issued_count-candidate_issued_count) <= eligible_count",
+      "applies_to_each": [
+        "development/dev",
+        "development/test",
+        "adaptation/dev",
+        "adaptation/test"
+      ],
+      "rationale": "Small allowance for additional abstention while the correct-issuance-count and no-new-wrong-issuance guards remain binding."
+    },
+    "begin_period_guard": {
+      "metric": "VPM_final_correct_count",
+      "operator": ">=",
+      "delta_from_base": 0,
+      "apply_to_each_cohort_with_nonempty_stratum": true,
+      "input_stratum": "BEGIN_PERIOD"
+    },
+    "spdi_audit": {
+      "affected_conditions": [
+        "B",
+        "AB"
+      ],
+      "pairs": [
+        [
+          "BASE",
+          "B"
+        ],
+        [
+          "BASE",
+          "AB"
+        ],
+        [
+          "A",
+          "AB"
+        ]
+      ],
+      "review_every": "Every loss of a VPM-correct issuance on these paired rows and every rejected candidate RANGE with deterioration. Read source in groups of PDF/page/table/column.",
+      "dispositions": [
+        "VERIFIED_VALID_EVIDENCE_REJECTED_BY_SPDI",
+        "VERIFIED_REJECTION_JUSTIFIED",
+        "OTHER_STAGE_OR_TTC",
+        "UNRESOLVED"
+      ],
+      "veto": "A confirmed SPDI-caused loss of a correct issuance from valid evidence, or an unresolved review of a lost correct issuance plausibly caused by SPDI, blocks selection of the affected SPDI condition. A known loss attributable to TTC/another stage is reported and handled by the common quantitative gates."
+    }
+  },
+  "rank": {
+    "cohort": "adaptation/test",
+    "lexicographic": [
+      {
+        "metric": "VPM_final_correct_count",
+        "direction": "maximize"
+      },
+      {
+        "metric": "PS_final_correct_count",
+        "direction": "maximize"
+      },
+      {
+        "metric": "VPM_wrong_issuance_count",
+        "direction": "minimize"
+      },
+      {
+        "metric": "PS_wrong_issuance_count",
+        "direction": "minimize"
+      },
+      {
+        "metric": "VPM_correct_issuance_count",
+        "direction": "maximize"
+      },
+      {
+        "metric": "PS_correct_issuance_count",
+        "direction": "maximize"
+      }
+    ],
+    "require_strict_improvement_over_base": true,
+    "AB_incremental_gate": "When A satisfies the safety gates and strictly improves over BASE, AB needs a strictly better tuple than A, as well as passing the AB-versus-A SPDI audit.",
+    "tie_priority_between_eligible_candidates": [
+      "A",
+      "B",
+      "AB"
+    ],
+    "if_no_candidate_strictly_improves_and_passes": "BASE",
+    "if_integrity_invalid": "INSUFFICIENT_BASIS_FOR_SELECTION"
+  },
+  "pending_outputs_after_approval": [
+    "REGRESSION_METRICS.csv",
+    "ROW_TRANSITION_ANALYSIS.jsonl",
+    "REGRESSION_BY_PDF.csv",
+    "TTC_SPDI_ABLATION_REPORT.md",
+    "CANDIDATE_SELECTION_REPORT.md"
+  ],
+  "approval": {
+    "date_local": "2026-12-04",
+    "source": "User approval with nine additions",
+    "proposal_sha256": "41b4168a62508dd44c0784ffd7cc655f82f087c47324e6737944c268bad5b2c9",
+    "locked_before_inference": true,
+    "additions": [
+      "BASE-OFF parity",
+      "new false corrections by ID for PS and VPM",
+      "exact arithmetic",
+      "criterion decisions by cohort"
+    ]
+  }
+}

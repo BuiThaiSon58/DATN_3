@@ -1,0 +1,1115 @@
+{
+  "metrics": {
+    "adaptation_dev": {
+      "sgstr_v1_0": {
+        "prior_gold": {
+          "records": 1926,
+          "decisions": {
+            "ABSTAIN": 1029,
+            "KEEP_VERIFIED": 691,
+            "RECONCILE": 206
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 1120,
+              "denominator": 1926,
+              "rate": 0.5815160955347871
+            },
+            "final": {
+              "numerator": 1298,
+              "denominator": 1926,
+              "rate": 0.6739356178608515
+            },
+            "initial_mismatches": 806,
+            "corrected_mismatches": 178,
+            "mismatch_recovery": {
+              "numerator": 178,
+              "denominator": 806,
+              "rate": 0.22084367245657568
+            },
+            "false_corrections": 0,
+            "false_correction_rate": {
+              "numerator": 0,
+              "denominator": 1120,
+              "rate": 0.0
+            },
+            "net_error_reduction": 178,
+            "correct_publications": 866,
+            "wrong_publications": 31,
+            "issuance_precision": {
+              "numerator": 866,
+              "denominator": 897,
+              "rate": 0.9654403567447045
+            },
+            "issuance_coverage": {
+              "numerator": 897,
+              "denominator": 1926,
+              "rate": 0.4657320872274143
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 1120,
+              "denominator": 1926,
+              "rate": 0.5815160955347871
+            },
+            "final": {
+              "numerator": 1298,
+              "denominator": 1926,
+              "rate": 0.6739356178608515
+            },
+            "initial_mismatches": 806,
+            "corrected_mismatches": 178,
+            "mismatch_recovery": {
+              "numerator": 178,
+              "denominator": 806,
+              "rate": 0.22084367245657568
+            },
+            "false_corrections": 0,
+            "false_correction_rate": {
+              "numerator": 0,
+              "denominator": 1120,
+              "rate": 0.0
+            },
+            "net_error_reduction": 178,
+            "correct_publications": 866,
+            "wrong_publications": 31,
+            "issuance_precision": {
+              "numerator": 866,
+              "denominator": 897,
+              "rate": 0.9654403567447045
+            },
+            "issuance_coverage": {
+              "numerator": 897,
+              "denominator": 1926,
+              "rate": 0.4657320872274143
+            }
+          }
+        },
+        "new_gold": {
+          "records": 1926,
+          "decisions": {
+            "ABSTAIN": 1029,
+            "KEEP_VERIFIED": 691,
+            "RECONCILE": 206
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 1120,
+              "denominator": 1926,
+              "rate": 0.5815160955347871
+            },
+            "final": {
+              "numerator": 1298,
+              "denominator": 1926,
+              "rate": 0.6739356178608515
+            },
+            "initial_mismatches": 806,
+            "corrected_mismatches": 178,
+            "mismatch_recovery": {
+              "numerator": 178,
+              "denominator": 806,
+              "rate": 0.22084367245657568
+            },
+            "false_corrections": 0,
+            "false_correction_rate": {
+              "numerator": 0,
+              "denominator": 1120,
+              "rate": 0.0
+            },
+            "net_error_reduction": 178,
+            "correct_publications": 866,
+            "wrong_publications": 31,
+            "issuance_precision": {
+              "numerator": 866,
+              "denominator": 897,
+              "rate": 0.9654403567447045
+            },
+            "issuance_coverage": {
+              "numerator": 897,
+              "denominator": 1926,
+              "rate": 0.4657320872274143
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 1120,
+              "denominator": 1926,
+              "rate": 0.5815160955347871
+            },
+            "final": {
+              "numerator": 1298,
+              "denominator": 1926,
+              "rate": 0.6739356178608515
+            },
+            "initial_mismatches": 806,
+            "corrected_mismatches": 178,
+            "mismatch_recovery": {
+              "numerator": 178,
+              "denominator": 806,
+              "rate": 0.22084367245657568
+            },
+            "false_corrections": 0,
+            "false_correction_rate": {
+              "numerator": 0,
+              "denominator": 1120,
+              "rate": 0.0
+            },
+            "net_error_reduction": 178,
+            "correct_publications": 866,
+            "wrong_publications": 31,
+            "issuance_precision": {
+              "numerator": 866,
+              "denominator": 897,
+              "rate": 0.9654403567447045
+            },
+            "issuance_coverage": {
+              "numerator": 897,
+              "denominator": 1926,
+              "rate": 0.4657320872274143
+            }
+          }
+        }
+      },
+      "sgstr_v1_1": {
+        "prior_gold": {
+          "records": 1926,
+          "decisions": {
+            "ABSTAIN": 1029,
+            "KEEP_VERIFIED": 691,
+            "RECONCILE": 206
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 1120,
+              "denominator": 1926,
+              "rate": 0.5815160955347871
+            },
+            "final": {
+              "numerator": 1298,
+              "denominator": 1926,
+              "rate": 0.6739356178608515
+            },
+            "initial_mismatches": 806,
+            "corrected_mismatches": 178,
+            "mismatch_recovery": {
+              "numerator": 178,
+              "denominator": 806,
+              "rate": 0.22084367245657568
+            },
+            "false_corrections": 0,
+            "false_correction_rate": {
+              "numerator": 0,
+              "denominator": 1120,
+              "rate": 0.0
+            },
+            "net_error_reduction": 178,
+            "correct_publications": 866,
+            "wrong_publications": 31,
+            "issuance_precision": {
+              "numerator": 866,
+              "denominator": 897,
+              "rate": 0.9654403567447045
+            },
+            "issuance_coverage": {
+              "numerator": 897,
+              "denominator": 1926,
+              "rate": 0.4657320872274143
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 1120,
+              "denominator": 1926,
+              "rate": 0.5815160955347871
+            },
+            "final": {
+              "numerator": 1298,
+              "denominator": 1926,
+              "rate": 0.6739356178608515
+            },
+            "initial_mismatches": 806,
+            "corrected_mismatches": 178,
+            "mismatch_recovery": {
+              "numerator": 178,
+              "denominator": 806,
+              "rate": 0.22084367245657568
+            },
+            "false_corrections": 0,
+            "false_correction_rate": {
+              "numerator": 0,
+              "denominator": 1120,
+              "rate": 0.0
+            },
+            "net_error_reduction": 178,
+            "correct_publications": 866,
+            "wrong_publications": 31,
+            "issuance_precision": {
+              "numerator": 866,
+              "denominator": 897,
+              "rate": 0.9654403567447045
+            },
+            "issuance_coverage": {
+              "numerator": 897,
+              "denominator": 1926,
+              "rate": 0.4657320872274143
+            }
+          }
+        },
+        "new_gold": {
+          "records": 1926,
+          "decisions": {
+            "ABSTAIN": 1029,
+            "KEEP_VERIFIED": 691,
+            "RECONCILE": 206
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 1120,
+              "denominator": 1926,
+              "rate": 0.5815160955347871
+            },
+            "final": {
+              "numerator": 1298,
+              "denominator": 1926,
+              "rate": 0.6739356178608515
+            },
+            "initial_mismatches": 806,
+            "corrected_mismatches": 178,
+            "mismatch_recovery": {
+              "numerator": 178,
+              "denominator": 806,
+              "rate": 0.22084367245657568
+            },
+            "false_corrections": 0,
+            "false_correction_rate": {
+              "numerator": 0,
+              "denominator": 1120,
+              "rate": 0.0
+            },
+            "net_error_reduction": 178,
+            "correct_publications": 866,
+            "wrong_publications": 31,
+            "issuance_precision": {
+              "numerator": 866,
+              "denominator": 897,
+              "rate": 0.9654403567447045
+            },
+            "issuance_coverage": {
+              "numerator": 897,
+              "denominator": 1926,
+              "rate": 0.4657320872274143
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 1120,
+              "denominator": 1926,
+              "rate": 0.5815160955347871
+            },
+            "final": {
+              "numerator": 1298,
+              "denominator": 1926,
+              "rate": 0.6739356178608515
+            },
+            "initial_mismatches": 806,
+            "corrected_mismatches": 178,
+            "mismatch_recovery": {
+              "numerator": 178,
+              "denominator": 806,
+              "rate": 0.22084367245657568
+            },
+            "false_corrections": 0,
+            "false_correction_rate": {
+              "numerator": 0,
+              "denominator": 1120,
+              "rate": 0.0
+            },
+            "net_error_reduction": 178,
+            "correct_publications": 866,
+            "wrong_publications": 31,
+            "issuance_precision": {
+              "numerator": 866,
+              "denominator": 897,
+              "rate": 0.9654403567447045
+            },
+            "issuance_coverage": {
+              "numerator": 897,
+              "denominator": 1926,
+              "rate": 0.4657320872274143
+            }
+          }
+        }
+      }
+    },
+    "adaptation_test": {
+      "sgstr_v1_0": {
+        "prior_gold": {
+          "records": 997,
+          "decisions": {
+            "ABSTAIN": 682,
+            "RECONCILE": 112,
+            "KEEP_VERIFIED": 203
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 636,
+              "denominator": 997,
+              "rate": 0.6379137412236711
+            },
+            "final": {
+              "numerator": 716,
+              "denominator": 997,
+              "rate": 0.7181544633901705
+            },
+            "initial_mismatches": 361,
+            "corrected_mismatches": 86,
+            "mismatch_recovery": {
+              "numerator": 86,
+              "denominator": 361,
+              "rate": 0.23822714681440443
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 636,
+              "rate": 0.009433962264150943
+            },
+            "net_error_reduction": 80,
+            "correct_publications": 289,
+            "wrong_publications": 26,
+            "issuance_precision": {
+              "numerator": 289,
+              "denominator": 315,
+              "rate": 0.9174603174603174
+            },
+            "issuance_coverage": {
+              "numerator": 315,
+              "denominator": 997,
+              "rate": 0.3159478435305918
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 636,
+              "denominator": 997,
+              "rate": 0.6379137412236711
+            },
+            "final": {
+              "numerator": 716,
+              "denominator": 997,
+              "rate": 0.7181544633901705
+            },
+            "initial_mismatches": 361,
+            "corrected_mismatches": 86,
+            "mismatch_recovery": {
+              "numerator": 86,
+              "denominator": 361,
+              "rate": 0.23822714681440443
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 636,
+              "rate": 0.009433962264150943
+            },
+            "net_error_reduction": 80,
+            "correct_publications": 289,
+            "wrong_publications": 26,
+            "issuance_precision": {
+              "numerator": 289,
+              "denominator": 315,
+              "rate": 0.9174603174603174
+            },
+            "issuance_coverage": {
+              "numerator": 315,
+              "denominator": 997,
+              "rate": 0.3159478435305918
+            }
+          }
+        },
+        "new_gold": {
+          "records": 997,
+          "decisions": {
+            "ABSTAIN": 682,
+            "RECONCILE": 112,
+            "KEEP_VERIFIED": 203
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 636,
+              "denominator": 997,
+              "rate": 0.6379137412236711
+            },
+            "final": {
+              "numerator": 716,
+              "denominator": 997,
+              "rate": 0.7181544633901705
+            },
+            "initial_mismatches": 361,
+            "corrected_mismatches": 86,
+            "mismatch_recovery": {
+              "numerator": 86,
+              "denominator": 361,
+              "rate": 0.23822714681440443
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 636,
+              "rate": 0.009433962264150943
+            },
+            "net_error_reduction": 80,
+            "correct_publications": 289,
+            "wrong_publications": 26,
+            "issuance_precision": {
+              "numerator": 289,
+              "denominator": 315,
+              "rate": 0.9174603174603174
+            },
+            "issuance_coverage": {
+              "numerator": 315,
+              "denominator": 997,
+              "rate": 0.3159478435305918
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 636,
+              "denominator": 997,
+              "rate": 0.6379137412236711
+            },
+            "final": {
+              "numerator": 716,
+              "denominator": 997,
+              "rate": 0.7181544633901705
+            },
+            "initial_mismatches": 361,
+            "corrected_mismatches": 86,
+            "mismatch_recovery": {
+              "numerator": 86,
+              "denominator": 361,
+              "rate": 0.23822714681440443
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 636,
+              "rate": 0.009433962264150943
+            },
+            "net_error_reduction": 80,
+            "correct_publications": 289,
+            "wrong_publications": 26,
+            "issuance_precision": {
+              "numerator": 289,
+              "denominator": 315,
+              "rate": 0.9174603174603174
+            },
+            "issuance_coverage": {
+              "numerator": 315,
+              "denominator": 997,
+              "rate": 0.3159478435305918
+            }
+          }
+        }
+      },
+      "sgstr_v1_1": {
+        "prior_gold": {
+          "records": 997,
+          "decisions": {
+            "RECONCILE": 223,
+            "ABSTAIN": 571,
+            "KEEP_VERIFIED": 203
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 636,
+              "denominator": 997,
+              "rate": 0.6379137412236711
+            },
+            "final": {
+              "numerator": 807,
+              "denominator": 997,
+              "rate": 0.8094282848545636
+            },
+            "initial_mismatches": 361,
+            "corrected_mismatches": 177,
+            "mismatch_recovery": {
+              "numerator": 177,
+              "denominator": 361,
+              "rate": 0.4903047091412742
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 636,
+              "rate": 0.009433962264150943
+            },
+            "net_error_reduction": 171,
+            "correct_publications": 380,
+            "wrong_publications": 46,
+            "issuance_precision": {
+              "numerator": 380,
+              "denominator": 426,
+              "rate": 0.892018779342723
+            },
+            "issuance_coverage": {
+              "numerator": 426,
+              "denominator": 997,
+              "rate": 0.4272818455366098
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 636,
+              "denominator": 997,
+              "rate": 0.6379137412236711
+            },
+            "final": {
+              "numerator": 807,
+              "denominator": 997,
+              "rate": 0.8094282848545636
+            },
+            "initial_mismatches": 361,
+            "corrected_mismatches": 177,
+            "mismatch_recovery": {
+              "numerator": 177,
+              "denominator": 361,
+              "rate": 0.4903047091412742
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 636,
+              "rate": 0.009433962264150943
+            },
+            "net_error_reduction": 171,
+            "correct_publications": 380,
+            "wrong_publications": 46,
+            "issuance_precision": {
+              "numerator": 380,
+              "denominator": 426,
+              "rate": 0.892018779342723
+            },
+            "issuance_coverage": {
+              "numerator": 426,
+              "denominator": 997,
+              "rate": 0.4272818455366098
+            }
+          }
+        },
+        "new_gold": {
+          "records": 997,
+          "decisions": {
+            "RECONCILE": 223,
+            "ABSTAIN": 571,
+            "KEEP_VERIFIED": 203
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 636,
+              "denominator": 997,
+              "rate": 0.6379137412236711
+            },
+            "final": {
+              "numerator": 840,
+              "denominator": 997,
+              "rate": 0.8425275827482447
+            },
+            "initial_mismatches": 361,
+            "corrected_mismatches": 210,
+            "mismatch_recovery": {
+              "numerator": 210,
+              "denominator": 361,
+              "rate": 0.5817174515235457
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 636,
+              "rate": 0.009433962264150943
+            },
+            "net_error_reduction": 204,
+            "correct_publications": 413,
+            "wrong_publications": 13,
+            "issuance_precision": {
+              "numerator": 413,
+              "denominator": 426,
+              "rate": 0.9694835680751174
+            },
+            "issuance_coverage": {
+              "numerator": 426,
+              "denominator": 997,
+              "rate": 0.4272818455366098
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 636,
+              "denominator": 997,
+              "rate": 0.6379137412236711
+            },
+            "final": {
+              "numerator": 840,
+              "denominator": 997,
+              "rate": 0.8425275827482447
+            },
+            "initial_mismatches": 361,
+            "corrected_mismatches": 210,
+            "mismatch_recovery": {
+              "numerator": 210,
+              "denominator": 361,
+              "rate": 0.5817174515235457
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 636,
+              "rate": 0.009433962264150943
+            },
+            "net_error_reduction": 204,
+            "correct_publications": 413,
+            "wrong_publications": 13,
+            "issuance_precision": {
+              "numerator": 413,
+              "denominator": 426,
+              "rate": 0.9694835680751174
+            },
+            "issuance_coverage": {
+              "numerator": 426,
+              "denominator": 997,
+              "rate": 0.4272818455366098
+            }
+          }
+        }
+      }
+    },
+    "adaptation_combined": {
+      "sgstr_v1_0": {
+        "prior_gold": {
+          "records": 2923,
+          "decisions": {
+            "ABSTAIN": 1711,
+            "KEEP_VERIFIED": 894,
+            "RECONCILE": 318
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 1756,
+              "denominator": 2923,
+              "rate": 0.6007526513855628
+            },
+            "final": {
+              "numerator": 2014,
+              "denominator": 2923,
+              "rate": 0.6890181320561067
+            },
+            "initial_mismatches": 1167,
+            "corrected_mismatches": 264,
+            "mismatch_recovery": {
+              "numerator": 264,
+              "denominator": 1167,
+              "rate": 0.2262210796915167
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 1756,
+              "rate": 0.003416856492027335
+            },
+            "net_error_reduction": 258,
+            "correct_publications": 1155,
+            "wrong_publications": 57,
+            "issuance_precision": {
+              "numerator": 1155,
+              "denominator": 1212,
+              "rate": 0.9529702970297029
+            },
+            "issuance_coverage": {
+              "numerator": 1212,
+              "denominator": 2923,
+              "rate": 0.4146424905918577
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 1756,
+              "denominator": 2923,
+              "rate": 0.6007526513855628
+            },
+            "final": {
+              "numerator": 2014,
+              "denominator": 2923,
+              "rate": 0.6890181320561067
+            },
+            "initial_mismatches": 1167,
+            "corrected_mismatches": 264,
+            "mismatch_recovery": {
+              "numerator": 264,
+              "denominator": 1167,
+              "rate": 0.2262210796915167
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 1756,
+              "rate": 0.003416856492027335
+            },
+            "net_error_reduction": 258,
+            "correct_publications": 1155,
+            "wrong_publications": 57,
+            "issuance_precision": {
+              "numerator": 1155,
+              "denominator": 1212,
+              "rate": 0.9529702970297029
+            },
+            "issuance_coverage": {
+              "numerator": 1212,
+              "denominator": 2923,
+              "rate": 0.4146424905918577
+            }
+          }
+        },
+        "new_gold": {
+          "records": 2923,
+          "decisions": {
+            "ABSTAIN": 1711,
+            "KEEP_VERIFIED": 894,
+            "RECONCILE": 318
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 1756,
+              "denominator": 2923,
+              "rate": 0.6007526513855628
+            },
+            "final": {
+              "numerator": 2014,
+              "denominator": 2923,
+              "rate": 0.6890181320561067
+            },
+            "initial_mismatches": 1167,
+            "corrected_mismatches": 264,
+            "mismatch_recovery": {
+              "numerator": 264,
+              "denominator": 1167,
+              "rate": 0.2262210796915167
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 1756,
+              "rate": 0.003416856492027335
+            },
+            "net_error_reduction": 258,
+            "correct_publications": 1155,
+            "wrong_publications": 57,
+            "issuance_precision": {
+              "numerator": 1155,
+              "denominator": 1212,
+              "rate": 0.9529702970297029
+            },
+            "issuance_coverage": {
+              "numerator": 1212,
+              "denominator": 2923,
+              "rate": 0.4146424905918577
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 1756,
+              "denominator": 2923,
+              "rate": 0.6007526513855628
+            },
+            "final": {
+              "numerator": 2014,
+              "denominator": 2923,
+              "rate": 0.6890181320561067
+            },
+            "initial_mismatches": 1167,
+            "corrected_mismatches": 264,
+            "mismatch_recovery": {
+              "numerator": 264,
+              "denominator": 1167,
+              "rate": 0.2262210796915167
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 1756,
+              "rate": 0.003416856492027335
+            },
+            "net_error_reduction": 258,
+            "correct_publications": 1155,
+            "wrong_publications": 57,
+            "issuance_precision": {
+              "numerator": 1155,
+              "denominator": 1212,
+              "rate": 0.9529702970297029
+            },
+            "issuance_coverage": {
+              "numerator": 1212,
+              "denominator": 2923,
+              "rate": 0.4146424905918577
+            }
+          }
+        }
+      },
+      "sgstr_v1_1": {
+        "prior_gold": {
+          "records": 2923,
+          "decisions": {
+            "ABSTAIN": 1600,
+            "KEEP_VERIFIED": 894,
+            "RECONCILE": 429
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 1756,
+              "denominator": 2923,
+              "rate": 0.6007526513855628
+            },
+            "final": {
+              "numerator": 2105,
+              "denominator": 2923,
+              "rate": 0.7201505302771125
+            },
+            "initial_mismatches": 1167,
+            "corrected_mismatches": 355,
+            "mismatch_recovery": {
+              "numerator": 355,
+              "denominator": 1167,
+              "rate": 0.3041988003427592
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 1756,
+              "rate": 0.003416856492027335
+            },
+            "net_error_reduction": 349,
+            "correct_publications": 1246,
+            "wrong_publications": 77,
+            "issuance_precision": {
+              "numerator": 1246,
+              "denominator": 1323,
+              "rate": 0.9417989417989417
+            },
+            "issuance_coverage": {
+              "numerator": 1323,
+              "denominator": 2923,
+              "rate": 0.4526171741361615
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 1756,
+              "denominator": 2923,
+              "rate": 0.6007526513855628
+            },
+            "final": {
+              "numerator": 2105,
+              "denominator": 2923,
+              "rate": 0.7201505302771125
+            },
+            "initial_mismatches": 1167,
+            "corrected_mismatches": 355,
+            "mismatch_recovery": {
+              "numerator": 355,
+              "denominator": 1167,
+              "rate": 0.3041988003427592
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 1756,
+              "rate": 0.003416856492027335
+            },
+            "net_error_reduction": 349,
+            "correct_publications": 1246,
+            "wrong_publications": 77,
+            "issuance_precision": {
+              "numerator": 1246,
+              "denominator": 1323,
+              "rate": 0.9417989417989417
+            },
+            "issuance_coverage": {
+              "numerator": 1323,
+              "denominator": 2923,
+              "rate": 0.4526171741361615
+            }
+          }
+        },
+        "new_gold": {
+          "records": 2923,
+          "decisions": {
+            "ABSTAIN": 1600,
+            "KEEP_VERIFIED": 894,
+            "RECONCILE": 429
+          },
+          "ps_em": {
+            "extracted": {
+              "numerator": 1756,
+              "denominator": 2923,
+              "rate": 0.6007526513855628
+            },
+            "final": {
+              "numerator": 2138,
+              "denominator": 2923,
+              "rate": 0.7314403010605542
+            },
+            "initial_mismatches": 1167,
+            "corrected_mismatches": 388,
+            "mismatch_recovery": {
+              "numerator": 388,
+              "denominator": 1167,
+              "rate": 0.3324764353041988
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 1756,
+              "rate": 0.003416856492027335
+            },
+            "net_error_reduction": 382,
+            "correct_publications": 1279,
+            "wrong_publications": 44,
+            "issuance_precision": {
+              "numerator": 1279,
+              "denominator": 1323,
+              "rate": 0.9667422524565382
+            },
+            "issuance_coverage": {
+              "numerator": 1323,
+              "denominator": 2923,
+              "rate": 0.4526171741361615
+            }
+          },
+          "vpm_em": {
+            "extracted": {
+              "numerator": 1756,
+              "denominator": 2923,
+              "rate": 0.6007526513855628
+            },
+            "final": {
+              "numerator": 2138,
+              "denominator": 2923,
+              "rate": 0.7314403010605542
+            },
+            "initial_mismatches": 1167,
+            "corrected_mismatches": 388,
+            "mismatch_recovery": {
+              "numerator": 388,
+              "denominator": 1167,
+              "rate": 0.3324764353041988
+            },
+            "false_corrections": 6,
+            "false_correction_rate": {
+              "numerator": 6,
+              "denominator": 1756,
+              "rate": 0.003416856492027335
+            },
+            "net_error_reduction": 382,
+            "correct_publications": 1279,
+            "wrong_publications": 44,
+            "issuance_precision": {
+              "numerator": 1279,
+              "denominator": 1323,
+              "rate": 0.9667422524565382
+            },
+            "issuance_coverage": {
+              "numerator": 1323,
+              "denominator": 2923,
+              "rate": 0.4526171741361615
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_on_new_gold": {
+    "adaptation_dev": {
+      "ps_em": {
+        "both_correct": 1298,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "both_wrong": 628
+      },
+      "vpm_em": {
+        "both_correct": 1298,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "both_wrong": 628
+      }
+    },
+    "adaptation_test": {
+      "ps_em": {
+        "both_correct": 716,
+        "wrong_to_correct": 124,
+        "correct_to_wrong": 0,
+        "both_wrong": 157
+      },
+      "vpm_em": {
+        "both_correct": 716,
+        "wrong_to_correct": 124,
+        "correct_to_wrong": 0,
+        "both_wrong": 157
+      }
+    },
+    "adaptation_combined": {
+      "ps_em": {
+        "both_correct": 2014,
+        "wrong_to_correct": 124,
+        "correct_to_wrong": 0,
+        "both_wrong": 785
+      },
+      "vpm_em": {
+        "both_correct": 2014,
+        "wrong_to_correct": 124,
+        "correct_to_wrong": 0,
+        "both_wrong": 785
+      }
+    }
+  },
+  "runs": {
+    "dev": {
+      "sgstr_v1_0": {
+        "source": "results/adaptation/dev/sgstr_v1_0_recheck_20261126",
+        "input_sha256": {
+          "manifest.json": "9d6cf6641d03a9d268874ef8b05ca92f17773400166b011d08062869c9d234f0",
+          "decisions.jsonl": "2541ebd659edd9ec1cf3dc30c3991bf04d685fe91c28dd96f2bc72da5487c974",
+          "source_evidence.jsonl": "6999902861a391aefa04c0b11979afdc7f0a9191c1604d23d04f3c90ba5b9cf0"
+        }
+      },
+      "sgstr_v1_1": {
+        "source": "results/begin_period_v1_1/phase_2_reopened_20261128/predictions_locked/adaptation_dev/sgstr",
+        "input_sha256": {
+          "manifest.json": "77149f8fbc7e778e1883cbd3a3aa51cd560393bca08fddff44936658f1860c1b",
+          "decisions.jsonl": "2541ebd659edd9ec1cf3dc30c3991bf04d685fe91c28dd96f2bc72da5487c974",
+          "source_evidence.jsonl": "6999902861a391aefa04c0b11979afdc7f0a9191c1604d23d04f3c90ba5b9cf0"
+        }
+      }
+    },
+    "test": {
+      "sgstr_v1_0": {
+        "source": "results/adaptation/test/sgstr_main_verified_c8",
+        "input_sha256": {
+          "manifest.json": "d2e976980cac46c33163aed0787cd6aab0c55355b1a975d1614dc8434a291461",
+          "decisions.jsonl": "3382bf4d8ad721c4aa5f93aa4acbc1a25553fb8e770aaff42d0c3e5d78d39812",
+          "source_evidence.jsonl": "6918e7841939fc2a24e6a57472a85a5967f1f186ffd55731cc7aa83b0e4448f8"
+        }
+      },
+      "sgstr_v1_1": {
+        "source": "results/begin_period_v1_1/phase_2_reopened_20261128/predictions_locked/adaptation_test/sgstr",
+        "input_sha256": {
+          "manifest.json": "b0db85f86413d38acd7ba89358bb900c563509c7d6971c5161d5ad5a809578c0",
+          "decisions.jsonl": "e19b7931008e21d213244a1c484262ddfd20f3699630f143491c52a9664d0d4e",
+          "source_evidence.jsonl": "05c497cfe907b5a0c69bc263c48a83a42b753939c8d2bf4cc6810e26b4d90ce0"
+        }
+      }
+    }
+  },
+  "gold_sha256": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7",
+  "inference_run": false,
+  "final_accessed": false
+}

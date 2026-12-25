@@ -1,0 +1,72 @@
+{
+  "schema_version": "sgstr_deferred_semantic_v3_run_v1",
+  "implementation": "RQ1C_E1_E2_SCOPED_TEMPORAL_RESOLVER_C8_C7_ABC",
+  "e2_change_level": "ABC",
+  "pdf_root": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\final_test\\pdf",
+  "chunking_root": "E:\\DATN\\Gold provenance\\chunk\\benchmark\\data\\final_test\\chunks",
+  "semantic_publication_gate": false,
+  "c8_contract": "pre_verified_membership",
+  "publication_lifecycle": "LEGACY_EARLY_PUBLICATION",
+  "status": "INFERENCE_COMPLETE_NO_GOLD_ACCESS",
+  "records": 3669,
+  "pages": 437,
+  "documents": 41,
+  "include_pdf_manifest": null,
+  "included_source_files": [],
+  "decision_counts": {
+    "ABSTAIN": 2486,
+    "KEEP_VERIFIED": 551,
+    "RECONCILE": 632
+  },
+  "decision_reason_counts": {
+    "RELATIVE_PERIOD_RELATION_UNDEFINED": 618,
+    "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 34,
+    "NO_UNIQUE_ROW_MATCH": 62,
+    "RANGE_START_UNVERIFIED": 145,
+    "SOURCE_PERIODS_AGREE_WITH_EXTRACTED": 551,
+    "OCR_DATE_TOKEN_INVALID": 971,
+    "TEMPORAL_SEMANTICS_UNRESOLVED": 428,
+    "INCOMPLETE_PARENT_GROUP_COVERAGE": 70,
+    "COMPARATIVE_AS_OF_DATE_MISSING": 129,
+    "SOURCE_PERIODS_DIFFER_FROM_EXTRACTED": 632,
+    "TABLE_AS_OF_DATE_MISSING": 16,
+    "PARENT_ASSIGNMENT_AMBIGUOUS": 13
+  },
+  "e1_status_counts": {
+    "PASS": 3607,
+    "FAIL": 62
+  },
+  "e2_status_counts": {
+    "FAIL": 2416,
+    "PASS": 1253
+  },
+  "e2_failure_reasons": {
+    "RELATIVE_PERIOD_RELATION_UNDEFINED": 618,
+    "RELATIVE_HEADER_POINT_RANGE_SEMANTICS_CONFLICT": 34,
+    "E1_NOT_SUCCESSFUL": 62,
+    "RANGE_START_UNVERIFIED": 145,
+    "OCR_DATE_TOKEN_INVALID": 971,
+    "TEMPORAL_SEMANTICS_UNRESOLVED": 428,
+    "COMPARATIVE_AS_OF_DATE_MISSING": 129,
+    "TABLE_AS_OF_DATE_MISSING": 16,
+    "PARENT_ASSIGNMENT_AMBIGUOUS": 13
+  },
+  "c8_record_status_counts": {
+    "C8_NOT_APPLICABLE": 3669
+  },
+  "c8_parent_group_status_counts": {},
+  "c8_eligible_records": 0,
+  "c8_evaluated_records": 0,
+  "c8_unverified_records": 0,
+  "c8_blocked_records": 0,
+  "c8_passed_records": 0,
+  "runtime_seconds": 167.58633640001062,
+  "chunks_sha256": "3a05deebf90d9b2278fa27f853b8d48fb003f1f739ff7f293a725d008680b4a0",
+  "decisions_sha256": "ec58acfdd37726723ab0d664022c69ad78021c66b7ea4c2ffc0953db024c4aa8",
+  "source_evidence_sha256": "c230ff513f1884d47152f898b7652b4638095de9455572a123f5bdb93e7c334d",
+  "page_processing_sha256": "9fae0dd79408b9a8c28301c41fa0c8fea58034f97db42976e3e06425c3c4df76",
+  "query_accessed": false,
+  "gold_accessed": false,
+  "accuracy_available": false,
+  "accuracy_unavailable_reason": "NO_PDF_VERIFIED_TEMPORAL_GOLD_FOR_THIS_FOLDER"
+}

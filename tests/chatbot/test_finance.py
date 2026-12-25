@@ -162,6 +162,19 @@ def test_formula_rejects_incompatible_operands():
     assert f.verify_relation(rows, "140", POINT) is None
 
 
+def test_quarter_ocr_requires_independent_statement_headers():
+    name = "HPG_Baocaotaichinh_Q3_2026_Congtyme.pdf"
+    rows = [{"page": i, "context": {}, "text": text} for i, text in enumerate([
+        "Báo cáo tài chính riêng QUÝ II/2026",
+        "T4i ngdy 30 thing 09 nim 2026",
+        "T4i ngiy 30 thring 09 n5m 2026",
+    ], 1)]
+    assert report_info(name, rows)["period"] == "2026-Q3"
+    assert report_info(name, rows[:2] + [rows[1]])["period"] == "2026-Q2"
+    rows[2]["text"] = "Tại ngày 30 tháng 06 năm 2026"
+    assert report_info(name, rows)["period"] == "2026-Q2"
+
+
 def test_metadata_prefers_verified_fields():
     info = report_info("HPG_Baocaotaichinh_Q1_2025_Congtyme.pdf", [
         {"page": 1, "document_metadata": {"company": "FPT"}, "context": {},

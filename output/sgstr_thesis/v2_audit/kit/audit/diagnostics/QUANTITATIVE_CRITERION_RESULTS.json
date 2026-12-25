@@ -1,0 +1,2138 @@
+[
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 1298,
+    "candidate_value": 1298,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 866,
+    "candidate_value": 874,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      866,
+      897
+    ],
+    "candidate_value": [
+      874,
+      905
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 1298,
+    "candidate_value": 1298,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 866,
+    "candidate_value": 874,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      866,
+      897
+    ],
+    "candidate_value": [
+      874,
+      905
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      897,
+      1926
+    ],
+    "candidate_value": [
+      905,
+      1926
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "N/A",
+    "BASE": [
+      0,
+      0
+    ],
+    "candidate_value": [
+      0,
+      0
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 1298,
+    "candidate_value": 1298,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 866,
+    "candidate_value": 866,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      866,
+      897
+    ],
+    "candidate_value": [
+      866,
+      897
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 1298,
+    "candidate_value": 1298,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 866,
+    "candidate_value": 866,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      866,
+      897
+    ],
+    "candidate_value": [
+      866,
+      897
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      897,
+      1926
+    ],
+    "candidate_value": [
+      897,
+      1926
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "N/A",
+    "BASE": [
+      0,
+      0
+    ],
+    "candidate_value": [
+      0,
+      0
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 1298,
+    "candidate_value": 1298,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 866,
+    "candidate_value": 874,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      866,
+      897
+    ],
+    "candidate_value": [
+      874,
+      905
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 1298,
+    "candidate_value": 1298,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 866,
+    "candidate_value": 874,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      866,
+      897
+    ],
+    "candidate_value": [
+      874,
+      905
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      897,
+      1926
+    ],
+    "candidate_value": [
+      905,
+      1926
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "N/A",
+    "BASE": [
+      0,
+      0
+    ],
+    "candidate_value": [
+      0,
+      0
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 840,
+    "candidate_value": 840,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 413,
+    "candidate_value": 413,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 6,
+    "candidate_value": 6,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      413,
+      426
+    ],
+    "candidate_value": [
+      413,
+      426
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 840,
+    "candidate_value": 840,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 413,
+    "candidate_value": 413,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 6,
+    "candidate_value": 6,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      413,
+      426
+    ],
+    "candidate_value": [
+      413,
+      426
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      426,
+      997
+    ],
+    "candidate_value": [
+      426,
+      997
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "PASS",
+    "BASE": [
+      124,
+      177
+    ],
+    "candidate_value": [
+      124,
+      177
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 840,
+    "candidate_value": 846,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 413,
+    "candidate_value": 413,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 6,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      413,
+      426
+    ],
+    "candidate_value": [
+      413,
+      420
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 840,
+    "candidate_value": 846,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 413,
+    "candidate_value": 413,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 6,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      413,
+      426
+    ],
+    "candidate_value": [
+      413,
+      420
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      426,
+      997
+    ],
+    "candidate_value": [
+      420,
+      997
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "PASS",
+    "BASE": [
+      124,
+      177
+    ],
+    "candidate_value": [
+      124,
+      177
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 840,
+    "candidate_value": 846,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 413,
+    "candidate_value": 413,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 6,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      413,
+      426
+    ],
+    "candidate_value": [
+      413,
+      420
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 840,
+    "candidate_value": 846,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 413,
+    "candidate_value": 413,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 6,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      413,
+      426
+    ],
+    "candidate_value": [
+      413,
+      420
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      426,
+      997
+    ],
+    "candidate_value": [
+      420,
+      997
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "adaptation",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "PASS",
+    "BASE": [
+      124,
+      177
+    ],
+    "candidate_value": [
+      124,
+      177
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 232,
+    "candidate_value": 232,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 215,
+    "candidate_value": 215,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      215,
+      215
+    ],
+    "candidate_value": [
+      215,
+      215
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 232,
+    "candidate_value": 232,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 215,
+    "candidate_value": 215,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      215,
+      215
+    ],
+    "candidate_value": [
+      215,
+      215
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      215,
+      232
+    ],
+    "candidate_value": [
+      215,
+      232
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "N/A",
+    "BASE": [
+      0,
+      0
+    ],
+    "candidate_value": [
+      0,
+      0
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 232,
+    "candidate_value": 232,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 215,
+    "candidate_value": 215,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      215,
+      215
+    ],
+    "candidate_value": [
+      215,
+      215
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 232,
+    "candidate_value": 232,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 215,
+    "candidate_value": 215,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      215,
+      215
+    ],
+    "candidate_value": [
+      215,
+      215
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      215,
+      232
+    ],
+    "candidate_value": [
+      215,
+      232
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "N/A",
+    "BASE": [
+      0,
+      0
+    ],
+    "candidate_value": [
+      0,
+      0
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 232,
+    "candidate_value": 232,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 215,
+    "candidate_value": 215,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      215,
+      215
+    ],
+    "candidate_value": [
+      215,
+      215
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 232,
+    "candidate_value": 232,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 215,
+    "candidate_value": 215,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      215,
+      215
+    ],
+    "candidate_value": [
+      215,
+      215
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      215,
+      232
+    ],
+    "candidate_value": [
+      215,
+      232
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "dev",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "N/A",
+    "BASE": [
+      0,
+      0
+    ],
+    "candidate_value": [
+      0,
+      0
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 499,
+    "candidate_value": 499,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 427,
+    "candidate_value": 427,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      427,
+      427
+    ],
+    "candidate_value": [
+      427,
+      427
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "PASS",
+    "BASE": 499,
+    "candidate_value": 499,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "PASS",
+    "BASE": 427,
+    "candidate_value": 427,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      427,
+      427
+    ],
+    "candidate_value": [
+      427,
+      427
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "PASS",
+    "BASE": [
+      427,
+      580
+    ],
+    "candidate_value": [
+      427,
+      580
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "A",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "PASS",
+    "BASE": [
+      15,
+      27
+    ],
+    "candidate_value": [
+      15,
+      27
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "FAIL",
+    "BASE": 499,
+    "candidate_value": 493,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "FAIL",
+    "BASE": 427,
+    "candidate_value": 421,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      427,
+      427
+    ],
+    "candidate_value": [
+      421,
+      421
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "FAIL",
+    "BASE": 499,
+    "candidate_value": 493,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "FAIL",
+    "BASE": 427,
+    "candidate_value": 421,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      427,
+      427
+    ],
+    "candidate_value": [
+      421,
+      421
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "FAIL",
+    "BASE": [
+      427,
+      580
+    ],
+    "candidate_value": [
+      421,
+      580
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "B",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "PASS",
+    "BASE": [
+      15,
+      27
+    ],
+    "candidate_value": [
+      15,
+      27
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "final_correct_count",
+    "status": "FAIL",
+    "BASE": 499,
+    "candidate_value": 493,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "correct_issuance_count",
+    "status": "FAIL",
+    "BASE": 427,
+    "candidate_value": 421,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      427,
+      427
+    ],
+    "candidate_value": [
+      421,
+      421
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "PS",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "final_correct_count",
+    "status": "FAIL",
+    "BASE": 499,
+    "candidate_value": 493,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "correct_issuance_count",
+    "status": "FAIL",
+    "BASE": 427,
+    "candidate_value": 421,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "issuance_precision",
+    "status": "PASS",
+    "BASE": [
+      427,
+      427
+    ],
+    "candidate_value": [
+      421,
+      421
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "new_wrong_issuance_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "new_false_corrections_count",
+    "status": "PASS",
+    "BASE": 0,
+    "candidate_value": 0,
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "ALL",
+    "criterion": "coverage_loss_at_most_1pp",
+    "status": "FAIL",
+    "BASE": [
+      427,
+      580
+    ],
+    "candidate_value": [
+      421,
+      580
+    ],
+    "affected_ids": []
+  },
+  {
+    "dataset": "development",
+    "split": "test",
+    "candidate": "AB",
+    "basis": "VPM",
+    "criterion": "BEGIN_PERIOD_final_correct_count",
+    "status": "PASS",
+    "BASE": [
+      15,
+      27
+    ],
+    "candidate_value": [
+      15,
+      27
+    ],
+    "affected_ids": []
+  }
+]

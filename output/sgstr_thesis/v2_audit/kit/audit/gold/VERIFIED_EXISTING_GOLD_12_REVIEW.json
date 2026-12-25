@@ -1,0 +1,459 @@
+{
+  "status": "HUMAN_REVIEW_COMPLETE",
+  "gold_sha256": "777beae49ad724e7fd8de429544c7c1de02ab3a1287daa43286395cc1300981e",
+  "meaning_of_approve": "Xác nhận nhãn hiện tại, không sửa Gold.",
+  "decision_options": [
+    "APPROVE",
+    "REJECT",
+    "KEEP_UNRESOLVED",
+    "REQUEST_SOURCE_CHECK"
+  ],
+  "cases": [
+    {
+      "id": "U16",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu NLG Q2 tr.30–31 với Q3 tr.35–36, bổ sung Q2 tr.11 và Q3 tr.24 mục 4.1. Xác nhận ngày 31/12/2025 theo bằng chứng cụ thể, không giả định các loại tỷ lệ luôn đồng nhất.",
+      "pdf": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 35,
+      "chunk_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_004",
+      "value_index": 1,
+      "indicator": "DNWF",
+      "source_value": "50,00",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "NLG Q2 trang 30 ghi trực tiếp ngày 31/12/2025 cho bốn tỷ lệ cùng tên khoản đầu tư và đúng thứ tự vai trò của cột so sánh. NLG Q3 trang 35 cho cùng bốn tỷ lệ 50,00%, 50,53%, 50,00%, 30,59%. Q2 trang 31 và Q3 trang 36 còn đối chiếu được toàn bộ giá đầu tư và giá trị ghi sổ đầu kỳ của cùng bốn đơn vị. Hai PDF đều là BCTC hợp nhất của cùng doanh nghiệp. Bảng Q2 dùng tên tỷ lệ sở hữu, bảng Q3 ghi tỷ lệ lợi ích và biểu quyết. Việc nối cột dựa thêm trên đúng bốn đơn vị, cấu trúc thuyết minh và bảng chi tiết.",
+      "target_image": "evidence/pdf_recheck/nlg_q3_ratio.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 30,
+          "image": "evidence/pdf_recheck/nlg_q2_ratio.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 31,
+          "image": "evidence/pdf_recheck/nlg_q2_investment.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 36,
+          "image": "evidence/pdf_recheck/nlg_q3_investment.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 11,
+          "image": "evidence/pdf_recheck/nlg_q2_p0011_human_review.jpg",
+          "basis": "Thuật ngữ tỷ lệ sở hữu và biểu quyết."
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 24,
+          "image": "evidence/pdf_recheck/nlg_q3_p0024_human_review.jpg",
+          "basis": "Mục 4.1 ghi diễn biến tỷ lệ Paragon 50,53% → 58,90% → 71,60%."
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U17",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu NLG Q2 tr.30–31 với Q3 tr.35–36, bổ sung Q2 tr.11 và Q3 tr.24 mục 4.1. Xác nhận ngày 31/12/2025 theo bằng chứng cụ thể, không giả định các loại tỷ lệ luôn đồng nhất.",
+      "pdf": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 35,
+      "chunk_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_005",
+      "value_index": 1,
+      "indicator": "Paragon Đại Phước",
+      "source_value": "50,53",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "NLG Q2 trang 30 ghi trực tiếp ngày 31/12/2025 cho bốn tỷ lệ cùng tên khoản đầu tư và đúng thứ tự vai trò của cột so sánh. NLG Q3 trang 35 cho cùng bốn tỷ lệ 50,00%, 50,53%, 50,00%, 30,59%. Q2 trang 31 và Q3 trang 36 còn đối chiếu được toàn bộ giá đầu tư và giá trị ghi sổ đầu kỳ của cùng bốn đơn vị. Hai PDF đều là BCTC hợp nhất của cùng doanh nghiệp. Bảng Q2 dùng tên tỷ lệ sở hữu, bảng Q3 ghi tỷ lệ lợi ích và biểu quyết. Việc nối cột dựa thêm trên đúng bốn đơn vị, cấu trúc thuyết minh và bảng chi tiết.",
+      "target_image": "evidence/pdf_recheck/nlg_q3_ratio.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 30,
+          "image": "evidence/pdf_recheck/nlg_q2_ratio.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 31,
+          "image": "evidence/pdf_recheck/nlg_q2_investment.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 36,
+          "image": "evidence/pdf_recheck/nlg_q3_investment.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 11,
+          "image": "evidence/pdf_recheck/nlg_q2_p0011_human_review.jpg",
+          "basis": "Thuật ngữ tỷ lệ sở hữu và biểu quyết."
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 24,
+          "image": "evidence/pdf_recheck/nlg_q3_p0024_human_review.jpg",
+          "basis": "Mục 4.1 ghi diễn biến tỷ lệ Paragon 50,53% → 58,90% → 71,60%."
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U18",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu NLG Q2 tr.30–31 với Q3 tr.35–36, bổ sung Q2 tr.11 và Q3 tr.24 mục 4.1. Xác nhận ngày 31/12/2025 theo bằng chứng cụ thể, không giả định các loại tỷ lệ luôn đồng nhất.",
+      "pdf": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 35,
+      "chunk_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_006",
+      "value_index": 1,
+      "indicator": "NNH Mizuki",
+      "source_value": "50,00",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "NLG Q2 trang 30 ghi trực tiếp ngày 31/12/2025 cho bốn tỷ lệ cùng tên khoản đầu tư và đúng thứ tự vai trò của cột so sánh. NLG Q3 trang 35 cho cùng bốn tỷ lệ 50,00%, 50,53%, 50,00%, 30,59%. Q2 trang 31 và Q3 trang 36 còn đối chiếu được toàn bộ giá đầu tư và giá trị ghi sổ đầu kỳ của cùng bốn đơn vị. Hai PDF đều là BCTC hợp nhất của cùng doanh nghiệp. Bảng Q2 dùng tên tỷ lệ sở hữu, bảng Q3 ghi tỷ lệ lợi ích và biểu quyết. Việc nối cột dựa thêm trên đúng bốn đơn vị, cấu trúc thuyết minh và bảng chi tiết.",
+      "target_image": "evidence/pdf_recheck/nlg_q3_ratio.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 30,
+          "image": "evidence/pdf_recheck/nlg_q2_ratio.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 31,
+          "image": "evidence/pdf_recheck/nlg_q2_investment.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 36,
+          "image": "evidence/pdf_recheck/nlg_q3_investment.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 11,
+          "image": "evidence/pdf_recheck/nlg_q2_p0011_human_review.jpg",
+          "basis": "Thuật ngữ tỷ lệ sở hữu và biểu quyết."
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 24,
+          "image": "evidence/pdf_recheck/nlg_q3_p0024_human_review.jpg",
+          "basis": "Mục 4.1 ghi diễn biến tỷ lệ Paragon 50,53% → 58,90% → 71,60%."
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U19",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu NLG Q2 tr.30–31 với Q3 tr.35–36, bổ sung Q2 tr.11 và Q3 tr.24 mục 4.1. Xác nhận ngày 31/12/2025 theo bằng chứng cụ thể, không giả định các loại tỷ lệ luôn đồng nhất.",
+      "pdf": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 35,
+      "chunk_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_007",
+      "value_index": 1,
+      "indicator": "Anabuki",
+      "source_value": "30,59",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "NLG Q2 trang 30 ghi trực tiếp ngày 31/12/2025 cho bốn tỷ lệ cùng tên khoản đầu tư và đúng thứ tự vai trò của cột so sánh. NLG Q3 trang 35 cho cùng bốn tỷ lệ 50,00%, 50,53%, 50,00%, 30,59%. Q2 trang 31 và Q3 trang 36 còn đối chiếu được toàn bộ giá đầu tư và giá trị ghi sổ đầu kỳ của cùng bốn đơn vị. Hai PDF đều là BCTC hợp nhất của cùng doanh nghiệp. Bảng Q2 dùng tên tỷ lệ sở hữu, bảng Q3 ghi tỷ lệ lợi ích và biểu quyết. Việc nối cột dựa thêm trên đúng bốn đơn vị, cấu trúc thuyết minh và bảng chi tiết.",
+      "target_image": "evidence/pdf_recheck/nlg_q3_ratio.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 30,
+          "image": "evidence/pdf_recheck/nlg_q2_ratio.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 31,
+          "image": "evidence/pdf_recheck/nlg_q2_investment.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 36,
+          "image": "evidence/pdf_recheck/nlg_q3_investment.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+          "physical_page": 11,
+          "image": "evidence/pdf_recheck/nlg_q2_p0011_human_review.jpg",
+          "basis": "Thuật ngữ tỷ lệ sở hữu và biểu quyết."
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 24,
+          "image": "evidence/pdf_recheck/nlg_q3_p0024_human_review.jpg",
+          "basis": "Mục 4.1 ghi diễn biến tỷ lệ Paragon 50,53% → 58,90% → 71,60%."
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U29",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu REE Q1 và Q3 tr.18 cùng các chỉ tiêu trên báo cáo tình hình tài chính. Xác nhận nhãn 31/12/2025 hiện có.",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_010",
+      "value_index": 1,
+      "indicator": "Ký quỹ, ký cược",
+      "source_value": "34.748.273.473",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "REE Q1 trang 18, TM5/B, ghi ngày 31/12/2025 cho cột so sánh. Cùng dòng ký quỹ, ký cược và dòng tổng đều in 34.748.273.473 ở Q1 và Q3. REE Q3 trang 3 mã 215 dẫn TM5 và khớp cả hai cột của bảng TM5/B trang 18. Phạm vi là khoản phải thu dài hạn.",
+      "target_image": "evidence/pdf_recheck/ree_q3_opening.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "physical_page": 18,
+          "image": "evidence/pdf_recheck/ree_q1_opening.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 3,
+          "image": "evidence/pdf_recheck/ree_q3_long_term.jpg"
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U30",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu REE Q1 và Q3 tr.18 cùng các chỉ tiêu trên báo cáo tình hình tài chính. Xác nhận nhãn 31/12/2025 hiện có.",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_011",
+      "value_index": 1,
+      "indicator": "Tổng cộng phải thu dài hạn khác",
+      "source_value": "34.748.273.473",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "REE Q1 trang 18, TM5/B, ghi ngày 31/12/2025 cho cột so sánh. Cùng dòng ký quỹ, ký cược và dòng tổng đều in 34.748.273.473 ở Q1 và Q3. REE Q3 trang 3 mã 215 dẫn TM5 và khớp cả hai cột của bảng TM5/B trang 18. Phạm vi là khoản phải thu dài hạn.",
+      "target_image": "evidence/pdf_recheck/ree_q3_opening.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "physical_page": 18,
+          "image": "evidence/pdf_recheck/ree_q1_opening.jpg"
+        },
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+          "physical_page": 3,
+          "image": "evidence/pdf_recheck/ree_q3_long_term.jpg"
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U31",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu REE Q1 và Q3 tr.18 cùng các chỉ tiêu trên báo cáo tình hình tài chính. Xác nhận nhãn 31/12/2025 hiện có.",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_012",
+      "value_index": 1,
+      "indicator": "Chi phí sản xuất kinh doanh dở dang",
+      "source_value": "579.149.140.929",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "REE Q1 trang 18, TM7 hàng tồn kho, ghi ngày 31/12/2025. Sáu dòng thành phần và giá trị thuần 1.523.627.823.536 đối chiếu đúng với cột Số đầu kỳ của TM6 hàng tồn kho trên trang 18 REE Q3. REE Q3 trang 2 mã 140–142 dẫn đúng nhóm khoản mục hàng tồn kho.",
+      "target_image": "evidence/pdf_recheck/ree_q3_opening.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "physical_page": 18,
+          "image": "evidence/pdf_recheck/ree_q1_opening.jpg"
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U32",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu REE Q1 và Q3 tr.18 cùng các chỉ tiêu trên báo cáo tình hình tài chính. Xác nhận nhãn 31/12/2025 hiện có.",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_013",
+      "value_index": 1,
+      "indicator": "Nguyên liệu, vật liệu tồn kho",
+      "source_value": "336.365.953.466",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "REE Q1 trang 18, TM7 hàng tồn kho, ghi ngày 31/12/2025. Sáu dòng thành phần và giá trị thuần 1.523.627.823.536 đối chiếu đúng với cột Số đầu kỳ của TM6 hàng tồn kho trên trang 18 REE Q3. REE Q3 trang 2 mã 140–142 dẫn đúng nhóm khoản mục hàng tồn kho.",
+      "target_image": "evidence/pdf_recheck/ree_q3_opening.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "physical_page": 18,
+          "image": "evidence/pdf_recheck/ree_q1_opening.jpg"
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U33",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu REE Q1 và Q3 tr.18 cùng các chỉ tiêu trên báo cáo tình hình tài chính. Xác nhận nhãn 31/12/2025 hiện có.",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_014",
+      "value_index": 1,
+      "indicator": "Thành phẩm, hàng hóa",
+      "source_value": "618.543.814.636",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "REE Q1 trang 18, TM7 hàng tồn kho, ghi ngày 31/12/2025. Sáu dòng thành phần và giá trị thuần 1.523.627.823.536 đối chiếu đúng với cột Số đầu kỳ của TM6 hàng tồn kho trên trang 18 REE Q3. REE Q3 trang 2 mã 140–142 dẫn đúng nhóm khoản mục hàng tồn kho.",
+      "target_image": "evidence/pdf_recheck/ree_q3_opening.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "physical_page": 18,
+          "image": "evidence/pdf_recheck/ree_q1_opening.jpg"
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U34",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu REE Q1 và Q3 tr.18 cùng các chỉ tiêu trên báo cáo tình hình tài chính. Xác nhận nhãn 31/12/2025 hiện có.",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_015",
+      "value_index": 1,
+      "indicator": "Hàng mua đang đi đường",
+      "source_value": "35.354.928.745",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "REE Q1 trang 18, TM7 hàng tồn kho, ghi ngày 31/12/2025. Sáu dòng thành phần và giá trị thuần 1.523.627.823.536 đối chiếu đúng với cột Số đầu kỳ của TM6 hàng tồn kho trên trang 18 REE Q3. REE Q3 trang 2 mã 140–142 dẫn đúng nhóm khoản mục hàng tồn kho.",
+      "target_image": "evidence/pdf_recheck/ree_q3_opening.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "physical_page": 18,
+          "image": "evidence/pdf_recheck/ree_q1_opening.jpg"
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U35",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu REE Q1 và Q3 tr.18 cùng các chỉ tiêu trên báo cáo tình hình tài chính. Xác nhận nhãn 31/12/2025 hiện có.",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_016",
+      "value_index": 1,
+      "indicator": "Công cụ, dụng cụ",
+      "source_value": "13.628.068.549",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "REE Q1 trang 18, TM7 hàng tồn kho, ghi ngày 31/12/2025. Sáu dòng thành phần và giá trị thuần 1.523.627.823.536 đối chiếu đúng với cột Số đầu kỳ của TM6 hàng tồn kho trên trang 18 REE Q3. REE Q3 trang 2 mã 140–142 dẫn đúng nhóm khoản mục hàng tồn kho.",
+      "target_image": "evidence/pdf_recheck/ree_q3_opening.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "physical_page": 18,
+          "image": "evidence/pdf_recheck/ree_q1_opening.jpg"
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    },
+    {
+      "id": "U36",
+      "human_decision": "APPROVE",
+      "human_note": "Người dùng đối chiếu REE Q1 và Q3 tr.18 cùng các chỉ tiêu trên báo cáo tình hình tài chính. Xác nhận nhãn 31/12/2025 hiện có.",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "pdf_path": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_017",
+      "value_index": 1,
+      "indicator": "Dự phòng giảm giá hàng tồn kho",
+      "source_value": "(59.414.082.789)",
+      "current_gold_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "assistant_recommendation": "APPROVE",
+      "assistant_basis": "REE Q1 trang 18, TM7 hàng tồn kho, ghi ngày 31/12/2025. Sáu dòng thành phần và giá trị thuần 1.523.627.823.536 đối chiếu đúng với cột Số đầu kỳ của TM6 hàng tồn kho trên trang 18 REE Q3. REE Q3 trang 2 mã 140–142 dẫn đúng nhóm khoản mục hàng tồn kho.",
+      "target_image": "evidence/pdf_recheck/ree_q3_opening.jpg",
+      "supporting_pages": [
+        {
+          "source_pdf": "../../../../../data/final_test/pdf/REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+          "physical_page": 18,
+          "image": "evidence/pdf_recheck/ree_q1_opening.jpg"
+        }
+      ],
+      "outcome": "VERIFIED_EXISTING_GOLD"
+    }
+  ]
+}

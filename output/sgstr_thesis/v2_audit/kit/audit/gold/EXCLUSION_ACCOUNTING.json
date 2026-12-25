@@ -1,0 +1,422 @@
+{
+  "counts": {
+    "UNRESOLVED_REFERENCE_PERIOD": 8,
+    "SOURCE_DASH_OCR_AS_NUMBER": 3,
+    "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE": 20,
+    "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES": 17
+  },
+  "rows": [
+    {
+      "category": "UNRESOLVED_REFERENCE_PERIOD",
+      "chunk_id": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017_table_002",
+      "pdf": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf",
+      "physical_page": 17,
+      "reason": "Kỳ tham chiếu chưa xác minh, loại theo quyết định người dùng.",
+      "case_ids": [
+        "U01",
+        "U02"
+      ]
+    },
+    {
+      "category": "SOURCE_DASH_OCR_AS_NUMBER",
+      "chunk_id": "BMP_Baocaotaichinh_Q1_2026_Hopnhat_p0020_table_002",
+      "pdf": "BMP_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 20,
+      "reason": "Trang vật lý 20. Ô nguồn ở value_index 1 in dấu gạch ngang. OCR đọc thành số 3. Giữ giá trị OCR trong provenance và bỏ kỳ của record bị loại theo tiền lệ MWG trang 18.",
+      "case_ids": []
+    },
+    {
+      "category": "UNRESOLVED_REFERENCE_PERIOD",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_001",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 85,
+      "reason": "Kỳ tham chiếu chưa xác minh, loại theo quyết định người dùng.",
+      "case_ids": [
+        "U09"
+      ]
+    },
+    {
+      "category": "UNRESOLVED_REFERENCE_PERIOD",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_002",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 85,
+      "reason": "Kỳ tham chiếu chưa xác minh, loại theo quyết định người dùng.",
+      "case_ids": [
+        "U10"
+      ]
+    },
+    {
+      "category": "UNRESOLVED_REFERENCE_PERIOD",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_003",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 85,
+      "reason": "Kỳ tham chiếu chưa xác minh, loại theo quyết định người dùng.",
+      "case_ids": [
+        "U11"
+      ]
+    },
+    {
+      "category": "UNRESOLVED_REFERENCE_PERIOD",
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_004",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 85,
+      "reason": "Kỳ tham chiếu chưa xác minh, loại theo quyết định người dùng.",
+      "case_ids": [
+        "U12"
+      ]
+    },
+    {
+      "category": "UNRESOLVED_REFERENCE_PERIOD",
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_005",
+      "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "reason": "Kỳ tham chiếu chưa xác minh, loại theo quyết định người dùng.",
+      "case_ids": [
+        "U13"
+      ]
+    },
+    {
+      "category": "UNRESOLVED_REFERENCE_PERIOD",
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_006",
+      "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "reason": "Kỳ tham chiếu chưa xác minh, loại theo quyết định người dùng.",
+      "case_ids": [
+        "U14"
+      ]
+    },
+    {
+      "category": "UNRESOLVED_REFERENCE_PERIOD",
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_007",
+      "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "reason": "Kỳ tham chiếu chưa xác minh, loại theo quyết định người dùng.",
+      "case_ids": [
+        "U15"
+      ]
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_003",
+      "pdf": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "reason": "Trang vật lý 25. Các giá trị 03 và 12 đều là mảnh tiêu đề ngày. Dòng thiếu ô tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_008",
+      "pdf": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 26,
+      "reason": "Trang vật lý 26. Các giá trị 03 và 12 đều là mảnh tiêu đề ngày. Dòng thiếu ô tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0027_table_004",
+      "pdf": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 27,
+      "reason": "Trang vật lý 27. Các giá trị 03 và 12 đều là mảnh tiêu đề ngày. Dòng thiếu ô tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0030_table_008",
+      "pdf": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 30,
+      "reason": "Trang vật lý 30. Các giá trị 03 và 12 đều là mảnh tiêu đề ngày. Dòng thiếu ô tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0025_table_004",
+      "pdf": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "reason": "Trang 25. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 06, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0027_table_009",
+      "pdf": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 27,
+      "reason": "Trang 27. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 06, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0028_table_004",
+      "pdf": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 28,
+      "reason": "Trang 28. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 06, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0031_table_004",
+      "pdf": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 31,
+      "reason": "Trang 31. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 06, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_006",
+      "pdf": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 32,
+      "reason": "Trang 32. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 06, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0033_table_012",
+      "pdf": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 33,
+      "reason": "Trang 33. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 06, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "SOURCE_DASH_OCR_AS_NUMBER",
+      "chunk_id": "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0018_table_001",
+      "pdf": "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "physical_page": 18,
+      "reason": "Trang 18. Lỗi OCR làm dòng có cấu trúc không hợp lệ. OCR đọc 5 ở vị trí giá trị 1, trong khi ô trên PDF là dấu gạch ngang.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0021_table_007",
+      "pdf": "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "physical_page": 21,
+      "reason": "Trang 21. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 30, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0021_table_006",
+      "pdf": "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+      "physical_page": 21,
+      "reason": "Trang 21. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 30, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_012",
+      "pdf": "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+      "physical_page": 23,
+      "reason": "Trang 23. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 9, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_004",
+      "pdf": "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 30,
+      "reason": "Trang 30. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 9, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_008",
+      "pdf": "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 35,
+      "reason": "Trang 35. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 30, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0022_table_008",
+      "pdf": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 22,
+      "reason": "Trang 22. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 30, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_005",
+      "pdf": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 32,
+      "reason": "Trang 32. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 6, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0033_table_005",
+      "pdf": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 33,
+      "reason": "Trang vật lý 33. Các giá trị 30 và 12 đều là mảnh tiêu đề ngày. Dòng thiếu ô tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0045_table_005",
+      "pdf": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 45,
+      "reason": "Trang 45. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 6, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0002_table_001",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 2,
+      "reason": "Trang 2. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_001",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 3,
+      "reason": "Trang 3. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0003_table_002",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 3,
+      "reason": "Trang 3. Đoạn chứa một dòng tài chính. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0005_table_001",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 5,
+      "reason": "Trang 5. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_001",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 7,
+      "reason": "Trang 7. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_002",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 7,
+      "reason": "Trang 7. Đoạn chứa một dòng tài chính. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0008_table_001",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 8,
+      "reason": "Trang 8. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0008_table_002",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 8,
+      "reason": "Trang 8. Đoạn chứa một dòng tài chính. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "DATE_HEADER_FRAGMENTS_WITHOUT_VALUE",
+      "chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_002",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "reason": "Trang 25. Dòng chỉ chứa mảnh ngày tháng trong tiêu đề cột. Các mảnh ngày tháng: 03, 12. Không có giá trị tài chính để gán kỳ.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002_table_001",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 2,
+      "reason": "Trang 2. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0003_table_001",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 3,
+      "reason": "Trang 3. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0003_table_002",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 3,
+      "reason": "Trang 3. Đoạn chứa một dòng tài chính. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0004_table_001",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 4,
+      "reason": "Trang 4. Đoạn chứa một dòng tài chính. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_001",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 5,
+      "reason": "Trang 5. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_001",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 7,
+      "reason": "Trang 7. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_002",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 7,
+      "reason": "Trang 7. Đoạn chứa một dòng tài chính. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0008_table_001",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 8,
+      "reason": "Trang 8. Nhiều dòng tài chính bị gộp. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "NO_STRUCTURED_VALUES_OR_SOURCE_COORDINATES",
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0008_table_002",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 8,
+      "reason": "Trang 8. Đoạn chứa một dòng tài chính. Thiếu giá trị có cấu trúc và tọa độ nguồn nên không thể gán kỳ theo từng giá trị.",
+      "case_ids": []
+    },
+    {
+      "category": "SOURCE_DASH_OCR_AS_NUMBER",
+      "chunk_id": "SAB_Baocaotaichinh_Q2_2026_Hopnhat_p0027_table_002",
+      "pdf": "SAB_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 27,
+      "reason": "Trang 27. Lỗi OCR làm dòng có cấu trúc không hợp lệ. OCR đọc 5 ở vị trí giá trị 1, trong khi ô trên PDF là dấu gạch ngang.",
+      "case_ids": []
+    }
+  ],
+  "annotator_role_field_counts": {
+    "NGUOI_GAN_NHAN": 3669
+  },
+  "provenance_flag_counts": [
+    {
+      "prediction_blind": true,
+      "sgstr_output_accessed": false,
+      "verified_against_pdf": true,
+      "rows": 3669
+    }
+  ]
+}

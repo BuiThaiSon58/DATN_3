@@ -1,0 +1,1142 @@
+{
+  "status": "SAMPLE_LOCKED_BEFORE_PDF_INSPECTION",
+  "seed": "temporal-evidence-final-v1-v1",
+  "sample_size": 42,
+  "design": "Seven same-page-deduplicated E1 table regions per stratum. Prioritize diverse PDFs within stratum, then across sample, then table types, then SHA-256 tie break. Region IDs use anchored E1 boxes; linkage is verified visually where possible.",
+  "chunk_sha256": "3a05deebf90d9b2278fa27f853b8d48fb003f1f739ff7f293a725d008680b4a0",
+  "prediction_freeze_sha256": "347776f9f800aaf62cb84bb1d791adcd78ff13e3749d99e885a8b97fb64c5a05",
+  "error_analysis_manifest_sha256": "2ab408f958b0fbe88626d42bf3bd12546d4966cd39b627e79c2c4bd073346d90",
+  "pdf_counts": {
+    "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf": 4,
+    "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf": 3,
+    "PC1_Baocaotaichinh_Q2_2026_Hopnhat.pdf": 1,
+    "FRT_Baocaotaichinh_Q2_2026_Hopnhat.pdf": 1,
+    "FRT_Baocaotaichinh_Q1_2026_Hopnhat.pdf": 1,
+    "PC1_Baocaotaichinh_Q3_2025_Hopnhat.pdf": 1,
+    "SAB_Baocaotaichinh_Q3_2025_Hopnhat.pdf": 1,
+    "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf": 2,
+    "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf": 2,
+    "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf": 2,
+    "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf": 2,
+    "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026.pdf": 1,
+    "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf": 2,
+    "VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf": 1,
+    "VHC_Baocaotaichinh_Q2_2026_Hopnhat.pdf": 1,
+    "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf": 1,
+    "PVD_Baocaotaichinh_Q3_2025_Hopnhat.pdf": 1,
+    "GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf": 1,
+    "DGW_Baocaotaichinh_Q3_2025_Hopnhat.pdf": 1,
+    "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf": 1,
+    "20260331___dhm___vi_bctc_kiem_toan_2025.pdf": 1,
+    "GMD_Baocaotaichinh_Q1_2026_Hopnhat.pdf": 1,
+    "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme.pdf": 1,
+    "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf": 2,
+    "MSN_Baocaotaichinh_Q3_2026_Hopnhat.pdf": 1,
+    "MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf": 1,
+    "VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf": 1,
+    "BMP_Baocaotaichinh_Q1_2026_Hopnhat.pdf": 1,
+    "FRT_Baocaotaichinh_Q3_2026_Hopnhat.pdf": 1,
+    "VGC_Baocaotaichinh_Q1_2026_Hopnhat.pdf": 1,
+    "BMP_Baocaotaichinh_Q2_2026_Hopnhat.pdf": 1
+  },
+  "table_type_counts": {
+    "NOTES": 20,
+    "CASH_FLOW": 6,
+    "INCOME_STATEMENT": 7,
+    "BALANCE_SHEET": 7,
+    "CORPORATE_INFORMATION": 2
+  },
+  "regions": [
+    {
+      "sample_id": "T01",
+      "stratum": "BEGIN_PERIOD_REGRESSION",
+      "pdf": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 30,
+      "region_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p30:0.0,1125.0,1778.0,2291.0",
+      "locked_e1_bbox": {
+        "bottom": 2291,
+        "left": 0,
+        "right": 1778,
+        "top": 1125
+      },
+      "anchor_chunk_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_012",
+      "related_chunk_ids": [
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_004",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_005",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_006",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_007",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_008",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_009",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_010",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_011",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_012",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_013",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_014",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_015",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_016",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0030_table_017"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T02",
+      "stratum": "BEGIN_PERIOD_REGRESSION",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 67,
+      "region_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p67:422.0,1259.0,1886.0,1857.0",
+      "locked_e1_bbox": {
+        "bottom": 1857,
+        "left": 422,
+        "right": 1886,
+        "top": 1259
+      },
+      "anchor_chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0067_table_002",
+      "related_chunk_ids": [
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0067_table_001",
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0067_table_002",
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0067_table_003",
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0067_table_004"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T03",
+      "stratum": "BEGIN_PERIOD_REGRESSION",
+      "pdf": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 35,
+      "region_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p35:317.0,595.0,1772.0,1017.0",
+      "locked_e1_bbox": {
+        "bottom": 1017,
+        "left": 317,
+        "right": 1772,
+        "top": 595
+      },
+      "anchor_chunk_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_002",
+      "related_chunk_ids": [
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_001",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_002",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_003"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T04",
+      "stratum": "BEGIN_PERIOD_REGRESSION",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 62,
+      "region_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p62:299.0,1693.0,1879.0,2323.0",
+      "locked_e1_bbox": {
+        "bottom": 2323,
+        "left": 299,
+        "right": 1879,
+        "top": 1693
+      },
+      "anchor_chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0062_table_002",
+      "related_chunk_ids": [
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0062_table_002",
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0062_table_003"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T05",
+      "stratum": "BEGIN_PERIOD_REGRESSION",
+      "pdf": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 46,
+      "region_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p46:0.0,1027.0,1775.0,1748.0",
+      "locked_e1_bbox": {
+        "bottom": 1748,
+        "left": 0,
+        "right": 1775,
+        "top": 1027
+      },
+      "anchor_chunk_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0046_table_002",
+      "related_chunk_ids": [
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0046_table_001",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0046_table_002",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0046_table_003",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0046_table_004"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T06",
+      "stratum": "BEGIN_PERIOD_REGRESSION",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 50,
+      "region_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p50:314.0,1187.0,2797.0,1572.0",
+      "locked_e1_bbox": {
+        "bottom": 1572,
+        "left": 314,
+        "right": 2797,
+        "top": 1187
+      },
+      "anchor_chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0050_table_001",
+      "related_chunk_ids": [
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0050_table_001",
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0050_table_002",
+        "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0050_table_003"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T07",
+      "stratum": "BEGIN_PERIOD_REGRESSION",
+      "pdf": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 26,
+      "region_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p26:433.0,604.0,1771.0,1147.0",
+      "locked_e1_bbox": {
+        "bottom": 1147,
+        "left": 433,
+        "right": 1771,
+        "top": 604
+      },
+      "anchor_chunk_id": "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0026_table_001",
+      "related_chunk_ids": [
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0026_table_001",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0026_table_002",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0026_table_003",
+        "NLG_Baocaotaichinh_Q3_2026_Hopnhat_p0026_table_004"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T08",
+      "stratum": "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED",
+      "pdf": "PC1_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 11,
+      "region_id": "PC1_Baocaotaichinh_Q2_2026_Hopnhat.pdf#p11:171.0,781.0,2065.0,2180.0",
+      "locked_e1_bbox": {
+        "bottom": 2180,
+        "left": 171,
+        "right": 2065,
+        "top": 781
+      },
+      "anchor_chunk_id": "PC1_Baocaotaichinh_Q2_2026_Hopnhat_p0011_table_007",
+      "related_chunk_ids": [
+        "PC1_Baocaotaichinh_Q2_2026_Hopnhat_p0011_table_001",
+        "PC1_Baocaotaichinh_Q2_2026_Hopnhat_p0011_table_002",
+        "PC1_Baocaotaichinh_Q2_2026_Hopnhat_p0011_table_003",
+        "PC1_Baocaotaichinh_Q2_2026_Hopnhat_p0011_table_004",
+        "PC1_Baocaotaichinh_Q2_2026_Hopnhat_p0011_table_005",
+        "PC1_Baocaotaichinh_Q2_2026_Hopnhat_p0011_table_006",
+        "PC1_Baocaotaichinh_Q2_2026_Hopnhat_p0011_table_007"
+      ],
+      "table_type": "CASH_FLOW",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T09",
+      "stratum": "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED",
+      "pdf": "FRT_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 7,
+      "region_id": "FRT_Baocaotaichinh_Q2_2026_Hopnhat.pdf#p7:285.0,585.0,2737.0,1609.0",
+      "locked_e1_bbox": {
+        "bottom": 1609,
+        "left": 285,
+        "right": 2737,
+        "top": 585
+      },
+      "anchor_chunk_id": "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_002",
+      "related_chunk_ids": [
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_001",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_002",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_003",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_004",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_005",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_006",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_007",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_008",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_009",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_010",
+        "FRT_Baocaotaichinh_Q2_2026_Hopnhat_p0007_table_011"
+      ],
+      "table_type": "INCOME_STATEMENT",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T10",
+      "stratum": "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED",
+      "pdf": "FRT_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 7,
+      "region_id": "FRT_Baocaotaichinh_Q1_2026_Hopnhat.pdf#p7:448.0,662.0,2751.0,1365.0",
+      "locked_e1_bbox": {
+        "bottom": 1365,
+        "left": 448,
+        "right": 2751,
+        "top": 662
+      },
+      "anchor_chunk_id": "FRT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_002",
+      "related_chunk_ids": [
+        "FRT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_001",
+        "FRT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_002",
+        "FRT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_003",
+        "FRT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_004",
+        "FRT_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_005"
+      ],
+      "table_type": "INCOME_STATEMENT",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T11",
+      "stratum": "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED",
+      "pdf": "PC1_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+      "physical_page": 9,
+      "region_id": "PC1_Baocaotaichinh_Q3_2025_Hopnhat.pdf#p9:217.0,516.0,2736.0,1484.0",
+      "locked_e1_bbox": {
+        "bottom": 1484,
+        "left": 217,
+        "right": 2736,
+        "top": 516
+      },
+      "anchor_chunk_id": "PC1_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_002",
+      "related_chunk_ids": [
+        "PC1_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_001",
+        "PC1_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_002",
+        "PC1_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_003",
+        "PC1_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_004"
+      ],
+      "table_type": "INCOME_STATEMENT",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T12",
+      "stratum": "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED",
+      "pdf": "SAB_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+      "physical_page": 10,
+      "region_id": "SAB_Baocaotaichinh_Q3_2025_Hopnhat.pdf#p10:315.0,391.0,2563.0,801.0",
+      "locked_e1_bbox": {
+        "bottom": 801,
+        "left": 315,
+        "right": 2563,
+        "top": 391
+      },
+      "anchor_chunk_id": "SAB_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_003",
+      "related_chunk_ids": [
+        "SAB_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_001",
+        "SAB_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_002",
+        "SAB_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_003"
+      ],
+      "table_type": "INCOME_STATEMENT",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T13",
+      "stratum": "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED",
+      "pdf": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 32,
+      "region_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf#p32:355.0,520.0,1809.0,1036.0",
+      "locked_e1_bbox": {
+        "bottom": 1036,
+        "left": 355,
+        "right": 1809,
+        "top": 520
+      },
+      "anchor_chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_001",
+      "related_chunk_ids": [
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_001",
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_002",
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_003",
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_004",
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_005",
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0032_table_006"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T14",
+      "stratum": "EXPECTED_PARENT_MEMBERSHIP_UNVERIFIED",
+      "pdf": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 26,
+      "region_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf#p26:347.0,519.0,1806.0,1340.0",
+      "locked_e1_bbox": {
+        "bottom": 1340,
+        "left": 347,
+        "right": 1806,
+        "top": 519
+      },
+      "anchor_chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_002",
+      "related_chunk_ids": [
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_001",
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_002",
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_003",
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_004",
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_005",
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_006",
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_007",
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_008"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T15",
+      "stratum": "HEADER_CONTEXT_INCOMPLETE",
+      "pdf": "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "physical_page": 6,
+      "region_id": "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf#p6:263.0,480.0,2025.0,2083.0",
+      "locked_e1_bbox": {
+        "bottom": 2083,
+        "left": 263,
+        "right": 2025,
+        "top": 480
+      },
+      "anchor_chunk_id": "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_004",
+      "related_chunk_ids": [
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_001",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_002",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_003",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_004",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_005",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_006",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_007",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_008",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_009",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_010",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_011",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_012",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0006_table_013"
+      ],
+      "table_type": "BALANCE_SHEET",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T16",
+      "stratum": "HEADER_CONTEXT_INCOMPLETE",
+      "pdf": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 8,
+      "region_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf#p8:349.0,640.0,2068.0,1764.0",
+      "locked_e1_bbox": {
+        "bottom": 1764,
+        "left": 349,
+        "right": 2068,
+        "top": 640
+      },
+      "anchor_chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_003",
+      "related_chunk_ids": [
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_001",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_002",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_003",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_004",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_005",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_006",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_007",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_008",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_009"
+      ],
+      "table_type": "CASH_FLOW",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T17",
+      "stratum": "HEADER_CONTEXT_INCOMPLETE",
+      "pdf": "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026.pdf",
+      "physical_page": 22,
+      "region_id": "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026.pdf#p22:250.0,2267.0,1850.0,2624.0",
+      "locked_e1_bbox": {
+        "bottom": 2624,
+        "left": 250,
+        "right": 1850,
+        "top": 2267
+      },
+      "anchor_chunk_id": "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026_p0022_table_002",
+      "related_chunk_ids": [
+        "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026_p0022_table_001",
+        "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026_p0022_table_002",
+        "2_vtd_2026_10_27_1fcdd02_vi_bao_cao_tai_chinh_hop_nhat_quy_3_nam_2026_p0022_table_003"
+      ],
+      "table_type": "BALANCE_SHEET",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T18",
+      "stratum": "HEADER_CONTEXT_INCOMPLETE",
+      "pdf": "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+      "physical_page": 9,
+      "region_id": "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf#p9:273.0,567.0,1805.0,2480.0",
+      "locked_e1_bbox": {
+        "bottom": 2480,
+        "left": 273,
+        "right": 1805,
+        "top": 567
+      },
+      "anchor_chunk_id": "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_014",
+      "related_chunk_ids": [
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_001",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_002",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_003",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_004",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_005",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_006",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_007",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_008",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_009",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_010",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_011",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_012",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_013",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_014",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_015",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_016",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_017",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_018",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0009_table_019"
+      ],
+      "table_type": "CASH_FLOW",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T19",
+      "stratum": "HEADER_CONTEXT_INCOMPLETE",
+      "pdf": "VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf",
+      "physical_page": 11,
+      "region_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme.pdf#p11:330.0,583.0,1798.0,1269.0",
+      "locked_e1_bbox": {
+        "bottom": 1269,
+        "left": 330,
+        "right": 1798,
+        "top": 583
+      },
+      "anchor_chunk_id": "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0011_table_001",
+      "related_chunk_ids": [
+        "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0011_table_001",
+        "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0011_table_002",
+        "VIC_Baocaotaichinh_Q3_2026_Congtyme_p0011_table_003"
+      ],
+      "table_type": "CASH_FLOW",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T20",
+      "stratum": "HEADER_CONTEXT_INCOMPLETE",
+      "pdf": "VHC_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 4,
+      "region_id": "VHC_Baocaotaichinh_Q2_2026_Hopnhat.pdf#p4:400.0,366.0,2676.0,1858.0",
+      "locked_e1_bbox": {
+        "bottom": 1858,
+        "left": 400,
+        "right": 2676,
+        "top": 366
+      },
+      "anchor_chunk_id": "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_008",
+      "related_chunk_ids": [
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_001",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_002",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_003",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_004",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_005",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_006",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_007",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_008",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_009",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_010",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_011",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_012",
+        "VHC_Baocaotaichinh_Q2_2026_Hopnhat_p0004_table_013"
+      ],
+      "table_type": "INCOME_STATEMENT",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T21",
+      "stratum": "HEADER_CONTEXT_INCOMPLETE",
+      "pdf": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "region_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat.pdf#p18:230.0,2257.0,1843.0,2652.0",
+      "locked_e1_bbox": {
+        "bottom": 2652,
+        "left": 230,
+        "right": 1843,
+        "top": 2257
+      },
+      "anchor_chunk_id": "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0018_table_002",
+      "related_chunk_ids": [
+        "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0018_table_001",
+        "REE_Baocaotaichinh_Q1_2026_Hopnhat_p0018_table_002"
+      ],
+      "table_type": "INCOME_STATEMENT",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T22",
+      "stratum": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "pdf": "PVD_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+      "physical_page": 22,
+      "region_id": "PVD_Baocaotaichinh_Q3_2025_Hopnhat.pdf#p22:195.0,414.0,2299.0,1384.0",
+      "locked_e1_bbox": {
+        "bottom": 1384,
+        "left": 195,
+        "right": 2299,
+        "top": 414
+      },
+      "anchor_chunk_id": "PVD_Baocaotaichinh_Q3_2025_Hopnhat_p0022_table_003",
+      "related_chunk_ids": [
+        "PVD_Baocaotaichinh_Q3_2025_Hopnhat_p0022_table_001",
+        "PVD_Baocaotaichinh_Q3_2025_Hopnhat_p0022_table_002",
+        "PVD_Baocaotaichinh_Q3_2025_Hopnhat_p0022_table_003",
+        "PVD_Baocaotaichinh_Q3_2025_Hopnhat_p0022_table_004",
+        "PVD_Baocaotaichinh_Q3_2025_Hopnhat_p0022_table_005",
+        "PVD_Baocaotaichinh_Q3_2025_Hopnhat_p0022_table_006"
+      ],
+      "table_type": "BALANCE_SHEET",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T23",
+      "stratum": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "pdf": "GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 9,
+      "region_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p9:279.0,423.0,2046.0,1387.0",
+      "locked_e1_bbox": {
+        "bottom": 1387,
+        "left": 279,
+        "right": 2046,
+        "top": 423
+      },
+      "anchor_chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_007",
+      "related_chunk_ids": [
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_001",
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_002",
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_003",
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_004",
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_005",
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_006",
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_007",
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_008",
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_009",
+        "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_010"
+      ],
+      "table_type": "CASH_FLOW",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T24",
+      "stratum": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "pdf": "DGW_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+      "physical_page": 10,
+      "region_id": "DGW_Baocaotaichinh_Q3_2025_Hopnhat.pdf#p10:223.0,357.0,2700.0,1237.0",
+      "locked_e1_bbox": {
+        "bottom": 1237,
+        "left": 223,
+        "right": 2700,
+        "top": 357
+      },
+      "anchor_chunk_id": "DGW_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_001",
+      "related_chunk_ids": [
+        "DGW_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_001",
+        "DGW_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_002",
+        "DGW_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_003",
+        "DGW_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_004",
+        "DGW_Baocaotaichinh_Q3_2025_Hopnhat_p0010_table_005"
+      ],
+      "table_type": "CASH_FLOW",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T25",
+      "stratum": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 34,
+      "region_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf#p34:383.0,1818.0,1773.0,2556.0",
+      "locked_e1_bbox": {
+        "bottom": 2556,
+        "left": 383,
+        "right": 1773,
+        "top": 1818
+      },
+      "anchor_chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0034_table_007",
+      "related_chunk_ids": [
+        "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0034_table_007",
+        "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0034_table_008",
+        "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0034_table_009",
+        "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0034_table_010",
+        "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0034_table_011",
+        "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0034_table_012"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T26",
+      "stratum": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "pdf": "20260331___dhm___vi_bctc_kiem_toan_2025.pdf",
+      "physical_page": 45,
+      "region_id": "20260331___dhm___vi_bctc_kiem_toan_2025.pdf#p45:292.0,990.0,2053.0,1888.0",
+      "locked_e1_bbox": {
+        "bottom": 1888,
+        "left": 292,
+        "right": 2053,
+        "top": 990
+      },
+      "anchor_chunk_id": "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_011",
+      "related_chunk_ids": [
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_005",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_006",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_007",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_009",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_010",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_011",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_012",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_013",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_014",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_015",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_016",
+        "20260331___dhm___vi_bctc_kiem_toan_2025_p0045_table_017"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T27",
+      "stratum": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "pdf": "GMD_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 38,
+      "region_id": "GMD_Baocaotaichinh_Q1_2026_Hopnhat.pdf#p38:352.0,2078.0,1883.0,2333.0",
+      "locked_e1_bbox": {
+        "bottom": 2333,
+        "left": 352,
+        "right": 1883,
+        "top": 2078
+      },
+      "anchor_chunk_id": "GMD_Baocaotaichinh_Q1_2026_Hopnhat_p0038_table_007",
+      "related_chunk_ids": [
+        "GMD_Baocaotaichinh_Q1_2026_Hopnhat_p0038_table_007",
+        "GMD_Baocaotaichinh_Q1_2026_Hopnhat_p0038_table_008",
+        "GMD_Baocaotaichinh_Q1_2026_Hopnhat_p0038_table_009",
+        "GMD_Baocaotaichinh_Q1_2026_Hopnhat_p0038_table_010"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T28",
+      "stratum": "RELATIVE_PERIOD_TABLE_SCOPE_UNVERIFIED",
+      "pdf": "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme.pdf",
+      "physical_page": 36,
+      "region_id": "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme.pdf#p36:124.0,1596.0,1827.0,2079.0",
+      "locked_e1_bbox": {
+        "bottom": 2079,
+        "left": 124,
+        "right": 1827,
+        "top": 1596
+      },
+      "anchor_chunk_id": "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme_p0036_table_011",
+      "related_chunk_ids": [
+        "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme_p0036_table_011",
+        "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme_p0036_table_012",
+        "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme_p0036_table_013",
+        "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme_p0036_table_014",
+        "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme_p0036_table_015",
+        "STH_Baocaotaichinh_2025_Kiemtoan_Congtyme_p0036_table_016"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T29",
+      "stratum": "DURATION_CUE_SCOPE_UNVERIFIED",
+      "pdf": "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 40,
+      "region_id": "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p40:386.0,1467.0,1822.0,2124.0",
+      "locked_e1_bbox": {
+        "bottom": 2124,
+        "left": 386,
+        "right": 1822,
+        "top": 1467
+      },
+      "anchor_chunk_id": "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0040_table_002",
+      "related_chunk_ids": [
+        "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0040_table_001",
+        "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0040_table_002",
+        "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0040_table_003"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T30",
+      "stratum": "DURATION_CUE_SCOPE_UNVERIFIED",
+      "pdf": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 26,
+      "region_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat.pdf#p26:468.0,608.0,2068.0,1747.0",
+      "locked_e1_bbox": {
+        "bottom": 1747,
+        "left": 468,
+        "right": 2068,
+        "top": 608
+      },
+      "anchor_chunk_id": "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_002",
+      "related_chunk_ids": [
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_001",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_002",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_003",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_004",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_005",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_006",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_007",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_008",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_009",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_010",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_011",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_012",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_013",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_014",
+        "NLG_Baocaotaichinh_Q2_2026_Hopnhat_p0026_table_015"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T31",
+      "stratum": "DURATION_CUE_SCOPE_UNVERIFIED",
+      "pdf": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 44,
+      "region_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf#p44:491.0,638.0,1820.0,1151.0",
+      "locked_e1_bbox": {
+        "bottom": 1151,
+        "left": 491,
+        "right": 1820,
+        "top": 638
+      },
+      "anchor_chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0044_table_005",
+      "related_chunk_ids": [
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0044_table_001",
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0044_table_002",
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0044_table_003",
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0044_table_004",
+        "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0044_table_005"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T32",
+      "stratum": "DURATION_CUE_SCOPE_UNVERIFIED",
+      "pdf": "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+      "physical_page": 23,
+      "region_id": "MWG_Baocaotaichinh_Q3_2025_Hopnhat.pdf#p23:399.0,2055.0,1815.0,2617.0",
+      "locked_e1_bbox": {
+        "bottom": 2617,
+        "left": 399,
+        "right": 1815,
+        "top": 2055
+      },
+      "anchor_chunk_id": "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_013",
+      "related_chunk_ids": [
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_013",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_014",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_015",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_016",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_017",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_018",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_019",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_020",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_021",
+        "MWG_Baocaotaichinh_Q3_2025_Hopnhat_p0023_table_022"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T33",
+      "stratum": "DURATION_CUE_SCOPE_UNVERIFIED",
+      "pdf": "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+      "physical_page": 16,
+      "region_id": "MWG_Baocaotaichinh_Q2_2025_Congtyme.pdf#p16:398.0,1494.0,1812.0,1788.0",
+      "locked_e1_bbox": {
+        "bottom": 1788,
+        "left": 398,
+        "right": 1812,
+        "top": 1494
+      },
+      "anchor_chunk_id": "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0016_table_001",
+      "related_chunk_ids": [
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0016_table_001",
+        "MWG_Baocaotaichinh_Q2_2025_Congtyme_p0016_table_002"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T34",
+      "stratum": "DURATION_CUE_SCOPE_UNVERIFIED",
+      "pdf": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 40,
+      "region_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf#p40:481.0,887.0,1812.0,1353.0",
+      "locked_e1_bbox": {
+        "bottom": 1353,
+        "left": 481,
+        "right": 1812,
+        "top": 887
+      },
+      "anchor_chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0040_table_003",
+      "related_chunk_ids": [
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0040_table_001",
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0040_table_002",
+        "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0040_table_003"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T35",
+      "stratum": "DURATION_CUE_SCOPE_UNVERIFIED",
+      "pdf": "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 47,
+      "region_id": "MWG_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p47:263.0,1549.0,1822.0,2163.0",
+      "locked_e1_bbox": {
+        "bottom": 2163,
+        "left": 263,
+        "right": 1822,
+        "top": 1549
+      },
+      "anchor_chunk_id": "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0047_table_003",
+      "related_chunk_ids": [
+        "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0047_table_001",
+        "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0047_table_002",
+        "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0047_table_003",
+        "MWG_Baocaotaichinh_Q3_2026_Hopnhat_p0047_table_004"
+      ],
+      "table_type": "NOTES",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T36",
+      "stratum": "CORRECT_PUBLISHED_CONTROL",
+      "pdf": "MSN_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 7,
+      "region_id": "MSN_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p7:300.0,451.0,2055.0,2612.0",
+      "locked_e1_bbox": {
+        "bottom": 2612,
+        "left": 300,
+        "right": 2055,
+        "top": 451
+      },
+      "anchor_chunk_id": "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_015",
+      "related_chunk_ids": [
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_001",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_002",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_003",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_004",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_005",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_006",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_007",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_008",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_009",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_010",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_011",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_012",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_013",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_014",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_015",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_018",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_019",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_020",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_021",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_022",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_023",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_024",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_025",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_026",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_027",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_028",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_029",
+        "MSN_Baocaotaichinh_Q3_2026_Hopnhat_p0007_table_030"
+      ],
+      "table_type": "CORPORATE_INFORMATION",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T37",
+      "stratum": "CORRECT_PUBLISHED_CONTROL",
+      "pdf": "MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 6,
+      "region_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf#p6:303.0,450.0,2058.0,2083.0",
+      "locked_e1_bbox": {
+        "bottom": 2083,
+        "left": 303,
+        "right": 2058,
+        "top": 450
+      },
+      "anchor_chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_020",
+      "related_chunk_ids": [
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_001",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_002",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_003",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_004",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_005",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_006",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_007",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_008",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_009",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_010",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_011",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_012",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_013",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_014",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_015",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_016",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_017",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_018",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_019",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_020",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_021",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_022",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_023",
+        "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_024"
+      ],
+      "table_type": "CORPORATE_INFORMATION",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T38",
+      "stratum": "CORRECT_PUBLISHED_CONTROL",
+      "pdf": "VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 31,
+      "region_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf#p31:264.0,1288.0,2050.0,2193.0",
+      "locked_e1_bbox": {
+        "bottom": 2193,
+        "left": 264,
+        "right": 2050,
+        "top": 1288
+      },
+      "anchor_chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_007",
+      "related_chunk_ids": [
+        "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_004",
+        "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_005",
+        "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_006",
+        "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_007"
+      ],
+      "table_type": "BALANCE_SHEET",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T39",
+      "stratum": "CORRECT_PUBLISHED_CONTROL",
+      "pdf": "BMP_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 7,
+      "region_id": "BMP_Baocaotaichinh_Q1_2026_Hopnhat.pdf#p7:137.0,444.0,2068.0,1073.0",
+      "locked_e1_bbox": {
+        "bottom": 1073,
+        "left": 137,
+        "right": 2068,
+        "top": 444
+      },
+      "anchor_chunk_id": "BMP_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_001",
+      "related_chunk_ids": [
+        "BMP_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_001",
+        "BMP_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_002",
+        "BMP_Baocaotaichinh_Q1_2026_Hopnhat_p0007_table_003"
+      ],
+      "table_type": "BALANCE_SHEET",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T40",
+      "stratum": "CORRECT_PUBLISHED_CONTROL",
+      "pdf": "FRT_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 5,
+      "region_id": "FRT_Baocaotaichinh_Q3_2026_Hopnhat.pdf#p5:1004.0,1320.0,5726.0,7202.0",
+      "locked_e1_bbox": {
+        "bottom": 7202,
+        "left": 1004,
+        "right": 5726,
+        "top": 1320
+      },
+      "anchor_chunk_id": "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_005",
+      "related_chunk_ids": [
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_001",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_002",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_003",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_004",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_005",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_006",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_007",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_008",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_009",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_010",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_011",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_012",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_013",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_014",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_015",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_016",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_017",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_018",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_019",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_020",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_021",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_022",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_023",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_024",
+        "FRT_Baocaotaichinh_Q3_2026_Hopnhat_p0005_table_025"
+      ],
+      "table_type": "BALANCE_SHEET",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T41",
+      "stratum": "CORRECT_PUBLISHED_CONTROL",
+      "pdf": "VGC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "region_id": "VGC_Baocaotaichinh_Q1_2026_Hopnhat.pdf#p25:229.0,1600.0,2066.0,2788.0",
+      "locked_e1_bbox": {
+        "bottom": 2788,
+        "left": 229,
+        "right": 2066,
+        "top": 1600
+      },
+      "anchor_chunk_id": "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_004",
+      "related_chunk_ids": [
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_001",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_002",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_003",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_004",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_005",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_006",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_007",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_008",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_009",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_010",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_011",
+        "VGC_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_012"
+      ],
+      "table_type": "INCOME_STATEMENT",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    },
+    {
+      "sample_id": "T42",
+      "stratum": "CORRECT_PUBLISHED_CONTROL",
+      "pdf": "BMP_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 5,
+      "region_id": "BMP_Baocaotaichinh_Q2_2026_Hopnhat.pdf#p5:142.0,442.0,1977.0,1303.0",
+      "locked_e1_bbox": {
+        "bottom": 1303,
+        "left": 142,
+        "right": 1977,
+        "top": 442
+      },
+      "anchor_chunk_id": "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0005_table_008",
+      "related_chunk_ids": [
+        "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0005_table_001",
+        "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0005_table_002",
+        "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0005_table_003",
+        "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0005_table_004",
+        "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0005_table_005",
+        "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0005_table_006",
+        "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0005_table_007",
+        "BMP_Baocaotaichinh_Q2_2026_Hopnhat_p0005_table_008"
+      ],
+      "table_type": "BALANCE_SHEET",
+      "related_chunk_rule": "Same page plus row centre inside anchor region and bbox overlap >=70% of smaller region, or anchor."
+    }
+  ]
+}

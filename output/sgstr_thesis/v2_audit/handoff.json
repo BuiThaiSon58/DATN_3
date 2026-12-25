@@ -1,0 +1,42 @@
+{
+  "pages": 121,
+  "bookmarked_entries": 179,
+  "formula_identity": 10,
+  "company_population": {
+    "FPT": 36,
+    "HPG": 18,
+    "VNM": 27
+  },
+  "development": {
+    "demo-off.jsonl": {
+      "matching": 82,
+      "fields": [
+        "case_id",
+        "strict",
+        "classification",
+        "answer",
+        "model_calls"
+      ]
+    },
+    "demo-on.jsonl": {
+      "matching": 82,
+      "fields": [
+        "case_id",
+        "strict",
+        "classification",
+        "answer",
+        "model_calls"
+      ]
+    },
+    "evidence.jsonl": {
+      "matching": 81,
+      "fields": [
+        "id",
+        "units",
+        "selected",
+        "status"
+      ]
+    }
+  },
+  "local_links": 204
+}

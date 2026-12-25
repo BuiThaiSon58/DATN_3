@@ -1,4 +1,10 @@
-# Trạng thái SG-STR — 2026-12-17
+# Tình trạng nghiên cứu và ứng dụng ngày 25/12/2026
+
+- [Gold RQ1 sau phân xử](../data/gold/rq1/final_top100/manifest.json) có 8.700 nhãn trên 87 câu, 119 liên quan và 8.581 không liên quan. [Hồ sơ vòng đầu](../data/gold/rq1/RQ1_TOP100_ANNOTATION_REPORT.md) còn bốn cặp chờ.
+- [Gold RQ2](../data/gold/rq2/manifest.json) có 81 câu, 155 đơn vị, 6.482 nhãn, 131 nhóm và 17 ánh xạ kỳ đủ điều kiện. [Thứ hạng đầu vào](../results/rq2/frozen-gold-20261224/) và [kết quả chính thức](../results/rq1_rq2/final-official-20261224/ACCEPTANCE.md) được lưu riêng. [Chấm bằng --official](EXPERIMENTS.md#doi-chieu).
+- [Hồ sơ phiên bản chatbot](../results/chatbot/experimental-release/ARTIFACT_INDEX.md) phân biệt kết quả lưu trữ, kiểm tra hiện vật và [ứng dụng đang phát triển](DEMO.md).
+
+## Ghi nhận lịch sử ngày 17/12/2026
 
 SG-STR v1.1 là phương pháp chính thức của đồ án. v1.0 là phiên bản ban đầu và đối chứng cho cải tiến số dư đầu kỳ. Pipeline RQ1/RQ2 dùng SG-STR để đối chiếu truy hồi và độ đầy đủ bằng chứng. [Lệnh chạy](../README.md)
 

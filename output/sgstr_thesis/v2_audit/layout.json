@@ -1,0 +1,823 @@
+{
+  "before": {
+    "tables": 38,
+    "pictures": 26,
+    "sections": 3,
+    "parts": [
+      "word/endnotes.xml",
+      "word/header1.xml",
+      "word/header2.xml",
+      "word/footnotes.xml"
+    ],
+    "bookmarks": 287,
+    "fields": 159,
+    "bad": [],
+    "math": [],
+    "images": [
+      "04372b9f2200f7abb6411b4f89c02711b342e497bba0a31f4d3cd2301d5842a6",
+      "e8db0340a55802441be3a8dfe9ceadeeac0f3b82ecf6b0368d1e7ffa84522385",
+      "7945e43e4bdeca1e1b9d2b3e5e8cfcfbc73873c9eb652661c154bc6e4a77a075",
+      "813c076427786f1f939ec2d81cf491a2de6c3ac6397a06a2421bb34d935eb020",
+      "a39838ad0edde16f6003a46ad7bf4619919a68e4e7d002933b9c73c8ea970767",
+      "394f8215228029a1bb9afdba3cf1298a66ed38d2bf82e61979453c851586c846",
+      "69ac79d7c0c95a870d1d8e926f23ddfa2329c022ae3af648f7a81c8c8abeef35",
+      "4ec6e9639a7d4b17e6cec1a6f8d183ebe94b76af4998d52b9a80473fcfb018e4",
+      "2b88b250018887287606771265800877342d7cfc0d7b888a91a54422f5fee9df",
+      "9b1e435e74be43e6718822c9a4efb2221d54aba3e89e352005d8b196d2ba5e42",
+      "938f784ef17177210bf31f044bc99fcc94ca148bcd19f98a8508da9c9af771f7",
+      "9dc91efc6d5031eb107d714f3fb6e863b328b4ba5a88c8ae6c1c2c6352b76c04",
+      "bd312a755ef477b3ad64a613d985ede40ed19aededee465f4fdba83362769113",
+      "4de63d5ce8adee7870a7bcb84f85aed47e1bbc1e9d5a3bc87fec0d60d6cd62e3",
+      "44d72eaa1e4bf5ed7dc08c46dc4b105227fbb69fb57f0d96a7fa521ab1422c6d",
+      "a98de7c8c3b46306d33d67a58f18a77b8047d7a09e2adaa2f75abbfefe253ed8",
+      "9ca35572ab25cfaa76d15a2f87c650431521cce920b767764cb8a909da9f0589",
+      "0188dcaccfca62610ce0e53f7134276b390d56b143d8907d95dbece57e1dd9c2",
+      "28911bdcc4284844314fe4dbfcb99d36ac870407687dae181fb5cbe30e123dec",
+      "8032e3dac79933865118b9f9b6a5c5bb8a96e7865981473f559afa5bdfbb0e20",
+      "b8c7f5676b8fa35312dfd9091dad970126ff4b9c3ee9ef00116ab0461d931f5f",
+      "4f43587f65a0d9578fde25b068e1e61b81d730ad0b4f123c3d314539952d23c8",
+      "94bfb1bbffdb2a4e15a0691889948bdfaad160bea82695dc1e5796e36e2b28f2",
+      "783a308bec98c03d579e7177262e48018682df9d0a473ee5d458caeec4fa0e3e",
+      "f59388e171e8802b6cf033b81f51ec32e2d699ecea668a40a4f504062e917e50"
+    ],
+    "badlabels": [],
+    "badsections": [
+      "5.6"
+    ],
+    "flags": []
+  },
+  "after": {
+    "tables": 38,
+    "pictures": 27,
+    "sections": 3,
+    "parts": [
+      "word/endnotes.xml",
+      "word/header1.xml",
+      "word/header2.xml",
+      "word/footnotes.xml"
+    ],
+    "bookmarks": 307,
+    "fields": 179,
+    "bad": [],
+    "math": [],
+    "images": [
+      "04372b9f2200f7abb6411b4f89c02711b342e497bba0a31f4d3cd2301d5842a6",
+      "e8db0340a55802441be3a8dfe9ceadeeac0f3b82ecf6b0368d1e7ffa84522385",
+      "7945e43e4bdeca1e1b9d2b3e5e8cfcfbc73873c9eb652661c154bc6e4a77a075",
+      "813c076427786f1f939ec2d81cf491a2de6c3ac6397a06a2421bb34d935eb020",
+      "a39838ad0edde16f6003a46ad7bf4619919a68e4e7d002933b9c73c8ea970767",
+      "394f8215228029a1bb9afdba3cf1298a66ed38d2bf82e61979453c851586c846",
+      "69ac79d7c0c95a870d1d8e926f23ddfa2329c022ae3af648f7a81c8c8abeef35",
+      "4ec6e9639a7d4b17e6cec1a6f8d183ebe94b76af4998d52b9a80473fcfb018e4",
+      "2b88b250018887287606771265800877342d7cfc0d7b888a91a54422f5fee9df",
+      "be2bc45c025ec70faf332355820e39e20860bdee2874d06d202b5574984fcc5b",
+      "9b1e435e74be43e6718822c9a4efb2221d54aba3e89e352005d8b196d2ba5e42",
+      "938f784ef17177210bf31f044bc99fcc94ca148bcd19f98a8508da9c9af771f7",
+      "9dc91efc6d5031eb107d714f3fb6e863b328b4ba5a88c8ae6c1c2c6352b76c04",
+      "bd312a755ef477b3ad64a613d985ede40ed19aededee465f4fdba83362769113",
+      "4de63d5ce8adee7870a7bcb84f85aed47e1bbc1e9d5a3bc87fec0d60d6cd62e3",
+      "44d72eaa1e4bf5ed7dc08c46dc4b105227fbb69fb57f0d96a7fa521ab1422c6d",
+      "a98de7c8c3b46306d33d67a58f18a77b8047d7a09e2adaa2f75abbfefe253ed8",
+      "9ca35572ab25cfaa76d15a2f87c650431521cce920b767764cb8a909da9f0589",
+      "0188dcaccfca62610ce0e53f7134276b390d56b143d8907d95dbece57e1dd9c2",
+      "28911bdcc4284844314fe4dbfcb99d36ac870407687dae181fb5cbe30e123dec",
+      "8032e3dac79933865118b9f9b6a5c5bb8a96e7865981473f559afa5bdfbb0e20",
+      "b8c7f5676b8fa35312dfd9091dad970126ff4b9c3ee9ef00116ab0461d931f5f",
+      "4f43587f65a0d9578fde25b068e1e61b81d730ad0b4f123c3d314539952d23c8",
+      "94bfb1bbffdb2a4e15a0691889948bdfaad160bea82695dc1e5796e36e2b28f2",
+      "783a308bec98c03d579e7177262e48018682df9d0a473ee5d458caeec4fa0e3e",
+      "f59388e171e8802b6cf033b81f51ec32e2d699ecea668a40a4f504062e917e50"
+    ],
+    "badlabels": [],
+    "badsections": [],
+    "flags": []
+  },
+  "pages": [
+    [
+      1,
+      "TỔNG LIÊN ĐOÀN LAO ĐỘNG VIỆT NAM TRƯỜNG ĐẠI HỌ",
+      "HUẬT PHẦN MỀM THÀNH PHỐ HỒ CHÍ MINH, NĂM 2026",
+      284
+    ],
+    [
+      2,
+      "TỔNG LIÊN ĐOÀN LAO ĐỘNG VIỆT NAM TRƯỜNG ĐẠI HỌ",
+      " LÊ ANH CƯỜNG THÀNH PHỐ HỒ CHÍ MINH, NĂM 2026",
+      343
+    ],
+    [
+      3,
+      "i LỜI CẢM ƠN Chúng em trân trọng cảm ơn PGS.TS",
+      "ăm 2026 Các tác giả (Ký tên và ghi rõ họ tên)",
+      591
+    ],
+    [
+      4,
+      "ii Công trình được hoàn thành tại Trường Đại h",
+      "CH HỘI ĐỒNG TRƯỞNG KHOA ………………………… …………………………",
+      487
+    ],
+    [
+      5,
+      "iii LỜI CAM ĐOAN CÔNG TRÌNH ĐƯỢC HOÀN THÀNH TẠ",
+      "ăm 2026 Các tác giả (Ký tên và ghi rõ họ tên)",
+      952
+    ],
+    [
+      6,
+      "iv Xây dựng hệ thống hỏi đáp báo cáo tài chính",
+      "hái quát sang báo cáo mới còn cần kiểm chứng.",
+      1525
+    ],
+    [
+      7,
+      "v Development of a Vietnamese Financial Report",
+      "ralization to new reports remains unverified.",
+      1673
+    ],
+    [
+      8,
+      "vi MỤC LỤC CHƯƠNG 1. MỞ ĐẦU ..................",
+      ".......................................... 26",
+      3093
+    ],
+    [
+      9,
+      "vii 4.2.5. Ví dụ đối chiếu và giới hạn áp dụng",
+      ".......................................... 57",
+      3191
+    ],
+    [
+      10,
+      "viii 5.3.2. Kết quả Coverage và Sufficiency ..",
+      ".......................................... 83",
+      3351
+    ],
+    [
+      11,
+      "ix A.8.1. Dữ liệu cần bàn giao ...............",
+      "......................................... 104",
+      2685
+    ],
+    [
+      12,
+      "x DANH MỤC HÌNH VẼ Hình 1.1. Ví dụ giá trị còn",
+      ".......................................... 94",
+      2475
+    ],
+    [
+      13,
+      "xi DANH MỤC BẢNG BIỂU Bảng 2.1. Liên hệ giữa c",
+      "phiên bản ................................ 88",
+      2882
+    ],
+    [
+      14,
+      "xii Bảng B.3. V1.0 và v1.1 theo nhóm tiêu đề t",
+      "và TTC trên Adaptation test .............. 97",
+      762
+    ],
+    [
+      15,
+      "xiii DANH MỤC CÁC CHỮ VIẾT TẮT Viết tắt Diễn g",
+      "d Mapping Exact Match, khớp ánh xạ giá trị–kỳ",
+      1080
+    ],
+    [
+      16,
+      "1 CHƯƠNG 1. MỞ ĐẦU Một câu hỏi về doanh thu qu",
+      "ì sao hai giá trị thuộc hai khoảng khác nhau.",
+      1554
+    ],
+    [
+      17,
+      "2 Hình 1.1. Ví dụ giá trị còn nguyên nhưng thi",
+      "đợt phản ánh phiên bản và dữ liệu tại mốc đó.",
+      1301
+    ],
+    [
+      18,
+      "3 1.3. Đối tượng và phạm vi Đối tượng là hệ th",
+      " lập Final v1, kiểm tra PDF sau khi chấm, can",
+      1774
+    ],
+    [
+      19,
+      "4 thiệp bằng chứng tại ca đã chọn và hồi quy t",
+      " giao thức tái lập và các phân tích chi tiết.",
+      740
+    ],
+    [
+      20,
+      "5 CHƯƠNG 2. TỔNG QUAN NGHIÊN CỨU LIÊN QUAN Để ",
+      "oảng khác nhau dù chuỗi nhận dạng giống nhau.",
+      1928
+    ],
+    [
+      21,
+      "6 Trên tài liệu nghiệp vụ, Global Table Extrac",
+      " thể được chuẩn hóa thành một ngày điểm. Việc",
+      1745
+    ],
+    [
+      22,
+      "7 dùng ngày đó làm đầu mút của một RANGE còn c",
+      "hi có trình bày lại hoặc phân loại lại số dư.",
+      1900
+    ],
+    [
+      23,
+      "8 2.6. Khoảng trống nghiên cứu và hướng tiếp c",
+      "học và nhãn cấu trúc phục vụ trích xuất bảng.",
+      1628
+    ],
+    [
+      24,
+      "9 Công trình Đầu vào → đầu ra Tín hiệu và mục ",
+      "m tra các yêu cầu này trên benchmark đã khóa.",
+      1613
+    ],
+    [
+      25,
+      "10 Các nghiên cứu trên cho thấy việc nhận diện",
+      "các quan hệ này và xác định cách đo sai lệch.",
+      262
+    ],
+    [
+      26,
+      "11 CHƯƠNG 3. CƠ SỞ LÝ THUYẾT VÀ MÔ HÌNH BÀI TO",
+      ", N Hàm chỉ báo và số dòng đủ điều kiện chấm.",
+      1386
+    ],
+    [
+      27,
+      "12 3.2. Mô hình kỳ và phạm vi bằng chứng Miền ",
+      "ập {2024, 2025}. Nếu kiểm tra nguồn đạt, phép",
+      1681
+    ],
+    [
+      28,
+      "13 quyết định theo tập vẫn có thể trả KEEP_VER",
+      "DF có mẫu số xác định rồi lấy trung bình đều.",
+      1828
+    ],
+    [
+      29,
+      "14 Precision trên các dòng RECONCILE chỉ dùng ",
+      "ng, thứ tự cột và kỳ báo cáo hoặc kỳ so sánh.",
+      1465
+    ],
+    [
+      30,
+      "15 3.6. Biểu diễn căn cứ theo giá trị Trong bá",
+      "hương 4 và cách diễn giải kết quả ở Chương 5.",
+      1223
+    ],
+    [
+      31,
+      "16 CHƯƠNG 4. THIẾT KẾ VÀ TRIỂN KHAI HỆ THỐNG H",
+      "ạng không tạo thêm đoạn chưa được trích xuất.",
+      1695
+    ],
+    [
+      32,
+      "17 4.1.2. Luồng dữ liệu và kiểm soát đầu vào V",
+      "áp án hoặc nhãn hỗ trợ làm tín hiệu xếp hạng.",
+      1180
+    ],
+    [
+      33,
+      "18 Hình 4.1. Luồng xử lý dùng chung và ba điểm",
+      "hạm vi tiêu đề (HSV/C8), kiểm tra xung đột kỳ",
+      904
+    ],
+    [
+      34,
+      "19 (TCC/C7) và ra quyết định có chọn lọc. Hình",
+      "kỳ trích xuất Quyết định, kỳ cuối và dấu vết.",
+      1097
+    ],
+    [
+      35,
+      "20 Trong tệp dữ liệu, chunk_id là khóa nối dòn",
+      "uan hệ giữa các giá trị và tiêu đề thời gian.",
+      1590
+    ],
+    [
+      36,
+      "21 Tạo và chấm ứng viên B — Độ khớp vị trí. So",
+      "ổ V đã chọn. L = q(fold(ℓc), fold(ℓr)) (4.1c)",
+      1363
+    ],
+    [
+      37,
+      "22 T — Độ giống tên bảng. Dùng cùng hàm q trên",
+      "ọn sai trong số dòng được chấp nhận từ 16/874",
+      1817
+    ],
+    [
+      38,
+      "23 (1,83%) xuống 8/854 (0,94%), nhưng số chấp ",
+      " “Lũy kế”, E2 cần quan hệ cột và căn cứ về kỳ",
+      1315
+    ],
+    [
+      39,
+      "24 báo cáo. Việc chuyển từ kỳ hiện tại sang kỳ",
+      "ION_UNDEFINED, TEMPORAL_SEMANTICS_UNRESOLVED,",
+      1859
+    ],
+    [
+      40,
+      "25 HEADER_CONTEXT_INCOMPLETE), pipeline thử V3",
+      "Ngày tại tiêu đề cha cần thêm căn cứ cho thấy",
+      1850
+    ],
+    [
+      41,
+      "26 tiêu đề bao phủ đúng ordinal của cột. Căn c",
+      " xạ theo index khi đủ dữ kiện theo giao thức.",
+      1806
+    ],
+    [
+      42,
+      "27 Khả năng áp dụng và công bố nguyên tử Gate ",
+      "ng một cột “Lũy kế”, tập gán khác tập kỳ vọng",
+      1922
+    ],
+    [
+      43,
+      "28 và C8 chặn đề xuất. Ngay khi ba tập bằng nh",
+      "ào rỗng. Trace ghi E1 chọn đúng dòng với điểm",
+      1533
+    ],
+    [
+      44,
+      "29 0,978873. Tên báo cáo và kỳ tài chính kết t",
+      "test. Theo thứ tự trái sang phải, hai cột ghi",
+      1060
+    ],
+    [
+      45,
+      "30 12.509.838 và 13.075.066 triệu đồng. Cột cu",
+      "êu đề báo cáo chính xác lập phạm vi đối chiếu",
+      892
+    ],
+    [
+      46,
+      "31 (PRIMARY_STATEMENT_HEADER). Mệnh đề so sánh",
+      "ỗ trợ đối chiếu lỗi sau khi đóng băng đầu ra.",
+      1571
+    ],
+    [
+      47,
+      "32 Bảng 4.5. Một số trường dấu vết của ca DHM ",
+      "uired_fields chỉ định các trường cần so khớp.",
+      1386
+    ],
+    [
+      48,
+      "33 BM25 chỉ dùng văn bản để tạo tập ứng viên. ",
+      "cùng PDF chỉ là căn cứ để tiếp tục đối chiếu.",
+      1822
+    ],
+    [
+      49,
+      "34 Khi kiểm tra nguồn, người gán nhãn đối chiế",
+      "hai giá trị cùng căn cứ xác định kỳ hay chưa.",
+      1757
+    ],
+    [
+      50,
+      "35 4.4. Gán nhãn và đánh giá độ đầy đủ của bằn",
+      " đóng góp cụ thể đã xác lập, dù chưa tìm được",
+      1911
+    ],
+    [
+      51,
+      "36 nhóm hoàn chỉnh hoặc đã có một đoạn FULL kh",
+      "cáo, phạm vi, ngày và đơn vị. Nhóm có thể chỉ",
+      1802
+    ],
+    [
+      52,
+      "37 có một chunk nếu mọi điều kiện suy luận nằm",
+      "nếu checksum bắt buộc hoặc corpus không khớp.",
+      1834
+    ],
+    [
+      53,
+      "38 4.4.4. Chỉ số và chế độ chấm RQ2 Với Top k ",
+      "n thiếu để người dùng kiểm tra từng kết luận.",
+      1601
+    ],
+    [
+      54,
+      "39 4.5. Xây dựng hệ thống hỏi đáp báo cáo tài ",
+      "iệu và trang để có thể đối chiếu với bản gốc.",
+      1041
+    ],
+    [
+      55,
+      "40 Giao diện theo dõi tiến độ xử lý nền. Người",
+      "dư tại ngày chốt khác với dòng tiền trong kỳ.",
+      1715
+    ],
+    [
+      56,
+      "41 Hai cột cùng mang năm 2026 có thể lần lượt ",
+      " lại mà không chặn các chỉ tiêu đã đủ căn cứ.",
+      1858
+    ],
+    [
+      57,
+      "42 4.5.8. Giao diện và chức năng ứng dụng Ngườ",
+      "minh họa giao diện tại đợt kiểm thử được lưu.",
+      586
+    ],
+    [
+      58,
+      "43 CHƯƠNG 5. THỰC NGHIỆM VÀ ĐÁNH GIÁ HỆ THỐNG ",
+      "Các dòng đủ điều kiện có ID ghép cặp đã khóa.",
+      1294
+    ],
+    [
+      59,
+      "44 Gold được xây dựng ở cấp giá trị, giữ liên ",
+      "suy luận và 3.621 dòng được chấm trên 41 PDF.",
+      1343
+    ],
+    [
+      60,
+      "45 Phân tập ở cấp tệp trước khi áp dụng phương",
+      "đếm và giới hạn về số người gán nhãn độc lập.",
+      1844
+    ],
+    [
+      61,
+      "46 Ba hình sau tách thống kê theo dòng, loại k",
+      "ị là ánh xạ giá trị–kỳ của dòng đủ điều kiện.",
+      440
+    ],
+    [
+      62,
+      "47 Hình 5.4. Kết quả kiểm toán nhãn và nhật ký",
+      "antic V3, Pre-HSV và SG-STR v1.1 dùng cùng họ",
+      1249
+    ],
+    [
+      63,
+      "48 resolver V2 với V3 dự phòng có điều kiện. V",
+      "header tường minh nằm ngoài phép so sánh này.",
+      1469
+    ],
+    [
+      64,
+      "49 5.1.3. Kết quả phát triển và lựa chọn trước",
+      "hiên cứu, bên cạnh đánh giá độc lập Final v1.",
+      1803
+    ],
+    [
+      65,
+      "50 Bảng 5.3. Sáu cấu hình trên Development the",
+      "con cho thấy nên báo cáo mẫu số cùng độ đúng.",
+      1402
+    ],
+    [
+      66,
+      "51 5.1.4. Kết quả độc lập trên Final v1 Bảng 5",
+      "inal v1 chính thức, biểu đồ so sánh cấu hình.",
+      652
+    ],
+    [
+      67,
+      "52 SG-STR v1.1 đạt 1.531/3.621 dòng đúng theo ",
+      "5%) 484/532 (90,98%) Dòng RECONCILE sai 46 48",
+      1157
+    ],
+    [
+      68,
+      "53 Hình 5.6. Precision và coverage công bố trê",
+      " v1.0 44,06% 44,02% SG-STR v1.1 42,60% 42,57%",
+      732
+    ],
+    [
+      69,
+      "54 Bảng 5.8. Số dòng được sửa đúng, sửa sai và",
+      "CILE là 91,35% theo PS-EM và 90,98% theo VPM-",
+      1469
+    ],
+    [
+      70,
+      "55 EM. Vẫn có 46 dòng sai còn sai sau khi sửa ",
+      "hía câu hỏi như Mục 4.3.1. Nhãn liên quan chỉ",
+      1681
+    ],
+    [
+      71,
+      "56 xuất hiện ở bước chấm. Vì vậy, chênh lệch p",
+      " câu giữ nguyên và 0 câu giảm. Trên 75 câu có",
+      1646
+    ],
+    [
+      72,
+      "57 đoạn liên quan trong tập ứng viên, Soft ON ",
+      "số câu đáp ứng đầy đủ mọi yêu cầu bằng chứng.",
+      1287
+    ],
+    [
+      73,
+      "58 Bảng 5.11. Kết quả RQ2 trên bằng chứng có t",
+      " ON cho 55/81. Hard lọc các đoạn chưa thỏa đủ",
+      1627
+    ],
+    [
+      74,
+      "59 provenance và thường dừng tăng sớm, còn Sof",
+      "PDF và có nhiều phép so sánh chưa hiệu chỉnh.",
+      1020
+    ],
+    [
+      75,
+      "60 Hình 5.7. Coverage và Sufficiency theo biểu",
+      " Nguồn: Lượt thực nghiệm RQ2 ngày 24/12/2026.",
+      213
+    ],
+    [
+      76,
+      "61 Hình 5.9. Chênh lệch khi bật SG-STR trên ch",
+      "t quý I/2026 và 12 ca dùng báo cáo công ty mẹ",
+      1042
+    ],
+    [
+      77,
+      "62 FPT quý II/2026. Việc lặp lại hai nguồn đã ",
+      "có phương án hợp lệ nhưng chưa chọn đủ. Tỷ lệ",
+      1841
+    ],
+    [
+      78,
+      "63 40/50 đo phần câu có thể đáp ứng bằng các n",
+      "hồ sơ minh họa của bản báo cáo tháng 12/2026.",
+      1009
+    ],
+    [
+      79,
+      "64 Hình 5.11. Hai lượt hỏi với cùng PDF và câu",
+      " gọi mô hình bằng 0. Kết quả gồm cả những câu",
+      784
+    ],
+    [
+      80,
+      "65 đã dùng để điều chỉnh chương trình và không",
+      "ế độ. DBC mất số ở dòng tổng, LBM bị tách cột",
+      1688
+    ],
+    [
+      81,
+      "66 và VTD bị sai tên dòng. Khi sàng lọc năm tr",
+      "167.327 và 1.300.000.000 VND. Tổng không khớp",
+      1765
+    ],
+    [
+      82,
+      "67 khiến bộ kiểm tra chỉ giữ vị trí nguồn. Dấu",
+      " thiếu định danh đủ để đếm người gán nhãn độc",
+      1894
+    ],
+    [
+      83,
+      "68 lập và thiếu các lượt gán song song để tính",
+      "l v2; kết quả đánh giá chính đến từ Final v1.",
+      1837
+    ],
+    [
+      84,
+      "69 Về ứng dụng, việc tự phân tích câu hỏi có t",
+      "ng lượt trên đúng phiên bản phần mềm ban đầu.",
+      390
+    ],
+    [
+      85,
+      "70 CHƯƠNG 6. KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN 6.1.",
+      "i quy tháng 12/2026, Demo ON đáp ứng 68/68 ca",
+      1765
+    ],
+    [
+      86,
+      "71 tự động trên hai PDF FPT mà không gọi mô hì",
+      "à hành vi khi hệ thống cần người dùng làm rõ.",
+      1686
+    ],
+    [
+      87,
+      "72 DANH MỤC TÀI LIỆU THAM KHẢO Tiếng Việt Công",
+      "ger. https://doi.org/10.1007/3-540-44503-X_20",
+      1378
+    ],
+    [
+      88,
+      "73 Chang, A. X., & Manning, C. D. (2012). SUTi",
+      "to table question-answering on business table",
+      1724
+    ],
+    [
+      89,
+      "74 images. In Proceedings of the IEEE/CVF Wint",
+      "ontext. In Proceedings of the IEEE/CVF Winter",
+      1679
+    ],
+    [
+      90,
+      "75 Conference on Applications of Computer Visi",
+      "dự án]. docs/ARCHITECTURE.md và docs/DEMO.md.",
+      1097
+    ],
+    [
+      91,
+      "76 PHỤ LỤC A. HƯỚNG DẪN TÁI LẬP VÀ KIỂM TRA A.",
+      "txt. Đối chiếu danh sách gói thực tế với bảng",
+      1570
+    ],
+    [
+      92,
+      "77 runtime trong PREDICTION_FREEZE_MANIFEST.js",
+      "tham chiếu vị trí lưu trữ tại thời điểm khóa.",
+      1321
+    ],
+    [
+      93,
+      "78 Bảng A.1. Hồ sơ phục vụ tái lập Hồ sơ Đường",
+      "chính sách loại trừ, do đó 3.621 × 5 = 18.105",
+      1435
+    ],
+    [
+      94,
+      "79 bản ghi chấm. Phần chênh 240 lượt chính là ",
+      " 153 Development test · B 421 / 421 0 / 0 159",
+      1468
+    ],
+    [
+      95,
+      "80 Tập con và cấu hình Đúng PS / VPM Sai PS / ",
+      " PASS Đối chiếu bằng chứng SPDI KAD FAIL FAIL",
+      1073
+    ],
+    [
+      96,
+      "81 A.6. Hồ sơ gán nhãn và phân xử Gold Final v",
+      "tổng hợp đủ 48 dòng loại theo danh sách khóa.",
+      1329
+    ],
+    [
+      97,
+      "82 Bảng A.4. Phân loại 48 dòng bị loại khỏi mẫ",
+      "% và 97,5% của các chênh lệch tạo khoảng ghép",
+      1515
+    ],
+    [
+      98,
+      "83 cặp. Cách này giữ nguyên nhóm dòng đi cùng ",
+      ".cmd run build --prefix apps/chatbot/frontend",
+      1665
+    ],
+    [
+      99,
+      "84 python main.py chatbot Mở giao diện cục bộ ",
+      "nh viên của ít nhất một nhóm cho từng đơn vị.",
+      1680
+    ],
+    [
+      100,
+      "85 A.9.4. Cấu hình sinh câu trả lời Các lượt D",
+      "p, chưa phải đánh giá ngữ nghĩa toàn bộ nhóm.",
+      1309
+    ],
+    [
+      101,
+      "86 A.9.7. Hướng dẫn tái lập thực nghiệm Đối ch",
+      "python output/sgstr_thesis/v2_audit/verify.py",
+      538
+    ],
+    [
+      102,
+      "87 PHỤ LỤC B. PHÂN TÍCH CHI TIẾT BENCHMARK SG-",
+      " B.1 và Bảng B.2 trình bày kết quả theo nhóm.",
+      1364
+    ],
+    [
+      103,
+      "88 Hình B.1. So sánh v1.0 và v1.1 theo nhóm ti",
+      "ỳ” trong Hình B.1 là hợp của ba nhóm còn lại.",
+      1015
+    ],
+    [
+      104,
+      "89 Bảng B.3. V1.0 và v1.1 theo nhóm tiêu đề tr",
+      "là −79/3.621, tương ứng −2,18 điểm phần trăm.",
+      1388
+    ],
+    [
+      105,
+      "90 Bootstrap ghép cặp dùng 20.000 lần lấy mẫu.",
+      " can thiệp chỉ truyền quan sát nguồn ở trường",
+      1784
+    ],
+    [
+      106,
+      "91 đã cho phép, chẳng hạn văn bản header, bbox",
+      "nguồn chưa đủ để xác định kỳ. H2 là thông tin",
+      1586
+    ],
+    [
+      107,
+      "92 có trên nguồn nhưng mất hoặc sai sau trích ",
+      "ợt mở rộng ghi 11 gói được gửi, 7 gói áp dụng",
+      1551
+    ],
+    [
+      108,
+      "93 và 4 gói bị parser từ chối. Đối chiếu không",
+      "sửa riêng token “pau” vẫn cho 0 vùng. Kết quả",
+      1018
+    ],
+    [
+      109,
+      "94 quan sát xác định giới hạn giao diện nhận d",
+      "y cả khi vị trí mục tiêu đã biết. Kết quả tập",
+      1075
+    ],
+    [
+      110,
+      "95 trung ở các anchor và nhóm dòng đã kiểm tra",
+      "ày được giữ trong kiểm tra theo Gold đã khóa.",
+      1561
+    ],
+    [
+      111,
+      "96 Kiểm thử thành phần và ma trận lựa chọn TTC",
+      "Kết quả theo quy tắc khóa là giữ BASE (v1.1).",
+      1548
+    ],
+    [
+      112,
+      "97 Bảng B.10. Các số đếm xếp hạng của BASE và ",
+      " chí đã khóa. ↑ ưu tiên tăng, ↓ ưu tiên giảm.",
+      366
+    ],
+    [
+      113,
+      "98 PHỤ LỤC C. DANH MỤC CHÚ GIẢI MÃ KỸ THUẬT Cá",
+      "giải được và thuộc phạm vi phục hồi cho phép.",
+      1434
+    ],
+    [
+      114,
+      "99 V2_FAIL_TARGETED_RECOVERY_ATTEMPTED — Hệ th",
+      "ề cha. Ví dụ FRT ở Mục 4.2.5 dẫn đến ABSTAIN.",
+      1396
+    ],
+    [
+      115,
+      "100 KEEP_VERIFIED — Bằng chứng đã qua kiểm tra",
+      "ng xác minh độc lập. C8 đối chiếu ba tập này.",
+      1381
+    ],
+    [
+      116,
+      "101 alignment_evidence — Dấu vết liên kết giá ",
+      "ồm lý do dừng và việc thử phương án phục hồi.",
+      1537
+    ],
+    [
+      117,
+      "102 text_similarity, vertical_bbox_score, tota",
+      "rực tiếp, đoạn nối văn bản và mảnh ngữ nghĩa.",
+      1468
+    ],
+    [
+      118,
+      "103 PS-EM, VPM-EM — Khớp chính xác tập kỳ và k",
+      "EX2-C01 là ca đối chứng của phép thử thứ hai.",
+      1457
+    ],
+    [
+      119,
+      "104 H1, H2, H3, H4 — Bốn giả thuyết lỗi lần lư",
+      "áo kiểm thử việc tiếp tục nhiệm vụ hội thoại.",
+      1283
+    ],
+    [
+      120,
+      "105 DIAGNOSTIC_ACCOUNTING, EXCLUSION_ACCOUNTIN",
+      " đủ của bằng chứng theo câu và theo cấu hình.",
+      1320
+    ],
+    [
+      121,
+      "106 RQ1_TOP100_ANNOTATION_REPORT — Báo cáo gán",
+      "và thư mục đánh giá hồi quy của hai cải tiến.",
+      409
+    ]
+  ]
+}

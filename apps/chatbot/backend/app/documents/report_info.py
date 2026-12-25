@@ -5,6 +5,29 @@ from src.provenance.query_provenance import QUARTER_RE
 from .finance import plain, quarter_period
 
 
+def _statement_quarter(rows):
+    """Require the same first closing date in two distinct early page headers."""
+    headers = {}
+    for row in rows:
+        page = row.get("page")
+        if page and 2 <= page <= 6:
+            headers.setdefault(page, row["text"][:450])
+    ends = {("31", 3): 1, ("30", 6): 2, ("30", 9): 3, ("31", 12): 4}
+    periods = []
+    for header in headers.values():
+        # OCR may corrupt letters in “Tại ngày … tháng … năm …”. Keep digits exact.
+        match = re.search(
+            r"\bt[a4]i\s+ng\w{2,4}\s+(\d{1,2})\s+th[a-z]{2,5}\s+(\d{1,2})\s+n[ai5]m\s+(20\d{2})\b",
+            plain(header),
+        )
+        if match:
+            quarter = ends.get((match[1], int(match[2])))
+            if not quarter:
+                return None
+            periods.append(f"{match[3]}-Q{quarter}")
+    return periods[0] if len(periods) >= 2 and len(set(periods)) == 1 else None
+
+
 def report_info(name, rows):
     meta = rows[0].get("document_metadata") or {}
     period = meta.get("reporting_period_detail") or meta.get("reporting_period")
@@ -36,6 +59,11 @@ def report_info(name, rows):
     if len(quarters) == 1:
         fill("period", quarters.pop(), "cover")
     fill("company", ticker[1].upper() if ticker else None, "filename")
-    fill("period", f"{quarter[2]}-Q{quarter[1]}" if quarter else None, "filename")
+    file_period = f"{quarter[2]}-Q{quarter[1]}" if quarter else None
+    if (origins.get("period") == "cover" and file_period and fields["period"] != file_period
+            and file_period == _statement_quarter(rows)):
+        fields["period"] = file_period
+        origins["period"] = "statement_headers+filename"
+    fill("period", file_period, "filename")
     fill("scope", "CONSOLIDATED" if "_hopnhat" in name or "_hop_nhat" in name else "SEPARATE" if "_congtyme" in name else None, "filename")
     return dict(**fields, origins=origins)

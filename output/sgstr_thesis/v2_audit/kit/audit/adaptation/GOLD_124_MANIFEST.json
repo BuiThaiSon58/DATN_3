@@ -1,0 +1,35 @@
+{
+  "status": "BẢN GOLD ADAPTATION HIỆU CHỈNH SAU RÀ SOÁT NGUỒN",
+  "date_local": "2026-11-28",
+  "timezone": "Asia/Saigon",
+  "original_gold": "data/adaptation/gold/value_period_gold.jsonl",
+  "original_gold_sha256": "5be9713a48b01ed1a9a61c0be43f3ebed6d32c4414a4abf1a4163901452f4f86",
+  "prior_revision": "results/begin_period_v1_1/gold_opening_date_review_20261128/value_period_gold.jsonl",
+  "prior_revision_sha256": "b2222692e072028502f06f2a46b5e430c7cbe80d887671ad4216d2e98707de41",
+  "audit": "results/begin_period_v1_1/gold_36_source_reaudit_20261128/GOLD_36_SOURCE_REVIEW.jsonl",
+  "audit_sha256": "f4ef08bd84f14303b422ce610607e5997ba2a0e10e33126692dd3538731d4474",
+  "phase_3_manifest": "results/begin_period_v1_1/phase_3_20261128/PHASE_3_MANIFEST.json",
+  "phase_3_manifest_sha256": "b3e173bde86b217cd09de113f270e90e47969e5755f4accf368c655073b00f66",
+  "value_period_gold_sha256": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7",
+  "additional_change_log_sha256": "148ce8847ff6ad0c908354f871ae26c213d8bb8df44f6d32dca8f4724951fae0",
+  "record_count": 2939,
+  "annotation_status_counts": {
+    "HUMAN_APPROVED": 2923,
+    "EXCLUDED": 16
+  },
+  "additional_changed_mappings": 33,
+  "cumulative_changed_mappings": 124,
+  "additional_changed_by_pdf": {
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat.pdf": 24,
+    "GAS_Baocaotaichinh_6T_2026_Soatxet_Congtyme.pdf": 9
+  },
+  "unresolved_rows_preserved": [
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_010",
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_011",
+    "BID_Baocaotaichinh_6T_2026_Soatxet_Hopnhat_p0045_table_012"
+  ],
+  "ocr_values_changed": false,
+  "evaluation_run": false,
+  "final_accessed": false,
+  "note": "Bản này áp dụng 33 hiệu chỉnh ngày đầu kỳ có căn cứ PDF theo yêu cầu người dùng. Đây là rà soát có mục tiêu sau khi xem kết quả Phase 3. Bản Gold dùng cho Phase 3 và báo cáo Phase 3 vẫn giữ nguyên."
+}

@@ -96,7 +96,9 @@ Mở [127.0.0.1:8000](http://127.0.0.1:8000), chọn **Demo** để chạy cục
 
 ![Chatbot hiển thị bốn giá trị khi tắt SG-STR và chọn đúng doanh thu quý II khi bật SG-STR](docs/assets/chat-fpt.png)
 
-## Kiểm chứng bảng RQ1/RQ2
+## Đối chiếu lịch sử với `--current-gold`
+
+Lệnh sau dùng thứ hạng cũ với nhãn hiện có. Để kiểm chứng bảng chính thức ngày 24/12/2026, dùng `--official` ở trên.
 
 Trong terminal đã kích hoạt môi trường Python, chạy lệnh dưới đây để chấm thứ hạng có sẵn bằng nhãn hiện tại. Lệnh ghi kết quả mới vào `results/rq2/`. Xem [cách đọc số liệu](docs/EXPERIMENTS.md#doi-chieu) để đối chiếu.
 
@@ -115,7 +117,14 @@ python main.py evaluate --run-dir chunk/benchmark/results/rq1_rq2_sgstr_ablation
 | [experiments/](experiments/README.md) và [results/](results/README.md) | Chạy, chấm và phân tích RQ1/RQ2 |
 | [tests/](tests/) | Kiểm thử mã nguồn và tích hợp |
 
+### Nghiên cứu và tái lập
+
+- [Đầu vào và kết quả chính thức](docs/CURRENT_STATE.md)
+- [Chấm lại SG-STR, RQ1 và RQ2](docs/EXPERIMENTS.md)
+- [Hồ sơ chatbot thực nghiệm](results/chatbot/experimental-release/ARTIFACT_INDEX.md) và [cách kiểm tra](results/chatbot/experimental-release/REPRODUCIBILITY.md). Demo ON đạt 68/68 ca tự động trên hai PDF FPT, không gọi mô hình. Các lượt Ollama và bản phát triển được đánh giá riêng.
+
+### Sử dụng và phát triển ứng dụng
+
 - [Cài đặt, kiểm thử và bàn giao](docs/INSTALLATION.md)
 - [Kiến trúc hệ thống và luồng dữ liệu](docs/ARCHITECTURE.md)
-- [Tái lập SG-STR, RQ1 và RQ2](docs/EXPERIMENTS.md)
 - [Demo trên PDF mẫu và tài liệu riêng](docs/DEMO.md)

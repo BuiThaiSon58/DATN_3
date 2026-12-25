@@ -1,0 +1,2967 @@
+{
+  "status": "APPLIED_NOT_FROZEN",
+  "gold_sha256": "777beae49ad724e7fd8de429544c7c1de02ab3a1287daa43286395cc1300981e",
+  "parent_gold_sha256": "c53780cd6b34a55c504ce023851c230f2fb48183a8becb2f4179e60438ff04ba",
+  "parent_worklist_sha256": "34a9e99df1084335b6a3e8c5762c8b15b4fb1d7bba776d941e04e4fb7af177fb",
+  "pending_file_sha256": "6270878e288385b5552346055789b77f858e75db9664009c3bebb9bd6613dfaf",
+  "records": 3669,
+  "counts_after_temporal_only": {
+    "HUMAN_APPROVED": 3629,
+    "EXCLUDED": 40
+  },
+  "counts_after_requested_exclusions": {
+    "HUMAN_APPROVED": 3621,
+    "EXCLUDED": 48
+  },
+  "cumulative_temporal_changes": 174,
+  "changes_outside_approval": 0,
+  "temporal_diff": [
+    {
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-09-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0028_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0033_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0033_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-09-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-09-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_001",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_002",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_003",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_004",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_005",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_006",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_007",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_008",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_009",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_010",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_011",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_012",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_013",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_014",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_015",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_016",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_017",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_018",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_009",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_011",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_012",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_013",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_014",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_015",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_016",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_017",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_002",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_004",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_005",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_006",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_004",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_005",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_002",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_003",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      }
+    },
+    {
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "new_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      }
+    }
+  ],
+  "exclusion_diff": [
+    {
+      "chunk_id": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017_table_002",
+      "case_ids": [
+        "U01",
+        "U02"
+      ],
+      "before": "HUMAN_APPROVED",
+      "after": "EXCLUDED"
+    },
+    {
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_001",
+      "case_ids": [
+        "U09"
+      ],
+      "before": "HUMAN_APPROVED",
+      "after": "EXCLUDED"
+    },
+    {
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_002",
+      "case_ids": [
+        "U10"
+      ],
+      "before": "HUMAN_APPROVED",
+      "after": "EXCLUDED"
+    },
+    {
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_003",
+      "case_ids": [
+        "U11"
+      ],
+      "before": "HUMAN_APPROVED",
+      "after": "EXCLUDED"
+    },
+    {
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_004",
+      "case_ids": [
+        "U12"
+      ],
+      "before": "HUMAN_APPROVED",
+      "after": "EXCLUDED"
+    },
+    {
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_005",
+      "case_ids": [
+        "U13"
+      ],
+      "before": "HUMAN_APPROVED",
+      "after": "EXCLUDED"
+    },
+    {
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_006",
+      "case_ids": [
+        "U14"
+      ],
+      "before": "HUMAN_APPROVED",
+      "after": "EXCLUDED"
+    },
+    {
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_007",
+      "case_ids": [
+        "U15"
+      ],
+      "before": "HUMAN_APPROVED",
+      "after": "EXCLUDED"
+    }
+  ],
+  "adjudication": [
+    {
+      "proposal_id": "G27",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 9,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 6,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G28",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0009_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-09-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 9,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 7,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G29",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0028_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 28,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 8,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G30",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0033_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 33,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 9,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G31",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0033_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-09-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 33,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 10,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G32",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 35,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 11,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G33",
+      "chunk_id": "GMD_Baocaotaichinh_Q3_2026_Hopnhat_p0035_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-09-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 35,
+      "source_pdf": "../../../../../../data/final_test/pdf/GMD_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 12,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G34",
+      "chunk_id": "KDH_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31",
+        "start": null,
+        "end": null
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 13,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_001",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 14,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_002",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 15,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_003",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 16,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_004",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 17,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_005",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 18,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_006",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 19,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_007",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 20,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_008",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 21,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_009",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 22,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_010",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 23,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_011",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 24,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_012",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 25,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_013",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 26,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_014",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 27,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_015",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 28,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_016",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 29,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_017",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T2.jpg",
+      "image_tile": 30,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G35",
+      "chunk_id": "KDH_Baocaotaichinh_Q2_2026_Hopnhat_p0006_table_018",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-06-30",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 6,
+      "source_pdf": "../../../../../../data/final_test/pdf/KDH_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 1,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 2,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 3,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 4,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 5,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 6,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 7,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_007",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 8,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_008",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 9,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_009",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 10,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_010",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 11,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_011",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 12,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_012",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 13,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_013",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 14,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_014",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 15,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_015",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 16,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_016",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 17,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G36",
+      "chunk_id": "MSN_Baocaotaichinh_Q2_2026_Hopnhat_p0008_table_017",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2028-01-01"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 8,
+      "source_pdf": "../../../../../../data/final_test/pdf/MSN_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 18,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G37",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 26,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 19,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "R01",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_002",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 26,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 20,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G38",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0026_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 26,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 21,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "R02",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_004",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 22,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G39",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 23,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "R03",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_005",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 24,
+      "rationale": "PDF in dấu gạch ngang ở dòng phát sinh trong kỳ. Giữ dấu gạch ngang và gán RANGE theo cột kỳ hiện tại, nhất quán với Gold Adaptation.",
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G39",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 25,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "R04",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_006",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 26,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G39",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0031_table_006",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 31,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 27,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G40",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 28,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "R05",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_004",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 29,
+      "rationale": "PDF in dấu gạch ngang ở dòng phát sinh trong kỳ. Giữ dấu gạch ngang và gán RANGE theo cột kỳ hiện tại, nhất quán với Gold Adaptation.",
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G41",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_004",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T3.jpg",
+      "image_tile": 30,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "R06",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_005",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 1,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G41",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0036_table_005",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 36,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 2,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G42",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_001",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-01-01",
+        "start": null,
+        "end": null
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 3,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "R07",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_002",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 4,
+      "rationale": "PDF in dấu gạch ngang ở dòng phát sinh trong kỳ. Giữ dấu gạch ngang và gán RANGE theo cột kỳ hiện tại, nhất quán với Gold Adaptation.",
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G43",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_002",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 5,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "R08",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_003",
+      "value_index": 0,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2026-03-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2026-01-01",
+        "end": "2026-03-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 6,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "proposal_id": "G43",
+      "chunk_id": "VHC_Baocaotaichinh_Q1_2026_Hopnhat_p0037_table_003",
+      "value_index": 1,
+      "old_period": {
+        "type": "POINT_IN_TIME",
+        "date": "2025-12-31"
+      },
+      "proposed_period": {
+        "type": "RANGE",
+        "date": null,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "human_decision": "APPROVE",
+      "assistant_recommendation": "APPROVE",
+      "source_page": 37,
+      "source_pdf": "../../../../../../data/final_test/pdf/VHC_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "source_cell_image": "../evidence/pdf_recheck/T4.jpg",
+      "image_tile": 7,
+      "outcome": "TEMPORAL_CORRECTION",
+      "human_review_basis": "Rà soát PDF theo 13 batch của người dùng. Ảnh ô nguồn và trang nằm trong đề xuất.",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF."
+    },
+    {
+      "id": "U01",
+      "human_decision": "KEEP_UNRESOLVED",
+      "human_note": "Ngày chưa xác minh. Người dùng yêu cầu loại cả chunk khỏi chấm.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf",
+      "physical_page": 17,
+      "chunk_id": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017_table_002",
+      "value_index": 0,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017.jpg"
+      ],
+      "reason": "Định vị dòng dưới mục Cổ phiếu phổ thông, sau các dòng biến động. Hai cột chỉ ghi năm, dòng đích không ghi ngày. Bảng vốn và bảng quỹ kề bên ghi cặp 31/03/2026 và 01/01/2026 nhưng có phạm vi riêng. Chưa đủ căn cứ xác định ngày duy nhất của dòng đích; giữ nhãn hiện có.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nMục II.1 trang 6 xác định niên độ chung 01/01–31/12. Dòng này cần phân biệt với hai ô “cổ phiếu lưu hành đầu năm” đã xác minh riêng.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "+ S6 hrçmg c6 phiêu dang liru hành · 40,000,000",
+      "outcome": "KEEP_UNRESOLVED",
+      "human_review_basis": "Header chỉ ghi năm."
+    },
+    {
+      "id": "U02",
+      "human_decision": "KEEP_UNRESOLVED",
+      "human_note": "Ngày chưa xác minh. Người dùng yêu cầu loại cả chunk khỏi chấm.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026.pdf",
+      "physical_page": 17,
+      "chunk_id": "20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017_table_002",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/20260425___lbm___cbtt_bao_cao_tai_chinh_hop_nhat_quy_1_2026_p0017.jpg"
+      ],
+      "reason": "Định vị dòng dưới mục Cổ phiếu phổ thông, sau các dòng biến động. Hai cột chỉ ghi năm, dòng đích không ghi ngày. Bảng vốn và bảng quỹ kề bên ghi cặp 31/03/2026 và 01/01/2026 nhưng có phạm vi riêng. Chưa đủ căn cứ xác định ngày duy nhất của dòng đích; giữ nhãn hiện có.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nMục II.1 trang 6 xác định niên độ chung 01/01–31/12. Dòng này cần phân biệt với hai ô “cổ phiếu lưu hành đầu năm” đã xác minh riêng.",
+      "current_period": "POINT_IN_TIME 2024-12-31",
+      "source_value_and_label": "+ S6 hrçmg c6 phiêu dang liru hành · 40,000,000",
+      "outcome": "KEEP_UNRESOLVED",
+      "human_review_basis": "Header chỉ ghi năm."
+    },
+    {
+      "id": "U03",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+      "physical_page": 43,
+      "chunk_id": "CII_Baocaotaichinh_Q2_2026_Hopnhat_p0043_table_001",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q2_2026_Hopnhat_p0043.jpg",
+        "../evidence/CII_Baocaotaichinh_Q2_2026_Hopnhat_p0019.jpg",
+        "../evidence/CII_Baocaotaichinh_Q2_2026_Hopnhat_p0042.jpg"
+      ],
+      "reason": "Cột Kỳ trước có số mở đầu (270.431.891.753); trang 19 xác định kỳ so sánh sáu tháng đến 30/06/2025. Trang 42 neo số so sánh BCTHTC 31/12/2025 cho đầu kỳ của kỳ này; không xác định ngày tham chiếu duy nhất của số dư kỳ trước.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+      "current_period": "POINT_IN_TIME 2025-01-01",
+      "source_value_and_label": "S4 du đầu ky · (270.431.891.753)",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "CII Q2 tr.17,43 xác định kỳ so sánh sáu tháng năm 2025.",
+      "evidence_correction": {
+        "physical_pages": [
+          17,
+          43
+        ],
+        "physical_page_17_image": "../evidence/CII_Q2_2026_G19_p0017_adjudication.jpg",
+        "note": "Trang 17 là căn cứ kỳ kế toán. Trang 43 là bảng đích."
+      }
+    },
+    {
+      "id": "U04",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 11,
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0011_table_003",
+      "value_index": 0,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0011.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0010.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0019.jpg",
+        "../evidence/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0005.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+      ],
+      "reason": "Trang 19 giới hạn kỳ lưu chuyển tiền tệ là chín tháng. Mã 110 BCTHTC trang 5 bằng số dư này và phần VIII.4 xác nhận ngày của số BCTHTC trình bày lại. Mục VIII.4 không ghi ngày của dòng 60 LCTT. Căn cứ hiện tại chưa phân biệt duy nhất ngày tham chiếu cuối năm với mốc bắt đầu kỳ LCTT.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+      "current_period": "POINT_IN_TIME 2026-01-01",
+      "source_value_and_label": "Tiền và tương đương tiền đầu kỳ · 775.255.690.185",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "CII Q3 tr.19 và trang đích xác định đầu kỳ theo vai trò dòng và kỳ kế toán."
+    },
+    {
+      "id": "U05",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 11,
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0011_table_003",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0011.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0010.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0019.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+      ],
+      "reason": "Cột kỳ so sánh của LCTT là chín tháng kết thúc ngày 30/09/2025. Không thấy ngày cụ thể cho số dư đầu kỳ của kỳ so sánh; bảng VIII.4 là BCTHTC 31/12/2025.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+      "current_period": "POINT_IN_TIME 2025-01-01",
+      "source_value_and_label": "Tiền và tương đương tiền đầu kỳ · 1.351.810.461.900",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "CII Q3 tr.19 và trang đích xác định đầu kỳ theo vai trò dòng và kỳ kế toán."
+    },
+    {
+      "id": "U06",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 41,
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0041_table_001",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0041.jpg",
+        "../evidence/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0005.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+      ],
+      "reason": "Cột kỳ trước trong bảng biến động là kỳ so sánh riêng. BCTHTC cuối 2025 và cột Số đầu kỳ của bảng phía trên chỉ neo đầu kỳ của kỳ này.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+      "current_period": "POINT_IN_TIME 2025-01-01",
+      "source_value_and_label": "Số dư đầu kỳ · (61.897.927.638)",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "CII Q3 tr.19 và trang đích xác định đầu kỳ theo vai trò dòng và kỳ kế toán."
+    },
+    {
+      "id": "U07",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 45,
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0045_table_001",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0045.jpg",
+        "../evidence/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0006.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+      ],
+      "reason": "Số đầu kỳ trước trùng với kỳ này, nhưng bảng theo dõi hai kỳ khác nhau và không ghi ngày mở kỳ trước. VIII.4 chỉ định ngày so sánh của BCTHTC.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+      "current_period": "POINT_IN_TIME 2025-01-01",
+      "source_value_and_label": "Số dư đầu kỳ · (24.688.430.000)",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "CII Q3 tr.19 và trang đích xác định đầu kỳ theo vai trò dòng và kỳ kế toán."
+    },
+    {
+      "id": "U08",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 58,
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0058_table_003",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0058.jpg",
+        "../evidence/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0006.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+      ],
+      "reason": "Kỳ trước trong bảng biến động không có ngày mở kỳ rõ ràng. Mã 252 và phần VIII.4 chỉ neo số dư đầu kỳ của kỳ này.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+      "current_period": "POINT_IN_TIME 2025-01-01",
+      "source_value_and_label": "Số dư đầu kỳ · 2.716.021.811.146",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "CII Q3 tr.19 và trang đích xác định đầu kỳ theo vai trò dòng và kỳ kế toán."
+    },
+    {
+      "id": "U09",
+      "human_decision": "KEEP_UNRESOLVED",
+      "human_note": "Ngày chưa xác minh. Người dùng yêu cầu loại cả chunk khỏi chấm.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 85,
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_001",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+      ],
+      "reason": "Bảng cam kết cho thuê và bảng trình bày lại BCTHTC ở VIII.4 là hai phạm vi riêng. Không thấy ngày duy nhất cho cột Số đầu kỳ của VIII.2.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+      "current_period": "POINT_IN_TIME 2026-01-01",
+      "source_value_and_label": "Trong vòng một năm · 79.378.686.100",
+      "outcome": "KEEP_UNRESOLVED",
+      "human_review_basis": "Bảng cam kết cho thuê chưa phân biệt 31/12 với 01/01."
+    },
+    {
+      "id": "U10",
+      "human_decision": "KEEP_UNRESOLVED",
+      "human_note": "Ngày chưa xác minh. Người dùng yêu cầu loại cả chunk khỏi chấm.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 85,
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_002",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+      ],
+      "reason": "Bảng cam kết cho thuê và bảng trình bày lại BCTHTC ở VIII.4 là hai phạm vi riêng. Không thấy ngày duy nhất cho cột Số đầu kỳ của VIII.2.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+      "current_period": "POINT_IN_TIME 2026-01-01",
+      "source_value_and_label": "Từ năm thứ hai đến năm thứ năm · 210.434.821.829",
+      "outcome": "KEEP_UNRESOLVED",
+      "human_review_basis": "Bảng cam kết cho thuê chưa phân biệt 31/12 với 01/01."
+    },
+    {
+      "id": "U11",
+      "human_decision": "KEEP_UNRESOLVED",
+      "human_note": "Ngày chưa xác minh. Người dùng yêu cầu loại cả chunk khỏi chấm.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 85,
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_003",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+      ],
+      "reason": "Bảng cam kết cho thuê và bảng trình bày lại BCTHTC ở VIII.4 là hai phạm vi riêng. Không thấy ngày duy nhất cho cột Số đầu kỳ của VIII.2.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+      "current_period": "POINT_IN_TIME 2026-01-01",
+      "source_value_and_label": "Sau năm năm · 111.091.207.791",
+      "outcome": "KEEP_UNRESOLVED",
+      "human_review_basis": "Bảng cam kết cho thuê chưa phân biệt 31/12 với 01/01."
+    },
+    {
+      "id": "U12",
+      "human_decision": "KEEP_UNRESOLVED",
+      "human_note": "Ngày chưa xác minh. Người dùng yêu cầu loại cả chunk khỏi chấm.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "CII_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 85,
+      "chunk_id": "CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085_table_004",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/CII_Baocaotaichinh_Q3_2026_Hopnhat_p0085.jpg"
+      ],
+      "reason": "Bảng cam kết cho thuê và bảng trình bày lại BCTHTC ở VIII.4 là hai phạm vi riêng. Không thấy ngày duy nhất cho cột Số đầu kỳ của VIII.2.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nĐã tìm trong báo cáo CII cùng doanh nghiệp. Một số số dư mở kỳ xuất hiện lại trong Q1 hoặc Q2, nhưng cột tương ứng vẫn mang tên tương đối và chưa thấy ngày cụ thể áp dụng đúng ô.",
+      "current_period": "POINT_IN_TIME 2026-01-01",
+      "source_value_and_label": "Tổng cộng các khoản phải thu tối thiểu · 400.904.715.720",
+      "outcome": "KEEP_UNRESOLVED",
+      "human_review_basis": "Bảng cam kết cho thuê chưa phân biệt 31/12 với 01/01."
+    },
+    {
+      "id": "U13",
+      "human_decision": "KEEP_UNRESOLVED",
+      "human_note": "Ngày chưa xác minh. Người dùng yêu cầu loại cả chunk khỏi chấm.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_005",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025.jpg",
+        "../evidence/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0013.jpg"
+      ],
+      "reason": "Bảng biến động có cột Số đầu năm, lặp số liệu cột Số cuối kỳ cho cả số mở, phát sinh và số đóng. Hai ánh xạ là phát sinh trong kỳ và một ánh xạ là số cuối kỳ. Nhãn cột, ngữ nghĩa dòng và số lặp chưa đủ căn cứ để chọn ngày hoặc khoảng thời gian duy nhất cho các ô. Số cắt OCR ghi riêng.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+      "current_period": "POINT_IN_TIME 2026-01-01",
+      "source_value_and_label": "Cộng: Dự phòng trích lập trong kỳ · 201,539,484,",
+      "outcome": "KEEP_UNRESOLVED",
+      "human_review_basis": "Bảng nguồn lặp số, header và vai trò dòng bất nhất. U13–U14 chưa đủ hai đầu mút RANGE."
+    },
+    {
+      "id": "U14",
+      "human_decision": "KEEP_UNRESOLVED",
+      "human_note": "Ngày chưa xác minh. Người dùng yêu cầu loại cả chunk khỏi chấm.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_006",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025.jpg",
+        "../evidence/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0013.jpg"
+      ],
+      "reason": "Bảng biến động có cột Số đầu năm, lặp số liệu cột Số cuối kỳ cho cả số mở, phát sinh và số đóng. Hai ánh xạ là phát sinh trong kỳ và một ánh xạ là số cuối kỳ. Nhãn cột, ngữ nghĩa dòng và số lặp chưa đủ căn cứ để chọn ngày hoặc khoảng thời gian duy nhất cho các ô. Số cắt OCR ghi riêng.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+      "current_period": "POINT_IN_TIME 2026-01-01",
+      "source_value_and_label": "Trừ: Hoan nhập dự phòng trong ky · (193,779,122,259)",
+      "outcome": "KEEP_UNRESOLVED",
+      "human_review_basis": "Bảng nguồn lặp số, header và vai trò dòng bất nhất. U13–U14 chưa đủ hai đầu mút RANGE."
+    },
+    {
+      "id": "U15",
+      "human_decision": "KEEP_UNRESOLVED",
+      "human_note": "Ngày chưa xác minh. Người dùng yêu cầu loại cả chunk khỏi chấm.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "DGW_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+      "physical_page": 25,
+      "chunk_id": "DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025_table_007",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0025.jpg",
+        "../evidence/DGW_Baocaotaichinh_Q1_2026_Hopnhat_p0013.jpg"
+      ],
+      "reason": "Bảng biến động có cột Số đầu năm, lặp số liệu cột Số cuối kỳ cho cả số mở, phát sinh và số đóng. Hai ánh xạ là phát sinh trong kỳ và một ánh xạ là số cuối kỳ. Nhãn cột, ngữ nghĩa dòng và số lặp chưa đủ căn cứ để chọn ngày hoặc khoảng thời gian duy nhất cho các ô. Số cắt OCR ghi riêng.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.",
+      "current_period": "POINT_IN_TIME 2026-01-01",
+      "source_value_and_label": "Số cuối kỳ · 135,402,260,128",
+      "outcome": "KEEP_UNRESOLVED",
+      "human_review_basis": "Bảng nguồn lặp số, header và vai trò dòng bất nhất. U13–U14 chưa đủ hai đầu mút RANGE."
+    },
+    {
+      "id": "U20",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_001",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+        "../evidence/pdf_recheck/ree_q1_opening.jpg",
+        "../evidence/pdf_recheck/ree_q3_opening.jpg"
+      ],
+      "reason": "TM4, tiền và tương đương tiền. Mã 110–112 BCTHTC p2 dẫn TM4; tổng và các cấu phần khớp.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 nhưng tổng tiền và khoản tương đương tiền ở TM4 thay đổi giữa hai bản. Hai ô tiền mặt và tiền gửi có cùng số, trong khi khoản tương đương tiền và tổng khác. Chưa có nguồn giải thích chênh lệch để xác nhận cả cột Q3.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "Tien m~t · 2.912.699.122",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "REE Q1/Q3 TM4 và TM5, báo cáo chính và niên độ hỗ trợ ngày 31/12/2025. Nguyên nhân chênh lệch số liệu chưa xác định."
+    },
+    {
+      "id": "U21",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_002",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+        "../evidence/pdf_recheck/ree_q1_opening.jpg",
+        "../evidence/pdf_recheck/ree_q3_opening.jpg"
+      ],
+      "reason": "TM4, tiền và tương đương tiền. Mã 110–112 BCTHTC p2 dẫn TM4; tổng và các cấu phần khớp.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 nhưng tổng tiền và khoản tương đương tiền ở TM4 thay đổi giữa hai bản. Hai ô tiền mặt và tiền gửi có cùng số, trong khi khoản tương đương tiền và tổng khác. Chưa có nguồn giải thích chênh lệch để xác nhận cả cột Q3.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "Tien gLJ'i ngan hang · 368.276.172.291",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "REE Q1/Q3 TM4 và TM5, báo cáo chính và niên độ hỗ trợ ngày 31/12/2025. Nguyên nhân chênh lệch số liệu chưa xác định."
+    },
+    {
+      "id": "U22",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_003",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+        "../evidence/pdf_recheck/ree_q1_opening.jpg",
+        "../evidence/pdf_recheck/ree_q3_opening.jpg"
+      ],
+      "reason": "TM4, tiền và tương đương tiền. Mã 110–112 BCTHTC p2 dẫn TM4; tổng và các cấu phần khớp.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 nhưng tổng tiền và khoản tương đương tiền ở TM4 thay đổi giữa hai bản. Hai ô tiền mặt và tiền gửi có cùng số, trong khi khoản tương đương tiền và tổng khác. Chưa có nguồn giải thích chênh lệch để xác nhận cả cột Q3.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "Cac khofm tU'O'ng dU'O'ng tien (*) · 2.679.971.761.659",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "REE Q1/Q3 TM4 và TM5, báo cáo chính và niên độ hỗ trợ ngày 31/12/2025. Nguyên nhân chênh lệch số liệu chưa xác định."
+    },
+    {
+      "id": "U23",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_004",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+        "../evidence/pdf_recheck/ree_q1_opening.jpg",
+        "../evidence/pdf_recheck/ree_q3_opening.jpg"
+      ],
+      "reason": "TM4, tiền và tương đương tiền. Mã 110–112 BCTHTC p2 dẫn TM4; tổng và các cấu phần khớp.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 nhưng tổng tiền và khoản tương đương tiền ở TM4 thay đổi giữa hai bản. Hai ô tiền mặt và tiền gửi có cùng số, trong khi khoản tương đương tiền và tổng khác. Chưa có nguồn giải thích chênh lệch để xác nhận cả cột Q3.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "TONG CQNG · 3.051.160.633.072",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "REE Q1/Q3 TM4 và TM5, báo cáo chính và niên độ hỗ trợ ngày 31/12/2025. Nguyên nhân chênh lệch số liệu chưa xác định."
+    },
+    {
+      "id": "U24",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_005",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+        "../evidence/pdf_recheck/ree_q1_opening.jpg",
+        "../evidence/pdf_recheck/ree_q3_opening.jpg"
+      ],
+      "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "Von g6p cua hQ'p dong hQ'p tac kinh doanh · 160.754.706.360",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "REE Q1/Q3 TM4 và TM5, báo cáo chính và niên độ hỗ trợ ngày 31/12/2025. Nguyên nhân chênh lệch số liệu chưa xác định."
+    },
+    {
+      "id": "U25",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_006",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+        "../evidence/pdf_recheck/ree_q1_opening.jpg",
+        "../evidence/pdf_recheck/ree_q3_opening.jpg"
+      ],
+      "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "Tc;~m ting dau tU' dt! an · 145.923.740.666",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "REE Q1/Q3 TM4 và TM5, báo cáo chính và niên độ hỗ trợ ngày 31/12/2025. Nguyên nhân chênh lệch số liệu chưa xác định."
+    },
+    {
+      "id": "U26",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_007",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+        "../evidence/pdf_recheck/ree_q1_opening.jpg",
+        "../evidence/pdf_recheck/ree_q3_opening.jpg"
+      ],
+      "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "Phai thu co ttic · 45.866.402.000",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "REE Q1/Q3 TM4 và TM5, báo cáo chính và niên độ hỗ trợ ngày 31/12/2025. Nguyên nhân chênh lệch số liệu chưa xác định."
+    },
+    {
+      "id": "U27",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_008",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+        "../evidence/pdf_recheck/ree_q1_opening.jpg",
+        "../evidence/pdf_recheck/ree_q3_opening.jpg"
+      ],
+      "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "Tc;~m Lmg nhan vien · 15.827.969.947",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "REE Q1/Q3 TM4 và TM5, báo cáo chính và niên độ hỗ trợ ngày 31/12/2025. Nguyên nhân chênh lệch số liệu chưa xác định."
+    },
+    {
+      "id": "U28",
+      "human_decision": "APPROVE",
+      "human_note": "Xác nhận của người dùng sau đối chiếu PDF.",
+      "assistant_recommendation": "KEEP_UNRESOLVED",
+      "pdf": "REE_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+      "physical_page": 18,
+      "chunk_id": "REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018_table_009",
+      "value_index": 1,
+      "source_images": [
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0018.jpg",
+        "../../../HUMAN_REVIEW_PACK/pages/REE_Baocaotaichinh_Q3_2026_Hopnhat_p0002.jpg",
+        "../evidence/pdf_recheck/ree_q1_opening.jpg",
+        "../evidence/pdf_recheck/ree_q3_opening.jpg"
+      ],
+      "reason": "BCTHTC p2 mã 135, dẫn TM5; số đầu năm 534.171.710.800 khớp tổng thuyết minh. Header BCTHTC chỉ ghi Số đầu năm.\nPhạm vi riêng của bảng. Ngày của cột chưa có căn cứ duy nhất.\nĐã định vị ô nguồn. Chưa đủ căn cứ xác định một ngày áp dụng duy nhất.\nREE Q1 trang 18 có ngày 31/12/2025 ở TM5/A nhưng bảng Q3 đổi cấu phần và tổng, từ 585.324.013.920 ở Q1 thành 534.171.710.800 ở Q3. Có một số giá trị trùng, chưa tìm thấy giải thích thay đổi cho đúng cột Q3.",
+      "current_period": "POINT_IN_TIME 2025-12-31",
+      "source_value_and_label": "Phai thu ngan hc;~n khac · 25.398.891.827",
+      "outcome": "VERIFIED_EXISTING_GOLD",
+      "human_review_basis": "REE Q1/Q3 TM4 và TM5, báo cáo chính và niên độ hỗ trợ ngày 31/12/2025. Nguyên nhân chênh lệch số liệu chưa xác định."
+    }
+  ],
+  "source_worklist": "../opening_date_approved_revision/FINAL_GOLD_ANNOTATION_WORKLIST.json",
+  "final_inference_run": false
+}

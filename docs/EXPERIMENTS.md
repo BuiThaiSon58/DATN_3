@@ -6,7 +6,7 @@ Chạy các lệnh trong PowerShell tại thư mục chứa `main.py`, sau khi k
 
 | Mục đích | Điểm bắt đầu |
 | --- | --- |
-| Kiểm chứng bảng Top 5 trong README | [1. Chấm thứ hạng lưu sẵn với nhãn hiện tại](#doi-chieu) |
+| Kiểm chứng bảng Top 5 trong README | [1. Chấm thứ hạng với Gold chính thức](#doi-chieu) |
 | So sánh RQ1c và SG-STR v1.1 trên cùng tập ứng viên, phân biệt Raw và Usable | [Báo cáo đối chứng Top 30 và Top 100](../results/comparison_rq1c_sgstr/README.md) |
 | Tạo lại BM25 Top 100 và bốn thứ hạng Hard/Soft | [2. Chạy ghép cặp OFF/ON](#thuc-nghiem) |
 | Chỉ chạy RQ1 hoặc đánh giá một lượt đã lưu | [3. RQ1 và RQ2 độc lập](#cham-lai) |
@@ -16,15 +16,12 @@ Chạy các lệnh trong PowerShell tại thư mục chứa `main.py`, sau khi k
 <a id="doi-chieu"></a>
 ## 1. Kiểm chứng bảng Top 5 trong README
 
-Bảng sử dụng lượt `results/rq1_rq2/bm100-hard-soft-20261220_173711`. Thứ tự và thành viên của cả năm danh sách khớp checksum trong [manifest ngày 16/12/2026](../chunk/benchmark/results/rq1_rq2_sgstr_ablation_20261216/evaluation/manifest.json). Bộ nhãn RQ1 đã được bổ sung sau lượt đó. Vì vậy, để tái lập bảng, chấm các thứ hạng ngày 16/12 với **nhãn hiện tại**.
+Dùng [thứ hạng đầu vào](../results/rq2/frozen-gold-20261224/) và so sánh hai JSON sau khi đọc với [kết quả ngày 24/12/2026](../results/rq1_rq2/final-official-20261224/ACCEPTANCE.md). Chọn thư mục đầu ra mới cho từng lần chấm.
 
 ```powershell
-$saved = 'chunk/benchmark/results/rq1_rq2_sgstr_ablation_20261216/evaluation'
-$score = "results/rq2/check-$(Get-Date -Format yyyyMMdd_HHmmss)"
-python main.py evaluate --run-dir $saved --current-gold --output-dir $score
+$score = "review_replay_$(Get-Date -Format yyyyMMdd_HHmmss)"
+python main.py evaluate --run-dir results/rq2/frozen-gold-20261224 --official --output-dir $score
 ```
-
-Lệnh này ghi kết quả mới, giữ nguyên thư mục nguồn và dùng lại thứ hạng đã có. Nếu vừa chạy ghép cặp ở mục 2, có thể đặt `$score = $run` để đọc kết quả trực tiếp từ lượt đó.
 
 ```powershell
 $rq1 = Get-Content "$score/RQ1_METRICS.json" -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -45,9 +42,13 @@ foreach ($method in 'bm25','hard_off','hard_on','soft_off','soft_on') {
 
 ### Phạm vi của các kết quả
 
-- **RQ1.** Recall@5 đo tỷ lệ đoạn liên quan đã biết xuất hiện trong năm vị trí đầu. nDCG@5 tính thêm vị trí của kết quả. Lượt 20/12 có 87 câu hỏi và 4/8.700 cặp chưa gán nhãn trong Top 100. Các cặp chưa chấm giữ vị trí và không nhận điểm liên quan. [Báo cáo ngày 16/12](../chunk/benchmark/results/rq1_rq2_sgstr_ablation_20261216/RQ1_RQ2_SGSTR_ABLATION_REPORT.md) còn 6.090 cặp chưa gán nhãn nên các điểm RQ1 cũ có thể khác.
-- **RQ2.** Trong 87 câu hỏi, 81 câu đủ điều kiện. Nhánh `usable_confirmed` xét các đơn vị bằng chứng đã xác minh và có thể sử dụng. Ví dụ, nếu câu hỏi cần hai đơn vị và Top 5 tìm được một, Coverage của câu đó là 50% và Sufficiency bằng 0. Bảng dùng trung bình trên `ALL_ELIGIBLE`. Chỉ số này có tính chẩn đoán theo [manifest RQ2](../data/gold/rq2/manifest.json).
-- **So sánh ghép cặp.** Bật SG-STR thay đổi danh sách Top 30 của Hard ở 9/87 câu, của Soft ở 18/87 câu. Số câu thay đổi chỉ cho biết phương pháp tác động lên thứ hạng. Xem các chỉ số chấm để xác định chiều thay đổi.
+- **RQ1.** Recall@5 đo tỷ lệ đoạn liên quan đã biết xuất hiện trong năm vị trí đầu. nDCG@5 tính thêm vị trí của kết quả. [Gold chính thức](../data/gold/rq1/final_top100/manifest.json) gồm 87 câu × 100 đoạn, 119 cặp liên quan, 8.581 cặp còn lại và 0 cặp chờ. Có 75 câu có đoạn liên quan trong tập ứng viên. Bảng chính tính trên 87 câu.
+- **RQ2.** [Gold](../data/gold/rq2/manifest.json) gồm 81 câu, 155 đơn vị và 6.482 cặp (92 FULL, 165 PARTIAL, 6.225 NONE), 131 nhóm và 17 ánh xạ kỳ đủ điều kiện. Trên `ALL_ELIGIBLE`, `usable_confirmed` tính Coverage trung bình theo câu và Sufficiency là tỷ lệ câu đủ mọi đơn vị. Soft ON đạt 39/81 so với 32/81 của Soft OFF.
+- **Đối chứng.** Các trường truy vấn đã chú giải (`required_fields`, `gold_query_provenance`) cố định ở hai nhánh. BM25 dùng cùng văn bản, nhãn liên quan và nhóm bằng chứng chỉ dùng khi chấm. Chatbot tự phân tích câu hỏi theo [giao thức ứng dụng](../results/chatbot/experimental-release/CONFIGURATION.md).
+
+### Đối chiếu lịch sử
+
+[Báo cáo chú giải vòng đầu](../data/gold/rq1/RQ1_TOP100_ANNOTATION_REPORT.md) còn bốn cặp chờ, trước khi phân xử. Lượt 20/12 sử dụng phiên bản nhãn tại thời điểm đó. Với thứ hạng cũ, `--current-gold` chấm theo nhãn hiện có và có thể cho kết quả khác số lịch sử.
 
 Để kiểm tra phiên bản nhãn, SHA-256 của `data/gold/rq1/candidate_annotations.jsonl` ở lượt 20/12 là `151821400de8b544522d33237470a10629057bc7df681a0a4e4e8eb519173adf`. Nếu tiếp tục cập nhật Gold, `--current-gold` sẽ chấm theo bản mới.
 
@@ -115,7 +116,7 @@ $manifest.ranking_changes
 
 - `NOT_SCORED_ANNOTATED_CORPUS_OR_POOL_CHANGED` xuất hiện khi checksum corpus hoặc thứ tự ứng viên khác bản đã gán nhãn. Runner lưu ranking và dừng trước khi chấm. Để tái lập số liệu cũ, kiểm tra bộ dữ liệu đã khóa và dùng cách A hoặc B.
 - `TOP100_RQ1_PARTIAL` cho biết vẫn có cặp câu hỏi–ứng viên chưa gán nhãn. RQ1 báo các chỉ số trên phần đã biết.
-- `DIAGNOSTIC_RQ2_SUPPORT` cho biết RQ2 đang ở mức chẩn đoán theo [manifest Gold](../data/gold/rq2/manifest.json). Lượt đối chiếu ngày 20/12/2026 khớp 87/87 pool, có 81 câu đủ điều kiện chấm RQ2 và 6 câu bị loại.
+- `DIAGNOSTIC_RQ2_SUPPORT` là trạng thái chẩn đoán của lượt cũ. Kết quả chính thức dùng `OFFICIAL_FROZEN_TOP100` ở mục 1. Lượt đối chiếu ngày 20/12/2026 khớp 87/87 pool, có 81 câu đủ điều kiện chấm RQ2 và 6 câu bị loại.
 
 Để xem **Coverage@5** và **Sufficiency@5** trên toàn bộ câu đủ điều kiện, đọc nhánh `usable_confirmed`. Coverage đo tỷ lệ đơn vị bằng chứng được đáp ứng trung bình theo câu hỏi. Sufficiency đo tỷ lệ câu có đủ mọi đơn vị bắt buộc.
 
@@ -158,6 +159,8 @@ Runner kiểm tra checksum của đầu vào và ranking. Chỉ thêm `--current
 Benchmark này đánh giá trực tiếp ánh xạ giá trị–kỳ trên dòng bảng, gồm PS-EM và VPM-EM. Runner dùng snapshot mã nguồn, evaluator, PDF, chunks, OCR cache và Gold theo [Method Freeze](../chunk/benchmark/results/method_freeze/METHOD_FREEZE_MANIFEST.json). Final v1 là bộ đánh giá chính. Final v2 dùng cho phân tích độ nhạy OCR.
 
 Bộ Final dùng 44 PDF nguồn cho mỗi phiên bản. Các PDF này cần được bàn giao riêng trong `chunk/benchmark/data/final_test/pdf/` và `chunk/benchmark/data/final_test_v2/pdf/` tương ứng. Kiểm tra đường dẫn, phiên bản và checksum trong [Final v1](../chunk/benchmark/data/final_test/freeze/FINAL_GOLD_V1_FREEZE_MANIFEST.json) hoặc [Final v2](../chunk/benchmark/data/final_test_v2/freeze/FINAL_V2_FREEZE_MANIFEST.json). Trên Final v1, 3.621 dòng đủ điều kiện thuộc 41 PDF. Có 48 dòng bị loại khỏi mẫu số.
+
+[Chấm lại Final v1 từ dự đoán](../results/chatbot/experimental-release/REPRODUCIBILITY.md) dùng gói độc lập lưu ở commit `546600b`. Các lệnh bên dưới dành cho chạy lại quy trình khi có đủ snapshot, bộ chấm, PDF và cache.
 
 ### Xem trước cấu hình
 

@@ -1,0 +1,25 @@
+{
+  "status": "POST_HOC_ADAPTATION_RESCORE_COMPLETE",
+  "prior_phase_3_manifest_sha256": "b3e173bde86b217cd09de113f270e90e47969e5755f4accf368c655073b00f66",
+  "revised_gold_sha256": "7e3d45cc7d633469f94d0673be6c9b797ca6ec7dca8832863e38062bac793ca7",
+  "prediction_freeze_manifest_sha256": "c8781ab40869172e536bb75398c4f439b295e0bfe215a22f47348488f4616297",
+  "evaluator_sha256": "9338ce8a0de4b7a6ed727db95ade396bf7b0f8d98d0cb64e6d441a40237f3510",
+  "clean_chunks_sha256": "bcfba67f8295f2ccd52d2a04cf2f8b4e435586b4db48cc5fcc1d84c143ed40e1",
+  "gold_changed_during_rescore": false,
+  "new_predictions": false,
+  "final_accessed": false,
+  "outputs_sha256": {
+    "dev/sgstr_v1_0/gold_evaluation_records.jsonl": "ac1b431f7491ff00b6fd49323c2a0f273a63c3c305b23fe5bb21fa6581350bbd",
+    "dev/sgstr_v1_0/gold_evaluation_summary.json": "c7df0f2dadad5e9388fd1c1fd40696467414bd3a9a8377c884081a359d05e8e7",
+    "dev/sgstr_v1_1/gold_evaluation_records.jsonl": "ac1b431f7491ff00b6fd49323c2a0f273a63c3c305b23fe5bb21fa6581350bbd",
+    "dev/sgstr_v1_1/gold_evaluation_summary.json": "c7df0f2dadad5e9388fd1c1fd40696467414bd3a9a8377c884081a359d05e8e7",
+    "test/sgstr_v1_0/gold_evaluation_records.jsonl": "4dd990eb67fe709f24b14ae356cf2edaa8a4a6428f7228de15f2f6bfc399f1d0",
+    "test/sgstr_v1_0/gold_evaluation_summary.json": "d89380d3e64ba756c659d45625b3688203dd18e22764b4101d54742a8f41d4ab",
+    "test/sgstr_v1_1/gold_evaluation_records.jsonl": "11b3f4a69b0d2e7cbb7ba09fed93a834d0477b273759bd9e60c4a05bb95e988b",
+    "test/sgstr_v1_1/gold_evaluation_summary.json": "55eaebcdc0b4b095fa8ca1c1d0f2c74722e8cf8da54ce07b5c176a762c88d579",
+    "OVERALL_COMPARISON.json": "fafe61a50e2ebff6bded9cc195f69506ff90e9d8c7f82ac1aa4df1c7332383fd",
+    "CHANGED_GOLD_33_OUTCOMES.jsonl": "a1d5d361600d4524ed7882771fb453695115bd6a709490eddb9c62ce2237640c",
+    "NEW_WRONG_PUBLICATIONS_ON_REVISED_GOLD.jsonl": "13d5df89c2bb434593ff4a7553b3014c2a0f6d91b94781c9d74f4a340352ab9a",
+    "rescore.py": "e632c955fd1645ae433c6ddbe860da94a58d5ff62e737d8d4f4407a36deff584"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "status": "CONFIGURATION_FROZEN_DATASET_VERIFICATION_PENDING",
+  "pre_freeze_manifest": {
+    "path": "chunk/benchmark/results/pre_freeze_verification/PRE_FREEZE_MANIFEST.json",
+    "sha256": "c51caed28eb36a6e0ef648cc8406ae7f9cf874583ab0cf344b8601b080c86417"
+  },
+  "authoritative_configuration_matrix": {
+    "path": "chunk/benchmark/results/pre_freeze_verification/METHOD_CONFIGURATION_MATRIX.json",
+    "policy": "Use exact configurations, thresholds and pairwise comparisons from this file."
+  },
+  "method_ids": [
+    "extracted",
+    "rule_based",
+    "semantic_v3",
+    "pre_hsv",
+    "sgstr_v1_0",
+    "sgstr_v1_1"
+  ],
+  "snapshots": {
+    "v1_0": "chunk/benchmark/releases/v1.0/sgstr_source.tar.gz",
+    "v1_1": "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/sgstr_v1_1_candidate_locked_source.tar.gz"
+  },
+  "runtime": {
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "reference_platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "PyMuPDF": "1.28.2",
+      "pdfplumber": "0.11.10",
+      "pdfminer.six": "20260107",
+      "pypdfium2": "5.13.0",
+      "pytesseract": "0.3.13",
+      "opencv-python": "5.0.0.93",
+      "numpy": "2.4.3",
+      "pandas": "3.0.2",
+      "Pillow": "12.2.0",
+      "packaging": "24.2",
+      "cryptography": "46.0.5",
+      "matplotlib": "3.10.9",
+      "pytest": "8.4.2",
+      "jsonschema": "4.26.0",
+      "pydantic": "2.11.1"
+    },
+    "full_recorded_inventory": "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/environment_inventory.json",
+    "recorded_release_dependencies": "chunk/benchmark/releases/v1.0/dependencies.txt",
+    "recorded_candidate_dependencies": "chunk/benchmark/results/begin_period_v1_1/phase_2_reopened_20261128/dependencies.json",
+    "input_policy": "Use frozen OCR cache and runner native fallback; verify actual environment and input provenance before execution."
+  },
+  "evaluator": "chunk/benchmark/src/evaluation/evaluator.py",
+  "protocol": "chunk/benchmark/results/method_freeze/FINAL_EVALUATION_PROTOCOL.md",
+  "evaluation": {
+    "primary": "Final v1",
+    "optional_sensitivity": "Final v2",
+    "reselection_or_tuning_after_final": false,
+    "dataset_verified": false,
+    "inference_authorized": false
+  },
+  "rule_based_historical_adaptation_test": {
+    "available_metadata_and_scores": {
+      "chunk/benchmark/results/adaptation/test/refactor_regression/rule_based/manifest.json": "e6a3fd3cf2cd15e5585dcf57eacf80d9fb50e10941c2125612396e5aff3620c3",
+      "chunk/benchmark/results/adaptation/test/refactor_regression/rule_based/gold_evaluation_summary.json": "06d34190e01ff1fa5480e09b567bf42d6bbb9b1d5d3f81f397374a4123cf0c0b"
+    },
+    "missing_at_referenced_path": [
+      "decisions.jsonl",
+      "source_evidence.jsonl",
+      "page_processing.jsonl"
+    ],
+    "historical_predictions_complete": false,
+    "effective_source": "v1_0",
+    "entry": "chunk/benchmark/src/sgstr/pipeline.py",
+    "configuration": {
+      "e2_change_level": "ABC",
+      "semantic_publication_gate": false,
+      "c8_contract": "pre_verified_membership"
+    }
+  }
+}

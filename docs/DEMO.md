@@ -7,6 +7,8 @@ Buổi demo có thể bắt đầu bằng một câu hỏi tài chính trong tab
 <a id="demo"></a>
 ## Khởi động ứng dụng
 
+Kịch bản này dành cho bản phát triển. Xem [hồ sơ thực nghiệm](../results/chatbot/experimental-release/ARTIFACT_INDEX.md) khi trích dẫn kết quả lịch sử.
+
 ### Build giao diện và mở ứng dụng
 
 Sau khi [cài thư viện Python và OCR](INSTALLATION.md), mở PowerShell ở thư mục chứa `main.py` và kích hoạt môi trường. Chạy hai lệnh npm khi cài lần đầu hoặc sau khi cập nhật giao diện. Dùng `npm.cmd` để gọi npm từ PowerShell trên Windows.
@@ -19,7 +21,7 @@ python main.py chatbot
 
 Mở [giao diện chatbot](http://127.0.0.1:8000), [trạng thái backend](http://127.0.0.1:8000/api/health) hoặc [Swagger API](http://127.0.0.1:8000/docs). Giữ terminal mở trong lúc dùng. Nhấn `Ctrl+C` để dừng. Các lần sau chỉ cần kích hoạt môi trường Python và chạy `python main.py chatbot`.
 
-- **Demo** chạy cục bộ, dùng trích đoạn và ánh xạ kỳ của nguồn đứng đầu. Dùng chế độ này để trình bày khi chưa có API key.
+- **Demo** chạy cục bộ, dùng quy tắc, tính toán và trích nguồn. Dùng chế độ này để trình bày khi chưa có API key.
 - **Ollama, Gemini và OpenAI-compatible** sinh câu trả lời từ bằng chứng truy hồi. Tạo `apps/chatbot/backend/.env` từ [mẫu cấu hình](../apps/chatbot/backend/.env.example) nếu chưa có, đặt thông tin của nhà cung cấp rồi khởi động lại backend. Khi chọn dịch vụ bên ngoài, câu hỏi, lịch sử gửi kèm và trích đoạn được chuyển đến nhà cung cấp.
 - **Lưu trữ** mặc định dùng `storage/chatbot/` cho PDF, cache OCR, chunks và chỉ mục. Giao diện lưu lịch sử trong trình duyệt. API phiên phía server dùng SQLite mặc định hoặc MongoDB khi đặt `MONGODB_URI`. [Cấu hình và danh sách API](../apps/chatbot/README.md)
 - **Phát triển frontend** bằng cách chạy thêm `npm.cmd run dev --prefix apps/chatbot/frontend` ở terminal thứ hai và mở địa chỉ Vite in ra. Vite chuyển tiếp `/api` tới backend cổng 8000.
@@ -55,6 +57,9 @@ Trong lần chạy thử với báo cáo mẫu, SG-STR phân biệt được doa
 ![Hai lượt hỏi cùng dòng doanh thu trong chế độ Demo cục bộ](assets/chat-fpt.png)
 
 ## Khi kết quả khác ảnh minh họa
+
+- **“Chưa trích xuất được nội dung có thể truy hồi từ PDF”.** Kiểm tra PDF mở được, có nội dung ở trang cần đọc, không bị bảo vệ bằng mật khẩu. Với ảnh quét, chạy lại [kiểm tra Tesseract](INSTALLATION.md#cai-dat) trong terminal của backend rồi khởi động lại và thử một PDF mẫu. Xác nhận số đoạn lớn hơn 0, chọn riêng tài liệu, hỏi một chỉ tiêu và mở trang trích dẫn. Nếu vẫn lỗi, ghi lại trang, loại PDF và thông báo backend đã loại thông tin riêng tư.
+- **Nhận diện sai quý.** Đối chiếu tên doanh nghiệp, phạm vi và tiêu đề kỳ trên trang gốc với thông tin tài liệu đang chọn trước khi dùng số liệu.
 
 - **Mẫu FPT không tải được.** Nút mẫu kiểm tra cả tên và SHA-256 của [bản PDF trong repo](../data/pdf/FPT_Baocaotaichinh_Q2_2026_Congtyme.pdf). Đối chiếu kết quả lệnh dưới với `SAMPLE_SHA256` trong [router](../apps/chatbot/backend/app/documents/router.py). Nếu dùng phiên bản khác, tải bằng thanh bên.
 - **Thiếu dòng bảng.** Kiểm tra [Tesseract và bộ ngôn ngữ](INSTALLATION.md#cai-dat), trang nguồn và kết quả trích xuất. Nếu PDF chỉ có đoạn văn, bạn vẫn hỏi trong Chat được.
