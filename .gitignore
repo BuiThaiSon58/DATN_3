@@ -32,3 +32,6 @@ source_evidence.jsonl
 
 # Microsoft Office temporary lock files.
 ~$*.docx
+
+# Local thesis submission package.
+/Nop_bai/
